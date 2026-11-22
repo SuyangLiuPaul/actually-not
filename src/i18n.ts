@@ -60,7 +60,7 @@ const zh = {
   langToggle: 'English',
   langToggleLabel: '切换到英文版',
 
-  cardCta: '其实不是',
+  cardCta: '查一查',
   readBadge: '已读',
   markRead: '标为已读',
 
@@ -190,7 +190,7 @@ const en: T = {
   langToggle: '中文',
   langToggleLabel: 'Switch to the Chinese version',
 
-  cardCta: 'Actually, not',
+  cardCta: "Let's check",
   readBadge: 'Read',
   markRead: 'Mark as read',
 
