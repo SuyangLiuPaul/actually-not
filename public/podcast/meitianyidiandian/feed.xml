@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>每天一点点</title>
+<link>https://actually-not.com/</link>
+<atom:link href="https://actually-not.com/podcast/meitianyidiandian/feed.xml" rel="self" type="application/rss+xml"/>
+<description>一档讲科技、生活和科学的小节目，每期一点点，慢慢听。每天一点点，世界不遥远。由先别急着信出品，主持人 Paul。</description>
+<language>zh-cn</language>
+<copyright>© 2026 先别急着信</copyright>
+<lastBuildDate>Mon, 30 Nov 2026 10:00:00 +1100</lastBuildDate>
+<itunes:author>先别急着信</itunes:author>
+<itunes:summary>一档讲科技、生活和科学的小节目，每期一点点，慢慢听。每天一点点，世界不遥远。由先别急着信出品，主持人 Paul。</itunes:summary>
+<itunes:subtitle>每天一点点，世界不遥远。</itunes:subtitle>
+<itunes:owner>
+  <itunes:name>先别急着信</itunes:name>
+  <itunes:email>contact@actually-not.com</itunes:email>
+</itunes:owner>
+<itunes:image href="https://actually-not.com/podcast/meitianyidiandian/cover.jpg"/>
+<image><url>https://actually-not.com/podcast/meitianyidiandian/cover.jpg</url><title>每天一点点</title><link>https://actually-not.com/</link></image>
+<itunes:category text="Science"/>
+<itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
+<itunes:explicit>false</itunes:explicit>
+<itunes:type>episodic</itunes:type>
+<podcast:guid>bb04d56e-8ce1-52ad-a864-b9699ceff3b6</podcast:guid>
+<podcast:locked>no</podcast:locked>
+<item>
+  <title>每天一点点｜不用颜料的涂料、废塑料变机油，还有手机电池要不要用光再充</title>
+  <description>一档讲科技、生活和科学的小节目，每期一点点，慢慢听。这一期：一种不含颜料的涂层，颜色来自极小的硅球；废弃的PVC塑料怎么变成润滑油原料；美国网络购物日的销售预测；联合国教科文组织的非遗大会第一次在中国开；独角鲸那颗「角」其实是牙，里面是两套反方向的螺旋；韦伯太空望远镜找到的近乎原始的星系；还有一个好消息：最大的海龟在厄瓜多尔海滩留下了创纪录的巢穴。「先别急着信」环节查了一句常见的说法：手机电量要用光、关机再充，才对电池好。最后是一个关于金星的冷知识。
+
+内容依据：大学和研究机构公开发布的研究介绍、行业机构公布的预测、会议主办方公布的信息、美国航天局公开页面、电池行业资料库和手机厂商的官方说明页。以上只是资讯，不构成购物或其他建议。
+
+资料截至2026年11月29日；有新的研究或证据，欢迎指出，我们会核实更新。</description>
+  <itunes:summary>一档讲科技、生活和科学的小节目，每期一点点，慢慢听。这一期：一种不含颜料的涂层，颜色来自极小的硅球；废弃的PVC塑料怎么变成润滑油原料；美国网络购物日的销售预测；联合国教科文组织的非遗大会第一次在中国开；独角鲸那颗「角」其实是牙，里面是两套反方向的螺旋；韦伯太空望远镜找到的近乎原始的星系；还有一个好消息：最大的海龟在厄瓜多尔海滩留下了创纪录的巢穴。「先别急着信」环节查了一句常见的说法：手机电量要用光、关机再充，才对电池好。最后是一个关于金星的冷知识。
+
+内容依据：大学和研究机构公开发布的研究介绍、行业机构公布的预测、会议主办方公布的信息、美国航天局公开页面、电池行业资料库和手机厂商的官方说明页。以上只是资讯，不构成购物或其他建议。
+
+资料截至2026年11月29日；有新的研究或证据，欢迎指出，我们会核实更新。</itunes:summary>
+  <guid isPermaLink="false">meitianyidiandian-2026-11-30</guid>
+  <pubDate>Mon, 30 Nov 2026 10:00:00 +1100</pubDate>
+  <enclosure url="https://actually-not.com/podcast/meitianyidiandian/episodes/2026-11-30.mp3" length="9287933" type="audio/mpeg"/>
+  <itunes:duration>09:40</itunes:duration>
+  <itunes:episode>1</itunes:episode>
+  <itunes:episodeType>full</itunes:episodeType>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:image href="https://actually-not.com/podcast/meitianyidiandian/cover.jpg"/>
+</item>
+</channel>
+</rss>
