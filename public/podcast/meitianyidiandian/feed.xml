@@ -7,7 +7,7 @@
 <description>一档讲科技、生活和科学的小节目，每期一点点，慢慢听。每天一点点，世界不遥远。由先别急着信出品，主持人 Paul。</description>
 <language>zh-cn</language>
 <copyright>© 2026 先别急着信</copyright>
-<lastBuildDate>Mon, 30 Nov 2026 08:06:00 +1100</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 00:01:00 +1100</lastBuildDate>
 <itunes:author>先别急着信</itunes:author>
 <itunes:summary>一档讲科技、生活和科学的小节目，每期一点点，慢慢听。每天一点点，世界不遥远。由先别急着信出品，主持人 Paul。</itunes:summary>
 <itunes:subtitle>每天一点点，世界不遥远。</itunes:subtitle>
@@ -23,6 +23,49 @@
 <itunes:type>episodic</itunes:type>
 <podcast:guid>bb04d56e-8ce1-52ad-a864-b9699ceff3b6</podcast:guid>
 <podcast:locked>no</podcast:locked>
+<item>
+  <title>每天一点点｜50万年前的人，也爱收藏纪念品？这只是个假说</title>
+  <description>每天一点点，世界不遥远。这一期聊七件事：
+1. 一座新开馆的计算机博物馆：浙江东阳横店，馆里有早期的存储设备，和一九七五年那台被称为第一台商业上成功的个人微型计算机的机器。
+2. 飞机机翼里的微小振动：一种放在表面下面的特殊材料，用来减少阻力；目前还是计算研究，没有飞行测试，也没有省油的数字。
+3. 北京的冬天，演出：官方公布的商业演出场次和票房，以及行业对「演出带动消费」的估算（估算，不是实测）。
+4. 火星北极的冰比想象的干净：新的估算里，暴露在外的老冰，尘土只占大约百分之三，以前估计最多二十五。
+5. 史前人类可能就爱收藏纪念品：一个有意思的假说，作者自己也说，证据还不能证明。
+6. 「先别急着信」：一个科普标题说，红翅黑鹂可能不用见过毒蛇就认得它。我们去看了原文，原文说的是：它们反应很强，原因还不知道。
+7. 一个冷知识：海王星走完被发现以来的第一圈，用了一百六十五年。
+结尾还有一个最近流行的网络说法，和一句想送给大家的话。
+
+内容依据：中新网、中新社的公开报道和官方数据；大学和研究机构公开发布的研究介绍；美国航天局公开页面。研究结果的细节，以原始论文为准。
+以上只是资讯和科普，不构成任何购物或其他建议。
+
+资料截至2026年11月30日；有新的研究或证据，欢迎指出，我们会核实更新。
+
+音乐：吉他「Calm Fireplace Guitar Song」ShggothSlave（CC0）；巴赫《哥德堡变奏曲》咏叹调（Musopen，CC0）；莫扎特 K.525 浪漫曲（Musopen，公有领域）；维瓦尔第《春》快板（Musopen，公有领域）</description>
+  <itunes:summary>每天一点点，世界不遥远。这一期聊七件事：
+1. 一座新开馆的计算机博物馆：浙江东阳横店，馆里有早期的存储设备，和一九七五年那台被称为第一台商业上成功的个人微型计算机的机器。
+2. 飞机机翼里的微小振动：一种放在表面下面的特殊材料，用来减少阻力；目前还是计算研究，没有飞行测试，也没有省油的数字。
+3. 北京的冬天，演出：官方公布的商业演出场次和票房，以及行业对「演出带动消费」的估算（估算，不是实测）。
+4. 火星北极的冰比想象的干净：新的估算里，暴露在外的老冰，尘土只占大约百分之三，以前估计最多二十五。
+5. 史前人类可能就爱收藏纪念品：一个有意思的假说，作者自己也说，证据还不能证明。
+6. 「先别急着信」：一个科普标题说，红翅黑鹂可能不用见过毒蛇就认得它。我们去看了原文，原文说的是：它们反应很强，原因还不知道。
+7. 一个冷知识：海王星走完被发现以来的第一圈，用了一百六十五年。
+结尾还有一个最近流行的网络说法，和一句想送给大家的话。
+
+内容依据：中新网、中新社的公开报道和官方数据；大学和研究机构公开发布的研究介绍；美国航天局公开页面。研究结果的细节，以原始论文为准。
+以上只是资讯和科普，不构成任何购物或其他建议。
+
+资料截至2026年11月30日；有新的研究或证据，欢迎指出，我们会核实更新。
+
+音乐：吉他「Calm Fireplace Guitar Song」ShggothSlave（CC0）；巴赫《哥德堡变奏曲》咏叹调（Musopen，CC0）；莫扎特 K.525 浪漫曲（Musopen，公有领域）；维瓦尔第《春》快板（Musopen，公有领域）</itunes:summary>
+  <guid isPermaLink="false">meitianyidiandian-2026-12-01</guid>
+  <pubDate>Tue, 01 Dec 2026 00:01:00 +1100</pubDate>
+  <enclosure url="https://actually-not.com/podcast/meitianyidiandian/episodes/2026-12-01.mp3" length="7333973" type="audio/mpeg"/>
+  <itunes:duration>07:38</itunes:duration>
+  <itunes:episode>2</itunes:episode>
+  <itunes:episodeType>full</itunes:episodeType>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:image href="https://actually-not.com/podcast/meitianyidiandian/cover.jpg"/>
+</item>
 <item>
   <title>每天一点点｜不用颜料的涂料、废塑料变机油，还有手机电池要不要用光再充</title>
   <description>一档讲科技、生活和科学的小节目，每期一点点，慢慢听。这一期：一种不含颜料的涂层，颜色来自极小的硅球；废弃的PVC塑料怎么变成润滑油原料；美国网络购物日的销售预测；联合国教科文组织的非遗大会第一次在中国开；独角鲸那颗「角」其实是牙，里面是两套反方向的螺旋；韦伯太空望远镜找到的近乎原始的星系；还有一个好消息：最大的海龟在厄瓜多尔海滩留下了创纪录的巢穴。「先别急着信」环节查了一句常见的说法：手机电量要用光、关机再充，才对电池好。最后是一个关于金星的冷知识。
