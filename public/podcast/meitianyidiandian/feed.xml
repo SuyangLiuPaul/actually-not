@@ -7,7 +7,7 @@
 <description>一档讲科技、生活和科学的小节目，每期一点点，慢慢听。每天一点点，世界不遥远。由先别急着信出品，主持人 Paul。</description>
 <language>zh-cn</language>
 <copyright>© 2026 先别急着信</copyright>
-<lastBuildDate>Tue, 01 Dec 2026 00:01:00 +1100</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 06:00:00 +1100</lastBuildDate>
 <itunes:author>先别急着信</itunes:author>
 <itunes:summary>一档讲科技、生活和科学的小节目，每期一点点，慢慢听。每天一点点，世界不遥远。由先别急着信出品，主持人 Paul。</itunes:summary>
 <itunes:subtitle>每天一点点，世界不遥远。</itunes:subtitle>
@@ -23,6 +23,69 @@
 <itunes:type>episodic</itunes:type>
 <podcast:guid>bb04d56e-8ce1-52ad-a864-b9699ceff3b6</podcast:guid>
 <podcast:locked>no</podcast:locked>
+<item>
+  <title>每天一点点｜黎曼猜想的证明有人查了，「引力变斥力」原文怎么说</title>
+  <description>每天一点点，世界不遥远。2026年12月2日（周三）这一期：
+
+00:00 开场
+00:11 今天（交通安全日）
+00:27 黎曼猜想
+02:13 黑鹳
+02:39 宋代甜瓜
+03:26 听觉
+04:12 先别急着信
+06:14 追踪
+06:27 冷知识
+06:46 热梗
+06:56 原则
+07:09 结尾
+
+要点：
+- 黎曼猜想的新证明：Lean 代码已被多方独立检查通过，背后的想法仍在被数学家们阅读；另一家公司的相关结果，据报道尚待验证。
+- 「引力变斥力」：原文是一个桌面实验的设想，只在挑选特定测量结果时才出现等效的推力，实验还没有人做过。
+- 还有黑鹳、宋代的瓜、我们怎么听见声音，以及一个冷知识。
+
+内容依据：中新网、红星新闻的公开报道；Lean 与 Mathlib 社区的联合声明、数学家陶哲轩的博客、数学家个人网页上的验证记录；大学和研究机构公开发布的研究介绍；论文预印本和期刊接收页面；美国航天局公开页面。研究结果的细节，以原始论文为准。完整来源清单见本期的 SOURCES。
+以上只是资讯和科普，不构成任何购物或其他建议。
+
+资料截至2026年12月1日；有新的研究或证据，欢迎指出，我们会核实更新。
+
+音乐：吉他「Calm Fireplace Guitar Song」ShggothSlave（CC0）；巴赫《哥德堡变奏曲》咏叹调（Musopen，CC0）；莫扎特 K.525 浪漫曲（Musopen，公有领域）；维瓦尔第《春》快板（Musopen，公有领域）</description>
+  <itunes:summary>每天一点点，世界不遥远。2026年12月2日（周三）这一期：
+
+00:00 开场
+00:11 今天（交通安全日）
+00:27 黎曼猜想
+02:13 黑鹳
+02:39 宋代甜瓜
+03:26 听觉
+04:12 先别急着信
+06:14 追踪
+06:27 冷知识
+06:46 热梗
+06:56 原则
+07:09 结尾
+
+要点：
+- 黎曼猜想的新证明：Lean 代码已被多方独立检查通过，背后的想法仍在被数学家们阅读；另一家公司的相关结果，据报道尚待验证。
+- 「引力变斥力」：原文是一个桌面实验的设想，只在挑选特定测量结果时才出现等效的推力，实验还没有人做过。
+- 还有黑鹳、宋代的瓜、我们怎么听见声音，以及一个冷知识。
+
+内容依据：中新网、红星新闻的公开报道；Lean 与 Mathlib 社区的联合声明、数学家陶哲轩的博客、数学家个人网页上的验证记录；大学和研究机构公开发布的研究介绍；论文预印本和期刊接收页面；美国航天局公开页面。研究结果的细节，以原始论文为准。完整来源清单见本期的 SOURCES。
+以上只是资讯和科普，不构成任何购物或其他建议。
+
+资料截至2026年12月1日；有新的研究或证据，欢迎指出，我们会核实更新。
+
+音乐：吉他「Calm Fireplace Guitar Song」ShggothSlave（CC0）；巴赫《哥德堡变奏曲》咏叹调（Musopen，CC0）；莫扎特 K.525 浪漫曲（Musopen，公有领域）；维瓦尔第《春》快板（Musopen，公有领域）</itunes:summary>
+  <guid isPermaLink="false">meitianyidiandian-2026-12-02</guid>
+  <pubDate>Wed, 02 Dec 2026 06:00:00 +1100</pubDate>
+  <enclosure url="https://actually-not.com/podcast/meitianyidiandian/episodes/2026-12-02.mp3" length="7008801" type="audio/mpeg"/>
+  <itunes:duration>07:18</itunes:duration>
+  <itunes:episode>3</itunes:episode>
+  <itunes:episodeType>full</itunes:episodeType>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:image href="https://actually-not.com/podcast/meitianyidiandian/cover.jpg"/>
+</item>
 <item>
   <title>每天一点点｜50万年前的人，也爱收藏纪念品？这只是个假说</title>
   <description>每天一点点，世界不遥远。这一期聊七件事：
