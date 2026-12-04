@@ -4,12 +4,12 @@
 <title>每天一点点</title>
 <link>https://actually-not.com/</link>
 <atom:link href="https://actually-not.com/podcast/meitianyidiandian/feed.xml" rel="self" type="application/rss+xml"/>
-<description>每天一点点，世界不遥远。每天几分钟，聊聊科技、生活和身边的好消息；每期查一个正在流传的说法，最后送你一个冷知识。信不信，查过再说。</description>
+<description>每天一点点，世界不遥远。周一到周四：几分钟聊聊科技、生活和身边的好消息，查一个正在流传的说法，最后送你一个冷知识。周五：「先别急着信」，挑一个流行说法，对着证据从头查一遍。信不信，查过再说。</description>
 <language>zh-cn</language>
 <copyright>© 2026 先别急着信</copyright>
-<lastBuildDate>Thu, 03 Dec 2026 00:01:00 +1100</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 22:00:00 +1100</lastBuildDate>
 <itunes:author>先别急着信</itunes:author>
-<itunes:summary>每天一点点，世界不遥远。每天几分钟，聊聊科技、生活和身边的好消息；每期查一个正在流传的说法，最后送你一个冷知识。信不信，查过再说。</itunes:summary>
+<itunes:summary>每天一点点，世界不遥远。周一到周四：几分钟聊聊科技、生活和身边的好消息，查一个正在流传的说法，最后送你一个冷知识。周五：「先别急着信」，挑一个流行说法，对着证据从头查一遍。信不信，查过再说。</itunes:summary>
 <itunes:subtitle>每天一点点，世界不遥远。</itunes:subtitle>
 <itunes:owner>
   <itunes:name>先别急着信</itunes:name>
@@ -23,6 +23,33 @@
 <itunes:type>episodic</itunes:type>
 <podcast:guid>bb04d56e-8ce1-52ad-a864-b9699ceff3b6</podcast:guid>
 <podcast:locked>no</podcast:locked>
+<item>
+  <title>先别急着信｜点香、熏醋、熏艾草：真的能净化空气吗？</title>
+  <description>周五「先别急着信」。熏一熏，空气就干净了吗？先别急着信。点香、熏醋、熏艾草、蚊香、香薰蜡烛，我们一样一样查了研究。好闻不等于干净；真正换空气的办法是开窗通风。想点香的话：点少一点，把窗开着。
+
+资料截至 2026年12月。一般性信息，不是医疗建议；不舒服，请看医生。
+
+出处：Gao 等, Environment International 2026, doi 10.1016/j.envint.2026.110471；WHO《全球空气质量指南》2021；Friborg 等, Cancer 2008, doi 10.1002/cncr.23788；Zhou 等, Environ Chem Lett 2015, doi 10.1007/s10311-015-0521-7；Nautiyal 等, J Ethnopharmacol 2007, doi 10.1016/j.jep.2007.08.038；Mannix 等, Sci Total Environ 1996；Mo 等, J Hazard Mater 2014；Lu 等, IJERPH 2016；Liu 等, Environ Health Perspect 2003, doi 10.1289/ehp.6286；Salvi 等, Chest 2016；US EPA, Guide to Air Cleaners in the Home；澎湃·科学辟谣平台 2020-09-16；北京日报「科学」流言榜 2025-11-28。
+有新的研究或证据，欢迎指出，我们会核实更新。
+
+音乐：Grieg《晨景》（Musopen Symphony Orchestra，公有领域）；Mozart K.525 Romanze（Musopen，公有领域）；Mendelssohn《春之歌》，ROSA Pianist 演奏（Wikimedia Commons，CC BY 3.0）。</description>
+  <itunes:summary>周五「先别急着信」。熏一熏，空气就干净了吗？先别急着信。点香、熏醋、熏艾草、蚊香、香薰蜡烛，我们一样一样查了研究。好闻不等于干净；真正换空气的办法是开窗通风。想点香的话：点少一点，把窗开着。
+
+资料截至 2026年12月。一般性信息，不是医疗建议；不舒服，请看医生。
+
+出处：Gao 等, Environment International 2026, doi 10.1016/j.envint.2026.110471；WHO《全球空气质量指南》2021；Friborg 等, Cancer 2008, doi 10.1002/cncr.23788；Zhou 等, Environ Chem Lett 2015, doi 10.1007/s10311-015-0521-7；Nautiyal 等, J Ethnopharmacol 2007, doi 10.1016/j.jep.2007.08.038；Mannix 等, Sci Total Environ 1996；Mo 等, J Hazard Mater 2014；Lu 等, IJERPH 2016；Liu 等, Environ Health Perspect 2003, doi 10.1289/ehp.6286；Salvi 等, Chest 2016；US EPA, Guide to Air Cleaners in the Home；澎湃·科学辟谣平台 2020-09-16；北京日报「科学」流言榜 2025-11-28。
+有新的研究或证据，欢迎指出，我们会核实更新。
+
+音乐：Grieg《晨景》（Musopen Symphony Orchestra，公有领域）；Mozart K.525 Romanze（Musopen，公有领域）；Mendelssohn《春之歌》，ROSA Pianist 演奏（Wikimedia Commons，CC BY 3.0）。</itunes:summary>
+  <guid isPermaLink="false">meitianyidiandian-2026-12-04</guid>
+  <pubDate>Fri, 04 Dec 2026 22:00:00 +1100</pubDate>
+  <enclosure url="https://actually-not.com/podcast/meitianyidiandian/episodes/2026-12-04.mp3" length="10207128" type="audio/mpeg"/>
+  <itunes:duration>10:38</itunes:duration>
+  <itunes:episode>5</itunes:episode>
+  <itunes:episodeType>full</itunes:episodeType>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:image href="https://actually-not.com/podcast/meitianyidiandian/cover.jpg"/>
+</item>
 <item>
   <title>巴菲特走了，留给我们一道算术题｜每天一点点</title>
   <description>每天一点点，世界不遥远。2026年12月3日（周四）这一期：
