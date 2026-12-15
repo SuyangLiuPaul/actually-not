@@ -14,7 +14,8 @@ import { fileURLToPath } from 'node:url'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const dir = join(root, 'content-staging', 'approved')
-const CATS = new Set(['quote', 'film', 'origin', 'word', 'why'])
+// 2026-12-15 起健康板块的新条目也走这条管线（Paul 同意每日新增可含健康题材；urgent 急救类仍手写在 myths.ts）
+const CATS = new Set(['quote', 'film', 'origin', 'word', 'why', 'eat', 'body', 'sleep', 'move', 'life'])
 const STAKES = new Set(['harmless', 'wasteful', 'risky'])
 const CONF = new Set(['strong', 'limited', 'debated'])
 

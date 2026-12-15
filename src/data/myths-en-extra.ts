@@ -4,6 +4,258 @@
 import type { MythText } from '../types'
 
 export const MYTHS_EN_EXTRA: Record<string, MythText> = {
+  "film-elevator-cable-snap-freefall": {
+    "belief": "In the movies, when an elevator's cable snaps the car plunges in free fall straight to the bottom of the shaft",
+    "truth": "Modern lifts hang on many cables, far more than the load needs, each with a large safety margin. A speed governor and safety brakes sit alongside them, and on overspeed or a parted rope they clamp the car to the guide rails.",
+    "detail": "Otis's high-rise safety systems page is specific. High-rise elevators use many more suspension cables than a fully loaded car needs. A speed-sensing governor in the machine room is linked to the car by a governor rope; if the car overspeeds, the governor grabs that rope, and when the rope stops it sets the car's safeties, which clamp onto the guide rails in the hoistway. The page calls these the modern version of Elisha Otis's original 1852 brake, which was designed to stop the car dropping if the hoisting rope snapped: when the rope went slack, a spring released and engaged notches in the rails.\n\nRules back this up. Take California's Elevator Safety Orders (Title 8) as one example. Section 3042 requires at least three hoisting ropes on a traction elevator (two on a drum-type one) and sets a minimum factor of safety for the ropes; for a passenger elevator running at 500 feet per minute that minimum is 10.25. Section 3035 requires the car of every elevator suspended by wire ropes to have an approved safety device, operated by a separate governor, and for low-speed elevators the safety must apply without appreciable delay when the ropes part, without depending on the governor's speed reading. This is one jurisdiction's text; other places have their own standards.\n\nIn fairness, no mechanical system can promise that nothing ever goes wrong, and poor maintenance or several failures at once can still cause accidents. But the screen picture of one cable snapping and the car screaming straight down runs opposite to the design thinking: the whole system is built so that a broken cable still ends with a stopped car.",
+    "origin": "A falling elevator is a handy bit of suspense: the picture is instant, the countdown is built in, and viewers need no background knowledge to feel tense. That is a reasonable inference only; we did not trace it to any one film.",
+    "instead": "Treat the plunging elevator as a storytelling device. If a real elevator stops between floors, press the call button in the car and wait for help. The car is being held by its safety gear, and prying the doors open yourself is the one thing to avoid.",
+    "sources": [
+      {
+        "label": "Otis, High-rise safety systems: how suspension cables, governors and safeties work",
+        "url": "https://www.otis.com/tools-resources/high-rise-safety-systems"
+      },
+      {
+        "label": "California Code of Regulations, Title 8, section 3042 Hoisting Ropes and Their Connections: minimum number of ropes and factor of safety",
+        "url": "https://www.dir.ca.gov/Title8/3042.html"
+      },
+      {
+        "label": "California Code of Regulations, Title 8, section 3035 Car and Counterweight Safeties: car safeties and governors",
+        "url": "https://www.dir.ca.gov/Title8/3035.html"
+      }
+    ]
+  },
+  "film-tranquilliser-dart-instant": {
+    "belief": "A tranquilliser gun hit drops the target in a few seconds",
+    "truth": "Real tranquilliser darts take minutes to work, and a darted animal often runs hundreds of metres first, so research teams have to track it down.",
+    "detail": "In 2015 a Swedish team reported in the Journal of Wildlife Diseases on darting 50 free-ranging fallow deer (2006–2011) and measured the time and distance between the dart hit and the point where the sedated animal was found. With 30 mm needles, retrieval took on average 51 minutes and the deer were found 519 metres from where they were darted; with 40 mm needles it fell to 29 minutes and 294 metres. The authors describe induction time as probably the single most important factor in remote drug delivery, to be kept short to reduce stress and injury.\n\nOther studies show the same time scale. In 1987 Kock and Berger immobilised 26 bison in Badlands National Park with carfentanil and xylazine: mean induction time was 14.2 minutes (median 8), and five animals needed two or more doses. In 2005 Walter and colleagues darted 14 free-ranging elk from 14–46 metres; the elk were recovered 37–274 metres from the dart site, and radio-transmitter darts were needed to find them in dense forest. A Wyoming Game and Fish handbook appendix likewise says that if an animal is down but not fully immobilised, wait 10–15 minutes before a booster, and that no drug effect after 20 minutes suggests it probably received little or none of the dose.\n\nOne limit on all of this: these are wildlife data, with drugs, doses and body sizes that vary by species. We found no comparable study in people, so this entry says nothing about what would happen to a human target.",
+    "origin": "Films need pace: one shot for the hit, the next for the target on the floor, no waiting. That is a reasonable inference only; we did not trace it to any one film.",
+    "instead": "Treat the instant knock-out as an editing effect. In real wildlife work, drugs are prescribed by a veterinarian, doses are calculated from body weight, and after the dart the team waits, watches and tracks. It is patient work.",
+    "sources": [
+      {
+        "label": "Bergvall UA et al., Journal of Wildlife Diseases 2015;51(2):484–487: Chemical immobilization of free-ranging fallow deer, effect of needle length on induction time (PubMed abstract)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25588014/"
+      },
+      {
+        "label": "Kock MD, Berger J, Journal of Wildlife Diseases 1987;23(4):625–633: Chemical immobilization of free-ranging North American bison in Badlands National Park (PubMed abstract)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3682089/"
+      },
+      {
+        "label": "Walter WD et al., Journal of Wildlife Diseases 2005;41(2):395–400: Efficacy of immobilizing free-ranging elk with Telazol and xylazine using transmitter-equipped darts (PubMed abstract)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16107675/"
+      },
+      {
+        "label": "Wyoming Game and Fish Department, Wildlife Biotechniques Handbook, A08 Immobilization (extracted from Kreeger, Handbook of Wildlife Chemical Immobilization)",
+        "url": "https://wgfd.wyo.gov/sites/default/files/content/PDF/Wildlife/Handbook-BioTechniques/A08-Immobilization.pdf"
+      }
+    ]
+  },
+  "why-tape-measure-loose-hook": {
+    "belief": "The metal hook on the end of a tape measure rattles around loosely, so it must be shoddy or badly riveted",
+    "truth": "The hook is loose on purpose: it slides by exactly its own thickness (commonly about 1/16 inch) so that inside and outside measurements both read true.",
+    "detail": "A tape's zero is not at the outer edge of the hook; the markings begin one hook-thickness along. For an outside measurement the hook catches an edge and slides out when the tape is pulled taut, so its thickness is not added to the reading. For an inside measurement the hook is pushed back toward the case against the far wall, and its thickness makes up the difference. Make magazine and Mental Floss both give the same figure, a hook about 1/16 inch thick with the scale starting that far from the end. The exact figure varies by model.\n\nPatents spell this out. US 5,010,657 (Cooper Industries, granted 1991) describes the hook floating on the tape, with oblong rivet holes limiting travel along the tape to the thickness of the hook, so readings are accurate whichever face of the hook meets the reference surface. The Stanley Works patent US 4,466,194 (granted 1984, inventor Rutty, titled 'True zero tape hook') uses a different mechanism, a hinged hook that swings between positions, but with the same aim: a true zero whether the tape is hooked over an edge or butted against an inside surface.\n\nA caution: a hook that has been bent by a fall, or rivets worn loose by years of knocks, can cause errors, and in that case the looseness is damage.",
+    "origin": "Anyone picking up a tape without its instructions sees a rattling hook and naturally thinks 'cheap'. That is a reasonable inference only; we did not trace the belief to a first source.",
+    "instead": "Next time, notice that the play is small and that pulling the tape taut takes the hook to its outer end. That is normal working order. For outside measurements pull the tape taut so the hook is fully extended, and replace the tape only if the hook is bent or clearly loose beyond its own thickness.",
+    "sources": [
+      {
+        "label": "US Patent 5,010,657 (Cooper Industries, 1991): Tape measure end hook (oblong rivet holes, travel equal to hook thickness)",
+        "url": "https://patents.google.com/patent/US5010657"
+      },
+      {
+        "label": "US Patent 4,466,194 (The Stanley Works, 1984): True zero tape hook (true zero for inside and outside use)",
+        "url": "https://patents.google.com/patent/US4466194A/en"
+      },
+      {
+        "label": "Make: 5 cool things you may not know about your tape measure (hook 1/16 inch thick, slides)",
+        "url": "https://makezine.com/article/workshop/5-cool-things-you-may-not-know-about-your-tape-measure"
+      },
+      {
+        "label": "Mental Floss: Why are the ends of measuring tapes so loose?",
+        "url": "https://www.mentalfloss.com/culture/design/why-are-ends-of-measuring-tapes-loose"
+      }
+    ]
+  },
+  "why-phillips-screw-cam-out": {
+    "belief": "The Phillips screw was deliberately designed to slip at a set torque so machines couldn't overtighten it",
+    "truth": "The recorded design goals were self-centring and keeping the screw on the driver. Intent to slip has no clear evidence behind it, and sources disagree: slipping looks more like a trait factories later accepted and even used.",
+    "detail": "US patent 2,046,837 (inventor Henry F. Phillips, filed 1934, granted 1936) lists these aims: the screw stays on the driver instead of dropping off, it stays centred while starting and driving, the driver wedges into the recess, screws can be driven and removed repeatedly without damaging the head, and fewer driver sizes are needed. The problem it mentions is a power driver leaving the slot at speed; it does not list 'slip at a set torque' as a goal. Invention & Technology (Fall 2001) explains that slotted screws were slow to line up on assembly lines and poorly suited to power tools, that the cross recess centres itself, and that GM used it on its 1936 Cadillac, with almost every US carmaker switched by 1940.\n\nThe other side has voices too. The driver popping out under high resistance is called cam-out. Wikipedia's Cam out article says that despite popular belief there is no clear evidence it was a deliberate design feature, though it was later found useful with early power tools whose torque-limiting clutches were unreliable, protecting screw, threads and bit (citing Rybczynski's One Good Turn, 2000). Invention & Technology adds that for manufacturers it cut overtightening. A Black & Decker patent, CA 2002162 (filed 1989), states the original Phillips design was intended to cause cam-out without damaging the screw head, and iFixit's 2018 article says something similar. These later statements do not point to a 1930s source.\n\nOn balance: the documented goal is self-centring; cam-out is a real trait, and whether it was intended is unsettled.",
+    "origin": "The idea turns up repeatedly in tool books, enthusiast articles and online, usually as a single line: 'they made it slip on purpose'. We did not find who said it first; the statements above come from later patents and articles, and no 1930s record turned up.",
+    "instead": "With a cross-head screw, follow what the patent itself describes: pick the right size of bit and push down firmly while turning so it wedges into the recess, which should help reduce slipping. For claims that it was designed to slip, keep an open mind until an original source turns up.",
+    "sources": [
+      {
+        "label": "US Patent 2,046,837 (Henry F. Phillips, filed 1934, granted 1936): Screw",
+        "url": "https://patents.google.com/patent/US2046837"
+      },
+      {
+        "label": "Curt Wohleber, Invention & Technology, Fall 2001: Henry Phillips's Screwy Invention",
+        "url": "https://www.inventionandtech.com/node/86175"
+      },
+      {
+        "label": "Wikipedia: Cam out (citing Rybczynski, One Good Turn, 2000)",
+        "url": "https://en.wikipedia.org/wiki/Cam_out"
+      },
+      {
+        "label": "Black & Decker, Canadian Patent CA 2002162: Screwdriver bit for Phillips-head fasteners (states original design was intended to cam out)",
+        "url": "https://patents.google.com/patent/CA2002162C/en"
+      },
+      {
+        "label": "iFixit, 2018: Bit History: The Phillips",
+        "url": "https://www.ifixit.com/News/bit-history-the-phillips"
+      }
+    ]
+  },
+  "origin-tip-to-insure-promptness": {
+    "belief": "\"Tip\" stands for \"To Insure Promptness\"",
+    "truth": "No reliable source for this acronym story has turned up. What is on record is that \"tip\" was slang for \"give\" in a cant dictionary of 1610, with the servant's-gratuity sense in print by 1755.",
+    "detail": "The usual tale is that London taverns kept a box marked To Insure Promptness, and patrons dropped coins in, making TIP. It is neat, which is partly why it persists. But word historians are wary of any ordinary word said to be an acronym. Anatoly Liberman, writing on the Oxford University Press blog, calls this one a \"cock and bull story\" and says that explaining common words as acronyms has, in his experience, always been wrong. Wordorigins.org calls the acronym claim \"utterly false\" and notes that most acronym etymologies are.\n\nThe written record points elsewhere. Wordorigins cites the cant dictionary Martin Mark-All (Samuel Rid, 1610) for the verb \"to tip\" meaning to give, with later cant dictionaries in 1677 and 1699, and a letter in The Connoisseur of 29 May 1755 complaining of tips to servants. The word is much older than any acronym tale.\n\nWhy a word meaning \"touch lightly\" came to mean \"give\" is unsettled. Wordorigins says the reason is unknown; Liberman suspects a missing link and discusses a \"tipped\" coin as one plausible route. The safe summary is an old slang word whose exact path is not settled.",
+    "origin": "The acronym story gets repeated in travel writing and restaurant columns because it is tidy and memorable. It belongs with the after-the-fact acronym explanations attached to common words. We have not found who first told this one.",
+    "instead": "To explain the word, say it was early-1600s underworld slang for \"give\", applied to servants' gratuities by the mid-1700s, with the exact reason still uncertain. There is no need to mention the acronym except as a story told about it.",
+    "sources": [
+      {
+        "label": "Wordorigins.org — tip",
+        "url": "https://www.wordorigins.org/big-list-entries/tip"
+      },
+      {
+        "label": "Anatoly Liberman, OUPblog 2009 — on \"tip\"",
+        "url": "https://blog.oup.com/2009/03/tiptop/"
+      }
+    ]
+  },
+  "origin-ring-a-ring-o-roses-plague": {
+    "belief": "The nursery rhyme \"Ring a Ring o' Roses\" is about the Black Death",
+    "truth": "The plague reading only appears in the mid-twentieth century, and no reliable evidence has turned up for it. The earliest printings found so far are a similar German rhyme of 1796 and English versions from the nineteenth century.",
+    "detail": "The popular reading says the ring of roses is a rash, the posies are herbs against the smell of disease, the sneezing is a symptom, and everybody falling down means death. Folklorists who looked for support did not find it. The Library of Congress folklife blog says the plague interpretation emerged in the mid-twentieth century, with the Opies, Iona and Peter, first recording and doubting it in 1951. Steve Roud, writing in 2010, called the plague origin \"complete nonsense\". The blog adds that nineteenth-century and early twentieth-century collectors who wrote the rhyme down never mention plague.\n\nThe written record, as Wikipedia summarises it, includes a German rhyme printed in 1796 with a similar first verse (in which children sit down), a version in Ann S. Stephens's 1855 novel The Old Homestead, Kate Greenaway's 1881 Mother Goose, and versions recorded by Newell and Burne in 1883. The Opies noted in 1985 that only four of the seven earliest British reports include sneezing at all. William Wells Newell claimed the song was known in Massachusetts around 1790, but the blog notes no evidence for that has surfaced.\n\nSo the honest position is that the rhyme's origin is unknown, its forms vary widely, and the plague link is a later suggestion with no documentation behind it.",
+    "origin": "The plague explanation spread after the Second World War. The Library of Congress blog treats the Opies' 1951 note as the first direct mention of it, and Wikipedia says earlier interpreters never mentioned plague. The tidy symptom-by-symptom match probably comes from the modern English version, in which sneezing and falling down are fixed.",
+    "instead": "Say the rhyme has been sung for well over a century, that early versions had children bowing or sitting, and that nobody knows where it began. The plague explanation can be mentioned as a popular theory from the 1950s, and flagged as unproven.",
+    "sources": [
+      {
+        "label": "Library of Congress Folklife blog, 2014 — Ring Around the Rosie: Metafolklore, Rhyme and Reason",
+        "url": "https://blogs.loc.gov/folklife/2014/07/ring-around-the-rosie-metafolklore-rhyme-and-reason/"
+      },
+      {
+        "label": "Wikipedia — Ring a Ring o' Roses",
+        "url": "https://en.wikipedia.org/wiki/Ring_a_Ring_o%27_Roses"
+      }
+    ]
+  },
+  "word-meikuang-yuxia": {
+    "belief": "\"Měi kuàng yù xià\" (每况愈下) is an old saying that has always meant things going from bad to worse",
+    "truth": "It descends from \"měi xià yù kuàng\" (每下愈况) in the Zhuangzi, which meant the lower you look, the more clearly the truth shows. Once the word order flipped, it came to mean steady decline.",
+    "detail": "The source is the Zhuangzi, chapter \"Knowledge Wandered North\". Master Dongguo asks where the Way (Dao) is, and Zhuangzi answers that it is everywhere, even in the humblest things. He then gives an example: the market inspector who tests a pig's fatness by pressing its shin, because the shin is where a pig puts on the least flesh. If there is flesh even there, the whole animal is fat. His point is that the lower and humbler the place you look, the clearer the Way becomes.\n\nTaiwan's Ministry of Education Revised Dictionary explains 每下愈况 in just this way, adding that the sense is rarely used later and is sometimes mixed up with 每况愈下, meaning a situation getting steadily worse. Its own example sentence uses it for a family's worsening finances, so the modern sense is recognised; it simply departs from Zhuangzi's wording.\n\nSo 每况愈下 and 每下愈况 are two shapes of one phrase with nearly opposite meanings: the first is the everyday form, the second keeps the original sense.",
+    "origin": "Once the characters were swapped, 况 was read as \"situation\" and 愈下 as \"ever lower\", so the phrase read naturally as \"getting worse\". Such re-readings are easy in speech, and over time the new form overtook the original, whose meaning faded from view.",
+    "instead": "For \"things keep getting worse\", 每况愈下 is fine and dictionary-recorded. To quote Zhuangzi's sense, use the original 每下愈况 with a short gloss such as \"the humbler the place you look, the clearer the truth\". For a neutral alternative, try 江河日下 (jiāng hé rì xià) or \"steadily declining\".",
+    "sources": [
+      {
+        "label": "Zhuangzi, \"Knowledge Wandered North\" (Wikisource)",
+        "url": "https://zh.wikisource.org/wiki/%E8%8E%8A%E5%AD%90/%E7%9F%A5%E5%8C%97%E9%81%8A"
+      },
+      {
+        "label": "Taiwan Ministry of Education, Revised Mandarin Dictionary — 每下愈況",
+        "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=28917"
+      }
+    ]
+  },
+  "word-candan-jingying": {
+    "belief": "\"Cǎn dàn jīng yíng\" (惨淡经营) means running a business that is barely getting by",
+    "truth": "It originally meant planning with painstaking effort; Du Fu used it for a painter composing a picture in his mind. The \"business doing badly\" sense is a later drift.",
+    "detail": "An early use appears in Du Fu's poem for the painter General Cao Ba. The emperor orders the general to spread out the silk, and then comes the line 意匠惨淡经营中: the painter's imagination is hard at work, planning the composition before the brush touches the silk. Here 意匠 means design in the mind, and 惨淡 means effortful, painstaking, with no sense of bleakness or slump.\n\nTaiwan's Ministry of Education Revised Dictionary defines the phrase as \"to plan with all one's heart; often used of the hardships of starting an enterprise\", quoting a Song poem by Lou Yue about laying out mountains and streams. The dictionary's core is careful planning, with a note of hardship, not poor business results.\n\nToday's news often says a firm \"has 惨淡经营 for years\", meaning trade is poor. That usage grew out of the \"hardship\" shading, and we have not found a dictionary that lists it as a separate sense, so it is best described as a newer, common usage at some distance from the original.",
+    "origin": "Each of 惨 and 淡 on its own suggests gloom, so readers took 惨淡 as \"dreary\", then attached it to 经营, giving \"dreary business\". The hardship shading of startup stories nudged it further that way.",
+    "instead": "To mean \"working hard to plan and build\", use 惨淡经营 in its original sense and give the context, such as \"he built the little shop up through painstaking effort\". For \"business is slow\", 经营困难 or 生意清淡 will not be misread.",
+    "sources": [
+      {
+        "label": "Du Fu, \"Song of the Painter, for General Cao Ba\" (Wikisource)",
+        "url": "https://zh.wikisource.org/wiki/%E4%B8%B9%E9%9D%92%E5%BC%95%E8%B4%88%E6%9B%B9%E5%B0%87%E8%BB%8D%E9%9C%B8"
+      },
+      {
+        "label": "Taiwan Ministry of Education, Revised Mandarin Dictionary — 慘澹經營",
+        "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=141897"
+      }
+    ]
+  },
+  "mattress-firm-bed": {
+    "belief": "If your back hurts, sleep on a hard board bed — the firmer the bed, the better for your back",
+    "truth": "For people with chronic low back pain, randomised trials favour a medium-firm mattress over a firm one. 'The harder the better' has no solid evidence behind it.",
+    "detail": "The most cited study is a double-blind randomised controlled trial in The Lancet (2003). It assigned 313 adults with chronic non-specific low back pain to either a firm mattress (rated 2.3 on the European standardisation firmness scale) or a medium-firm one (5.6). After 90 days, the medium-firm group did clearly better on pain while lying in bed and on disability. The difference in pain on rising was only borderline. The paper's own opening line notes that a firm mattress is commonly believed to help low back pain, while evidence for that advice was lacking.\n\nLater systematic reviews point the same way. A 2015 review of 24 controlled trials found that a medium-firm, self-adjustable mattress was best for sleep comfort, sleep quality and spinal alignment, and a 2021 review of 39 articles also concluded that medium-firm was better.\n\nSome room for doubt remains. These studies grade mattresses on a firmness scale, mostly in people with chronic back pain, the number of trials is modest, and people differ in what feels right. None tested a bare wooden board specifically, and none said 'softer is better' either. A safe reading is that the evidence does not back the extreme end, and the middle suits most people.",
+    "origin": "'A hard bed keeps your spine straight' sounds intuitive, and relatives and some clinic advice have repeated it for a long time. The Lancet paper itself admits at the outset that the belief was widespread yet had little trial evidence behind it, and it was among the first to test it head-on with a randomised, double-blind design.",
+    "instead": "Pick a mattress that supports your lower back when you lie down and leaves you comfortable in the morning, which is usually a medium-firm one. Fit is personal. If back pain persists or gets worse, see a doctor about the cause, because the bed is only one factor.",
+    "sources": [
+      {
+        "label": "Kovacs et al., The Lancet 2003 — randomised double-blind trial of mattress firmness and chronic non-specific low back pain",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/14630439/"
+      },
+      {
+        "label": "Radwan et al., Sleep Health 2015 — systematic review of mattress designs, sleep quality, pain and spinal alignment",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29073401/"
+      },
+      {
+        "label": "Caggiari et al., J Orthop Traumatol 2021 — which mattress to choose to avoid back pain and improve sleep: systematic review",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34878594/"
+      }
+    ]
+  },
+  "soy-breast-cancer": {
+    "belief": "Drinking lots of soy milk or eating lots of soy foods pushes oestrogen too high and raises breast cancer risk",
+    "truth": "Ordinary dietary soy has not been found to raise breast cancer risk, and Cancer Council Australia states that these foods need not be avoided, breast cancer survivors included.",
+    "detail": "A 2011 meta-analysis of 18 prospective studies found that higher soy isoflavone intake was linked to slightly lower breast cancer incidence (relative risk 0.89, 95% CI 0.79–0.99). Split by region, risk was lower in Asian populations (0.76) and showed no link in Western populations (0.97). Higher intake was also linked to lower recurrence (0.84). A 2014 meta-analysis of 35 studies reached the same picture: lower risk in Asian women, before and after menopause, and no association in Western women.\n\nFor women already diagnosed, a 2019 systematic review of 12 articles covering more than 37,000 women with breast cancer found no significant link between soy eaten after diagnosis and overall or breast-cancer-specific survival, and a link with lower recurrence. The authors themselves called the evidence limited.\n\nRoom for doubt: these are almost all observational studies, so they show no sign of harm without proving soy protects. They look at everyday soy foods, and cannot be stretched to high-dose isoflavone supplements. Individual circumstances, especially during treatment, are a matter for the person's own doctor.",
+    "origin": "Soy isoflavones are often called 'phytoestrogens', and the word 'oestrogen' sits right in the name. Since breast cancer is tied to oestrogen, it is easy to leap to 'soy foods push oestrogen over the limit'. That leap rests on the name, and population studies have not backed it up.",
+    "instead": "Treat soy milk, tofu and other soy foods as ordinary foods, and eat as much or as little as suits your taste and overall diet. If you have a history of breast disease or are in treatment, ask your own doctor. High-dose isoflavone supplements are a separate question and fall outside these studies.",
+    "sources": [
+      {
+        "label": "Dong & Qin, Breast Cancer Res Treat 2011 — meta-analysis of prospective studies on soy isoflavones and breast cancer incidence or recurrence",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21113655/"
+      },
+      {
+        "label": "Chen et al., PLoS One 2014 — meta-analysis of soy isoflavone intake and breast cancer risk in pre- and post-menopausal women",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24586662/"
+      },
+      {
+        "label": "Qiu & Jiang, Eur J Nutr 2019 — systematic review and meta-analysis of soy and isoflavones and breast cancer survival and recurrence",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30382332/"
+      },
+      {
+        "label": "Cancer Council Australia — Information sheet: Soy & isoflavones (these foods need not be avoided, including by breast cancer survivors; supplements not supported)",
+        "url": "https://www.cancer.org.au/about-us/policy-and-advocacy/prevention/obesity/related-resources/information-sheet-soy--isoflavones"
+      }
+    ]
+  },
+  "protein-kidney": {
+    "belief": "Eating too much protein damages your kidneys",
+    "truth": "In healthy adults without kidney disease, pooled trials have found no sign that higher protein harms kidney function. The evidence is mostly short-term, and it does not cover people who already have kidney disease.",
+    "detail": "A 2018 systematic review and meta-analysis in The Journal of Nutrition pooled 28 randomised controlled trials with 1,358 adults without kidney disease, comparing higher-protein diets (at least 1.5 g per kg of body weight, or at least 20% of energy, or at least 100 g a day) with normal or lower protein intakes. When only end-of-trial glomerular filtration rate (GFR) was compared, the high-protein groups were slightly higher. When change from baseline was compared, the groups did not differ. The authors concluded that higher protein intakes do not adversely affect kidney function in healthy adults.\n\nA second 2018 systematic review, in Advances in Nutrition, covered 26 studies. It also found GFR often higher on more protein but still within the normal range, little change in blood markers of kidney function, and limited, inconsistent evidence on kidney stones.\n\nRoom for doubt: most of the studies ran for under six months, the risk of bias in the trials was not small, and the authors rated certainty as low to very low. Data on many years of high intake are thin. People who already have kidney disease are a different matter, and both reviews excluded them.",
+    "origin": "The kidneys deal with the waste products of protein metabolism, and doctors often tell people with kidney disease to limit protein. That advice for patients was most likely stretched into 'it harms everyone'. The rise of protein powders in gym culture has kept the worry circulating.",
+    "instead": "For healthy people with no kidney disease, pooled evidence so far does not show that more protein harms the kidneys. How much is right depends on age, activity and health. Anyone with kidney disease, diabetes or another chronic condition should follow their doctor's or dietitian's advice.",
+    "sources": [
+      {
+        "label": "Devries et al., J Nutr 2018 — systematic review and meta-analysis of kidney function in healthy adults on higher versus lower or normal protein diets",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30383278/"
+      },
+      {
+        "label": "Van Elswyk et al., Adv Nutr 2018 — systematic review of renal health in healthy people with protein intake above the US RDA",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30032227/"
+      }
+    ]
+  },
+  "milk-mucus": {
+    "belief": "Skip milk when you have a cold or cough — it makes you produce more phlegm",
+    "truth": "Research so far has not found that drinking milk makes the airways produce more phlegm. That clinging feeling in the throat more likely comes from how milk feels in the mouth.",
+    "detail": "The most direct trial came from Adelaide, Australia. Sixty volunteers were given a cold virus (rhinovirus-2) and for 10 days recorded how much milk and dairy they had (from 0 to 11 glasses a day, averaging 2.7) while their used tissues were weighed to measure nasal secretions. Data from 51 people, 510 person-days in all, showed no significant link between milk and dairy intake and congestion symptoms or secretion weight. Interestingly, people who believed 'milk makes mucus' reported more cough and congestion, yet their secretions weighed no more.\n\nIan Balfour-Lynn, a paediatric respiratory doctor at the Royal Brompton Hospital in London, published a review in Archives of Disease in Childhood (online in 2018, in the 2019 issue). He concluded there was no evidence that milk increases airway mucus, and warned that the myth may leave children short of calcium and calories. One explanation he offers is that saliva mixing with milk's emulsion leaves tiny aggregates lingering in the mouth, which feels like extra mucus even though the amount has not changed.\n\nRoom for doubt: direct human trials are few, the one above is a small 1990 study in healthy adults, and it did not look at children or people with asthma. It cannot rule out that some individuals simply feel worse after milk. It only found no overall causal link.",
+    "origin": "The idea is very old. Reporting on Balfour-Lynn's review says the 12th-century physician and philosopher Maimonides promoted it early on, and that Dr Spock's hugely popular 1946 baby-care book carried it further. The real, sticky feeling in the mouth after a glass of milk keeps it sounding reasonable.",
+    "instead": "Whether to drink milk with a cold is up to how you feel. If it leaves your throat feeling clogged, swapping for something else does no harm. Current research gives no reason to keep children off milk for the sake of 'avoiding phlegm'. If someone has an allergy, lactose intolerance or asthma, follow their doctor's advice.",
+    "sources": [
+      {
+        "label": "Pinnock et al., Am Rev Respir Dis 1990 — milk intake and mucus production in adult volunteers challenged with rhinovirus-2",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2154152/"
+      },
+      {
+        "label": "Balfour-Lynn, Arch Dis Child 2019 — Milk, mucus and myths (review)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30190283/"
+      },
+      {
+        "label": "ScienceAlert — experts bust the myth that drinking milk produces more phlegm (coverage of the Balfour-Lynn review)",
+        "url": "https://www.sciencealert.com/experts-bust-myth-that-drinking-milk-produces-more-phlegm-mucus"
+      }
+    ]
+  },
   "film-silencer": {
     "belief": "Put a silencer on a gun and all you hear is a soft 'pfft' — nobody nearby can hear a thing",
     "truth": "A suppressor makes a gunshot quieter, not quiet; the shooter's ears are still in a range that can damage hearing.",

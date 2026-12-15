@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-15",
+  "source": "Gemini 网页版（Chrome profile paul95，个人 Google 账号），每张单独生成后点「Download full size」存到 ~/Downloads，再用 scripts/illu-import.mjs 裁成 960×400 webp。ChatGPT 当天工作区配额已用尽（提示 7:22 PM 才恢复），Gemini API 免费层图像模型返回 429，所以走网页版。",
+  "original_size": "1248×832 jpeg（未放大，裁切后仍大于 960 宽）",
+  "style_prompt": "Flat minimalist editorial illustration. Plain warm cream paper background (#f7f4ee) filling the whole frame: no table, no desk, no ground, no floor, no horizon line, no surface band, no border, no scenery. The objects float on that empty cream background with only a faint soft shadow directly beneath them. Muted earthy palette (sand, clay, slate, olive, warm wood brown) with exactly ONE small red accent (#c13024). Soft rounded shapes, subtle paper grain, hand-drawn editorial feel, flat vector look, not a 3D render, no gloss, no photo realism. No text, no letters, no numbers, no people, no faces, no hands, no logos, no watermark. Objects centred in the middle horizontal third with generous empty cream space above and below. Landscape 3:2. Scene: …",
+  "note": "第 2 张起在同一个对话里用「Same house style exactly (…) New scene: …」接着生成，保证风格一致。场景描述里的桌面/工作台等底面一律删掉，否则会画出木桌横带，破坏奶油底悬浮风格。12 张已逐张目视检查（两张六宫格总览），无文字、无人物、无水印，主体居中、横幅裁切完整。",
+  "scenes": {
+    "film-elevator-cable-snap-freefall": "a small brass elevator car model hanging from several braided steel cables",
+    "film-tranquilliser-dart-instant": "a veterinary tranquilliser dart syringe with a bright feathered tail beside a small hourglass",
+    "why-tape-measure-loose-hook": "a yellow retractable tape measure with its metal end hook pulled out on a short length of blade",
+    "why-phillips-screw-cam-out": "a large cross-head steel screw lying beside a matching screwdriver bit",
+    "origin-tip-to-insure-promptness": "a small brass tray holding a few plain coins beside a folded cloth napkin",
+    "origin-ring-a-ring-o-roses-plague": "a small circular wreath of dried rose petals beside a tied posy of herbs",
+    "word-meikuang-yuxia": "an old Chinese hand-held steelyard balance with its brass weight, beside a small clay pig figurine and a woven bamboo basket",
+    "word-candan-jingying": "a half-unrolled blank silk scroll with a writing brush resting on an inkstone",
+    "mattress-firm-bed": "a simple wooden bed with a mattress, a neatly folded quilt and one pillow",
+    "soy-breast-cancer": "a tall glass of soy milk beside a small heap of soybeans and a cube of tofu",
+    "protein-kidney": "a grilled chicken breast on a small plate, two boiled eggs and a bowl of lentils",
+    "milk-mucus": "a tall glass of milk beside a teacup with a gentle wisp of steam"
+  }
+}

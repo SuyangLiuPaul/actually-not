@@ -6,6 +6,306 @@ import type { Myth } from '../types'
 
 export const MYTHS_EXTRA: Myth[] = [
   {
+    "id": "film-elevator-cable-snap-freefall",
+    "category": "film",
+    "belief": "电影里电梯钢缆一断，轿厢就自由落体，直直砸到井底",
+    "truth": "现代电梯用多根钢缆悬挂，根数远多于载重所需，每根还留着很大的安全余量；井道里另有限速器和安全钳，一旦超速或钢缆断开，就把轿厢夹在导轨上。",
+    "detail": "奥的斯（Otis）官网的高层电梯安全系统页面写得很具体：高层电梯用的悬挂钢缆远多于载满轿厢实际需要的数量。机房里有一个测速的限速器，通过一根限速器绳与轿厢相连；轿厢一旦超速，限速器就抓住这根绳，绳停下来就会触发安全钳，把轿厢夹死在井道导轨上。页面说，这套安全钳是 1852 年伊莱沙·奥的斯原创制动装置的现代版——最初的设计正是为了在提升绳断掉时让轿厢掉不下去：绳一松，弹簧就释放，卡进导轨上的齿槽。\n\n法规层面也有硬性要求。以美国加利福尼亚州《电梯安全规程》（Title 8）为例：第 3042 条规定曳引式电梯至少要有三根起重钢缆（鼓式电梯至少两根），并且钢缆的安全系数有下限，比如速度每分钟 500 英尺的客梯，下限是 10.25；第 3035 条规定每部用钢丝绳悬挂的电梯，轿厢必须装有经认可的安全钳，由独立的限速器触发，低速电梯的瞬时式安全钳在钢缆断开时还要立刻动作，不依赖限速器测到的速度。这里只引了一个地区的条文，其他国家和地区各有自己的标准。\n\n需要说一句公道话：没有任何机械系统能保证绝对不出事，维护不到位或多个环节同时失效，仍然可能发生事故。但电影里那种「一根缆断了，人就尖叫着往下掉」的画面，和现行设计思路正好相反——整套系统就是围绕「缆断了也要停住」来做的。",
+    "origin": "坠落的电梯是一个很好用的悬念：画面直观，倒计时感强，观众不需要任何背景知识就能紧张起来。这里只能说是一种合理推断：我们没有查到某一部电影是这个画面的源头。",
+    "instead": "看电影时，把电梯坠落当作戏剧手法。日常坐电梯如果中途停住，按轿厢里的呼叫按钮等待救援就好，轿厢是被安全装置夹住的，不要自己去撬门。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Otis, High-rise safety systems —— 悬挂钢缆、限速器与安全钳的工作方式",
+        "url": "https://www.otis.com/tools-resources/high-rise-safety-systems"
+      },
+      {
+        "label": "California Code of Regulations, Title 8, §3042 Hoisting Ropes and Their Connections —— 起重钢缆最少根数与安全系数",
+        "url": "https://www.dir.ca.gov/Title8/3042.html"
+      },
+      {
+        "label": "California Code of Regulations, Title 8, §3035 Car and Counterweight Safeties —— 轿厢安全钳与限速器",
+        "url": "https://www.dir.ca.gov/Title8/3035.html"
+      }
+    ]
+  },
+  {
+    "id": "film-tranquilliser-dart-instant",
+    "category": "film",
+    "belief": "麻醉枪一打中，目标几秒钟就软倒在地",
+    "truth": "真实的麻醉飞镖要过几分钟才起效，被打中的动物常常先跑出几百米，研究人员还得追踪着去找。",
+    "detail": "瑞典农业科学大学等机构的研究者 2015 年在《野生动物疾病杂志》上报告：他们给 50 头野生黇鹿（2006–2011 年，瑞典）打麻醉镖，并测量从中镖地点到找到被麻醉动物之间的时间与距离。结果是，用 30 毫米针头的镖，平均要 51 分钟才找到动物，距离中镖点平均 519 米；换成 40 毫米的长针头后，平均 29 分钟、294 米。作者写道，诱导时间大概是远程给药时最重要的因素，应当尽量缩短，以减少动物的压力和受伤风险。\n\n其他研究给出了类似的时间尺度：1987 年 Kock 和 Berger 在美国荒地国家公园（Badlands）给 26 头野牛用卡芬太尼加赛拉嗪，平均诱导时间 14.2 分钟（中位数 8 分钟），5 头需要两剂或更多才被制服；2005 年 Walter 等人在 14 头野生麋鹿身上试验，打镖距离 14–46 米，麋鹿最后在离中镖点 37–274 米处被找到，他们还给镖装了无线电发射器，才能在密林里定位。怀俄明州狩猎与渔业局手册里也有类似的时间概念：动物倒下但没完全麻醉时，要等 10–15 分钟才考虑补药；如果 20 分钟还看不到任何药效，才推断它大概没吃到多少药。\n\n需要注意范围：以上全是野生动物数据，药物、剂量和体型因物种而异，我们没有查到针对人类的同类研究，所以这一条只讲动物，不对「人被打中会怎样」下结论。",
+    "origin": "影视里要的是节奏：一镜头打中，下一镜头倒地，故事才不拖。这里只能说是一种合理推断：目前查不到哪一部影片最早这样拍。",
+    "instead": "看电影时，把「秒倒」当作剪辑效果。现实中，野生动物麻醉由兽医开处方、按体重精确计算剂量，镖打出去之后，团队要等待、观察、追踪，往往是一场耐心活。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Bergvall UA 等，Journal of Wildlife Diseases 2015;51(2):484–487 —— Chemical immobilization of free-ranging fallow deer: effect of needle length on induction time（PubMed 摘要）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25588014/"
+      },
+      {
+        "label": "Kock MD, Berger J, Journal of Wildlife Diseases 1987;23(4):625–633 —— Chemical immobilization of free-ranging North American bison in Badlands National Park（PubMed 摘要）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3682089/"
+      },
+      {
+        "label": "Walter WD 等，Journal of Wildlife Diseases 2005;41(2):395–400 —— Efficacy of immobilizing free-ranging elk with Telazol and xylazine using transmitter-equipped darts（PubMed 摘要）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16107675/"
+      },
+      {
+        "label": "Wyoming Game and Fish Department, Wildlife Biotechniques Handbook, A08 Immobilization（摘自 Kreeger《Handbook of Wildlife Chemical Immobilization》）",
+        "url": "https://wgfd.wyo.gov/sites/default/files/content/PDF/Wildlife/Handbook-BioTechniques/A08-Immobilization.pdf"
+      }
+    ]
+  },
+  {
+    "id": "why-tape-measure-loose-hook",
+    "category": "why",
+    "belief": "卷尺头上那个金属钩松松垮垮地晃，一定是做工差、铆钉没铆紧",
+    "truth": "钩子是故意留出活动量的：它能滑动的距离正好等于自身的厚度（常见约 1/16 英寸），这样内量和外量都能读准。",
+    "detail": "卷尺的刻度零点并不在钩子的最外沿，而是从钩子的厚度之后开始算。量外尺寸时，钩子勾住物体边缘，拉紧后钩子滑出去，它的厚度就不会被算进读数；量内尺寸时，钩子顶住内壁，被推回到尺壳一侧，它的厚度恰好补上读数。Make 杂志和Mental Floss的科普文章都给出了同一个数字：钩子厚约 1/16 英寸，刻度也因此从离尺端 1/16 英寸处起算。具体数值因型号而异。\n\n这一点在专利里有明文。美国专利 US 5,010,657（Cooper Industries，1991 年授权）描述钩子「浮」在尺带上，铆钉穿过长圆形孔，钩子沿尺带方向最多能移动的距离等于其厚度，使钩子的内面或外面抵住基准面时读数都准确。史丹利（The Stanley Works）的专利 US 4,466,194（1984 年授权，发明人 Rutty，名为「真零点卷尺钩」）用的是另一种思路——可以翻转的铰接钩，但目标相同：不管钩住边缘还是顶住内壁，都得到真正的零点。\n\n留一点余地：钩子被摔弯、铆钉长期撞击磨松，确实会带来误差，这时的晃动是损坏。",
+    "origin": "没有说明书的人拿起卷尺，看到的就是一个会晃的钩子，自然会往「做工差」上想。这里只能说是一种合理推断：我们没有查到这种看法最早出自何处。",
+    "instead": "下次拿起卷尺，注意晃动幅度很小、拉紧后钩子被拉到最外端，就说明它在正常工作。量外尺寸时要把尺带拉紧，让钩子完全伸出；钩子被摔弯或明显松脱了，再考虑换尺。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "US Patent 5,010,657（Cooper Industries，1991）—— Tape measure end hook（铆钉长圆孔，移动距离等于钩厚）",
+        "url": "https://patents.google.com/patent/US5010657"
+      },
+      {
+        "label": "US Patent 4,466,194（The Stanley Works，1984）—— True zero tape hook（内量外量都得到真零点）",
+        "url": "https://patents.google.com/patent/US4466194A/en"
+      },
+      {
+        "label": "Make: —— 5 cool things you may not know about your tape measure（钩子厚 1/16 英寸、可滑动）",
+        "url": "https://makezine.com/article/workshop/5-cool-things-you-may-not-know-about-your-tape-measure"
+      },
+      {
+        "label": "Mental Floss —— Why are the ends of measuring tapes so loose?",
+        "url": "https://www.mentalfloss.com/culture/design/why-are-ends-of-measuring-tapes-loose"
+      }
+    ]
+  },
+  {
+    "id": "why-phillips-screw-cam-out",
+    "category": "why",
+    "belief": "十字螺丝（Phillips 头）是特意设计成拧到一定力度就「打滑」的，免得机器把螺丝拧过头",
+    "truth": "专利记下的设计目标是自动对中、不掉钉；「故意打滑」没有明确证据，专家说法不一：打滑更像是工厂后来接受甚至利用的特性。",
+    "detail": "美国专利 US 2,046,837（发明人 Henry F. Phillips，1934 年申请，1936 年授权）列出的目标是：螺丝能挂在起子头上不掉落、起动和拧入时自动对中、起子头与凹槽楔紧、可反复拧入拧出而不伤钉头、减少所需的起子型号。专利里提到的问题，恰恰是动力起子在高速工作时从一字槽里脱出来；它没有把「到一定力度就打滑」当作目标写出来。《发明与技术》（Invention & Technology）杂志 2001 年秋季号介绍说，一字槽在流水线上对准很费时间，又特别不适合电动工具，十字槽自对中，因此被通用汽车 1936 年款凯迪拉克采用，到 1940 年几乎所有美国车厂都改用。\n\n另一边也有说法。起子在阻力大时弹出凹槽，叫做「滑脱」（cam-out）。维基百科的相关词条写道：尽管流传很广，但没有明确证据表明这是有意的设计；不过它后来被发现对早期扭矩离合器不可靠的动力工具有好处，能保护螺丝、螺纹和起子头免受过大扭矩（词条引用 Rybczynski 2000 年的《One Good Turn》）。《发明与技术》也说，对制造商来说，它减少了拧过头的情况。而百得（Black & Decker）1989 年申请的专利 CA 2002162 写着，原始的 Phillips 头设计「意在使起子滑出而不损伤钉头」；iFixit 2018 年的文章也持类似说法。这类后来的说法并没有给出 1930 年代的原始文献。\n\n综合起来：有文献可查的是「自动对中」的目标，「滑脱」是一个真实存在的特性，是不是设计初衷，目前看不出定论。",
+    "origin": "这个说法在工具书、工具爱好者文章和互联网上反复出现。版本里常常是一句话：「他故意让它打滑」。最早是谁说的，我们没有查到；上面提到的都是后来的专利和文章里的转述，查不到 1930 年代的原始记录。",
+    "instead": "遇到十字螺丝，按专利自己说的做法：选对型号的起子头，向下压紧再拧，让它楔进槽里，有助于减少滑脱。对「它是故意设计成会打滑的」这类说法，留一份余地，等看到原始资料再下结论。",
+    "stakes": "harmless",
+    "confidence": "debated",
+    "sources": [
+      {
+        "label": "US Patent 2,046,837（Henry F. Phillips，1934 年申请，1936 年授权）—— Screw",
+        "url": "https://patents.google.com/patent/US2046837"
+      },
+      {
+        "label": "Curt Wohleber, Invention & Technology, Fall 2001 —— Henry Phillips's Screwy Invention",
+        "url": "https://www.inventionandtech.com/node/86175"
+      },
+      {
+        "label": "Wikipedia —— Cam out（引用 Rybczynski, One Good Turn, 2000）",
+        "url": "https://en.wikipedia.org/wiki/Cam_out"
+      },
+      {
+        "label": "Black & Decker, Canadian Patent CA 2002162 —— Screwdriver bit for Phillips-head fasteners（称原始设计意在使起子滑出）",
+        "url": "https://patents.google.com/patent/CA2002162C/en"
+      },
+      {
+        "label": "iFixit, 2018 —— Bit History: The Phillips",
+        "url": "https://www.ifixit.com/News/bit-history-the-phillips"
+      }
+    ]
+  },
+  {
+    "id": "origin-tip-to-insure-promptness",
+    "category": "origin",
+    "belief": "「小费 tip」是 To Insure Promptness（确保服务迅速）的缩写",
+    "truth": "迄今查不到这个缩写故事的可靠出处；能查到的是，tip 作为「给」的俚语动词，早在1610年的黑话词典里就有，18世纪中叶出现「给仆人小费」的用法。",
+    "detail": "流传的说法是：伦敦的酒馆里，客人把钱放进一个写着 To Insure Promptness 的盒子，首字母缩成了 TIP。听起来很有条理，可是一个常见词的来历若是首字母缩写，十有八九是后来附会的。词源学者 Liberman 在牛津大学出版社的博客里称这个故事是「胡编的」，并指出把普通词当作缩写来解释，按他的经验总是错的；Wordorigins 站点也说这种缩写来源「完全错误」，并提醒大多数缩写词源故事都不可信。\n\n文献这边，Wordorigins 引用的最早动词用例是1610年Samuel Rid 的黑话词典《Martin Mark-All》，后来1677年、1699年的黑话词典也有收录；表示「给仆人小费」的名词用法，在1755年5月29日《Connoisseur》杂志的一封读者来信里已经出现。也就是说，这个词比任何缩写故事都早得多。\n\n至于 tip 为什么会有「给」的意思，词源学者并没有定论：Wordorigins 说原因不明，Liberman 则倾向于从「轻触、塞钱」到「给」的演变，并承认还缺一环。所以最稳妥的说法是：它是一个来自俚语的老词，具体出处尚无定论。",
+    "origin": "这个缩写故事听起来像是英语里一个有趣的小掌故，所以被旅游指南、餐厅文章不断转述。它属于事后为一个常见词补上的缩写解释一类。这一故事最早是谁讲的，目前查不到。",
+    "instead": "想讲 tip 的来历时，可以说：它是17世纪初黑话里表示「给」的词，18世纪才用来指给仆人的小费，具体原因尚无定论；不必引用缩写故事。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Wordorigins.org —— tip",
+        "url": "https://www.wordorigins.org/big-list-entries/tip"
+      },
+      {
+        "label": "Anatoly Liberman，《Oxford University Press 博客》2009 —— Tip and top",
+        "url": "https://blog.oup.com/2009/03/tiptop/"
+      }
+    ]
+  },
+  {
+    "id": "origin-ring-a-ring-o-roses-plague",
+    "category": "origin",
+    "belief": "童谣「Ring a Ring o' Roses」讲的是黑死病",
+    "truth": "这个解读到20世纪中叶才出现；迄今查不到可靠证据证明童谣与瘟疫有关，最早能查到的印刷版本是1796年的一首德国童谣，英文版则见于19世纪。",
+    "detail": "流行的说法是：「玫瑰圈」指皮疹，「口袋里的花束」是用来驱味的香草，「喷嚏」是症状，「大家倒下」就是死亡。可是民俗学者检视后发现，这个对应缺乏文献支持。美国国会图书馆的民俗博客写道，瘟疫解读出现在20世纪中叶：最早把这个说法记录下来并加以质疑的，是1951年的 Iona 和 Peter Opie；民俗学者 Steve Roud 2010年称这个起源「完全是胡说」；19世纪和20世纪初记录过这首童谣的民俗学者，没有一人提到瘟疫。\n\n文献这边，维基百科汇总的早期记录包括：1796年德国印行的一首童谣，与英文版第一节相似，孩子们的动作是坐下；1855年 Ann S. Stephens 小说里的一个版本；1881年 Kate Greenaway 的《鹅妈妈》；1883年 Newell 和 Burne 收录的版本。Opie 夫妇在1985年还指出，在最早的七份英国记录里，只有四份有打喷嚏。国会图书馆的文章同时说，Newell 称1790年在马萨诸塞州就有这首歌，但没有证据留存。\n\n所以准确的说法是：童谣的来历不明，各个版本差异很大，更像是一首传唱已久的游戏歌；「瘟疫」是后人给它加上的一种解释，目前没有证据。",
+    "origin": "瘟疫说明显是二战以后才流行的：国会图书馆的文章把1951年 Opie 夫妇的记录视为第一次直接提到它，维基百科也说在二战前的各种解读里没有提到瘟疫。症状和童谣动作一一对应的说法，应该来自现代英文版本里固定出现的打喷嚏和倒下。",
+    "instead": "讲这首童谣时，可以说：它是传唱了一百多年的游戏歌，早期版本里是屈膝或坐下，来历没有定论；把它和瘟疫联系起来，是20世纪中叶才出现的猜想，没有文献支持。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "美国国会图书馆民俗生活中心博客，2014 —— Ring Around the Rosie: Metafolklore, Rhyme and Reason",
+        "url": "https://blogs.loc.gov/folklife/2014/07/ring-around-the-rosie-metafolklore-rhyme-and-reason/"
+      },
+      {
+        "label": "维基百科 —— Ring a Ring o' Roses",
+        "url": "https://en.wikipedia.org/wiki/Ring_a_Ring_o%27_Roses"
+      }
+    ]
+  },
+  {
+    "id": "word-meikuang-yuxia",
+    "category": "word",
+    "belief": "「每况愈下」是庄子说的成语，本来就是「情况越来越差」",
+    "truth": "成语的源头是《庄子·知北游》里的「每下愈况」，原意是越往下面查，越能看清真相，说的是识道，与情况变坏无关；后来字序对调，才成了「每况愈下」。",
+    "detail": "出处在《庄子·知北游》。东郭子问「道」在哪里，庄子回答说到处都有，连蝼蚁、稗草、瓦甓、屎溺里也有。接着他举了一个例子：「正获之问于监市履狶也，每下愈况。」负责市场的官员（监市）要判断一头猪肥不肥，会去踩它的小腿，因为小腿最不容易长肉，那里都有肉，整头猪必定肥。庄子用这个例子说明：越是往低处、细处去看，道越显明。\n\n教育部《重编国语辞典修订本》对「每下愈况」的解释正是这样：本指要知道猪的肥瘦，要从最下部不易长肉的小腿部分去试，比喻从低微之处去看道，道就越明显；并注明此义后世罕用，或混同「每况愈下」，比喻情况愈来愈坏，所举例句也用了「经济情形每下愈况」。可见今天人们说的「变坏」，辞书是认账的，只是它已经偏离了庄子的原话。\n\n因此，「每况愈下」与「每下愈况」是同一句话的两种形态，意思却几乎相反：前者通行于今天的书面语，后者保存着《庄子》的原意。",
+    "origin": "字序一对调，「况」就被读成「情况」，「愈下」自然成了「越来越差」。这类望文生义的改写在口语里很自然，久而久之，新形式盖过了原句，原意反而少有人知。",
+    "instead": "日常说情况越来越糟，用「每况愈下」没有问题，辞书已经收录。若想引《庄子》的本义，就写原句「每下愈况」并加一句解释，如「从最低微处看，道最分明」；想避免歧义，也可以换成「江河日下」「日渐衰落」。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "《庄子·知北游》（维基文库）",
+        "url": "https://zh.wikisource.org/wiki/%E8%8E%8A%E5%AD%90/%E7%9F%A5%E5%8C%97%E9%81%8A"
+      },
+      {
+        "label": "教育部《重编国语辞典修订本》——每下愈况",
+        "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=28917"
+      }
+    ]
+  },
+  {
+    "id": "word-candan-jingying",
+    "category": "word",
+    "belief": "「惨淡经营」是说生意冷清、勉强维持",
+    "truth": "「惨淡经营」原指费尽心思去构思、筹划，杜甫用它写画家作画前的苦心；今天形容生意不景气，是后来的转用。",
+    "detail": "这个词的早期用例见于杜甫《丹青引赠曹将军霸》。诗里写到皇帝下诏，请曹将军铺开绢素作画，接着一句「意匠惨淡经营中」，说画家在落笔之前心里反复构思布局。「意匠」是构思，「惨淡」在这里是苦心、尽心的意思，并没有「萧条」的含义。\n\n教育部《重编国语辞典修订本》对「惨澹经营」的释义是：「尽心规划。多用以形容开创事业时的艰苦。」所引的宋代楼钥《宅山堰》诗，也是用来形容规划山川、苦心经营。所以辞书保留的核心是「费心筹划」，其中带有创业艰辛的色彩，却没有写成「经营不善」。\n\n今天报章里常见「某企业惨淡经营多年」，指的是生意不好。这种用法是由「艰苦」一层继续滑向「惨」字字面的结果，这一层含义在上面那部辞书里没有单独立目，因此只能说它是新的、常见的用法，与最早的「苦心筹划」有距离。",
+    "origin": "「惨」「淡」两个字单看都带萧瑟的意味，读者很容易把「惨淡」当成「景象冷清」，再接上「经营」，就成了「生意冷清」。再加上创业艰苦的语感，词义便慢慢滑到了生意难做上。",
+    "instead": "想写「苦心筹划」时，可用「惨淡经营」本义，如「他惨淡经营，终于把小店开了起来」，上下文要带出「用心」；想说生意不景气，用「经营困难」「勉强维持」「生意清淡」更不易被误读。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "杜甫《丹青引赠曹将军霸》（维基文库）",
+        "url": "https://zh.wikisource.org/wiki/%E4%B8%B9%E9%9D%92%E5%BC%95%E8%B4%88%E6%9B%B9%E5%B0%87%E8%BB%8D%E9%9C%B8"
+      },
+      {
+        "label": "教育部《重编国语辞典修订本》——惨澹经营",
+        "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=141897"
+      }
+    ]
+  },
+  {
+    "id": "mattress-firm-bed",
+    "category": "sleep",
+    "belief": "腰不好就要睡硬板床，床越硬对腰越好",
+    "truth": "对慢性腰痛的人，随机试验里中等硬度的床垫表现优于偏硬的床垫；「越硬越好」缺乏证据支持。",
+    "detail": "最常被引用的是 2003 年发表在《柳叶刀》的双盲随机对照试验：313 名患慢性非特异性腰痛的成年人，被随机分到偏硬床垫（欧洲标准化委员会硬度量表 2.3）或中等硬度床垫（5.6），90 天后，睡中等硬度床垫的人在「躺在床上时的疼痛」和「功能障碍」两项上明显更好，「起床时疼痛」的差异则接近临界、不算稳固。论文开头自己就写到：偏硬床垫对腰痛有益是个常见的看法，但支持这个建议的证据一直缺乏。\n\n后来的系统综述方向一致。2015 年一篇纳入 24 项对照试验的综述认为，中等硬度、可自行调节的床垫对睡眠舒适度、睡眠质量和脊柱对齐最有利；2021 年纳入 39 篇文献的综述同样得出中等硬度更好的结论。\n\n要留余地：这些研究按硬度量表给床垫分档，主要对象是慢性腰痛人群，试验数量不多，每个人对软硬的感受也不同。研究没有专门比较过一块木板，也没有说「越软越好」。比较稳妥的说法是：证据不支持「硬到极点」，多数人更适合中间档。",
+    "origin": "「床硬脊柱才直」听上去合乎直觉，长辈和一些门诊建议也长期这样说。上面那篇《柳叶刀》论文开头就承认，这个看法流传很广，却一直缺少试验证据；它是第一批用随机双盲方式正面检验的研究之一。",
+    "instead": "挑一张你躺下后腰部有支撑、早上起床感觉舒服的床垫，通常是中等硬度。床垫是否合适看个人感受，如果腰痛持续或加重，应该去找医生检查原因，床垫只是其中一个因素。",
+    "stakes": "wasteful",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Kovacs et al., The Lancet 2003 —— 床垫硬度与慢性非特异性腰痛的随机双盲对照试验",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/14630439/"
+      },
+      {
+        "label": "Radwan et al., Sleep Health 2015 —— 不同床垫设计与睡眠质量、疼痛、脊柱对齐的系统综述",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29073401/"
+      },
+      {
+        "label": "Caggiari et al., J Orthop Traumatol 2021 —— 选什么床垫防腰痛、改善睡眠：文献系统综述",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34878594/"
+      }
+    ]
+  },
+  {
+    "id": "soy-breast-cancer",
+    "category": "eat",
+    "belief": "豆浆、豆制品喝多了雌激素过高，会增加乳腺癌风险",
+    "truth": "常规饮食里的大豆食品没有被发现会升高乳腺癌风险，澳大利亚癌症委员会也写明不需要回避，包括乳腺癌康复者。",
+    "detail": "2011 年一项汇总 18 项前瞻性队列研究的荟萃分析发现：大豆异黄酮摄入多的女性，乳腺癌发病风险略低（相对风险 0.89，95% 区间 0.79–0.99）；分地区看，亚洲人群里风险降低（0.76），西方人群里没有关联（0.97）；同时与复发风险较低有关（0.84）。2014 年纳入 35 项研究的荟萃分析，结果也是亚洲女性（绝经前后都是）风险较低，西方女性则看不出关联。\n\n对已经确诊的患者，2019 年一篇纳入 12 篇文献、共 3.7 万多名乳腺癌女性的系统综述发现：确诊后吃大豆与总生存和乳腺癌特异生存之间没有显著关联，吃大豆与复发风险较低有关；作者自己也说，证据有限。\n\n澳大利亚癌症委员会的资料页把话说得很平实：现有证据不足以就「吃含异黄酮的食物能防癌」给出建议，但现有证据也不显示这些食物需要回避，包括乳腺癌康复者；同一页同时写明，该机构不推荐用大豆蛋白分离物、异黄酮胶囊一类补充剂来防癌，用盐腌渍的传统发酵豆制品（酱油、纳豆、味噌）则建议少吃，因为东亚式盐渍蔬菜与胃癌风险之间有可能的关联。\n\n要留余地：这些几乎都是观察性研究，只能说「没有看到伤害的信号」，证明不了大豆是保护因素；研究针对的是日常饮食里的大豆食品，不能直接推到高剂量的异黄酮保健品；个体情况（尤其是正在治疗的患者）应听医生的。",
+    "origin": "大豆里的异黄酮常被叫作「植物雌激素」，名字里带着「雌激素」，而乳腺癌与雌激素有关，于是很容易推出「多吃豆制品会雌激素超标」。这种推理停在名字上，并没有在人群研究里得到印证。",
+    "instead": "把豆浆、豆腐、豆制品当作普通食物看待，吃多吃少按口味和整体饮食搭配。如果你有乳腺疾病史或正在接受治疗，具体吃法问自己的医生；高剂量异黄酮补充剂是另一个问题，不在这些研究的范围内。",
+    "stakes": "wasteful",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Dong & Qin, Breast Cancer Res Treat 2011 —— 大豆异黄酮摄入与乳腺癌发病、复发风险：前瞻性研究荟萃分析",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21113655/"
+      },
+      {
+        "label": "Chen et al., PLoS One 2014 —— 大豆异黄酮摄入与绝经前后女性乳腺癌风险：流行病学研究荟萃分析",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24586662/"
+      },
+      {
+        "label": "Qiu & Jiang, Eur J Nutr 2019 —— 大豆与异黄酮摄入和乳腺癌生存、复发：系统综述与荟萃分析",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30382332/"
+      },
+      {
+        "label": "澳大利亚癌症委员会 —— 资料页：大豆与异黄酮（现有证据不显示需要回避，包括乳腺癌康复者；不推荐异黄酮补充剂）",
+        "url": "https://www.cancer.org.au/about-us/policy-and-advocacy/prevention/obesity/related-resources/information-sheet-soy--isoflavones"
+      }
+    ]
+  },
+  {
+    "id": "protein-kidney",
+    "category": "eat",
+    "belief": "蛋白质吃多了会伤肾",
+    "truth": "在没有肾病的健康成年人里，试验汇总没有发现多吃蛋白质会损害肾功能；但证据多为短期，且不适用于已有肾病的人。",
+    "detail": "2018 年发表在《营养学杂志》的系统综述与荟萃分析，汇总了 28 项随机对照试验、共 1358 名没有肾病的成年人，比较高蛋白饮食（每公斤体重 1.5 克以上、或占能量 20% 以上、或每天 100 克以上）和普通或较低蛋白饮食。结果：只比较试验结束时的肾小球滤过率（GFR）时，高蛋白组略高；但比较「相对基线的变化」时两组没有差别。作者的结论是，高蛋白摄入不会对健康成年人的肾功能产生不良影响。\n\n另一篇 2018 年《营养学进展》的系统综述纳入 26 项研究，也发现高蛋白时 GFR 常常更高，但仍在正常范围内；血液里的肾功能指标几乎没有变化；至于肾结石，证据有限且前后不一致。\n\n要留余地：这些研究大多短于六个月，纳入试验的偏倚风险不低，作者自己把证据质量评为低到很低；对「吃很多年」会怎样，数据不足。已经患有肾病的人完全是另一回事，这两篇综述都把他们排除在外。",
+    "origin": "肾脏要处理蛋白质代谢产生的废物，肾病患者又常被医生要求控制蛋白摄入，这条针对患者的叮嘱很可能被一路推广成「谁多吃都伤肾」。健身圈里蛋白粉越来越流行，这个担心也随之被反复提起。",
+    "instead": "对没有肾病的健康人，目前的汇总证据没有显示蛋白质多一些会伤肾。蛋白质吃多少合适，取决于年龄、活动量和健康状况；有肾病、糖尿病或其他慢性病的人，应该听医生或营养师的。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Devries et al., J Nutr 2018 —— 健康成年人高蛋白与普通/低蛋白饮食的肾功能变化：系统综述与荟萃分析",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30383278/"
+      },
+      {
+        "label": "Van Elswyk et al., Adv Nutr 2018 —— 健康人蛋白质摄入高于美国推荐量与肾脏健康：随机试验与观察性研究的系统综述",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30032227/"
+      }
+    ]
+  },
+  {
+    "id": "milk-mucus",
+    "category": "eat",
+    "belief": "感冒咳嗽别喝牛奶，喝了会多痰",
+    "truth": "现有研究没有发现喝牛奶会让呼吸道多产痰；那种嗓子发黏的感觉，更可能出自牛奶在口腔里的质地。",
+    "detail": "最直接的一项试验来自澳大利亚阿德莱德：60 名志愿者被接种鼻病毒（引发感冒），连续 10 天记录每天喝多少牛奶和乳制品（0 到 11 杯不等，平均 2.7 杯），并称量用过的纸巾以测鼻分泌物重量。51 人的数据、共 510 人日的观察显示，牛奶和乳制品摄入量与鼻塞症状、分泌物重量都没有显著关联。有意思的是，相信「牛奶生痰」的人报告的咳嗽和鼻塞更多，但分泌物重量并没有更高。\n\n伦敦皇家布朗普顿医院的儿科呼吸科医生 Balfour-Lynn 在《儿童疾病档案》发表过一篇综述（2018 年在线发表，刊期 2019 年），梳理了历年研究，认为没有证据表明牛奶会增加呼吸道黏液，并提醒这个误解可能让孩子少喝牛奶、少摄入钙和热量。他提出的一种解释是：唾液与牛奶乳液混合后，在嘴里残留的小颗粒让人觉得嗓子「糊」，这属于口感上的错觉，痰量并没有增加。\n\n要留余地：直接的人体试验很少，上面那项是 1990 年的小样本，对象是健康成年人，没有专门看儿童或哮喘人群。研究没有排除个别人喝了确实觉得不舒服，只是没有发现整体上的因果关系。",
+    "origin": "「牛奶生痰」的说法流传很久，科普报道转述 Balfour-Lynn 的梳理说，12 世纪的医生兼哲学家迈蒙尼德很早就这样讲过；20 世纪斯波克医生 1946 年那本销量极大的育儿书，又让它传得更广。喝完牛奶嘴里发黏的真实感受，让这个说法一直显得有道理。",
+    "instead": "感冒时想不想喝牛奶，按自己的感受来；觉得嗓子发黏不舒服，改喝别的也无妨。目前的研究给不出理由，让人为了「怕生痰」而长期不给孩子喝牛奶；有过敏、乳糖不耐受或哮喘的人，按医生的建议办。",
+    "stakes": "wasteful",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Pinnock et al., Am Rev Respir Dis 1990 —— 鼻病毒感染的成年志愿者：牛奶摄入量与黏液分泌",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2154152/"
+      },
+      {
+        "label": "Balfour-Lynn, Arch Dis Child 2019 —— Milk, mucus and myths（综述）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30190283/"
+      },
+      {
+        "label": "ScienceAlert —— 专家驳斥「喝牛奶会产生更多痰」的说法（对 Balfour-Lynn 综述的报道）",
+        "url": "https://www.sciencealert.com/experts-bust-myth-that-drinking-milk-produces-more-phlegm-mucus"
+      }
+    ]
+  },
+  {
     "id": "film-silencer",
     "category": "film",
     "belief": "枪装上消音器，开火就只剩一声轻轻的「噗」，旁人什么也听不见",
