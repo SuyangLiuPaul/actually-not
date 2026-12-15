@@ -41,6 +41,10 @@ export const REVISIONS: Record<string, { added: string; updated: string }> =
     "added": "2026-08-08",
     "updated": "2026-08-08"
   },
+  "honey-for-sugar": {
+    "added": "2026-11-11",
+    "updated": "2026-11-11"
+  },
   "microwave": {
     "added": "2026-08-08",
     "updated": "2026-08-08"

@@ -256,6 +256,286 @@ export const MYTHS_EN_EXTRA: Record<string, MythText> = {
       }
     ]
   },
+  "film-car-explodes-crash": {
+    "belief": "In the movies a car that crashes, or whose fuel tank is shot, instantly blows up in a fireball",
+    "truth": "Even a post-crash fire is uncommon (about 2.5 to 2.8 per cent of vehicles in fatal crashes), and fires need leaked fuel; the vapour in a sealed tank is too rich to ignite.",
+    "detail": "A 2014 evaluation by the US National Highway Traffic Safety Administration reports that in 1991 to 2001, 2.5 to 2.8 per cent of passenger cars and light trucks in fatal crashes had a post-crash fire, and calls such fires 'rare events'. Fatal crashes are the most severe kind, so the share across all crashes is lower still.\n\nThe cause is mostly spilled fuel: the same report says the purpose of the federal fuel system standard, FMVSS 301, is to cut post-crash fires that result from fuel spillage during and after crashes. As for the tank itself, a University of Washington vehicle fire investigation resource, drawing on NFPA 921 definitions, notes that gasoline vapour in a closed tank sits above the upper flammability limit (too rich) and therefore will not ignite.\n\nA fair caveat: leaking fuel can ignite, a fire can be fierce, and battery fires in electric vehicles are a different story. The claim here is narrow: the instant fireball from every bump does not match the statistics.",
+    "origin": "Explosions are cheap, loud and easy to film, and for decades films have used the car as a visual exclamation mark. Viewers raised on it assume cars blow up on impact. Crash reports tell a quieter story: fire is the minority outcome and needs leaking fuel and an ignition source.",
+    "instead": "You can say: a few crashes end in fire, mainly from spilled fuel catching alight, and the vapour in a closed tank is too rich to burn on its own, so the film fireball is a special effect. In a real crash, get clear of the vehicle and any leaking fuel.",
+    "sources": [
+      {
+        "label": "Jia-Ern Pai, NHTSA, 2014 (DOT HS 812 038) — Evaluation of FMVSS No. 301, Fuel System Integrity, as Upgraded in 2005 to 2009",
+        "url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/812038"
+      },
+      {
+        "label": "University of Washington, Vehicle Fire Investigation — Flammability Characteristics of Vehicle Fluids: Detailed Definitions",
+        "url": "https://depts.washington.edu/vehfire/fuels/definitions.html"
+      }
+    ]
+  },
+  "why-airliner-window-bleed-hole": {
+    "belief": "The tiny hole at the bottom of an aeroplane window is a drain, or a manufacturing flaw",
+    "truth": "It is a bleed (breather) hole: it keeps cabin pressure on the outermost pane only, leaves the middle pane as a backup, and helps stop fogging.",
+    "detail": "Airliner windows are built from several panes. The outer pane carries the pressure difference between cabin and sky, and an inner pane stands by as a fail-safe. An Airbus patent puts it plainly: the outer pane only withstands the loads from the differential pressure, and if it fails the cabin pressure can be held by the inner pane. For that split of duties to work, the gap between the panes cannot be a sealed pocket.\n\nThe hole takes care of that. Marlowe Moncur, technology director at GKN Aerospace, which makes passenger windows, told the press that the small bleed hole in the middle pane lets pressure equilibrate between the cabin and the air gap, so that in flight cabin pressure is applied to only the outer pane. A second Airbus patent (US 6592077, an aircraft door window) says the hole through the intermediate pane gives pressure compensation on both sides of that pane and prevents it flexing under load.\n\nThere is a second job. An earlier Airbus anti-fog window patent (US 5884865) describes a ventilation hole near the bottom of the inner pane as existing practice: moist cabin air flows into the gap and can condense on the outer pane. Which pane carries the hole varies with the window design.",
+    "origin": "The hole is so small that passengers can only guess: a drain, a drilling slip, something for your ears. The real explanation sits in maintenance manuals and technical patents, and rarely reaches the cabin crew, so the guesses get repeated on travel sites and social media.",
+    "instead": "Next time you spot it, you can say: the hole lets the air gap match cabin pressure so the outer pane alone takes the load, with the middle pane held in reserve, and it also helps keep moisture from fogging the window. It is deliberate engineering.",
+    "sources": [
+      {
+        "label": "ScienceAlert — quoting Marlowe Moncur of GKN Aerospace on the bleed hole",
+        "url": "https://www.sciencealert.com/here-s-why-there-s-a-tiny-hole-in-airplane-windows"
+      },
+      {
+        "label": "US 8245975 B2 (Airbus Operations GmbH, granted 2012) — Load-supporting and damage-tolerant laminated aircraft window",
+        "url": "https://patents.google.com/patent/US8245975B2/en"
+      },
+      {
+        "label": "US 6592077 B2 (Airbus, granted 2003) — Windows with a lens for an aircraft door",
+        "url": "https://patents.google.com/patent/US6592077B2/en"
+      },
+      {
+        "label": "US 5884865 A (Airbus predecessor, granted 1999) — Non-fogging aircraft window arrangement",
+        "url": "https://patents.google.com/patent/US5884865A/en"
+      }
+    ]
+  },
+  "why-beverage-can-domed-bottom": {
+    "belief": "The dent in the bottom of a drink can is just cost-cutting, or only decoration",
+    "truth": "The domed base is a structural feature: it lets very thin aluminium hold fizzy-drink pressure while using less metal.",
+    "detail": "Carbonation pushes on every wall. A flat bottom made of thin aluminium would simply bulge outwards and the can would rock on the table. A bottom pushed inwards into a dome works like an arch: pressure from inside loads it through its shape, so thickness matters less. An article in ASME's magazine explains that can bottoms are domed with a convex tool, and that doming significantly reduces the amount of metal needed while increasing the maximum internal pressure the can can take.\n\nPatents put numbers on it. Ball Corp's US 5836473 (granted 1998) describes raising the 'dome reversal pressure', the pressure at which the bottom is forced out, without increasing the metal thickness, and notes that even a half-thousandth-of-an-inch cut in thickness means a substantial saving at the volumes cans are made. Kaiser Aluminum's US 3979009 (1976) gives a nominal bottom thickness of 0.014 inch for a 12-ounce can against 0.016 inch for a conventional design.\n\nSo the dome is part of why the can can be so thin. Exact shapes differ by maker; the shared principle is strength from geometry.",
+    "origin": "People look at the dent and think of wine-bottle punts, wasted space or short-changing. The real engineering reasons live in can-making patents and trade articles, not on the label, so the cost-cutting story fills the gap.",
+    "instead": "You can say: the dome trades shape for strength, so a wall only tens of microns thick can still take the internal pressure. The dent is structural engineering and has nothing to do with how much goes inside.",
+    "sources": [
+      {
+        "label": "Michael MacRae, ASME, 2018 — The Comeback of the Aluminum Can, Part 2",
+        "url": "https://www.asme.org/topics-resources/content/comeback-aluminum-can-part-2"
+      },
+      {
+        "label": "US 5836473 A (Ball Corp, granted 1998) — Beverage container with increased bottom strength",
+        "url": "https://patents.google.com/patent/US5836473"
+      },
+      {
+        "label": "US 3979009 A (Kaiser Aluminum and Chemical Corp, granted 1976) — Container bottom structure",
+        "url": "https://patents.google.com/patent/US3979009"
+      }
+    ]
+  },
+  "why-train-wheels-conical": {
+    "belief": "Train wheels are flat cylinders, and only the inner flange keeps them on the rails",
+    "truth": "The tread of a train wheel is slightly conical (commonly around 1 in 20). That taper lets the wheelset centre itself and steer round curves; the flange mainly guides sideways.",
+    "detail": "With a conical tread, a wheelset (two wheels on one axle) that drifts to one side has that wheel riding on a larger diameter, so it rolls further per turn and steers the wheelset back to the middle. Wesley Crump of Practical Engineering describes this as the wheelset naturally tending to self-centre, and notes that one US standard uses a 1:20 ratio, so the outside of the main tread is roughly a quarter inch (6 mm) smaller in diameter than the inside.\n\nCurves are where it matters most. The outer rail is longer than the inner rail, and both wheels turn at the same rate on a rigid axle, so cylinders would have to slip. Conical wheels let the outer wheel ride on a larger diameter and the inner on a smaller one. The flange, the lip that projects below the rail head, guides the wheel sideways.\n\nMore taper is not simply better. South African patent US 4294482 says conventional railway vehicles use a straight taper of the order of 1 in 20 as a compromise, and that increasing conicity increases creep forces that cause hunting and lowers the critical speed. Taper and profile vary between railways; 1 in 20 is a common order of magnitude.",
+    "origin": "In every diagram the flange is the obvious feature, while a few millimetres of taper across the tread is nearly invisible. 'Flat wheel plus lip' feels natural. The real mechanism lives in the geometry of wheel-rail contact.",
+    "instead": "You can say: train wheels have a gentle taper, around 1 in 20 on some standards, that centres them and takes them round bends; the flange guides sideways. Look at a close photo of a wheel and you can see the tread narrow outwards.",
+    "sources": [
+      {
+        "label": "Wesley Crump, Practical Engineering, 2023 — Why Are Rails Shaped Like That?",
+        "url": "https://practical.engineering/blog/2023/10/3/why-are-rails-shaped-like-that"
+      },
+      {
+        "label": "US 4294482 A (South African Inventions Development Corp, granted 1981) — Railway wheel tread profile",
+        "url": "https://patents.google.com/patent/US4294482"
+      }
+    ]
+  },
+  "origin-fortune-cookie-chinese": {
+    "belief": "Fortune cookies are a traditional Chinese sweet.",
+    "truth": "Fortune cookies have no Chinese tradition behind them; the best evidence points to Japan, with the modern form settling in early 20th-century California.",
+    "detail": "Smithsonian Magazine says fortune cookies are most likely of Japanese origin. Researcher Yasuko Nakamachi found family bakeries near a Shinto shrine in Kyoto still making tsujiura senbei, a sesame-and-miso cracker that is larger and browner than the American version and carries its paper fortune outside, held in the cookie's fold. An 1878 Japanese woodblock print shows a man baking senbei on the same kind of hand-operated griddle.\n\nIn the United States the story forks. The Smithsonian piece reports that Chinese and Japanese immigrants each claimed the cookie, and that a 1983 San Francisco court hearing found the modern cookie was born in pre-World War I San Francisco without deciding which nationality owned it. Wikipedia adds that Makoto Hagiwara of San Francisco's Japanese Tea Garden is reported to have served it in the early 1900s, while David Jung of Los Angeles also claimed to have invented it. Who came first is unsettled.\n\nThe part nobody disputes is that it is not a Chinese traditional food. Wikipedia notes that an American manufacturer's 1992 attempt to sell fortune cookies in China was abandoned because they were seen as too American.",
+    "origin": "Nineteenth-century Japan, then early twentieth-century California, then the shift in production to Chinese-American firms during and after the wartime internment of Japanese Americans. As Chinese restaurants spread across the United States, the cookie became their usual closing course and was assumed to be Chinese.",
+    "instead": "Call it an American Chinese-restaurant sweet that most likely descends from a Japanese cracker. Who first made it in California is disputed, so say so.",
+    "sources": [
+      {
+        "label": "Smithsonian Magazine, 2011: Cracking Open the History of Fortune Cookies",
+        "url": "https://www.smithsonianmag.com/arts-culture/cracking-open-the-history-of-fortune-cookies-28538557/"
+      },
+      {
+        "label": "History.com: Fortune cookies, Chinese or Japanese?",
+        "url": "https://www.history.com/articles/fortune-cookies-invented-chinese-japanese"
+      },
+      {
+        "label": "Wikipedia: Fortune cookie",
+        "url": "https://en.wikipedia.org/wiki/Fortune_cookie"
+      }
+    ]
+  },
+  "origin-dst-farmers": {
+    "belief": "Daylight saving time was invented to give farmers an extra hour of work.",
+    "truth": "Daylight saving began as a wartime fuel-saving measure, and farmers have long been among its opponents.",
+    "detail": "Wikipedia records that Germany and Austria-Hungary introduced daylight saving nationally on 30 April 1916 to conserve coal in wartime, and that the US Standard Time Act of 1918 made it a seven-month wartime measure during World War I. The same article calls the idea that it was first adopted for farmers' benefit a common American myth, and says farmers have been one of the strongest lobbying groups against it since it began. Dairy farmers are the stock example, since cows do not shift their milking time with the clock.\n\nPopular Science, quoting the Library of Congress, says farming schedules follow sunrise and sunset, not the clock, and that farmers were the main opponents during World War I. Writing in Farm Progress, an American Farm Bureau Federation communications director says agriculture rallied against it in 1919 and won, and that permanent daylight saving had to wait for the Uniform Time Act of 1966.\n\nThe proposers were not farmers either. According to Wikipedia, Benjamin Franklin's 1784 suggestion that Parisians wake earlier to save candles did not propose changing clocks; the modern idea is credited to Hudson in 1895, with Willett conceiving it independently in 1907.",
+    "origin": "The farmer story is widely repeated, and the Farm Progress article admits where it came from is unclear. It sounds plausible because farming depends on daylight, but farm work follows the sun, so shifting the clock mostly gets in the way.",
+    "instead": "Say it began as a wartime energy-saving scheme and was later adopted or dropped by each country for its own reasons. Farmers are better described as sceptics than beneficiaries.",
+    "sources": [
+      {
+        "label": "Wikipedia: Daylight saving time",
+        "url": "https://en.wikipedia.org/wiki/Daylight_saving_time"
+      },
+      {
+        "label": "Popular Science: 3 things you might not know about daylight saving time",
+        "url": "https://www.popsci.com/science/myths-about-daylight-saving-time/"
+      },
+      {
+        "label": "Farm Progress, 2024: Saving daylight didn't start with farmers",
+        "url": "https://www.farmprogress.com/farm-life/saving-daylight-didn-t-start-with-farmers"
+      }
+    ]
+  },
+  "quote-play-it-again-sam": {
+    "belief": "\"Play it again, Sam.\" — Humphrey Bogart in Casablanca",
+    "truth": "Nobody says \"Play it again, Sam\" in Casablanca, and Bogart never says it in the film.",
+    "detail": "The person asking the pianist to play is Ilsa, played by Ingrid Bergman. Her first line is \"Play it once, Sam, for old times' sake\", and once Sam pretends not to understand, she says \"Play it, Sam. Play As Time Goes By.\" The film-quotes page on Wikiquote records \"Play it\" and \"Play it, Sam\" in the dialogue and notes that \"Play it again, Sam\" never occurs.\n\nTurner Classic Movies' article makes the same point: Bogart never said it in Casablanca, nor in the other Bogart films it mentions.\n\nOne likely booster of the misquotation is Woody Allen's stage comedy Play It Again, Sam, which opened at Broadway's Broadhurst Theatre on 12 February 1969; its hero treats the film's final scene as his guide to life. A play title is easily remembered as film dialogue.",
+    "origin": "Casablanca came out in 1942 and has been quoted, parodied and honoured ever since. \"Again\" slipped into retellings because it sounds natural, and the 1969 Broadway title spread that version. No earliest source for the altered line has turned up here.",
+    "instead": "For the real line, quote \"Play it, Sam. Play As Time Goes By\" and credit Ilsa. As a joke, \"Play it again, Sam\" is fine; just do not present it as the film's script.",
+    "sources": [
+      {
+        "label": "Wikiquote: Casablanca (film), dialogue",
+        "url": "https://en.wikiquote.org/wiki/Casablanca_(film)"
+      },
+      {
+        "label": "TCM: Play it again, Sam",
+        "url": "https://www.tcm.com/articles/90473/play-it-again-sam"
+      },
+      {
+        "label": "Wikipedia: Play It Again, Sam (play), Broadway opening 12 February 1969",
+        "url": "https://en.wikipedia.org/wiki/Play_It_Again,_Sam_(play)"
+      }
+    ]
+  },
+  "word-shizuo-yongzhe": {
+    "belief": "\"Shi zuo yong zhe\" simply means the first person to start something, so you can use it for a pioneer.",
+    "truth": "The idiom carries a clear negative judgement: it names the person who set a bad precedent.",
+    "detail": "Taiwan's Ministry of Education Revised Dictionary defines it as the first person to make human figurines to bury with the dead, and by extension someone who set a bad example. Its illustrative quotation from the Qing novel Jinghua Yuan complains about a bad habit that misleads beginners.\n\nThe source is Mencius, Liang Hui Wang I. Mencius tells the king that fat meat in his kitchens and fat horses in his stables, while his people starve, amounts to leading beasts to eat people. He then recalls Confucius saying of the man who first made human-shaped burial figures: \"may he have no descendants\", because the figures looked like people and were used in their place.\n\nThat curse is where the word gets its weight. For a pioneer of something good, Chinese has plain words such as \"kai chuang zhe\" (founder) or \"dian ji ren\" (cornerstone figure). \"Shi zuo yong zhe\" is kept for whoever started a bad practice.",
+    "origin": "A yong is a human-shaped burial figurine. Mencius borrowed Confucius's criticism of the first maker of such figures to attack a ruler's misrule, and the line hardened into an idiom meaning one who began a bad practice. Today it is sometimes read as just \"the one who started it\", which the literal wording invites.",
+    "instead": "Use \"founder\" or \"pioneer\" words for good beginnings. Reserve \"shi zuo yong zhe\" for the source of a bad habit or practice.",
+    "sources": [
+      {
+        "label": "Ministry of Education (Taiwan), Revised Chinese Dictionary: shi zuo yong zhe",
+        "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=128248"
+      },
+      {
+        "label": "Wikisource: Mencius, Liang Hui Wang I",
+        "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E6%A2%81%E6%83%A0%E7%8E%8B%E4%B8%8A"
+      }
+    ]
+  },
+  "ice-water-hurts-stomach": {
+    "belief": "Drinking ice water hurts your stomach — cold stuff 'freezes' your digestion",
+    "truth": "Ice water briefly slows the stomach and gullet down a little, but no evidence turns up that it damages a healthy person's stomach.",
+    "detail": "Small controlled experiments do show short-lived effects of cold water. In 11 healthy young men who drank 500 mL of water within 5 minutes, the 2 °C trial had a lower frequency of stomach contractions over the following hour than the 60 °C trial, and the meal that followed was about 19% smaller than after 37 °C water. A 10-person crossover trial found that after a 4 °C liquid meal the temporary slowing of stomach electrical rhythm was larger and lasted longer (about 16 minutes versus about 12 minutes at 37 °C). These are changes lasting minutes to an hour that reverse by themselves, and none of the studies measured damage to the stomach lining.\n\nThere is evidence on the other side too. In a randomised crossover trial of 12 runners running for 2 hours in 35 °C heat, drinking 0.4 °C ice water, 7 °C cool water or 22 °C water made no significant difference to markers of gut injury or to gut symptoms, and the cold drinks blunted the rise in body temperature. Cold water reduces the contraction strength of the oesophagus in healthy people and in people with non-obstructive dysphagia; people with achalasia did not show that response, and health-information sites note that cold water may worsen discomfort in people with achalasia.\n\nWhere to leave room: a 2024 paper proposed that long-term ice-water drinking might be linked to stomach cancer. Its author labels it a hypothesis, built on comparing regions of East Asia, and it presents no new population data. Comparisons like that carry many confounders and are not evidence of harm. No systematic review or long-term follow-up study has answered whether daily ice water hurts the stomach, so the honest summary is: no signal of harm has been seen, and long-term harmlessness has not been proven either.",
+    "origin": "The idea that cold drinks injure the spleen and stomach comes from the hot-and-cold framework of traditional Chinese medicine and has been handed down by word of mouth until it became 'icy things hurt your stomach'. It often describes a real sensation: a cold drink on an empty stomach can feel like a tightening. That sensation has a real physiological counterpart (the stomach slows briefly), but no study connects 'briefly uncomfortable' to 'damaged'.",
+    "instead": "Healthy people need not worry that ice water will 'freeze' the stomach. If cold drinks make your stomach uncomfortable, switching to room-temperature water is perfectly reasonable. People with oesophageal motility problems (such as achalasia), recurrent stomach pain or trouble swallowing should follow their doctor's advice; they are outside what this card covers.",
+    "sources": [
+      {
+        "label": "Fujihira et al., Eur J Nutr 2020;59(1):103-109 — effect of water temperature on gastric motility and energy intake in healthy young men (11-person randomised crossover)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30617417/"
+      },
+      {
+        "label": "Verhagen et al., Neurogastroenterol Motil 1998;10(2):175-181 — effect of meal temperature on gastric myoelectrical activity",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9614676/"
+      },
+      {
+        "label": "Snipe & Costa, J Sci Med Sport 2018;21(8):771-776 — water temperature during exertional heat stress and gut injury and symptoms",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29371075/"
+      },
+      {
+        "label": "Elvevi et al., J Neurogastroenterol Motil 2014;20(1):79-86 — cold water and oesophageal motility in achalasia and non-obstructive dysphagia",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24466448/"
+      },
+      {
+        "label": "Taghizadeh-Hesary, Oncol Ther 2024;12(4):629-646 — is chronic ice-water ingestion a gastric cancer risk factor? (self-described hypothesis)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39231856/"
+      },
+      {
+        "label": "Healthline (medically reviewed, updated May 2026) — is drinking cold water bad for you?",
+        "url": "https://www.healthline.com/health/is-drinking-cold-water-bad-for-you"
+      }
+    ]
+  },
+  "free-range-egg-more-nutritious": {
+    "belief": "Village free-range eggs (tu ji dan) are more nutritious than ordinary supermarket eggs, and the darker the yolk the better",
+    "truth": "For the same breed of hen, protein and cholesterol are similar in free-range and caged eggs; the more extensive the system, the more some fatty acids, carotenoids and vitamins A and E tend to creep up, but the differences are small and depend on feed. No dedicated native-breed comparison was found, and yolk colour is no measure of nutrition.",
+    "detail": "The most direct comparison comes from North Carolina State University: 500 Hy-Line Brown hens hatched together and given the same care, vaccination, lighting and feed, with the only difference being access to a range. Cholesterol was practically identical (about 165 versus 163 mg per 50 g egg), and vitamins A and E did not differ. Range eggs had somewhat more total and polyunsaturated fat, and n-3 fatty acids were 0.17% versus 0.14%. In the Nova Scotia comparison below, free-range yolks had slightly less cholesterol (about 253 versus 263 mg per extra-large yolk). A small Nova Scotia comparison (one farm, one supermarket) of family-farm free-range eggs and supermarket caged eggs found no significant difference in protein (10.6% versus 9.7%, P = 0.3).\n\nA 2024 study of UK retail eggs (caged, free-range, organic, extensive organic) found that some desirable fatty acids, carotenoids and vitamins A and E fell as production intensity rose, which partly supports the folk belief, although caged and free-range mostly did not differ significantly, and vitamins D3, B2 and B9 were unaffected by the production system. A 2018 USDA study of minerals concluded that differences among housing systems were small and unlikely to have a substantial effect on human nutrition. Yolk colour can be adjusted through pigment sources in the feed (a 2026 Chinese Academy of Agricultural Sciences trial notes that marigold-derived lutein is widely used to enhance yolk pigmentation), so depth of colour does not tell you how nutritious an egg is.\n\nOne safety side note: within the same region, free-range eggs may carry more heavy metals. A 2026 study covering five Chinese cities and three mining areas found higher heavy-metal levels in free-range eggs than in commercial eggs in the same region, although every sample met China's national food safety standards; the authors flag polluted areas as the concern. These are mostly one-off sampling comparisons. There is no systematic review, and breeds (including local Chinese breeds), feed and location all vary, so there is no reliable single number for how much more nutritious 'village eggs' are overall.",
+    "origin": "Hens that scratch around the village eat insects, greens and mixed grains, and their eggs often have a deeper yolk and stronger flavour than eggs from industrial feed. Add the higher price and small supply, and 'the expensive one must be the nourishing one' became common sense. Yolk colour can be adjusted with pigment sources in the feed, such as marigold-derived lutein, so a deep yellow does not mean more nutrition.",
+    "instead": "Choose eggs for taste, price, animal welfare and origin, all of which are fair reasons. If the aim is 'more protein' or 'more nourishing', the evidence this site found does not support paying extra. With any type of egg, the general practice is to cook it through and keep it refrigerated.",
+    "sources": [
+      {
+        "label": "Anderson KE, Poult Sci 2011;90(7):1600-1608 — fatty acid, cholesterol and vitamin A and E composition of eggs from caged and range hens",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21673178/"
+      },
+      {
+        "label": "English MM, PeerJ 2021;9:e11357 — chemical composition of free-range and conventionally farmed eggs in rural Nova Scotia",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33987025/"
+      },
+      {
+        "label": "Chatzidimitriou et al., Food Chem 2024;454:139783 — variation in nutritional quality in UK retail eggs",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38795627/"
+      },
+      {
+        "label": "Heflin et al., Poult Sci 2018;97(5):1605-1613 — mineral content of eggs by hen strain, age and rearing environment",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29471499/"
+      },
+      {
+        "label": "Li et al., PeerJ 2026;14:e20896 — heavy metal concentrations in Chinese chicken eggs, urban versus mining areas",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41836168/"
+      },
+      {
+        "label": "Gao et al., Poult Sci 2026;105(12):107777 — dietary marigold-derived lutein and egg yolk pigmentation and deposition in laying hens",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42767188/"
+      }
+    ]
+  },
+  "washing-hair-often-hair-loss": {
+    "belief": "Washing your hair too often makes it fall out — a handful in the shower means you have damaged it",
+    "truth": "The dermatology bodies do not list shampooing as a cause of hair loss; the clump in the drain is mostly hair that was due to fall out anyway.",
+    "detail": "Each hair cycles through growth, regression and resting phases, and resting hairs are eventually shed. The American Academy of Dermatology says shedding 50 to 100 hairs a day is normal, and the NHS likewise says we can lose between 50 and 100 hairs a day, often without noticing. The movement of fingers and water while washing dislodges hairs that were already loose, so they show up all at once in your hand and the drain. Cleveland Clinic, quoting a dermatologist, calls shedding while bathing normal routine shedding, and notes that people who wash less often may see a normal increase in shedding on wash days because several days' worth comes out together.\n\nThe things that do increase shedding, according to the AAD, include major weight loss, childbirth, intense stress, high fever, surgery, recovery from illness and stopping birth control pills; the NHS lists illness, stress, cancer treatment, weight loss and iron deficiency, plus inherited pattern baldness. When the AAD talks about wash-related damage it means technique (rubbing shampoo hard into the lengths, tugging while combing, which it says can lead to hair loss); it does not list how often you wash as a cause. Cleveland Clinic adds that if you wash every single day and shedding is unusually high, it is worth cutting down on washing and conditioning.\n\nThe limits of the evidence: this site found no randomised trial comparing washing frequencies with hair loss, and no systematic review, so the above rests mostly on health-organisation explainers. A 2026 Argentine case-control study (115 patients with frontal fibrosing alopecia versus 112 controls) found daily washers had lower odds of the condition (adjusted OR 0.31) and infrequent washers higher; that is observational, concerns one uncommon type of hair loss, and the authors stress that causation is unclear. So the fair summary is that no signal has been seen that frequent washing causes hair loss, and that does not mean more washing is better.",
+    "origin": "A clump of hair in your hand is visually striking, and it is easy to blame whatever you were just doing. Add the older idea that scalp oil 'feeds' the hair so you should wash less, plus marketing for anti-hair-loss shampoos, and a normal daily shedding gets read as damage from washing.",
+    "instead": "Set your washing frequency by how oily your scalp gets and what feels comfortable. Massage the shampoo into the scalp with your fingertips and let the lather rinse down through the lengths rather than pulling or scrubbing. If shedding suddenly increases, bald patches appear, or thinning keeps going for months, see a dermatologist or GP to find the real cause.",
+    "sources": [
+      {
+        "label": "American Academy of Dermatology — Do you have hair loss or hair shedding? (50–100 hairs a day is normal; common triggers of heavier shedding)",
+        "url": "https://www.aad.org/public/diseases/hair-loss/insider/shedding"
+      },
+      {
+        "label": "American Academy of Dermatology — How to stop damaging your hair (washing technique and damage)",
+        "url": "https://www.aad.org/public/diseases/hair-loss/insider/stop-damage"
+      },
+      {
+        "label": "NHS — Hair loss (50–100 hairs a day; common causes)",
+        "url": "https://www.nhs.uk/conditions/hair-loss/"
+      },
+      {
+        "label": "Cleveland Clinic — How Much Hair Is Normal To Lose in the Shower?",
+        "url": "https://health.clevelandclinic.org/how-much-hair-is-normal-to-lose-in-the-shower"
+      },
+      {
+        "label": "Ko et al., Skin Appendage Disord 2026;12(2):142-147 — hair care habits and frontal fibrosing alopecia, case-control study (observational)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41409529/"
+      }
+    ]
+  },
+  "evening-exercise-ruins-sleep": {
+    "belief": "Exercising in the evening winds you up, so you can't sleep afterwards",
+    "truth": "Systematic reviews find that evening exercise generally leaves sleep intact; however, vigorous exercise ending within about an hour of bedtime, and evening moderate-to-vigorous exercise in general, may affect falling asleep, total sleep time or how continuous sleep is.",
+    "detail": "A 2019 systematic review and meta-analysis from ETH Zurich pooled 23 studies of single evening exercise sessions against no exercise in healthy adults. Evening exercise lengthened REM latency by about 7.7 minutes, increased slow-wave (deep) sleep by about 1.3 percentage points and reduced stage 1 (light) sleep by about 0.9 points. The authors concluded that the studies do not support the hypothesis that evening exercise harms sleep, and if anything point the other way.\n\nThey also flagged two conditions. The higher the exercise intensity relative to a person's usual activity, the lower the sleep efficiency and the more time spent awake at night, and vigorous exercise ending 1 hour or less before bed might impair sleep onset, total sleep time and sleep efficiency. A 2026 systematic review and meta-analysis of 16 randomised trials comparing morning with evening exercise found no clear overall advantage of morning exercise for most sleep outcomes, but evening exercisers spent a little more time awake after falling asleep (SMD −0.51). The authors caution about small-study effects, say the difference was more evident at higher intensities, and suggest that evening moderate-to-vigorous exercise may impair sleep continuity.\n\nSo the overall picture is that timing itself matters little, while intensity and proximity to bedtime are what count. Most of these trials involved healthy adults observed over short periods, so the findings may not carry over to people with insomnia or other sleep disorders.",
+    "origin": "Exercise raises heart rate, body temperature and adrenaline, so 'a workout at night keeps you wired' sounds logical, and it long featured in sleep-hygiene advice. The real variables are how hard you train and how close to bedtime, and in retelling those got squashed into 'don't exercise in the evening'.",
+    "instead": "Most healthy adults do not need to give up evening exercise; the benefit of exercising at all usually outweighs the choice of time. A safer approach is to finish hard sessions more than an hour before bed and use gentle activity such as a walk or stretching close to bedtime, and to move the workout earlier if you notice you sleep badly after it. People with insomnia or a sleep disorder should follow their doctor's advice.",
+    "sources": [
+      {
+        "label": "Stutz, Eiholzer & Spengler, Sports Med 2019;49(2):269-287 — effects of evening exercise on sleep in healthy participants: systematic review and meta-analysis",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30374942/"
+      },
+      {
+        "label": "Souabni et al., Sleep Med Rev 2026;90:102358 — morning versus evening exercise and sleep: systematic review with meta-analysis of RCTs",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42632303/"
+      },
+      {
+        "label": "Pajareya et al., Sleep Breath 2025;29(5):304 — evening exercise, anthropometric indices, metabolic profiles and sleep health: systematic review and meta-analysis",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41032147/"
+      },
+      {
+        "label": "Sleep Foundation — Exercise and Sleep: How Working Out Affects Sleep (updated November 2026)",
+        "url": "https://www.sleepfoundation.org/physical-activity/exercise-and-sleep"
+      }
+    ]
+  },
   "film-silencer": {
     "belief": "Put a silencer on a gun and all you hear is a soft 'pfft' — nobody nearby can hear a thing",
     "truth": "A suppressor makes a gunshot quieter, not quiet; the shooter's ears are still in a range that can damage hearing.",

@@ -306,6 +306,334 @@ export const MYTHS_EXTRA: Myth[] = [
     ]
   },
   {
+    "id": "film-car-explodes-crash",
+    "category": "film",
+    "belief": "电影里汽车一撞上东西或者油箱中弹，立刻「轰」地变成火球爆炸",
+    "truth": "真实撞车后起火本身就很少见（致命事故中约 2.5%–2.8%），而且起火要靠燃油漏出来；封闭油箱里的汽油蒸气浓度太高，反而点不着。",
+    "detail": "美国国家公路交通安全管理局（NHTSA）在 2014 年的一份评估报告里写道：1991 至 2001 年，涉及致命事故的乘用车和轻型车辆中，有 2.5% 到 2.8% 发生了撞后起火，并称这类事件「罕见」。这是致命事故，也就是最严重的一类撞车，所以所有撞车中的起火比例要低得多。\n\n起火的原因主要是燃油溢出：同一份报告说，联邦标准 FMVSS 301（燃油系统完整性）的目的就是减少由撞车期间和之后「燃油泄漏」造成的撞后起火。至于油箱，华盛顿大学车辆火灾调查资料引用 NFPA 921 的燃烧限定概念指出，封闭油箱里的汽油蒸气浓度高于可燃上限（太浓），所以不会被点燃。液体汽油要先挥发成蒸气，与空气以合适比例混合才会燃烧。\n\n需要留余地：有燃油泄漏就可能起火，起火后也可能很猛；电动车的电池热失控是另一回事。这里讲的只是：电影里「撞一下就爆成火球」的桥段与真实统计不符。",
+    "origin": "爆炸的画面便宜又刺激，好莱坞数十年来把「车=炸弹」当作视觉标点。观众从小看到大，便默认汽车一撞就炸。真实的事故报告里，撞后起火是少数情况，需要燃油泄漏加点火源。",
+    "instead": "可以说：撞车后确实有少数会起火，主要是漏出来的燃油被点着；封闭油箱里的汽油蒸气太浓，自己不容易点燃。所以电影里的火球属于特效。遇到真实事故，最稳妥的做法是尽快离车并远离泄漏的燃油。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Jia-Ern Pai, NHTSA, 2014 (DOT HS 812 038) —— Evaluation of FMVSS No. 301, Fuel System Integrity, as Upgraded in 2005 to 2009",
+        "url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/812038"
+      },
+      {
+        "label": "University of Washington, Vehicle Fire Investigation —— Flammability Characteristics of Vehicle Fluids: Detailed Definitions",
+        "url": "https://depts.washington.edu/vehfire/fuels/definitions.html"
+      }
+    ]
+  },
+  {
+    "id": "why-airliner-window-bleed-hole",
+    "category": "why",
+    "belief": "飞机舷窗下方那个小孔是排水孔，或者是没做好的瑕疵",
+    "truth": "那是「泄压孔」：让客舱气压只压在最外层那块玻璃上，中间那层留作后备，顺带还能防起雾。",
+    "detail": "客机的舷窗通常是多层结构：最外层玻璃承担机舱内外的压差，里面还有一层起后备作用的玻璃。空客的专利文献写得很直白：窗组中的外层玻璃只承受机舱内外压差造成的载荷；外层出问题时，由内层继续维持客舱压力。要让这套分工成立，两层玻璃之间的空隙就不能是一个密闭的气室。\n\n小孔就是为这个设的。GKN 航空（生产客机舷窗的厂家）的技术总监 Marlowe Moncur 对媒体说，中间层上的小泄压孔让客舱与两层玻璃间的空气层压力平衡，使飞行中的客舱压力只作用在外层玻璃上。空客的另一份专利（门窗专利 US 6592077）也写明：中间层上的孔保证它两侧两个空腔的压力补偿，避免中间层受力弯曲。\n\n它还有第二个用途。空客早年的防雾窗专利（US 5884865）把内层玻璃底部的通气孔描述为现有做法：客舱里潮湿的空气经过它进入夹层，水汽可能在外层玻璃内表面凝结起雾，专利要解决的就是这个问题。所以小孔的作用比单一的「透气」更丰富，具体位置（中间层还是内层）随机型和窗的设计而异。",
+    "origin": "这个小孔太不起眼，乘客只能凭直觉猜：像排水孔，像钻歪了，像给耳朵减压。厂家和专利文献里的说法散落在维修手册和技术文件中，很少进入乘务员的口头解释，于是各种猜测在旅行网站和社交媒体上反复流传。",
+    "instead": "下次看到舷窗底部的小孔，可以说：它让夹层空气与客舱压力相通，使外层玻璃独自承受压差，中间层待命；顺便把水汽带走，减少起雾。它是设计出来的，不用担心。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Marlowe Moncur（GKN Aerospace）在 ScienceAlert 报道中的原话 —— 泄压孔的作用",
+        "url": "https://www.sciencealert.com/here-s-why-there-s-a-tiny-hole-in-airplane-windows"
+      },
+      {
+        "label": "US 8245975 B2（Airbus Operations GmbH，2012 授权）—— Load-supporting and damage-tolerant laminated aircraft window",
+        "url": "https://patents.google.com/patent/US8245975B2/en"
+      },
+      {
+        "label": "US 6592077 B2（Airbus，2003 授权）—— Windows with a lens for an aircraft door",
+        "url": "https://patents.google.com/patent/US6592077B2/en"
+      },
+      {
+        "label": "US 5884865 A（Airbus 前身，1999 授权）—— Non-fogging aircraft window arrangement",
+        "url": "https://patents.google.com/patent/US5884865A/en"
+      }
+    ]
+  },
+  {
+    "id": "why-beverage-can-domed-bottom",
+    "category": "why",
+    "belief": "易拉罐底部往里凹，是省材料偷工减料，或者只是为了好看",
+    "truth": "那个凹进去的圆顶是承压结构：它让很薄的铝罐底扛得住碳酸饮料的内压，同时省下金属。",
+    "detail": "饮料罐里的碳酸气体会向各个方向顶。罐底如果是平的，薄铝板很容易被顶得外凸，罐子就立不稳。向内凹的圆顶和桥拱是同一个道理：压力把它往外推时，它主要靠形状来顶住。美国机械工程师学会（ASME）的一篇介绍写道：罐底用凸模压出向内的凹陷，圆顶化显著减少了制罐用的金属量，同时提高了内容物所能承受的最大内压。\n\n专利文献把这件事量化得更细。波尔公司（Ball Corp）1998 年授权的专利 US 5836473 指出，在不增加金属厚度的前提下可以提高罐底「圆顶反转压力」（罐底被内压顶翻时的压力）；并且指出每一罐哪怕减薄千分之零点五英寸，在庞大的产量下也意味着材料成本的大幅下降。凯撒铝业 1976 年的专利 US 3979009 则给出一个对比：12 盎司铝罐的罐底标称厚度可以做到 0.014 英寸，传统设计为 0.016 英寸。\n\n所以说，凹底是铝罐能做到这么薄的原因之一。具体几何形状各厂不同，这里说的是共同的原理。",
+    "origin": "人们看到罐底凹进去会联想到瓶底，猜它是为了稳、为了叠放，或者少装一点饮料。工程上的原因写在制罐专利和行业技术文章里，很少印在罐子上，于是「凹底=偷工减料」的说法就流传开来。",
+    "instead": "可以这样说：罐底做成圆顶，是用形状换强度，让几十微米厚的铝壁也扛得住内压。罐底的凹陷是结构设计，与罐内装多少没有关系。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Michael MacRae, ASME, 2018 —— The Comeback of the Aluminum Can, Part 2",
+        "url": "https://www.asme.org/topics-resources/content/comeback-aluminum-can-part-2"
+      },
+      {
+        "label": "US 5836473 A（Ball Corp，1998 授权）—— Beverage container with increased bottom strength",
+        "url": "https://patents.google.com/patent/US5836473"
+      },
+      {
+        "label": "US 3979009 A（Kaiser Aluminum and Chemical Corp，1976 授权）—— Container bottom structure",
+        "url": "https://patents.google.com/patent/US3979009"
+      }
+    ]
+  },
+  {
+    "id": "why-train-wheels-conical",
+    "category": "why",
+    "belief": "火车车轮是平直的圆柱，全靠内侧那圈凸起的轮缘卡住铁轨才不脱轨",
+    "truth": "火车车轮的踏面是微微锥形的（常见约 1:20）；这个斜度让轮对自己居中、顺畅过弯，轮缘只是侧向导向。",
+    "detail": "车轮踏面做成锥形，轮对（两个车轮加一根车轴）在直线上偏向一侧时，那一侧的车轮会骑在直径更大的部位，滚得更快，把轮对拉回中间，所以它会自己居中。Practical Engineering（韦斯利·克伦普）的文章把这个称为锥形车轮的「自我对中」，并说明美国的一种标准采用 1:20 的比例：踏面主要部分外缘的直径比内缘小约 6 毫米。\n\n弯道上这个设计更有用。弯道外侧的钢轨比内侧长，两个轮子固定在同一根车轴上转得一样快，如果是圆柱车轮就必然有一侧要打滑。锥形车轮让外侧车轮骑在直径较大的部位、内侧车轮骑在较小的部位，等于一个小「差速器」。轮缘则是伸到钢轨内侧的凸边，起侧向引导作用。\n\n锥度并非越大越好。南非发明发展公司的专利 US 4294482 写道，常规铁路车辆采用「约 1:20 的直线锥度踏面」，是一种折中方案；同时指出锥度增大会让导致蛇行（hunting）的蠕滑力增加，从而降低车辆的临界速度。各国铁路的具体锥度和踏面形状不同，1:20 只是常见的数量级。",
+    "origin": "我们熟悉的火车轮截面图里，轮缘特别显眼，而踏面那几毫米的斜度肉眼几乎看不出来。于是「平轮加挡边」的直觉很自然，工程上的真相藏在轮轨接触的几何里。",
+    "instead": "可以说：火车轮踏面有约 1:20 的斜度，靠它自己居中和过弯，轮缘管侧向导向。下次看到火车轮的照片，留意踏面是不是微微向外变小。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Wesley Crump, Practical Engineering, 2023 —— Why Are Rails Shaped Like That?",
+        "url": "https://practical.engineering/blog/2023/10/3/why-are-rails-shaped-like-that"
+      },
+      {
+        "label": "US 4294482 A（South African Inventions Development Corp，1981 授权）—— Railway wheel tread profile",
+        "url": "https://patents.google.com/patent/US4294482"
+      }
+    ]
+  },
+  {
+    "id": "origin-fortune-cookie-chinese",
+    "category": "origin",
+    "belief": "签语饼（幸运饼干）是中国的传统点心",
+    "truth": "签语饼在中国没有传统可循，现有最强线索指向日本，在 20 世纪初的美国加州定型。",
+    "detail": "《史密森尼》杂志写道：签语饼最可能源自日本。日本研究者中町泰子在京都一座神社附近的几家老字号小作坊里，找到了仍在制作的「辻占煎饼」（tsujiura senbei），芝麻和味噌口味，比美国的更大更褐，小纸签夹在饼的「臂弯」外面；还有一幅 1878 年的日本木版画，画着有人用同样的手摇饼模烤煎饼。\n\n到了美国，故事分叉。史密森尼文章说，美国的华人和日本移民群体都声称饼是自己人发明的，1983 年旧金山一场历史复核法庭上，法官判定现代签语饼诞生于一战之前的旧金山，但没有裁定归属哪一国人。维基百科则记载，据称旧金山日本茶园的萩原真（Makoto Hagiwara）在 1900 年代初已经供应；洛杉矶的 David Jung 等人也各自声称是自己发明。这一段谁先谁后没有定论。\n\n没有争议的部分是：这种饼在中国不是传统食品。维基百科称它「不是中国起源」，1992 年美国的签语饼厂商尝试进军中国市场，因为被认为「太美式」而放弃。",
+    "origin": "19 世纪的日本、20 世纪初的加州，加上二战期间日裔美国人被送入拘留营，饼的生产逐渐转到华裔企业手里，并随着美国的中餐馆普及。于是它成了「中餐的结尾」，被误认为带着东方传统。",
+    "instead": "可以说它是「美式中餐」里的一道点心，渊源很可能在日本。别人问起时，说「最可能源自日本，在加州定型，谁最先做出来有争议」比一口咬定要稳妥。",
+    "stakes": "harmless",
+    "confidence": "debated",
+    "sources": [
+      {
+        "label": "Smithsonian Magazine, 2011 —— Cracking Open the History of Fortune Cookies",
+        "url": "https://www.smithsonianmag.com/arts-culture/cracking-open-the-history-of-fortune-cookies-28538557/"
+      },
+      {
+        "label": "History.com —— Fortune cookies: Chinese or Japanese?",
+        "url": "https://www.history.com/articles/fortune-cookies-invented-chinese-japanese"
+      },
+      {
+        "label": "Wikipedia —— Fortune cookie",
+        "url": "https://en.wikipedia.org/wiki/Fortune_cookie"
+      }
+    ]
+  },
+  {
+    "id": "origin-dst-farmers",
+    "category": "origin",
+    "belief": "夏令时（拨快时钟）是为了让农民多干一小时农活而发明的",
+    "truth": "夏令时最早是战时为省煤省电推行的，农民恰恰是长期反对它的一方。",
+    "detail": "英文维基百科写明，德意志帝国和奥匈帝国在 1916 年 4 月 30 日率先在全国实行夏令时，目的是战时节约煤炭；美国 1918 年的《标准时间法》也把它定为一战期间七个月的战时措施。同一条目称，「夏令时最初是为农民利益而实行」是美国常见的误传，农民自夏令时开始实施以来一直是反对它最强的游说群体之一，比如奶农，因为奶牛的挤奶时间不会跟着钟表走。\n\n《大众科学》转述美国国会图书馆的说法：农业作息跟着日出日落走，不是跟着钟表走；一战期间，农民是主要的反对者。美国农场局联合会的一位传播总监在《Farm Progress》上写道：农业界 1919 年带头反对继续实行，并且赢了；永久性的夏令时直到 1966 年《统一时间法》才确立。\n\n倡议这件事的人也不是农民。维基百科说，富兰克林 1784 年只是建议巴黎人早起省蜡烛，并没有提出改时钟；维基百科称，现代夏令时最早由哈德森（1895）提出，威利特（1907）也独立想到过。",
+    "origin": "「为农民」的说法流传很广，Farm Progress 那篇文章自己也写道，这个误传从哪里来「不清楚」。它听上去合理：农业靠天吃饭，似乎应该多给他们一点日照。可实际作息跟着太阳走，把钟拨快对农场只有麻烦。",
+    "instead": "想说清楚，就讲「战时节能起步，后来各国自行决定要不要实行」。如果是和农场主聊天，可以直接问问他们怎么看，大多数人不买账。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Wikipedia —— Daylight saving time（1916 德国、1918 美国、农民反对）",
+        "url": "https://en.wikipedia.org/wiki/Daylight_saving_time"
+      },
+      {
+        "label": "Popular Science —— 3 things you might not know about daylight saving time",
+        "url": "https://www.popsci.com/science/myths-about-daylight-saving-time/"
+      },
+      {
+        "label": "Farm Progress, 2024 —— Saving daylight didn't start with farmers",
+        "url": "https://www.farmprogress.com/farm-life/saving-daylight-didn-t-start-with-farmers"
+      }
+    ]
+  },
+  {
+    "id": "quote-play-it-again-sam",
+    "category": "quote",
+    "belief": "「再弹一遍，山姆。」（Play it again, Sam.）——《卡萨布兰卡》里鲍嘉的经典台词",
+    "truth": "《卡萨布兰卡》的台词里没有「Play it again, Sam」这句话，也不是鲍嘉说的。",
+    "detail": "电影里请钢琴师山姆弹琴的是英格丽·褒曼饰演的伊尔莎，她的原话是「Play it once, Sam, for old times' sake」，山姆装糊涂之后她又说：「Play it, Sam. Play As Time Goes By。」影迷整理台词的维基语录页写明：电影里有「Play it」和「Play it, Sam」，「Play it again, Sam」从未出现。\n\n美国电影频道 TCM 的文章同样写到，鲍嘉从没在《卡萨布兰卡》里说过这句话，鲍嘉主演的其他影片里也没有。\n\n这句「改写版」之所以家喻户晓，一个很可能的推手是伍迪·艾伦的舞台剧《Play It Again, Sam》，1969 年 2 月 12 日在百老汇的 Broadhurst 剧院开演，剧中主角把电影最后一场的台词当成自己的人生指南。把剧名当成电影台词，也就顺理成章了。",
+    "origin": "《卡萨布兰卡》1942 年上映，之后几十年里被无数次模仿、致敬和戏仿。「again」这个词很顺口，在转述中被加了进去；1969 年的百老汇剧名又让这个版本广为人知。本站没有找到这句改写的最早出处。",
+    "instead": "想引原话，就说「Play it, Sam. Play As Time Goes By」，并注明是伊尔莎说的。如果是在玩梗，用「Play it again, Sam」没有问题，只是别说它是电影原文。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Wikiquote —— Casablanca (film)（台词：Play it once, Sam / Play it, Sam）",
+        "url": "https://en.wikiquote.org/wiki/Casablanca_(film)"
+      },
+      {
+        "label": "TCM —— Play it again, Sam（Bogart never actually said it）",
+        "url": "https://www.tcm.com/articles/90473/play-it-again-sam"
+      },
+      {
+        "label": "Wikipedia —— Play It Again, Sam (play)（1969 年 2 月 12 日 Broadhurst 剧院开演）",
+        "url": "https://en.wikipedia.org/wiki/Play_It_Again,_Sam_(play)"
+      }
+    ]
+  },
+  {
+    "id": "word-shizuo-yongzhe",
+    "category": "word",
+    "belief": "「始作俑者」就是最先动手做某件事的人，可以用来称呼开创者",
+    "truth": "「始作俑者」带着明确的贬义，专指最先开了坏头的人。",
+    "detail": "《重编国语辞典修订本》的释义是：最初制作人俑来殉葬的人；后世用以比喻首创恶例的人。词典还引了《镜花缘》的例句，说的是一个让初学者弄出大毛病的坏用法，抱怨的口气很明显。\n\n出处在《孟子·梁惠王上》。孟子劝梁惠王，国君厨房里有肥肉、马厩里有肥马，百姓却面有饥色，这等于带着野兽去吃人。他随后引孔子的话：「始作俑者，其无后乎？」意思是：最先造出人形陪葬品的人，大概要断子绝孙吧。后面还给了理由：因为那东西像人，却被拿去陪葬。\n\n所以这个词的分量来自那句诅咒式的评价。夸一个人是某项好事的开创者，可以说「开创者」「奠基人」「首倡者」；「始作俑者」留给那些带了坏头的人。",
+    "origin": "俑是陪葬用的人形偶像，孟子借孔子对「最先造俑」的批评，来比喻国君的失政。这句话后来凝成成语，意思固定为「首创恶例的人」。现代文章里偶尔会把它读成「最先动手的人」，字面上确实容易这样理解。",
+    "instead": "说好事的开端用「开创者」「首倡者」「奠基人」；说某个坏风气、坏做法的源头，才用「始作俑者」。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "教育部《重编国语辞典修订本》—— 始作俑者",
+        "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=128248"
+      },
+      {
+        "label": "维基文库 —— 《孟子·梁惠王上》（仲尼曰：始作俑者，其无后乎）",
+        "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E6%A2%81%E6%83%A0%E7%8E%8B%E4%B8%8A"
+      }
+    ]
+  },
+  {
+    "id": "ice-water-hurts-stomach",
+    "category": "eat",
+    "belief": "喝冰水伤胃，凉的东西下肚会把胃「冻坏」",
+    "truth": "冰水会让胃和食管的动作暂时变慢一点，但目前查不到它会「伤」健康人胃的证据。",
+    "detail": "小型对照实验确实测到了冷水的短期效应：11 名健康年轻男性在 5 分钟内喝下 500 毫升水，2 °C 那一组在随后 1 小时里胃收缩的频率比 60 °C 那一组低，随后的一顿饱餐也吃得少了约 19%（对比 37 °C 组）。另一项 10 人的交叉试验发现，4 °C 的液体餐之后，胃电节律的暂时性变慢更明显、持续更久（约 16 分钟，对比 37 °C 的约 12 分钟）。这些都是几十分钟内的、可恢复的生理反应，没有任何一项测到胃黏膜损伤。\n\n另一端的证据也值得说清：一项 12 名跑者在 35 °C 高温下跑 2 小时的随机交叉试验里，喝 0.4 °C 冰水、7 °C 凉水和 22 °C 常温水，肠道损伤标志物和胃肠症状没有显著差异，冰水组体温上升反而更少。有研究发现，冷水会降低食管的收缩力（健康人与非梗阻性吞咽困难者都是），失弛缓症患者则无此反应，也有医学科普提到失弛缓症患者喝冷水可能加重不适。\n\n留余地的地方：2024 年有一篇论文提出「长期喝冰水可能与胃癌有关」，作者自己把它标为「假说」，依据是日韩与中国的地区差异，没有提供新的人群数据；这类地区比较有太多混杂因素，不能当作证据。还没有系统综述或长期随访研究回答过「天天喝冰水会不会伤胃」，所以本站只能说：没有看到伤害的信号，也不能说长期影响已被证明无害。",
+    "origin": "「冷则寒、寒伤脾胃」来自中医传统的寒热观念，在中文语境里世代口传，演变成「冰的东西伤胃」。它描述的往往是一种体感：冷饮下肚腹部不适、空腹喝冰水胃里一紧。这种体感有真实的生理对应（胃动力暂时变慢），但从「暂时不舒服」到「伤了胃」，目前没有研究把这一步连起来。",
+    "instead": "健康人喝冰水不必担心「冻坏胃」；如果你喝冷饮就肚子不适，换成常温的就好，这很合理。已经有食管动力异常（如失弛缓症）、反复胃痛或吞咽困难的人，按医嘱，不在本条讨论范围内。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Fujihira et al., Eur J Nutr 2020;59(1):103-109 —— 不同水温对健康年轻男性胃动力与能量摄入的影响（11 人随机交叉）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30617417/"
+      },
+      {
+        "label": "Verhagen et al., Neurogastroenterol Motil 1998;10(2):175-181 —— 餐食温度对胃电活动频率的影响",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9614676/"
+      },
+      {
+        "label": "Snipe & Costa, J Sci Med Sport 2018;21(8):771-776 —— 运动热应激中饮水温度对胃肠损伤与症状的影响",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29371075/"
+      },
+      {
+        "label": "Elvevi et al., J Neurogastroenterol Motil 2014;20(1):79-86 —— 冷水对失弛缓症与非梗阻性吞咽困难患者食管动力的影响",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24466448/"
+      },
+      {
+        "label": "Taghizadeh-Hesary, Oncol Ther 2024;12(4):629-646 —— 长期喝冰水是否为胃癌风险因素（作者自称「假说」）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39231856/"
+      },
+      {
+        "label": "Healthline（经医学审核，2026 年 5 月更新）—— 喝冷水对你不好吗",
+        "url": "https://www.healthline.com/health/is-drinking-cold-water-bad-for-you"
+      }
+    ]
+  },
+  {
+    "id": "free-range-egg-more-nutritious",
+    "category": "eat",
+    "belief": "土鸡蛋（柴鸡蛋）比洋鸡蛋更有营养，蛋黄越黄越补",
+    "truth": "同一品种的鸡，放养与笼养蛋的蛋白质、胆固醇接近；饲养越粗放，部分脂肪酸、类胡萝卜素和维生素 A/E 倾向略高，但差异小、取决于饲料。查不到本地土鸡种的专项比较，蛋黄颜色也说明不了营养。",
+    "detail": "最直接的对照来自美国北卡罗来纳州立大学的试验：500 只同一批孵出的 Hy-Line 褐壳蛋鸡，饲养、疫苗、光照和饲料完全一样，只有「能不能上草场」不同。结果放养组鸡蛋的胆固醇与笼养组几乎相同（每 50 克蛋约 165 与 163 毫克），维生素 A、E 也没有差别；放养蛋的总脂肪和多不饱和脂肪略多，n-3 脂肪酸 0.17% 对 0.14%。加拿大那项比较里，放养蛋的蛋黄胆固醇略低（每个特大号蛋黄约 253 对 263 毫克）。加拿大新斯科舍省的一项小规模比较（一家农场对一家超市）发现，家庭农场放养蛋与超市笼养蛋的蛋白质含量没有显著差异（10.6% 对 9.7%，P=0.3）。\n\n2024 年的英国零售鸡蛋研究（笼养、放养、有机、粗放有机四类）发现，生产强度越高，部分脂肪酸、类胡萝卜素和维生素 A、E 越低，这在一定程度上支持民间说法，不过笼养与放养之间多数指标没有显著差异，维生素 D3、B2、B9 则不受饲养方式影响；2018 年美国农业部的矿物质研究也认为，不同饲养方式下鸡蛋的矿物质差异很小，不太可能对人的营养有实质影响。蛋黄颜色可以靠饲料里的色素来源调出来：中国农科院饲料所 2026 年的试验提到，万寿菊来源的叶黄素被广泛用于增强蛋黄着色，所以颜色深浅说明不了营养多少。\n\n还要补一句安全面：同一地区内，放养蛋的重金属含量可能更高。2026 年一项覆盖中国五个城市和三个矿区的研究发现，同一地区内放养蛋的重金属含量高于商品蛋，但所有样本都符合中国国家食品安全标准；作者提醒的是污染地区的散养需要关注。这些研究多是单次取样的比较，没有系统综述，品种（如本地鸡种）、饲料和产地各不相同，所以「土鸡蛋」整体上有多少营养差别，目前没有一个可靠的统一数字。",
+    "origin": "过去农村散养的鸡吃虫子、青草和杂粮，蛋黄颜色深、味道浓，和工业饲料喂出的蛋对比鲜明；加上土鸡蛋价格高、数量少，「贵的就是补的」慢慢变成了常识。蛋黄的颜色可以靠饲料里添加的色素来源（如万寿菊提取的叶黄素）调出来，所以深黄不等于营养多。",
+    "instead": "买鸡蛋可以按口味、价格、动物福利和产地来选，这些都是正当理由；如果图的是「蛋白质更多」「更补」，本站看到的证据并不支持。无论哪种鸡蛋，一般做法是煮熟或炒熟、冷藏保存。",
+    "stakes": "wasteful",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Anderson KE, Poult Sci 2011;90(7):1600-1608 —— 笼养与放养蛋鸡鸡蛋的脂肪酸、胆固醇、维生素 A 和 E 比较",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21673178/"
+      },
+      {
+        "label": "English MM, PeerJ 2021;9:e11357 —— 新斯科舍省放养与常规笼养鸡蛋的化学成分",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33987025/"
+      },
+      {
+        "label": "Chatzidimitriou et al., Food Chem 2024;454:139783 —— 英国零售鸡蛋营养质量的差异",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38795627/"
+      },
+      {
+        "label": "Heflin et al., Poult Sci 2018;97(5):1605-1613 —— 鸡蛋矿物质含量与品系、日龄和饲养环境",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29471499/"
+      },
+      {
+        "label": "Li et al., PeerJ 2026;14:e20896 —— 中国城市与矿区鸡蛋的重金属浓度",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41836168/"
+      },
+      {
+        "label": "Gao et al., Poult Sci 2026;105(12):107777 —— 饲料中万寿菊叶黄素对蛋黄着色与沉积的影响",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42767188/"
+      }
+    ]
+  },
+  {
+    "id": "washing-hair-often-hair-loss",
+    "category": "life",
+    "belief": "头发洗得太勤会脱发，一洗一大把就是洗坏了",
+    "truth": "皮肤科机构没有把洗头列为掉发原因；排水口那一团毛发，多半是本来就到期要掉的头发。",
+    "detail": "头发有生长、退行、休止三个阶段，休止期的头发迟早要脱落。美国皮肤病学会说，每天掉 50 到 100 根属于正常；英国 NHS 同样写着人每天可以掉 50 到 100 根头发，常常毫无察觉。洗头时手指的动作和水流会把这些已经松动的头发带下来，于是集中出现在手心和地漏里。克利夫兰诊所援引皮肤科医生的说法，洗澡时掉发是正常的常规脱落；洗得少的人，洗头那天看到的掉发反而会显得更多，因为几天积下来的脱发一次出现。\n\n真正会导致掉发增多的原因，皮肤病学会列出的是体重大幅下降、生孩子、强烈压力、高烧、手术、大病初愈和停用避孕药等，NHS 列出的是疾病、压力、癌症治疗、体重下降和缺铁，还有遗传性的男女型脱发。皮肤病学会谈到洗发相关的头发损伤时，说的是把洗发水用力揉进发丝、梳头时拉扯，并提醒过度拉扯可能导致掉发，没有把洗头次数列为原因。克利夫兰诊所则提醒：如果你已经每天洗、又掉得异常多，可以先减少洗发和护发的次数。\n\n证据的局限要说明白：本站没有找到比较不同洗头频率与脱发的随机对照试验，也没有系统综述，上面主要是机构的科普说明。一项 2026 年阿根廷的病例对照研究（115 名额头发际线后移的前额纤维化脱发患者对 112 名对照）发现每天洗头者的患病几率更低（调整后 OR 0.31），洗得少者更高；它是观察性研究、针对一种少见的特定脱发，作者也强调因果未明。所以本站只能说：没有看到「洗得勤会掉发」的信号，但也不能说洗得越勤越好。",
+    "origin": "头发在手里一团团出现，视觉冲击很强，很容易归咎于刚做的那件事（洗头）。再叠加「油脂是头发的营养」「少洗头养发」的老观念，以及商家宣传的「防脱洗发水」，就把一个每天都在发生的正常脱落，读成了洗头造成的损伤。",
+    "instead": "按头皮出油和个人舒适来决定洗头频率，洗发时用指腹揉头皮、让泡沫自然冲过发丝，不要用力抓扯。如果脱发突然明显增多、出现一块一块的秃斑，或持续数月不见好转，可以去看皮肤科或全科医生，找出真正原因。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "美国皮肤病学会（AAD）—— Do you have hair loss or hair shedding?（每天掉 50–100 根属正常；脱发增多的常见诱因）",
+        "url": "https://www.aad.org/public/diseases/hair-loss/insider/shedding"
+      },
+      {
+        "label": "美国皮肤病学会（AAD）—— How to stop damaging your hair（洗发手法与头发损伤）",
+        "url": "https://www.aad.org/public/diseases/hair-loss/insider/stop-damage"
+      },
+      {
+        "label": "英国 NHS —— Hair loss（每天掉 50–100 根；脱发的常见原因）",
+        "url": "https://www.nhs.uk/conditions/hair-loss/"
+      },
+      {
+        "label": "Cleveland Clinic —— How Much Hair Is Normal To Lose in the Shower?",
+        "url": "https://health.clevelandclinic.org/how-much-hair-is-normal-to-lose-in-the-shower"
+      },
+      {
+        "label": "Ko et al., Skin Appendage Disord 2026;12(2):142-147 —— 护发习惯与前额纤维化脱发的病例对照研究（观察性）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41409529/"
+      }
+    ]
+  },
+  {
+    "id": "evening-exercise-ruins-sleep",
+    "category": "move",
+    "belief": "晚上运动会让人兴奋，晚上练完就睡不着觉",
+    "truth": "系统综述发现，晚上运动整体上没有拖垮睡眠；但睡前一小时内的剧烈运动，以及晚间中高强度运动，可能影响入睡、总睡眠时间或睡眠的连续性。",
+    "detail": "2019 年瑞士苏黎世联邦理工学院的系统综述与 meta 分析纳入 23 项研究，比较健康成年人单次晚间运动与不运动的睡眠。结果晚间运动者的快速眼动睡眠潜伏期延长约 7.7 分钟，深睡（慢波睡眠）增加约 1.3 个百分点，浅睡 1 期减少约 0.9 个百分点；作者的结论是，现有研究不支持「晚间运动不利于睡眠」的假设，反而略有相反的迹象。\n\n但作者同时指出两个前提：运动强度相对本人平时活动量越高，睡眠效率越低、夜间醒着的时间越多；剧烈运动在睡前 1 小时内结束时，入睡时间、总睡眠时间和睡眠效率可能受损。2026 年的另一项系统综述与 meta 分析（16 项随机试验）比较上午与晚间运动，发现多数睡眠指标没有明确的上午优势，但晚间运动者夜间醒着的时间略多（SMD −0.51），作者提醒存在小研究效应，且差异在强度更高时更明显，认为晚间的中高强度运动可能影响睡眠连续性。\n\n所以证据的整体图景是：时间点本身影响有限，强度和离睡觉的距离才是关键。这些试验大多数是健康成年人、实验室短期观察，对失眠患者或有睡眠障碍的人，结论不一定适用。",
+    "origin": "运动会升高心率、体温和肾上腺素，所以「晚上练会兴奋得睡不着」听起来顺理成章，长期也确实写进了很多睡眠卫生建议里。真正的变量其实是剧烈程度和离睡觉多近，而这在传播中被压缩成了「晚上别运动」。",
+    "instead": "想在晚上运动，多数健康成年人不必放弃，运动本身对睡眠的好处通常比挑时间更重要。更稳妥的做法是：把大强度训练安排在睡前一小时以前，睡前改做散步、拉伸等轻松活动；如果你发现晚上练完明显睡不好，就往前挪时间。有失眠或睡眠障碍的人，按医嘱。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Stutz, Eiholzer & Spengler, Sports Med 2019;49(2):269-287 —— 晚间运动对健康人睡眠影响的系统综述与 meta 分析",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30374942/"
+      },
+      {
+        "label": "Souabni et al., Sleep Med Rev 2026;90:102358 —— 上午与晚间运动对睡眠影响的系统综述与随机试验 meta 分析",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42632303/"
+      },
+      {
+        "label": "Pajareya et al., Sleep Breath 2025;29(5):304 —— 晚间运动对体型指标、代谢与睡眠健康影响的系统综述与 meta 分析",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41032147/"
+      },
+      {
+        "label": "Sleep Foundation —— Exercise and Sleep: How Working Out Affects Sleep（2026 年 11 月更新）",
+        "url": "https://www.sleepfoundation.org/physical-activity/exercise-and-sleep"
+      }
+    ]
+  },
+  {
     "id": "film-silencer",
     "category": "film",
     "belief": "枪装上消音器，开火就只剩一声轻轻的「噗」，旁人什么也听不见",

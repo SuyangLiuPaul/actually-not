@@ -31,6 +31,28 @@ PATCHES = {
   ('zh','detail'): [('\n\n另有搜索结果提到，丘吉尔中心表示没有人听到过丘吉尔这么说；我没有能打开该中心的页面核对，只能当作旁证。','')],
   ('en','detail'): [('\n\nA search result also mentioned that the Churchill Centre says there is no record of anyone hearing him say it; I could not open that page, so treat it as corroboration only.','')],
  },
+ # —— 2026-12-16 批次 ——
+ # 四条健康条目的 instead 末尾都挂了同一句免责模板；页脚已有免责声明，站内既有条目也不这样写，删掉。
+ 'ice-water-hurts-stomach': {
+  ('zh','instead'): [('这是人群层面的一般规律，不是个人医疗建议。健康人', '健康人')],
+  ('en','instead'): [('This is a general, population-level pattern and not personal medical advice. Healthy people', 'Healthy people')],
+ },
+ 'free-range-egg-more-nutritious': {
+  ('zh','instead'): [('冷藏保存。这是人群层面的一般规律，不是个人医疗建议。', '冷藏保存。')],
+  ('en','instead'): [(' refrigerated. This is a general, population-level pattern and not personal medical advice.', ' refrigerated.')],
+ },
+ 'washing-hair-often-hair-loss': {
+  ('zh','instead'): [('找出真正原因。这是人群层面的一般规律，不是个人医疗建议。', '找出真正原因。')],
+  ('en','instead'): [(' the real cause. This is a general, population-level pattern and not personal medical advice.', ' the real cause.')],
+ },
+ 'evening-exercise-ruins-sleep': {
+  ('zh','instead'): [('按医嘱。这是人群层面的一般规律，不是个人医疗建议。', '按医嘱。')],
+  ('en','instead'): [(" doctor's advice. This is a general, population-level pattern and not personal medical advice.", " doctor's advice.")],
+ },
+ # Farm Progress 那篇文章的作者署名是「a director of communications」，不是唯一的那位主管。
+ 'origin-dst-farmers': {
+  ('zh','detail'): [('美国农场局联合会的传播主管在', '美国农场局联合会的一位传播总监在')],
+ },
 }
 # 已打开出处逐条复核的编辑覆盖；保留原始研究稿便于追溯。
 from pathlib import Path

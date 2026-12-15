@@ -48,6 +48,54 @@ export const STAGING_REVISIONS: Record<string, { added: string; updated: string 
     "added": "2026-12-15",
     "updated": "2026-12-15"
   },
+  "film-car-explodes-crash": {
+    "added": "2026-12-16",
+    "updated": "2026-12-16"
+  },
+  "why-airliner-window-bleed-hole": {
+    "added": "2026-12-16",
+    "updated": "2026-12-16"
+  },
+  "why-beverage-can-domed-bottom": {
+    "added": "2026-12-16",
+    "updated": "2026-12-16"
+  },
+  "why-train-wheels-conical": {
+    "added": "2026-12-16",
+    "updated": "2026-12-16"
+  },
+  "origin-fortune-cookie-chinese": {
+    "added": "2026-12-16",
+    "updated": "2026-12-16"
+  },
+  "origin-dst-farmers": {
+    "added": "2026-12-16",
+    "updated": "2026-12-16"
+  },
+  "quote-play-it-again-sam": {
+    "added": "2026-12-16",
+    "updated": "2026-12-16"
+  },
+  "word-shizuo-yongzhe": {
+    "added": "2026-12-16",
+    "updated": "2026-12-16"
+  },
+  "ice-water-hurts-stomach": {
+    "added": "2026-12-16",
+    "updated": "2026-12-16"
+  },
+  "free-range-egg-more-nutritious": {
+    "added": "2026-12-16",
+    "updated": "2026-12-16"
+  },
+  "washing-hair-often-hair-loss": {
+    "added": "2026-12-16",
+    "updated": "2026-12-16"
+  },
+  "evening-exercise-ruins-sleep": {
+    "added": "2026-12-16",
+    "updated": "2026-12-16"
+  },
   "origin-kongming-lantern": {
     "added": "2026-10-11",
     "updated": "2026-10-11"

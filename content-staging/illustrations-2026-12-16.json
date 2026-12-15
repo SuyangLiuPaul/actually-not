@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-16",
+  "source": "ChatGPT 网页版（Chrome profile paul95，GPT-6.2 Sol 图像生成），同一个对话里逐张生成，每张点 Share image → Download 存到 ~/Downloads，再用 scripts/illu-import.mjs 裁成 960×400 webp。当天工作区配额可用，没有用到 Gemini 兜底。",
+  "original_size": "1536×1024 png（裁切后仍大于 960 宽）",
+  "style_prompt": "Flat minimalist editorial illustration. Plain warm cream paper background (#f7f4ee) filling the whole frame: no table, no desk, no ground, no floor, no horizon line, no surface band, no border, no scenery. The objects float on that empty cream background with only a faint soft shadow directly beneath them. Muted earthy palette (sand, clay, slate, olive, warm wood brown) with exactly ONE small red accent (#c13024). Soft rounded shapes, subtle paper grain, hand-drawn editorial feel, flat vector look, not a 3D render, no gloss, no photo realism. No text, no letters, no numbers, no people, no faces, no hands, no logos, no watermark. Objects centred in the middle horizontal third with generous empty cream space above and below. Landscape 3:2. Scene: …",
+  "note": "第 2 张起在同一个对话里用「Same house style exactly (…) New scene: …」接着生成，保证风格一致（提示词里的 # 十六进制会被输入框变成代码块，第 2 张起改用文字描述同一套配色，出图没有差别）。场景里一律不写桌面、地面、尺子、乐谱、有刻度的表盘和带标签的瓶子，否则会画出横带木桌或文字。12 张已用 illu-sheet 拼图目视检查：无文字、无人物、无水印，主体居中、横幅裁切完整。why-beverage-can-domed-bottom 第一版只是一个躺着的灰色圆筒，看不出是易拉罐、也看不出凹底，已重画成「一立一仰两只罐」后替换。",
+  "scenes": {
+    "film-car-explodes-crash": "a small dented toy car beside a red metal fuel can with its cap closed",
+    "why-airliner-window-bleed-hole": "an oval airliner cabin window frame with a tiny round hole near its lower edge",
+    "why-beverage-can-domed-bottom": "two aluminium drink cans side by side, one upright with its tapered neck and ring pull, the other tipped up to show the deep concave dome in its base",
+    "why-train-wheels-conical": "a steel train wheel resting on a short length of rail, its tread gently sloping",
+    "origin-fortune-cookie-chinese": "a broken fortune cookie with a small blank paper slip beside a ceramic teacup",
+    "origin-dst-farmers": "a brass alarm clock with a completely blank dial beside an empty metal milk pail and a three-legged wooden stool",
+    "quote-play-it-again-sam": "an upright piano with its lid open and a short glass of amber drink resting on top",
+    "word-shizuo-yongzhe": "a small ancient Chinese clay burial figurine beside a bamboo writing brush and a partly unrolled blank scroll",
+    "ice-water-hurts-stomach": "a tall glass of ice water with ice cubes beside a small ceramic teacup with a gentle wisp of steam",
+    "free-range-egg-more-nutritious": "a brown hen egg in a small straw nest beside a white bowl holding one bright yellow yolk",
+    "washing-hair-often-hair-loss": "a wooden hairbrush beside a round metal shower drain cover and a plain unlabelled pump bottle",
+    "evening-exercise-ruins-sleep": "a pair of running shoes beside a small bedside lamp and a rumpled pillow"
+  }
+}
