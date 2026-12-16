@@ -49,6 +49,20 @@ PATCHES = {
   ('zh','instead'): [('按医嘱。这是人群层面的一般规律，不是个人医疗建议。', '按医嘱。')],
   ('en','instead'): [(" doctor's advice. This is a general, population-level pattern and not personal medical advice.", " doctor's advice.")],
  },
+ # belief 原本把「油箱中弹」也包进来，但正文只有「封闭油箱蒸气过浓」这一条证据，
+ # 查不到任何一手的「子弹打油箱」试验，卡片不该承诺证伪它。另外「所有撞车中的起火比例
+ # 要低得多」是从「致命事故是子集」推出来的，报告没有这句话，改成报告实际说了什么。
+ 'film-car-explodes-crash': {
+  ('zh','belief'): [('电影里汽车一撞上东西或者油箱中弹，立刻「轰」地变成火球爆炸', '电影里汽车一撞上东西，立刻「轰」地变成火球爆炸')],
+  ('en','belief'): [('In the movies a car that crashes, or whose fuel tank is shot, instantly blows up in a fireball', 'In the movies a car that crashes instantly blows up in a fireball')],
+  ('zh','detail'): [('这是致命事故，也就是最严重的一类撞车，所以所有撞车中的起火比例要低得多。', '这是致命事故，也就是最严重的一类撞车；报告没有给出全部撞车里的起火比例。')],
+  ('en','detail'): [('Fatal crashes are the most severe kind, so the share across all crashes is lower still.', 'Fatal crashes are the most severe kind; the report gives no figure for the share across all crashes.')],
+ },
+ # 253/263 与 10.6/9.7 出自同一项新斯科舍省研究（English, PeerJ 2021），原稿写成了两项，合并。
+ 'free-range-egg-more-nutritious': {
+  ('zh','detail'): [('加拿大那项比较里，放养蛋的蛋黄胆固醇略低（每个特大号蛋黄约 253 对 263 毫克）。加拿大新斯科舍省的一项小规模比较（一家农场对一家超市）发现，家庭农场放养蛋与超市笼养蛋的蛋白质含量没有显著差异（10.6% 对 9.7%，P=0.3）。', '加拿大新斯科舍省的一项小规模比较（一家农场对一家超市）发现，家庭农场放养蛋与超市笼养蛋的蛋白质含量没有显著差异（10.6% 对 9.7%，P=0.3），放养蛋的蛋黄胆固醇略低（每个特大号蛋黄约 253 对 263 毫克）。')],
+  ('en','detail'): [('In the Nova Scotia comparison below, free-range yolks had slightly less cholesterol (about 253 versus 263 mg per extra-large yolk). A small Nova Scotia comparison (one farm, one supermarket) of family-farm free-range eggs and supermarket caged eggs found no significant difference in protein (10.6% versus 9.7%, P = 0.3).', 'A small Nova Scotia comparison (one farm, one supermarket) of family-farm free-range eggs and supermarket caged eggs found no significant difference in protein (10.6% versus 9.7%, P = 0.3), and free-range yolks had slightly less cholesterol (about 253 versus 263 mg per extra-large yolk).')],
+ },
  # Farm Progress 那篇文章的作者署名是「a director of communications」，不是唯一的那位主管。
  'origin-dst-farmers': {
   ('zh','detail'): [('美国农场局联合会的传播主管在', '美国农场局联合会的一位传播总监在')],
