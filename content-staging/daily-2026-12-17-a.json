@@ -1,0 +1,202 @@
+[
+  {
+    "id": "why-lego-brick-hollow-tubes",
+    "category": "why",
+    "belief": "乐高砖底下那几根空心圆柱，只是为了省塑料",
+    "truth": "在 1961 年授权的乐高砖专利里，这些圆管是连接件：每根正好卡在四个凸点围成的方格中央，与凸点互相夹紧，砖才能以各种错位方式拼在一起。",
+    "detail": "这项专利是美国专利 US 3,005,282《玩具积木》，发明人是丹麦的戈弗雷德·基尔克·克里斯蒂安森（Godtfred Kirk Christiansen），申请日 1958 年 7 月 28 日，1961 年 10 月 24 日授权，丹麦优先权日是 1958 年 1 月 28 日。说明书开头写明主要目的：提供改进的连接方式，把积木以任何想要的相对位置夹在一起，从而拼出种类繁多的组合。\n\n结构上，砖顶是一排凸点（专利称「主要凸起」），砖内部是空腔，腔里立着「次要凸起」，也就是那些圆管。圆管的位置有讲究：它们与四个凸点围成的正方形的中心同轴，截面刚好与这四个凸点的截面相切。说明书还说，此前已知的空心砖虽然也有内部凸起，但内部凸起与外面的凸点同轴；新设计与之不同。拼合时，一根圆管被相邻那块砖的四个凸点夹住，或者一对凸点被一根圆管与侧壁夹住。圆管上还可以开纵向的细缝，说明书说这样能增强夹紧效果。\n\n说明一下范围：这里引的是 1958 年的专利文本，量产产品的细节后来可能有改进。专利正文没有提到省料这个理由，它给出的设计理由是夹紧和拼法多样。",
+    "origin": "砖底是空的，里面立着一排圆柱，看上去很像注塑件为了省料而掏空。这是一种合理推断，没有查到明确的最早说法。",
+    "instead": "下次把乐高砖翻过来，看看中间那些圆管：它们是砖与砖之间的「夹子」，和上面的凸点配对工作。想知道一个小零件为什么长这样，翻专利往往比猜更快。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Christiansen / Interlego A.G., 美国专利 US 3,005,282《Toy Building Brick》 1961 —— 凸点与内部圆管的夹紧结构",
+        "url": "https://patents.google.com/patent/US3005282A/en"
+      }
+    ],
+    "en": {
+      "belief": "Those hollow tubes under a LEGO brick are only there to save plastic",
+      "truth": "In the 1961 patent for the LEGO brick, the tubes are coupling parts: each one sits at the centre of a square of four studs and clamps against them, so bricks can be joined in many offset positions.",
+      "detail": "The patent is US 3,005,282, \"Toy Building Brick\", by Godtfred Kirk Christiansen of Denmark, filed on 28 July 1958 and granted on 24 October 1961, with a Danish priority date of 28 January 1958. The specification states its principal object up front: better coupling means for clamping bricks together in any desired relative position, giving a vast variety of combinations.\n\nThe structure is a row of studs (the patent's \"primary projections\") on top and a hollow cavity underneath, in which stand the \"secondary projections\", the tubes. Their position is deliberate: each tube is co-axial with the centre of a square defined by four studs, and its cross-section touches the four stud cross-sections. The patent adds that hollow blocks with internal projections were already known, but there the internal projections were co-axial with the studs; this design differs. When two bricks are joined, a tube is clamped between four studs of the other brick, or a pair of studs is clamped between a tube and a wall. The tubes may also have longitudinal slits, which the patent says increase the clamping effect.\n\nA note on scope: this is the 1958 patent text, and production bricks may have been refined since. The patent does not mention saving material as a reason; the reasons it gives are clamping and variety of assembly.",
+      "origin": "An empty underside with a row of posts looks like a moulded part hollowed out to save material. That is a reasonable guess; no clear first source for the idea turned up.",
+      "instead": "Next time, turn a LEGO brick over and look at the tubes in the middle: they are the clips between bricks, working in pairs with the studs above. For why a small part looks the way it does, the patent is often faster than guessing.",
+      "sources": [
+        {
+          "label": "Christiansen / Interlego A.G., US Patent 3,005,282 \"Toy Building Brick\" (1961): stud and tube clamping structure",
+          "url": "https://patents.google.com/patent/US3005282A/en"
+        }
+      ]
+    },
+    "scene": "a plastic building brick turned upside down showing hollow tubes, beside a second brick",
+    "verification": "Opened https://patents.google.com/patent/US3005282A/en via WebFetch and also curl'd the HTML and read the OCR description text: title Toy Building Brick, Christiansen, assignor Interlego A.G., filed July 28 1958, Denmark priority Jan 28 1958, patented Oct 24 1961. Text read: principal object = improved coupling means for clamping bricks in any desired relative position -> vast variety of combinations; secondary projections 22 tubular, co-axial with centre of square of four primary projections, touching their cross-sections; 'in the previously known blocks of this type the internal projections are arranged co-axially with the primary projections'; slits 'to increase the clamping effect'; clamping a tube between four studs or a pair of studs between tube and wall. Searched the text for material/saving/plastic/strength: no mention of saving material (the only 'material' hits are citation titles). No source found for the 'saves plastic' belief itself; origin is stated as inference. 'Belief' prevalence not verified, only plausible."
+  },
+  {
+    "id": "why-convex-mirror-closer-warning",
+    "category": "why",
+    "belief": "右侧后视镜上那行「物体比看起来更近」，只是厂家免责的套话",
+    "truth": "在美国联邦机动车安全标准里，用凸面镜当副驾侧后视镜就必须刻这句话。凸面镜换来更宽的视野，代价是影像缩小，看着比实际更远，所以才要提醒。",
+    "detail": "美国联邦机动车安全标准第 111 号（FMVSS 111，联邦法规 49 CFR 571.111）规定，乘用车副驾侧的外后视镜可以用等倍镜，也可以用凸面镜。凡是用凸面镜满足这一要求的，镜面下缘必须永久、不可擦除地标出「Objects in Mirror Are Closer Than They Appear」，字高在 4.8 到 6.4 毫米之间；标准还规定凸面镜的平均曲率半径要在 889 到 1,651 毫米之间。\n\n光学上的原因不神秘。凸面镜成的是正立、缩小的虚像。《Plus》杂志的科普文章提到，一面普通平面外后视镜的视野只有大约 15 到 20 度宽；做成凸面就能把更多后方景物挤进同样大小的镜子，景物自然变小，镜中的东西看上去就比实际更远，文章把这列为凸面镜的代价。物理学教材《Geometric Optics》的「The Driving Mirror」一节也写到，副驾侧镜通常是凸面镜，镜上刻着这行警告。\n\n这里引的是美国的联邦标准，其他国家和地区的后视镜规定各有不同，不一定要求同样的文字。",
+    "origin": "这行字确实长得像各种产品上的「小心烫伤」式免责声明，所以不少人顺手这样理解。但它的内容是一条光学事实，并且在美国由标准明文要求。",
+    "instead": "开车前先把副驾侧镜调好，并记住：凸面镜给的是宽视野，距离感要自己多留余量。变道前除了看镜子，再扫一眼盲区和转头确认，是更稳妥的习惯。",
+    "stakes": "risky",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "U.S. eCFR, 49 CFR 571.111 (FMVSS 111) —— 副驾侧镜可用凸面镜；凸面镜须标注警告语、曲率半径范围",
+        "url": "https://www.ecfr.gov/current/title-49/section-571.111"
+      },
+      {
+        "label": "Marianne Freiberger, Plus magazine 2012 —— Watch out, it's behind you!（平面镜视野仅 15–20 度；凸面镜视野更宽但影像更小）",
+        "url": "https://plus.maths.org/content/watch-out-its-behind-you"
+      },
+      {
+        "label": "Jeremy Tatum, Geometric Optics, Physics LibreTexts —— 3.1 The Driving Mirror",
+        "url": "https://phys.libretexts.org/Bookshelves/Optics/Geometric_Optics_(Tatum)/03%3A_Optical_Instruments/3.01%3A_The_Driving_Mirror"
+      }
+    ],
+    "en": {
+      "belief": "The line \"Objects in mirror are closer than they appear\" is just a legal disclaimer",
+      "truth": "Under US federal safety standards, a car that uses a convex mirror on the passenger side must carry that sentence. The curve buys a wider view and costs a smaller image that looks farther away, which is what the warning is about.",
+      "detail": "US Federal Motor Vehicle Safety Standard 111 (49 CFR 571.111) allows a passenger car's passenger-side outside mirror to be either unit magnification or convex. Where a convex mirror is used to meet the requirement, the words \"Objects in Mirror Are Closer Than They Appear\" must be permanently and indelibly marked at the lower edge of the reflective surface, in letters 4.8 to 6.4 mm high; the standard also sets the average radius of curvature between 889 and 1,651 mm.\n\nThe optics are not mysterious. A convex mirror forms an upright, reduced virtual image. A Plus magazine article notes that a typical flat wing mirror gives a field of view only 15 to 20 degrees wide; curving the mirror fits more of the scene into the same space, so everything shrinks and objects appear farther away than they are, which the article lists as the downside of a convex mirror. The Physics LibreTexts section \"The Driving Mirror\" likewise says the passenger-side mirror is usually convex and carries this inscription.\n\nThis cites the US federal standard; other countries and regions have their own mirror rules and may not require the same wording.",
+      "origin": "The line does look like the \"caution, hot\" disclaimers printed on many products, so plenty of people read it that way. But its content is an optical fact, and in the US a standard requires it in writing.",
+      "instead": "Set the passenger-side mirror before you drive, and remember that a convex mirror gives a wide view, so leave extra margin when judging distance. Before changing lanes, a glance at the blind spot as well as the mirror is the safer habit.",
+      "sources": [
+        {
+          "label": "U.S. eCFR, 49 CFR 571.111 (FMVSS 111): convex mirror allowed on passenger side; warning marking and radius of curvature",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.111"
+        },
+        {
+          "label": "Marianne Freiberger, Plus magazine 2012: Watch out, it's behind you! (flat mirror 15-20 degree view; convex gives wider view, smaller image)",
+          "url": "https://plus.maths.org/content/watch-out-its-behind-you"
+        },
+        {
+          "label": "Jeremy Tatum, Geometric Optics, Physics LibreTexts: 3.1 The Driving Mirror",
+          "url": "https://phys.libretexts.org/Bookshelves/Optics/Geometric_Optics_(Tatum)/03%3A_Optical_Instruments/3.01%3A_The_Driving_Mirror"
+        }
+      ]
+    },
+    "scene": "a round convex mirror reflecting a small toy car and a traffic cone",
+    "verification": "eCFR: the human URL is a JS SPA (curl 200 but no text), so I read the same section through WebFetch of https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-49?part=571&section=571.111 : S5.3 (passenger-side outside mirror 'of unit magnification or a convex mirror'), S5.4.2 (marked at lower edge of reflective surface, letters 4.8-6.4 mm, words 'Objects in Mirror Are Closer Than They Appear'), S5.4.3 (average radius 889-1,651 mm). Plus magazine (Freiberger, 29 June 2012) opened: flat wing mirror 15-20 degrees; convex wider view; objects appear further away; fitting more objects into the same space makes them smaller. LibreTexts (Tatum) opened: passenger-side mirror usually convex with words inscribed; erect, diminished, virtual image; label text. Size-distance psychology claim was removed; text now only says images shrink and appear farther (Plus page). Belief prevalence ('just a disclaimer') not verified; origin says only that it looks like disclaimers."
+  },
+  {
+    "id": "film-meteorite-lands-red-hot",
+    "category": "film",
+    "belief": "电影里陨石砸落地面时通红滚烫，冒着烟，谁碰谁被烫伤",
+    "truth": "陨石落地时通常是冷的，最多略温。大气摩擦只熔化最外面薄薄一层，热量来不及传进岩石内部，有些刚落下的陨石表面甚至结过霜。",
+    "detail": "华盛顿大学圣路易斯分校的陨石学者伦迪·科罗泰夫（Randy Korotev）在他的陨石信息网站上写得很直接：陨石落地时是冷的，或者稍微有点温，但不会烫。原因有几条：陨石来自寒冷的太空；穿过大气时外表面确实熔化（亚利桑那大学月球与行星实验室的页面说外层温度可达约 1000 摄氏度），但熔化的物质不断被吹走，热量难以深入；岩石本身又是热的不良导体；陨石在离地面大约 7 英里（约 11 公里）高处就不再发光，之后穿过的空气并不热。他还提到，有些刚落下的陨石外表曾被报告结霜。\n\n国际陨石学会的网页同样提醒：陨石不会发光，摸上去也不会异常发热，并说这与电影和小说里流传的形象相反。西得克萨斯农工大学的物理学副教授克里斯托弗·贝尔德（Christopher Baird）引用陨石学教材的说法：穿越大气只需大约一分钟，而石头甚至铁的热传导要慢得多，所以大气加热不会显著影响陨石内部。\n\n需要留余地：熔壳本身可能短暂偏温，科罗泰夫记录过一例，发现者觉得内部冰凉，带熔壳的侧面略温，温度很快就消退。这里讨论的是可以捡起来的陨石；足以砸出大型撞击坑的巨大天体是另一回事，不在此列。",
+    "origin": "流星划过天空时的火球画面太醒目，影视作品顺势把它延伸到落地之后：红光、浓烟、焦土。没有查到某一部电影是这个画面的源头，这是一种合理推断。",
+    "instead": "看电影时可以记一句：天上燃烧的火球，落到地上的往往是一块冰凉的黑石头，外面裹着一层薄薄的、像玻璃一样发亮的黑色熔壳。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Randy L. Korotev, Washington University in St. Louis, Some Meteorite Information —— Hot rock",
+        "url": "https://sites.wustl.edu/meteoritesite/items/hot-rock"
+      },
+      {
+        "label": "The Meteoritical Society —— Meteorites（不会发光，摸上去也不会异常发热）",
+        "url": "https://meteoritical.org/meteorites"
+      },
+      {
+        "label": "Christopher S. Baird, Science Questions with Surprising Answers 2012 —— What makes meteorites so hot that you can't touch them?",
+        "url": "https://wtamu.edu/~cbaird/sq/2012/12/13/what-makes-meteorites-so-hot-that-you-cant-touch-them/"
+      },
+      {
+        "label": "University of Arizona Lunar and Planetary Laboratory —— Meteorite Physical Characteristics（熔壳的形成）",
+        "url": "https://lpl.arizona.edu/outreach/meteorites/meteorite-physical-characteristics"
+      }
+    ],
+    "en": {
+      "belief": "In films a meteorite hits the ground glowing red-hot and smoking, too hot to touch",
+      "truth": "A meteorite usually lands cold, or at most a little warm. Atmospheric friction melts only a thin outer layer, and the heat has no time to reach the interior; some freshly fallen stones have even been reported with frost on them.",
+      "detail": "Randy Korotev, a meteorite scientist at Washington University in St. Louis, puts it plainly on his meteorite information site: meteorites land cold, or maybe a bit warm, but they do not land hot. His reasons: they come from the cold of space; the outer surface does melt on the way through the air (the University of Arizona's Lunar and Planetary Laboratory gives temperatures as high as about 1000 degrees C), but the molten material keeps ablating away so heat does not get deep; rock conducts heat poorly; and the stone stops glowing about 7 miles up, then falls through air that is not hot. He also notes that frost has been reported on the outside of some recently fallen meteorites.\n\nThe Meteoritical Society's page agrees, saying meteorites do not glow or feel unusually warm to the touch, and that this runs contrary to the image in movies and fiction. Christopher Baird, an associate professor of physics at West Texas A&M University, cites a meteoritics textbook: atmospheric transit takes only about a minute, while heat conduction through stone or even iron takes much longer, so the heating does not significantly affect the interior.\n\nSome room for nuance: the fusion crust itself can be briefly warm. Korotev records one case where a finder felt the interior icy cold while the crust-covered sides were warm, and the warmth soon faded. This is about meteorites you can pick up; a body big enough to blast a large impact crater is a different matter.",
+      "origin": "The fireball streaking across the sky is so striking that screen stories carry it on past landing: red glow, smoke, scorched earth. No single film was traced as the source, so this is a reasonable inference.",
+      "instead": "Next time, remember that the blazing fireball overhead usually ends as a cold, dark stone wrapped in a thin, glassy black crust.",
+      "sources": [
+        {
+          "label": "Randy L. Korotev, Washington University in St. Louis, Some Meteorite Information: Hot rock",
+          "url": "https://sites.wustl.edu/meteoritesite/items/hot-rock"
+        },
+        {
+          "label": "The Meteoritical Society: Meteorites (they do not glow or feel unusually warm)",
+          "url": "https://meteoritical.org/meteorites"
+        },
+        {
+          "label": "Christopher S. Baird, Science Questions with Surprising Answers, 2012: What makes meteorites so hot that you can't touch them?",
+          "url": "https://wtamu.edu/~cbaird/sq/2012/12/13/what-makes-meteorites-so-hot-that-you-cant-touch-them/"
+        },
+        {
+          "label": "University of Arizona Lunar and Planetary Laboratory: Meteorite Physical Characteristics (how fusion crust forms)",
+          "url": "https://lpl.arizona.edu/outreach/meteorites/meteorite-physical-characteristics"
+        }
+      ]
+    },
+    "scene": "a black glassy-crusted meteorite stone with frost crystals, beside an unlit candle",
+    "verification": "Opened via WebFetch: (1) sites.wustl.edu/meteoritesite/items/hot-rock by Randy L. Korotev: 'Meteorites land cold, or maybe a bit warm, but they do not land hot'; frost reported on some recently fallen meteorites; reasons (space cold, ablation, poor conductor, stops glowing ~7 miles up); Nqweba example (interior icy cold, crust sides warm, faded). (2) meteoritical.org/meteorites: 'Contrary to the image sometimes given to them in movies and fiction, meteorites ... do not glow or feel unusually warm to the touch.' (3) wtamu.edu Baird 2012 (quotes McSween: transit ~ a minute, conduction takes much longer; frost on two meteorites after midsummer falls). (4) lpl.arizona.edu: temperatures as high as 1000 C melt the outer part; fusion crust thin black coating. 'Roughly 11 km' is my conversion of 7 miles. Korotev's affiliation (WashU) per page; Baird's role (Associate Professor of Physics, West Texas A&M) confirmed on the page. The 'giant impactor is different' sentence is a scoping statement, not a sourced fact."
+  },
+  {
+    "id": "film-jurassic-park-raptor-real-velociraptor",
+    "category": "film",
+    "belief": "《侏罗纪公园》里那种大个头、满身鳞片的迅猛龙，就是真实的迅猛龙",
+    "truth": "真实的迅猛龙大约火鸡大小，前臂骨上有羽毛附着的痕迹；电影里的那种体型，更接近它的近亲恐爪龙（Deinonychus）。",
+    "detail": "伦敦自然史博物馆（NHM）的资料说，真实的迅猛龙大小与一只火鸡差不多，电影里的明星更像近亲恐爪龙。美国自然历史博物馆 2007 年提供给 ScienceDaily 的材料给出的数字是：体长约 5 英尺（约 1.5 米），体重约 30 磅（约 14 公斤），不同研究的估计会有出入。\n\n羽毛方面有直接的化石证据。2007 年，特纳（Alan Turner）、马科维茨基（Peter Makovicky）和诺雷尔（Mark Norell）在《科学》杂志报告：蒙古迅猛龙（Velociraptor mongoliensis）的前臂骨上有羽茎瘤（quill knobs），这是次级飞羽附着的位置，是羽毛存在的直接证据，而它是一种不会飞的恐龙。自然史博物馆的古生物学家苏茜·梅德门特（Susie Maidment）说，1993 年人们确实以为迅猛龙和恐爪龙是裸露的样子，但此后发现了大量带羽毛的恐龙，现在可以肯定它们身上覆盖着羽毛。要留一点余地：羽茎瘤直接证明的是前臂有羽毛，全身覆羽的程度是根据这一证据和有完整羽毛化石的近亲推出来的。\n\n电影的原型来自一个当年的少数派观点。科普作者达伦·诺什（Darren Naish）在《科学美国人》博客里写道，小说作者克莱顿采用了格雷戈里·保罗（Greg Paul）1988 年书中的意见，把恐爪龙归并进迅猛龙属，所以影片里的「迅猛龙」其实是稍微放大的恐爪龙。他同时指出，片中没有羽毛符合当年的主流观点。",
+    "origin": "1990 年的小说和 1993 年的电影让「迅猛龙」这个名字家喻户晓，片中动物的体型和外形取自当年的少数派分类意见，又是当时对恐龙的普遍想象：像大蜥蜴一样的鳞片皮肤。此后二十多年的化石发现改写了这幅图景，但银幕形象已深入人心。",
+    "instead": "下次听到「迅猛龙」，可以想象一只火鸡大小、前肢披着长羽毛的动物。电影里那种更大的猎手，对应的是恐爪龙，而且按今天的认识，它也很可能是有羽毛的。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Natural History Museum, London —— Velociraptor facts（火鸡大小，有羽毛）",
+        "url": "https://www.nhm.ac.uk/discover/velociraptor-facts.html"
+      },
+      {
+        "label": "Natural History Museum, London —— Debunking dinosaur myths and movie misconceptions",
+        "url": "https://www.nhm.ac.uk/discover/debunking-dinosaur-myths-and-movie-misconceptions.html"
+      },
+      {
+        "label": "Turner, Makovicky & Norell, Science 2007 —— Feather quill knobs in the dinosaur Velociraptor（PubMed 摘要）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17885130/"
+      },
+      {
+        "label": "Darren Naish, Scientific American Tetrapod Zoology —— 25 Years after Jurassic Park, Part 1",
+        "url": "https://www.scientificamerican.com/blog/tetrapod-zoology/25-years-after-jurassic-park-part-1/"
+      },
+      {
+        "label": "ScienceDaily 2007 —— Velociraptor had feathers（体长与体重）",
+        "url": "https://www.sciencedaily.com/releases/2007/09/070920145402.htm"
+      }
+    ],
+    "en": {
+      "belief": "The big, scaly raptors in Jurassic Park are what a real Velociraptor looked like",
+      "truth": "A real Velociraptor was about the size of a turkey and had feathers, with quill knobs on its forearm bone. The film's bigger animal is closer to its relative Deinonychus.",
+      "detail": "The Natural History Museum in London says the real Velociraptor was around the size of a turkey, and that the cinematic star was more like the related Deinonychus. Materials from the American Museum of Natural History, carried by ScienceDaily in 2007, gave roughly 5 feet (about 1.5 metres) long and about 30 pounds (about 14 kg); estimates differ between studies.\n\nThere is direct fossil evidence for feathers. In 2007 Alan Turner, Peter Makovicky and Mark Norell reported in Science quill knobs on the forearm of Velociraptor mongoliensis, the attachment points for secondary feathers, direct evidence of feathers in a clearly flightless dinosaur. The Museum's palaeontologist Susie Maidment says that in 1993 people did think Velociraptor and Deinonychus looked naked, but since then so many feathered dinosaurs have turned up that it is now certain they were covered in feathers. One caveat: quill knobs prove feathers on the forearm, and the extent of the body covering is inferred from that and from relatives preserved with full plumage.\n\nThe film's animal came from a minority view of the time. Darren Naish writes on the Scientific American blog that novelist Michael Crichton followed a proposal in Greg Paul's 1988 book that folded Deinonychus into Velociraptor, so the film's \"Velociraptor\" is really a slightly enlarged Deinonychus. He adds that a featherless look matched the mainstream view back then.",
+      "origin": "The 1990 novel and 1993 film made the name Velociraptor famous, and the animals on screen took their size and shape from a minority classification of the day and from the then-common picture of dinosaurs as big scaly lizards. Two decades of new fossils redrew that picture, but the screen image stuck.",
+      "instead": "Next time you hear \"Velociraptor\", picture a turkey-sized animal with long feathers on its arms. The larger hunter from the film corresponds to Deinonychus, which by today's understanding was most likely feathered too.",
+      "sources": [
+        {
+          "label": "Natural History Museum, London: Velociraptor facts (turkey-sized, feathered)",
+          "url": "https://www.nhm.ac.uk/discover/velociraptor-facts.html"
+        },
+        {
+          "label": "Natural History Museum, London: Debunking dinosaur myths and movie misconceptions",
+          "url": "https://www.nhm.ac.uk/discover/debunking-dinosaur-myths-and-movie-misconceptions.html"
+        },
+        {
+          "label": "Turner, Makovicky & Norell, Science 2007: Feather quill knobs in the dinosaur Velociraptor (PubMed abstract)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17885130/"
+        },
+        {
+          "label": "Darren Naish, Scientific American Tetrapod Zoology: 25 Years after Jurassic Park, Part 1",
+          "url": "https://www.scientificamerican.com/blog/tetrapod-zoology/25-years-after-jurassic-park-part-1/"
+        },
+        {
+          "label": "ScienceDaily 2007: Velociraptor had feathers (length and weight)",
+          "url": "https://www.sciencedaily.com/releases/2007/09/070920145402.htm"
+        }
+      ]
+    },
+    "scene": "a large curved fossil claw beside a bundle of brown speckled feathers",
+    "verification": "Opened via WebFetch: NHM velociraptor-facts ('about the size of a Thanksgiving turkey', 'body was covered in feathers', quill knobs 2007); NHM debunking page ('around the size of a turkey', 'cinematic star was actually more like ... Deinonychus', Maidment: in 1993 thought naked, 'absolutely certain' covered in feathers); PubMed efetch abstract for PMID 17885130 read in full (Turner, Makovicky, Norell, Science 21 Sep 2007; quill knobs, secondaries, 'larger-bodied, derived, clearly flightless'); SciAm Tetrapod Zoology 25 Years after Jurassic Park Part 1 (Crichton followed Greg Paul's minority proposal; Paul 1988 book; 'slightly enlarged Deinonychus'; featherless matched consensus then); ScienceDaily 2007 (about five feet long, about 30 pounds). SciAm byline Darren Naish confirmed on page; Paul proposal = Velociraptor similar enough to Deinonychus (same genus) per page. Maidment's name/title come from the WebFetch summary of the NHM page (not an exact-quote read). AMNH site returned 403, so AMNH data comes via ScienceDaily ('Materials provided by American Museum of Natural History', 20 Sep 2007). Weights 30 lb vs turkey-size conflict mildly; stated as estimates differ. 'Grown up scaly lizard picture' in origin is inference."
+  }
+]

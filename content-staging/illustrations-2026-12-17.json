@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-17",
+  "source": "ChatGPT 网页版（Chrome，GPT-6.2 Sol 图像生成）。接着 12-16 那个对话往下生成，第一张重写了完整风格提示词，第 2 张起用「Same house style exactly. New scene: …」，保证与前一批同一套风格。每张点 Share image → Image only → 下载到 ~/Downloads，再用 scripts/illu-import.mjs 裁成 960×400 webp。当天配额够用，没有用到 SVG 兜底。",
+  "original_size": "1536×1024 png",
+  "style_prompt": "Flat minimalist editorial illustration; plain warm cream paper background filling the whole frame; no table, no desk, no ground, no floor, no horizon line, no surface band, no border, no scenery; objects float on the empty cream background with only a faint soft shadow directly beneath them; muted earthy palette of sand, clay, slate, olive and warm wood brown with exactly ONE small red accent; soft rounded shapes, subtle paper grain, hand-drawn editorial feel, flat vector look, not a 3D render, no gloss, no photo realism; no text, no letters, no numbers, no people, no faces, no hands, no logos, no watermark; objects centred in the middle horizontal third with generous empty cream space above and below; landscape 3:2. Scene: …",
+  "note": "场景里一律不写桌面、地面、托盘、尺子、乐谱、有刻度的表盘和带标签的瓶子。三处额外加了禁令：后视镜（镜面上不能出现文字）、灯笼（必须全空白，不能有汉字）、药瓶（完全无标签）。11 张已用 illu-sheet 拼图目视检查：无文字、无人物、无水印，主体居中、横幅裁切完整，与 12-15／12-16 两批风格一致。word-wanren-kongxiang 的红色大门面积较大，略超过「一个小红点」的约定，但主体就是这扇门，看下来不违和，予以保留。",
+  "scenes": {
+    "why-lego-brick-hollow-tubes": "a toy building brick tipped upside down so the hollow round tubes inside its underside are clearly visible, beside a second brick the right way up showing its round studs",
+    "why-convex-mirror-closer-warning": "a round convex wing mirror on a short mounting arm, its curved glass reflecting a tiny toy car and a small traffic cone",
+    "film-meteorite-lands-red-hot": "a black glassy-crusted meteorite stone dusted with pale frost crystals, beside a plain unlit candle",
+    "film-jurassic-park-raptor-real-velociraptor": "one large curved fossil claw lying beside a loose bundle of brown speckled feathers",
+    "quote-elementary-my-dear-watson": "a curved wooden smoking pipe, a round magnifying glass with a wooden handle, and a folded checked deerstalker cap",
+    "quote-houston-we-have-a-problem": "a small silver space capsule model beside a coiled headset cable and a grey moon rock",
+    "word-wanren-kongxiang": "a closed red wooden double gate flanked by two plain round paper lanterns, lanterns completely blank",
+    "origin-cinco-de-mayo-independence-day": "a woven straw sombrero, a pair of painted maracas and a small bowl of whole limes",
+    "cranberry-juice-uti": "a clear glass jug of deep ruby cranberry juice beside a small bowl of fresh whole cranberries",
+    "bed-rest-back-pain": "a plump pillow with a neatly folded blanket resting against it, beside a pair of plain walking shoes",
+    "multivitamin-insurance": "an open clear glass jar of plain round capsules with a few spilled beside it, next to a halved orange, jar completely unlabelled"
+  }
+}

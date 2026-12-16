@@ -1,0 +1,130 @@
+[
+  {
+    "id": "cranberry-juice-uti",
+    "category": "life",
+    "belief": "得了膀胱炎，赶紧喝蔓越莓汁就能好",
+    "truth": "迄今没有找到检验「蔓越莓治疗尿路感染」的随机试验；它的证据在预防，而且只限于部分人群。",
+    "detail": "2023 年 12 月发表的 Cochrane 综述专门评价「蔓越莓用于治疗尿路感染」：检索到 2023 年 8 月 1 日，没有找到一项符合纳入标准的随机对照试验（7 项研究因设计不符、混合干预或没有相关结局而排除，另有 1 项进行中、状态不明）。作者的结论是，目前没有高质量证据表明它对治疗有效。这是「证据空白」，并不等于「试过了，没用」。\n\n预防是另一半故事。2023 年 11 月更新的 Cochrane 综述纳入 50 项研究、8857 名受试者。其中 26 项（6211 人）可以合并，蔓越莓制品使有症状且经培养确认的尿路感染风险降低（RR 0.70，95% 区间 0.58–0.84，中等确定性，但研究间差异较大，I² = 69%）。分人群看：反复发作尿路感染的女性 RR 0.74（0.55–0.99；8 项，1555 人），儿童 RR 0.46（0.32–0.68；5 项，504 人），因医疗操作而容易感染的人 RR 0.47（0.37–0.61；6 项，1434 人）。\n\n同一篇综述里也有没看到好处的人群：养老机构的老年人（RR 0.93，0.67–1.30；3 项，1489 人）、孕妇（RR 1.06，0.75–1.50；3 项，765 人）、因神经源性膀胱而排尿不尽的成年人（RR 0.97，0.78–1.19；3 项，464 人，低确定性）。与抗生素直接比较的 2 项研究（385 人）没有看出差别（RR 1.03，0.80–1.33）；果汁与片剂、不同剂量之间哪个更好，证据确定性很低，说不清。胃肠道不适与对照组相比可能没有差别（RR 1.33，1.00–1.77）。\n\n要留余地：这些结论针对「预防再次感染」，对象是特定人群，不能反过来推成「已经感染了喝一喝就好」。英国国民保健署（NHS）的页面也写明：蔓越莓制品可能帮助经常复发的人预防膀胱感染，但没有证据表明它能缓解症状或治疗已经开始的感染。",
+    "origin": "Cochrane 综述的背景部分写到：蔓越莓含原花青素（PAC），可抑制某类大肠杆菌黏附在膀胱内壁的上皮细胞；蔓越莓制品已被广泛用于预防（和治疗）尿路感染几十年。「预防有一些证据」这半句，传着传着很容易滑成「得了就喝」。",
+    "instead": "出现尿路感染症状时，别把蔓越莓汁当成治疗。NHS 列出应尽快联系医生或 111 的情形：男性、65 岁以上、15 岁以下儿童、孕妇、糖尿病患者或使用导尿管者，发热或打寒战，下腹痛或肋骨下方背痛，尿里有血，经常复发，或症状迅速加重、48 小时内没有好转。如果是反复发作、想把蔓越莓当预防手段，可以和医生商量；它含糖可能较多，NHS 还提到孕期要先问医生，服用华法林的人应避免。",
+    "stakes": "risky",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Jepson, Mihaljevic & Craig, Cochrane Database Syst Rev 2023;12:CD001322 —— 蔓越莓治疗尿路感染（没有找到符合条件的随机试验）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38096261/"
+      },
+      {
+        "label": "Williams et al., Cochrane Database Syst Rev 2023;11:CD001321 —— 蔓越莓预防尿路感染（50 项研究，8857 人）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37947276/"
+      },
+      {
+        "label": "英国国民保健署 NHS —— 尿路感染（UTI）：何时就医；蔓越莓制品",
+        "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/"
+      }
+    ],
+    "en": {
+      "belief": "Got a bladder infection? Drink cranberry juice and it will clear up",
+      "truth": "No randomised trial of cranberry as a treatment for urinary tract infection has been found. The evidence is about prevention, and only in some groups of people.",
+      "detail": "A Cochrane review published in December 2023 looked specifically at cranberries for treating UTIs. Its search ran to 1 August 2023 and found no randomised controlled trial that met the inclusion criteria (seven studies were excluded for wrong design, mixed interventions or no relevant outcomes, and one was ongoing with unknown status). The authors concluded there is currently no good-quality evidence that it works as a treatment. That is a gap in the evidence. It does not mean it was tested and failed.\n\nPrevention is the other half of the story. A Cochrane update published in November 2023 included 50 studies with 8857 participants. Twenty-six of them (6211 people) could be pooled, and cranberry products reduced the risk of symptomatic, culture-verified UTI (RR 0.70, 95% CI 0.58–0.84, moderate certainty, though results varied a lot between studies, I² = 69%). By group: women with recurrent UTIs RR 0.74 (0.55–0.99; 8 studies, 1555 people), children RR 0.46 (0.32–0.68; 5 studies, 504), and people prone to infection after a medical procedure RR 0.47 (0.37–0.61; 6 studies, 1434).\n\nThe same review found no clear benefit in other groups: elderly people in care facilities (RR 0.93, 0.67–1.30; 3 studies, 1489 people), pregnant women (RR 1.06, 0.75–1.50; 3 studies, 765), and adults with neuromuscular bladder dysfunction who cannot empty the bladder fully (RR 0.97, 0.78–1.19; 3 studies, 464; low certainty). Two studies (385 people) compared cranberry directly with antibiotics and saw no difference (RR 1.03, 0.80–1.33). Whether juice or tablets, or one dose or another, works better is unclear because the certainty is very low. Gastrointestinal side effects probably did not differ from the comparison groups (RR 1.33, 1.00–1.77).\n\nRoom for doubt: these findings are about preventing repeat infections in particular groups. They cannot be turned around into 'drink it once you are infected'. The UK's NHS page says the same: cranberry products may help prevent bladder infections in people who keep getting them, but there is no evidence they ease symptoms or treat an infection that has already started.",
+      "origin": "The background section of the Cochrane review explains that cranberries contain proanthocyanidins (PACs), which inhibit a type of E. coli from sticking to the cells lining the bladder, and that cranberry products have been used widely for decades to prevent (and treat) UTIs. 'There is some evidence for prevention' is a half-sentence that easily slides into 'drink it when you have one'.",
+      "instead": "When urinary symptoms appear, cranberry juice is not a treatment. The NHS lists when to contact a doctor or 111 promptly: men, people aged 65 or over, children aged 15 or under, pregnancy, diabetes or a catheter, a high or low temperature or shivering, lower tummy pain or pain in the back just under the ribs, blood in the urine, frequent recurrences, or symptoms that worsen quickly or do not improve within 48 hours. If infections keep coming back and you are considering cranberry for prevention, it is worth discussing with a doctor; it can be high in sugar, the NHS advises asking a doctor first in pregnancy, and people taking warfarin should avoid it.",
+      "sources": [
+        {
+          "label": "Jepson, Mihaljevic & Craig, Cochrane Database Syst Rev 2023;12:CD001322 — Cranberries for treating urinary tract infections (no eligible randomised trials found)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38096261/"
+        },
+        {
+          "label": "Williams et al., Cochrane Database Syst Rev 2023;11:CD001321 — Cranberries for preventing urinary tract infections (50 studies, 8857 people)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37947276/"
+        },
+        {
+          "label": "NHS (UK) — Urinary tract infections (UTIs): when to get help; cranberry products",
+          "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/"
+        }
+      ]
+    },
+    "scene": "a glass jug of ruby cranberry juice beside a bowl of fresh cranberries",
+    "verification": "PubMed 网页有 cookie 墙，改用 NCBI E-utilities efetch（db=pubmed, rettype=abstract）读取摘要全文，数字均抄自摘要。(1) PMID 38096261 = Jepson 等 Cochrane 2023 Dec 14;12:CD001322：检索至 2023-08-01，无符合条件的 RCT，7 项排除、1 项进行中状态未知，结论「no good quality evidence」。(2) PMID 37947276 = Williams 等 Cochrane 2023 Nov 10;11:CD001321（pub7，较 4 月 pub6 新）：50 项/8857 人；26 项 6211 人 RR 0.70 (0.58-0.84) I²=69%；复发女性 0.74 (0.55-0.99) 8 项 1555；儿童 0.46 (0.32-0.68) 5 项 504；医疗操作后 0.47 (0.37-0.61) 6 项 1434；老年机构 0.93 (0.67-1.30) 3 项 1489；孕妇 1.06 (0.75-1.50) 3 项 765；神经源性膀胱 0.97 (0.78-1.19) 3 项 464 低确定性；对比抗生素 2 项 385 RR 1.03 (0.80-1.33)；胃肠道 RR 1.33 (1.00-1.77)。(3) WebFetch 打开 nhs.uk/conditions/urinary-tract-infections-utis/：就医情形清单（65+、15 岁以下、男性、发热/寒战、下腹/肋下背痛、血尿、反复、48 小时无好转、糖尿病/导尿管/免疫低下/孕妇），蔓越莓「no evidence they help ease symptoms or treat a UTI if the infection has already started」，含糖、孕期先问医生、华法林避免。origin 一段仅取自 Cochrane 摘要 Background；「传着传着滑成……」是编辑性推断，非出处论断。"
+  },
+  {
+    "id": "bed-rest-back-pain",
+    "category": "move",
+    "belief": "腰扭了、闪到腰，最好在床上躺几天",
+    "truth": "对急性腰痛，随机试验里「建议卧床」并不比「建议保持活动」好，后者还略占优势；坐骨神经痛两者差不多。",
+    "detail": "Cochrane 综述 2010 年发表（检索至 2009 年 5 月），汇总 10 项随机试验，比较「建议卧床休息」和「建议保持活动」。急性腰痛方面，2 项试验（共 401 人）显示建议保持活动在疼痛缓解（标准化均数差 0.22，95% 区间 0.02–0.41）和功能状态（0.29，0.09–0.49）上有小幅优势。坐骨神经痛方面，中等质量证据显示两种建议在疼痛（-0.03，-0.24–0.18）和功能（0.19，-0.02–0.41）上差别不大。与做运动或理疗相比，低质量证据（急性腰痛 3 项试验共 931 人；坐骨神经痛 1 项试验 250 人）也没有看出明显差别。\n\n所以准确的说法是：卧床没有显示出好处，保持活动略好一点，幅度不大。另一方面，这篇综述对急性腰痛的优势只有中等质量证据，作者自己写明「进一步研究很可能改变我们对效果估计的信心」。比较的对象是医生给的「建议」，「保持活动」指尽量照常做日常的事，没有说要硬撑着练。\n\n这些研究针对的是急性腰痛和坐骨神经痛，不能推到骨折、感染、肿瘤等原因引起的背痛。英国 NHS 的页面同样建议尽量继续日常活动、不要长时间卧床，并列出了需要立即就医的情形：双腿疼痛、刺痛、无力或麻木，生殖器或肛门周围失去感觉，大小便出现变化（如排尿困难），胸痛，严重意外之后出现的背痛；背痛同时觉得发热、发冷、浑身不适，或疼痛突然加剧、迅速加重，也要尽快联系医生。在家处理几周没有好转、影响日常事务、夜里更重、伴有不明原因的体重下降或背部出现肿块的，应约诊。",
+    "origin": "一动就痛，身体本能地想躺下不动，这个反应很自然。Cochrane 综述的背景部分提到，急性腰痛是全科门诊的常见原因，「卧床」和「保持活动」哪种建议更好，长期有争论，这也是它被拿来做随机试验的原因。",
+    "instead": "腰痛发作的头几天，累了躺一会儿没问题，研究提示的是别把「长时间卧床」当成治疗；能走动就照常做些日常的事，幅度以不加重疼痛为度。如果出现双腿麻木无力、会阴部发麻、大小便异常、发热不适、受过重伤，或者疼痛几周不见好、夜里加重，就属于要去看医生的情形，别在家硬扛。",
+    "stakes": "wasteful",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Dahm, Brurberg, Jamtvedt & Hagen, Cochrane Database Syst Rev 2010;(6):CD007612 —— 急性腰痛和坐骨神经痛：建议卧床 vs 建议保持活动",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20556780/"
+      },
+      {
+        "label": "英国国民保健署 NHS —— 背痛：保持活动、何时就医",
+        "url": "https://www.nhs.uk/conditions/back-pain/"
+      }
+    ],
+    "en": {
+      "belief": "If you wrench your back, the best thing is to lie in bed for a few days",
+      "truth": "For acute low back pain, trials found advice to rest in bed no better than advice to stay active, and the latter slightly ahead. For sciatica the two were about the same.",
+      "detail": "A Cochrane review published in 2010 (searched to May 2009) pooled ten randomised trials comparing advice to rest in bed with advice to stay active. For acute low back pain, two trials (401 people in all) showed small advantages for staying active in pain relief (standardised mean difference 0.22, 95% CI 0.02–0.41) and in functional status (0.29, 0.09–0.49). For sciatica, moderate-quality evidence showed little or no difference between the two kinds of advice in pain (-0.03, -0.24–0.18) or function (0.19, -0.02–0.41). Compared with exercises or physiotherapy, low-quality evidence (three trials with 931 people for acute low back pain; one trial with 250 people for sciatica) also showed little or no difference.\n\nSo the fair summary is that bed rest showed no benefit and staying active did slightly better, by a small margin. The evidence for that edge in acute low back pain is only moderate, and the authors themselves wrote that further research is very likely to change confidence in the estimate. What was compared was the advice given, and 'stay active' means carrying on with ordinary daily things as far as you can, not pushing through training.\n\nThese studies are about acute low back pain and sciatica. They cannot be stretched to back pain caused by fractures, infection or tumours. The UK's NHS page likewise advises continuing daily activities and not staying in bed for long periods, and lists when to get help immediately: pain, tingling, weakness or numbness in both legs, loss of feeling around the genitals or anus, bladder or bowel changes such as difficulty peeing, chest pain, or back pain after a serious accident. Back pain with feeling hot, cold, shivery or generally unwell, or pain that is suddenly severe or quickly worsening, also calls for prompt contact with a doctor. Pain that does not improve after a few weeks of home care, stops you doing everyday tasks, is worse at night, or comes with unexplained weight loss or a lump should be booked in.",
+      "origin": "When moving hurts, the instinct to lie still is natural. The background section of the Cochrane review notes that acute low back pain is a common reason to see a GP and that debate has continued over whether advice to rest in bed or to stay active is better, which is why it was put to randomised trials.",
+      "instead": "In the first days of a back-pain flare, lying down for a rest when tired is fine. What the research argues against is treating long stretches in bed as the treatment. If you can walk around, carrying on with ordinary tasks, to the extent that does not make the pain worse, is what the trials favoured. Numb or weak legs, numbness around the groin, bowel or bladder changes, fever and feeling unwell, a serious injury, or pain that has not eased in a few weeks or is worse at night are all reasons to see a doctor rather than wait it out.",
+      "sources": [
+        {
+          "label": "Dahm, Brurberg, Jamtvedt & Hagen, Cochrane Database Syst Rev 2010;(6):CD007612 — Advice to rest in bed versus advice to stay active for acute low-back pain and sciatica",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20556780/"
+        },
+        {
+          "label": "NHS (UK) — Back pain: staying active and when to get help",
+          "url": "https://www.nhs.uk/conditions/back-pain/"
+        }
+      ]
+    },
+    "scene": "a plump pillow and folded blanket beside a pair of plain sneakers",
+    "verification": "E-utilities efetch 摘要全文。(1) PMID 20556780 = Dahm 等 Cochrane 2010 Jun 16;(6):CD007612：检索至 2009 年 5 月，10 项 RCT；急性腰痛 2 项 N=401，疼痛 SMD 0.22 (0.02-0.41)、功能 0.29 (0.09-0.49) 偏向保持活动；坐骨神经痛中等质量证据疼痛 -0.03 (-0.24-0.18)、功能 0.19 (-0.02-0.41)；运动/建议卧床/保持活动低质量证据 3 项 N=931（急性腰痛），理疗 1 项 N=250（坐骨神经痛）；结论含「Further research is very likely to have an important impact … likely to change our confidence」；背景句「Debate continues…」。另检索到同一作者组 2004 年版（PMID 15495012）及其 2010 年被撤回版（20556750）：用的是同一批数据，已不采用。PubMed 检索（按日期排序）未发现比 2010 年更新的同主题 Cochrane 综述，仅有 2011 年 BMJ Clinical Evidence 条目，未打开。(2) WebFetch 打开 nhs.uk/conditions/back-pain/：stay active、不要长时间卧床；非紧急就诊条件；紧急/999 条件（双腿、生殖器/肛门麻木、大小便变化、胸痛、严重事故后）。confidence 设 limited：综述证据为中等质量、效应小、检索至 2009 年，而非强证据。"
+  },
+  {
+    "id": "multivitamin-insurance",
+    "category": "eat",
+    "belief": "每天一粒复合维生素，等于给健康上了一份保险",
+    "truth": "对没有缺乏症的健康成年人，维生素和矿物质补充剂在预防心血管病、癌症和死亡上基本看不到益处；复合维生素本身，美国预防服务工作组评的是「证据不足，无法判断」。",
+    "detail": "2022 年发表的、为美国预防服务工作组（USPSTF）做的证据综述，纳入 84 项研究（共 73.98 万人），对象是没有已知维生素或矿物质缺乏、也没有心血管病或癌症的成年人。复合维生素在 4 项随机试验（48,859 人）里与较低的任何癌症发病率相关（OR 0.93，95% 区间 0.87–0.99；证据充分的试验里绝对风险差约 -0.2% 到 -1.2%），在 2 项试验（36,052 人）里与较低的肺癌发病率相关（OR 0.75，0.58–0.95）；但作者强调这些证据有重要局限。\n\n单一补充剂的结果更明确。β-胡萝卜素（含或不含维生素 A）在 4 项试验（94,830 人）里与肺癌风险升高相关（OR 1.20，1.01–1.42），在 5 项试验（94,506 人）里与心血管死亡升高相关（OR 1.10，1.02–1.19），在肺癌高危人群中尤其值得警惕。维生素 D 与全因死亡（OR 0.96，0.91–1.02；27 项试验，117,082 人）、心血管事件和癌症都没有显著关联；维生素 E 也没有（全因死亡 OR 1.02，0.97–1.07；9 项试验，107,772 人）。有限的证据提示，一些补充剂可能带来更高的严重风险（维生素 A 与髋部骨折、维生素 E 与出血性卒中、维生素 C 和钙与肾结石）。\n\nUSPSTF 据此在同年的推荐声明里建议不要用 β-胡萝卜素或维生素 E 预防心血管病和癌症（D 级），对复合维生素则表示「证据不足以判断利弊」（I 声明）。「证据不足」和「已证明无效」是两回事：这里没有说复合维生素有害，只是没有可靠证据说明它能带来好处。\n\n要留余地：声明针对的是社区居住的非孕期成年人，看的结局是心血管病、癌症和死亡。已被诊断出缺乏某种营养素的人、孕期人群、医生因为具体情况开了补充剂的人，不在这些结论范围内。",
+    "origin": "USPSTF 声明引用美国调查数据：52% 的成年人在过去 30 天用过至少一种膳食补充剂，31% 用过复合维生素矿物质；最常见的理由是增进整体健康、填补饮食里的营养缺口。炎症和氧化应激在心血管病和癌症里确实起作用，补充剂也被设想有抗炎、抗氧化的作用，于是「吃了总比不吃强」听起来很合理。",
+    "instead": "想靠一粒复合维生素预防心脏病或癌症，目前找不到可靠的收益证据，也就谈不上「保险」。证据最明确的是少数几种大剂量单品：β-胡萝卜素和维生素 E 被 USPSTF 建议不要用于预防，吸烟者等肺癌高危人群尤其要避开 β-胡萝卜素。如果已经确诊缺乏、正在孕期，或者医生因病情建议补充，就按医生的方案来，上面的结论不适用于这些情形。",
+    "stakes": "wasteful",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "O'Connor et al., JAMA 2022;327(23):2334-2347 —— 维生素和矿物质补充剂用于心血管病与癌症一级预防：为 USPSTF 做的更新证据综述",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35727272/"
+      },
+      {
+        "label": "US Preventive Services Task Force, JAMA 2022;327(23):2326-2333 —— 维生素、矿物质和复合维生素补充剂预防心血管病与癌症：推荐声明",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35727271/"
+      }
+    ],
+    "en": {
+      "belief": "A multivitamin a day is health insurance",
+      "truth": "In healthy adults with no known deficiency, vitamin and mineral supplements show little or no benefit for preventing cardiovascular disease, cancer or death. For multivitamins specifically, the US Preventive Services Task Force rated the evidence 'insufficient to assess' benefits and harms.",
+      "detail": "A 2022 evidence review for the US Preventive Services Task Force (USPSTF) included 84 studies (739,803 people) of adults with no known vitamin or mineral deficiency and no cardiovascular disease or cancer. Multivitamin use was linked to a lower incidence of any cancer in 4 randomised trials (48,859 people; OR 0.93, 95% CI 0.87–0.99; absolute risk difference about -0.2% to -1.2% in adequately powered trials) and of lung cancer in 2 trials (36,052 people; OR 0.75, 0.58–0.95). The authors stressed that this evidence had important limitations.\n\nResults for single supplements were clearer. Beta carotene (with or without vitamin A) was linked to more lung cancer in 4 trials (94,830 people; OR 1.20, 1.01–1.42) and more cardiovascular deaths in 5 trials (94,506 people; OR 1.10, 1.02–1.19), a particular concern for people at high risk of lung cancer. Vitamin D showed no significant link with all-cause mortality (OR 0.96, 0.91–1.02; 27 trials, 117,082 people), cardiovascular events or cancer; neither did vitamin E (all-cause mortality OR 1.02, 0.97–1.07; 9 trials, 107,772 people). Limited evidence suggested that some supplements may raise the risk of serious harms: hip fracture (vitamin A), haemorrhagic stroke (vitamin E) and kidney stones (vitamin C, calcium).\n\nIn its recommendation statement the same year, USPSTF advised against beta carotene or vitamin E for preventing cardiovascular disease or cancer (grade D), and said the evidence on multivitamins was insufficient to assess the balance of benefits and harms (an 'I statement'). 'Insufficient evidence' and 'shown not to work' are different things: nobody is saying multivitamins are harmful here, only that there is no reliable evidence that they help.\n\nRoom for doubt: the statement covers community-dwelling, non-pregnant adults, and the outcomes are cardiovascular disease, cancer and death. People with a diagnosed deficiency, people who are pregnant, and people whose doctor prescribed a supplement for a specific reason are outside these conclusions.",
+      "origin": "The USPSTF statement cites US survey data: 52% of adults had used at least one dietary supplement in the previous 30 days and 31% a multivitamin-mineral product, most often to support overall health and fill gaps in the diet. Inflammation and oxidative stress do play a part in heart disease and cancer, and supplements were proposed to have anti-inflammatory and antioxidant effects, so 'better than nothing' sounds reasonable.",
+      "instead": "As a way to prevent heart disease or cancer, there is currently no reliable evidence of benefit, so 'insurance' overstates it. The clearest findings concern a few high-dose single products: USPSTF advises against beta carotene and vitamin E for prevention, and people at high risk of lung cancer, such as smokers, have particular reason to avoid beta carotene. If you have a diagnosed deficiency, are pregnant, or your doctor recommended a supplement for your situation, follow that plan; these conclusions do not apply to those cases.",
+      "sources": [
+        {
+          "label": "O'Connor et al., JAMA 2022;327(23):2334-2347 — Vitamin and mineral supplements for primary prevention of cardiovascular disease and cancer: updated evidence report for the USPSTF",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35727272/"
+        },
+        {
+          "label": "US Preventive Services Task Force, JAMA 2022;327(23):2326-2333 — Vitamin, mineral, and multivitamin supplementation to prevent cardiovascular disease and cancer: recommendation statement",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35727271/"
+        }
+      ]
+    },
+    "scene": "an open glass jar of plain round capsules beside a halved orange",
+    "verification": "E-utilities efetch 摘要全文。(1) PMID 35727272 = O'Connor 等 JAMA 2022 Jun 21;327(23):2334-47：84 项研究 N=739 803；复合维生素任何癌症 OR 0.93 (0.87-0.99) 4 RCT n=48 859 ARD -0.2% 至 -1.2%；肺癌 OR 0.75 (0.58-0.95) 2 RCT n=36 052；β-胡萝卜素肺癌 OR 1.20 (1.01-1.42) 4 RCT n=94 830，心血管死亡 OR 1.10 (1.02-1.19) 5 RCT n=94 506；维生素 D 全因死亡 OR 0.96 (0.91-1.02) 27 RCT n=117 082；维生素 E 1.02 (0.97-1.07) 9 RCT n=107 772；严重风险：髋部骨折[A]、出血性卒中[E]、肾结石[C、钙]；纳入标准「no known vitamin or mineral deficiencies」。摘要原文说「important limitations」。(2) PMID 35727271 = USPSTF 推荐声明 JAMA 2022;327(23):2326-33：人群「Community-dwelling, nonpregnant adults」；β-胡萝卜素/维生素 E D 级，复合维生素 I 声明；52%/31% 调查数据在 Importance 段。摘要中「炎症与氧化应激……可能有抗炎抗氧化作用」用于 origin。「其他单品证据不足」未写入。未打开 PMC/JAMA 全文；绝对风险差数字来自摘要。"
+  }
+]

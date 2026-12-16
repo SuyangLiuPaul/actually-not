@@ -536,6 +536,216 @@ export const MYTHS_EN_EXTRA: Record<string, MythText> = {
       }
     ]
   },
+  "why-lego-brick-hollow-tubes": {
+    "belief": "Those hollow tubes under a LEGO brick are only there to save plastic",
+    "truth": "In the 1961 patent for the LEGO brick, the tubes are coupling parts: each one sits at the centre of a square of four studs and clamps against them, so bricks can be joined in many offset positions.",
+    "detail": "The patent is US 3,005,282, \"Toy Building Brick\", by Godtfred Kirk Christiansen of Denmark, filed on 28 July 1958 and granted on 24 October 1961, with a Danish priority date of 28 January 1958. The specification states its principal object up front: better coupling means for clamping bricks together in any desired relative position, giving a vast variety of combinations.\n\nThe structure is a row of studs (the patent's \"primary projections\") on top and a hollow cavity underneath, in which stand the \"secondary projections\", the tubes. Their position is deliberate: each tube is co-axial with the centre of a square defined by four studs, and its cross-section touches the four stud cross-sections. The patent adds that hollow blocks with internal projections were already known, but there the internal projections were co-axial with the studs; this design differs. When two bricks are joined, a tube is clamped between four studs of the other brick, or a pair of studs is clamped between a tube and a wall. The tubes may also have longitudinal slits, which the patent says increase the clamping effect.\n\nA note on scope: this is the 1958 patent text, and production bricks may have been refined since. The patent does not mention saving material as a reason; the reasons it gives are clamping and variety of assembly.",
+    "origin": "An empty underside with a row of posts looks like a moulded part hollowed out to save material. That is a reasonable guess; no clear first source for the idea turned up.",
+    "instead": "Next time, turn a LEGO brick over and look at the tubes in the middle: they are the clips between bricks, working in pairs with the studs above. For why a small part looks the way it does, the patent is often faster than guessing.",
+    "sources": [
+      {
+        "label": "Christiansen / Interlego A.G., US Patent 3,005,282 \"Toy Building Brick\" (1961): stud and tube clamping structure",
+        "url": "https://patents.google.com/patent/US3005282A/en"
+      }
+    ]
+  },
+  "why-convex-mirror-closer-warning": {
+    "belief": "The line \"Objects in mirror are closer than they appear\" is just a legal disclaimer",
+    "truth": "Under US federal safety standards, a car that uses a convex mirror on the passenger side must carry that sentence. The curve buys a wider view and costs a smaller image that looks farther away, which is what the warning is about.",
+    "detail": "US Federal Motor Vehicle Safety Standard 111 (49 CFR 571.111) allows a passenger car's passenger-side outside mirror to be either unit magnification or convex. Where a convex mirror is used to meet the requirement, the words \"Objects in Mirror Are Closer Than They Appear\" must be permanently and indelibly marked at the lower edge of the reflective surface, in letters 4.8 to 6.4 mm high; the standard also sets the average radius of curvature between 889 and 1,651 mm.\n\nThe optics are not mysterious. A convex mirror forms an upright, reduced virtual image. A Plus magazine article notes that a typical flat wing mirror gives a field of view only 15 to 20 degrees wide; curving the mirror fits more of the scene into the same space, so everything shrinks and objects appear farther away than they are; the article lists distortion and the difficulty of judging distance as the price of a convex mirror. The Physics LibreTexts section \"The Driving Mirror\" says the passenger-side mirror is usually convex, forms an erect, diminished, virtual image, and carries this inscription.\n\nThis cites the US federal standard; other countries and regions have their own mirror rules and may not require the same wording.",
+    "origin": "The line does look like the \"caution, hot\" disclaimers printed on many products, so plenty of people read it that way. But its content is an optical fact, and in the US a standard requires it in writing.",
+    "instead": "Set the passenger-side mirror before you drive, and remember that a convex mirror gives a wide view, so leave extra margin when judging distance. Before changing lanes, a glance at the blind spot as well as the mirror is the safer habit.",
+    "sources": [
+      {
+        "label": "U.S. eCFR, 49 CFR 571.111 (FMVSS 111): convex mirror allowed on passenger side; warning marking and radius of curvature",
+        "url": "https://www.ecfr.gov/current/title-49/section-571.111"
+      },
+      {
+        "label": "Marianne Freiberger, Plus magazine 2012: Watch out, it's behind you! (flat mirror 15-20 degree view; convex gives wider view, smaller image)",
+        "url": "https://plus.maths.org/content/watch-out-its-behind-you"
+      },
+      {
+        "label": "Jeremy Tatum, Geometric Optics, Physics LibreTexts: 3.1 The Driving Mirror",
+        "url": "https://phys.libretexts.org/Bookshelves/Optics/Geometric_Optics_(Tatum)/03%3A_Optical_Instruments/3.01%3A_The_Driving_Mirror"
+      }
+    ]
+  },
+  "film-meteorite-lands-red-hot": {
+    "belief": "In films a meteorite hits the ground glowing red-hot and smoking, too hot to touch",
+    "truth": "A meteorite usually lands cold, or at most a little warm. Passing through the air melts only a thin outer layer, and the heat has no time to reach the interior; some freshly fallen stones have even been reported with frost on them.",
+    "detail": "Randy Korotev, a meteorite scientist at Washington University in St. Louis, puts it plainly on his meteorite information site: meteorites land cold, or maybe a bit warm, but they do not land hot. His reasons: they come from the cold of space; the outer surface does melt on the way through the air (the University of Arizona's Lunar and Planetary Laboratory gives temperatures as high as about 1000 degrees C), but the molten material keeps ablating away so heat does not get deep; rock conducts heat poorly; and the stone stops glowing about 7 miles up, then falls through air that is not hot. He also notes that frost has been reported on the outside of some recently fallen meteorites.\n\nThe Meteoritical Society's page agrees, saying meteorites do not glow or feel unusually warm to the touch, and that this runs contrary to the image in movies and fiction. Christopher Baird, an associate professor of physics at West Texas A&M University, cites a meteoritics textbook: atmospheric transit takes only about a minute, while heat conduction through stone or even iron takes much longer, so the heating does not significantly affect the interior.\n\nSome room for nuance: the fusion crust itself can be briefly warm. Korotev records one case where a finder felt the interior icy cold while the crust-covered sides were warm, and the warmth soon faded. This is about meteorites you can pick up; a body big enough to blast a large impact crater is a different matter.",
+    "origin": "The fireball streaking across the sky is so striking that screen stories carry it on past landing: red glow, smoke, scorched earth. No single film was traced as the source, so this is a reasonable inference.",
+    "instead": "Next time, remember that the blazing fireball overhead usually ends as a cold, dark stone wrapped in a thin, glassy black crust.",
+    "sources": [
+      {
+        "label": "Randy L. Korotev, Washington University in St. Louis, Some Meteorite Information: Hot rock",
+        "url": "https://sites.wustl.edu/meteoritesite/items/hot-rock"
+      },
+      {
+        "label": "The Meteoritical Society: Meteorites (they do not glow or feel unusually warm)",
+        "url": "https://meteoritical.org/meteorites"
+      },
+      {
+        "label": "Christopher S. Baird, Science Questions with Surprising Answers, 2012: What makes meteorites so hot that you can't touch them?",
+        "url": "https://wtamu.edu/~cbaird/sq/2012/12/13/what-makes-meteorites-so-hot-that-you-cant-touch-them/"
+      },
+      {
+        "label": "University of Arizona Lunar and Planetary Laboratory: Meteorite Physical Characteristics (how fusion crust forms)",
+        "url": "https://lpl.arizona.edu/outreach/meteorites/meteorite-physical-characteristics"
+      }
+    ]
+  },
+  "film-jurassic-park-raptor-real-velociraptor": {
+    "belief": "The big, scaly raptors in Jurassic Park are what a real Velociraptor looked like",
+    "truth": "A real Velociraptor was about the size of a turkey and had feathers, with quill knobs on its forearm bone. The film's bigger animal is closer to its relative Deinonychus.",
+    "detail": "The Natural History Museum in London says the real Velociraptor was around the size of a turkey, and that the cinematic star was more like the related Deinonychus. Materials from the American Museum of Natural History, carried by ScienceDaily in 2007, gave roughly 5 feet (about 1.5 metres) long and about 30 pounds (about 14 kg); estimates differ between studies.\n\nThere is direct fossil evidence for feathers. In 2007 Alan Turner, Peter Makovicky and Mark Norell reported in Science quill knobs on the forearm of Velociraptor mongoliensis, the attachment points for secondary feathers, direct evidence of feathers in a clearly flightless dinosaur. Dr Susie Maidment, one of the Museum's dinosaur experts, says that in 1993 people did think Velociraptor and Deinonychus looked naked, but since then so many feathered dinosaurs have turned up that it is now certain they were covered in feathers. One caveat: quill knobs prove feathers on the forearm, and the extent of the body covering is inferred from that and from relatives preserved with full plumage.\n\nThe film's animal came from a minority view of the time. Darren Naish writes on the Scientific American blog that novelist Michael Crichton followed a proposal in Greg Paul's 1988 book that folded Deinonychus into Velociraptor, so the film's \"Velociraptor\" is really a slightly enlarged Deinonychus. He adds that a featherless look matched the mainstream view back then.",
+    "origin": "The 1990 novel and 1993 film made the name Velociraptor famous, and the animals on screen took their size from a minority classification of the day, while their scaly look came from the mainstream picture of dinosaurs at the time. Two decades of new fossils redrew that picture, but the screen image stuck.",
+    "instead": "Next time you hear \"Velociraptor\", picture a turkey-sized animal with long feathers on its arms. The larger hunter from the film corresponds to Deinonychus, which by today's understanding was most likely feathered too.",
+    "sources": [
+      {
+        "label": "Natural History Museum, London: Velociraptor facts (turkey-sized, feathered)",
+        "url": "https://www.nhm.ac.uk/discover/velociraptor-facts.html"
+      },
+      {
+        "label": "Natural History Museum, London: Debunking dinosaur myths and movie misconceptions",
+        "url": "https://www.nhm.ac.uk/discover/debunking-dinosaur-myths-and-movie-misconceptions.html"
+      },
+      {
+        "label": "Turner, Makovicky & Norell, Science 2007: Feather quill knobs in the dinosaur Velociraptor (PubMed abstract)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17885130/"
+      },
+      {
+        "label": "Darren Naish, Scientific American Tetrapod Zoology: 25 Years after Jurassic Park, Part 1",
+        "url": "https://www.scientificamerican.com/blog/tetrapod-zoology/25-years-after-jurassic-park-part-1/"
+      },
+      {
+        "label": "ScienceDaily 2007: Velociraptor had feathers (length and weight)",
+        "url": "https://www.sciencedaily.com/releases/2007/09/070920145402.htm"
+      }
+    ]
+  },
+  "quote-elementary-my-dear-watson": {
+    "belief": "\"Elementary, my dear Watson.\" —Sherlock Holmes",
+    "truth": "Holmes never says the full line anywhere in Conan Doyle's 56 short stories and four novels. It was stitched together from two separate habits of his, then spread by newspaper jokes, a novel and film.",
+    "detail": "The nearest thing is in \"The Crooked Man\" (The Strand Magazine, July 1893). Holmes turns up late at night, guesses that Watson has had a busy day, and when Watson exclaims \"Excellent!\" he answers with a single word, \"Elementary,\" before explaining his reasoning. \"My dear Watson\" appears one paragraph earlier, in a different sentence, so the two phrases are separated by some dialogue and sit in the wrong order. Another line people sometimes recall comes from The Hound of the Baskervilles (1901): \"Interesting, though elementary.\"\n\nThe full sentence took much longer to reach print. Quote Investigator's earliest exact match is in The Globe (London) on 27 February 1908, and by 1909 to 1911 American newspapers were already using it as a stock quip. In P. G. Wodehouse's Psmith, Journalist (chapter 19), Psmith murmurs \"Elementary, my dear Watson, elementary\"; the novel ran as a magazine serial in 1909 to 1910 and came out as a book in 1915. Wikiquote records that the 1929 film The Return of Sherlock Holmes, the first Sherlock Holmes sound film, ends with Holmes saying it, and from then on the line was glued to his image.\n\nWho first joined the two phrases is unknown, so \"earliest found\" is as far as the record goes. No one can be named as its inventor.",
+    "origin": "Holmes really does call his conclusions \"elementary\" and really does address Watson as \"my dear Watson\", so readers' memories merged the two. Newspaper parodies in the early 1900s treated it as a ready-made line, and later a novel and films fixed it in place. Quote Investigator's view is that it grew out of readers' recollections of the stories; the person who first put it together has not been found.",
+    "instead": "Call it \"the line everyone associates with Holmes\" and note that it comes from later popular culture. If you want the original, quote the lone \"Elementary\" from \"The Crooked Man\" and give the story as the source.",
+    "sources": [
+      {
+        "label": "Project Gutenberg, Arthur Conan Doyle, The Memoirs of Sherlock Holmes (full text of \"The Crooked Man\")",
+        "url": "https://gutenberg.org/cache/epub/834/pg834-images.html"
+      },
+      {
+        "label": "Quote Investigator, 2016: Elementary, My Dear Watson (timeline of earliest uses)",
+        "url": "https://quoteinvestigator.com/2016/07/14/watson/"
+      },
+      {
+        "label": "Wikiquote, Sherlock Holmes (no full line in Doyle; Wodehouse and the 1929 film)",
+        "url": "https://en.wikiquote.org/wiki/Sherlock_Holmes"
+      },
+      {
+        "label": "Project Gutenberg, P. G. Wodehouse, Psmith, Journalist (chapter 19)",
+        "url": "https://gutenberg.org/cache/epub/2607/pg2607-images.html"
+      },
+      {
+        "label": "Wikipedia, Psmith, Journalist (serial and book dates)",
+        "url": "https://en.wikipedia.org/wiki/Psmith,_Journalist"
+      }
+    ]
+  },
+  "quote-houston-we-have-a-problem": {
+    "belief": "\"Houston, we have a problem.\" —the Apollo 13 astronauts",
+    "truth": "The real radio call used the past-perfect \"Houston, we've had a problem here\", meaning \"something just went wrong\". The present-tense \"we have a problem\" is the 1995 film's line.",
+    "detail": "NASA's history page records what happened about 55 hours into Apollo 13, shortly after an oxygen tank failed. Command module pilot Jack Swigert reported first: \"Okay, Houston, we've had a problem here.\" The capsule communicator, Jack Lousma, asked them to say again, and Commander Jim Lovell followed with the detail that they had had a main B bus undervolt. Lovell's own chapter in NASA's Apollo Expeditions to the Moon is titled \"Houston, We've Had a Problem\".\n\nWikipedia's article notes that Ron Howard's 1995 film Apollo 13, with Tom Hanks as Lovell, shortened the line to \"Houston, we have a problem\". As the article relays it, the screenwriter, William Broyles Jr., felt the original past tense sounded less dramatic, as if the trouble were already over, while the present tense made the crisis feel live.\n\nThe two versions mean nearly the same thing, and either is fine in casual speech. What is worth knowing is that the film edited the line for drama, and the real call was much calmer.",
+    "origin": "The film line is shorter and punchier, was quoted widely after release, and gradually replaced the version in the record. Wikipedia adds that the present-tense wording had already appeared a few times before the film, so the film seems to have carried it to its widest audience.",
+    "instead": "To quote the real call, write \"Houston, we've had a problem\". If you mean the movie's line, say it is a line from the film Apollo 13.",
+    "sources": [
+      {
+        "label": "NASA, 2020: 50 Years Ago: \"Houston, We've Had a Problem\"",
+        "url": "https://www.nasa.gov/history/houston-weve-had-a-problem/"
+      },
+      {
+        "label": "NASA SP-350, James A. Lovell, Apollo Expeditions to the Moon, chapter 13: Houston, We've Had a Problem",
+        "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-13-1.html"
+      },
+      {
+        "label": "Wikipedia, Houston, we have a problem (original wording versus the film's)",
+        "url": "https://en.wikipedia.org/wiki/Houston,_we_have_a_problem"
+      }
+    ]
+  },
+  "origin-cinco-de-mayo-independence-day": {
+    "belief": "Cinco de Mayo, 5 May, is Mexican Independence Day",
+    "truth": "Cinco de Mayo marks the Battle of Puebla on 5 May 1862, when Mexican forces beat an invading French army. Mexican Independence Day is 16 September.",
+    "detail": "According to History.com, 5 May commemorates the 1862 Battle of Puebla, where a Mexican army led by Texas-born General Ignacio Zaragoza defeated better-equipped French forces. Estimates put the Mexican side at 2,000 to 5,000 fighters (the numbers are disputed) against about 6,000 French troops; the French lost nearly 500 soldiers and the Mexicans fewer than 100. Independence Day is 16 September, marking Miguel Hidalgo's 1810 call to arms against Spanish rule, more than 50 years before Puebla.\n\nInside Mexico the day is observed mainly in the state of Puebla, with parades and re-enactments of the battle. It is not a federal holiday, and for many Mexicans it is an ordinary day. National Geographic says it is celebrated only sporadically in Mexico, chiefly in Puebla and a few larger cities.\n\nIn the United States the picture is very different. According to National Geographic, the holiday became popular in the 1950s and 1960s, partly helped by the Good Neighbor policy; Chicano activists in the 1960s embraced it to build pride among Mexican Americans; and from the 1980s companies marketed it to a growing young Hispanic market, so it became a party day for many people.",
+    "origin": "The day is much livelier in the United States than in Mexico, and its name is just a date, while the biggest national holiday looks to outsiders like it should be independence day. Mixing the two is an easy slip. That is a reasonable inference; no source we opened traces where the mix-up began.",
+    "instead": "Say \"Cinco de Mayo commemorates the 1862 Battle of Puebla\", and give 16 September for Mexican Independence Day. When talking to Mexican friends, ask how their family marks the day; the answer is often more interesting than the party version.",
+    "sources": [
+      {
+        "label": "History.com: Cinco de Mayo",
+        "url": "https://www.history.com/topics/holidays/cinco-de-mayo"
+      },
+      {
+        "label": "National Geographic: Why Cinco de Mayo is celebrated more in the U.S. than Mexico",
+        "url": "https://www.nationalgeographic.com/history/article/cinco-de-mayo-history"
+      }
+    ]
+  },
+  "cranberry-juice-uti": {
+    "belief": "Got a bladder infection? Drink cranberry juice and it will clear up",
+    "truth": "No randomised trial of cranberry as a treatment for urinary tract infection has been found. The evidence is about prevention, and only in some groups of people.",
+    "detail": "A Cochrane review published in December 2023 looked specifically at cranberries for treating UTIs. Its search ran to 1 August 2023 and found no randomised controlled trial that met the inclusion criteria (seven studies were excluded for wrong design, mixed interventions or no relevant outcomes, and one was ongoing with unknown status). The authors concluded there is currently no good-quality evidence that it works as a treatment. That is a gap in the evidence. It does not mean it was tested and failed.\n\nPrevention is the other half of the story. A Cochrane update published in November 2023 included 50 studies with 8857 participants. Twenty-six of them (6211 people) could be pooled, and cranberry products reduced the risk of symptomatic, culture-verified UTI (RR 0.70, 95% CI 0.58–0.84, moderate certainty, though results varied a lot between studies, I² = 69%). By group: women with recurrent UTIs RR 0.74 (0.55–0.99; 8 studies, 1555 people), children RR 0.46 (0.32–0.68; 5 studies, 504), and people prone to infection after a medical procedure RR 0.47 (0.37–0.61; 6 studies, 1434).\n\nThe same review found no clear benefit in other groups: elderly people in care facilities (RR 0.93, 0.67–1.30; 3 studies, 1489 people), pregnant women (RR 1.06, 0.75–1.50; 3 studies, 765), and adults with neuromuscular bladder dysfunction who cannot empty the bladder fully (RR 0.97, 0.78–1.19; 3 studies, 464; low certainty). Two studies (385 people) compared cranberry directly with antibiotics and saw no difference (RR 1.03, 0.80–1.33). Whether juice or tablets, or one dose or another, works better is unclear because the certainty is very low. Gastrointestinal side effects probably did not differ from the comparison groups (RR 1.33, 1.00–1.77).\n\nRoom for doubt: these findings are about preventing repeat infections in particular groups. They cannot be turned around into 'drink it once you are infected'. The UK's NHS page says the same: cranberry products may help prevent bladder infections in people who keep getting them, but there is no evidence they ease symptoms or treat an infection that has already started.",
+    "origin": "The background section of the Cochrane review explains that cranberries contain proanthocyanidins (PACs), which inhibit a type of E. coli from sticking to the cells lining the bladder, and that cranberry products have been used widely for decades to prevent (and treat) UTIs. 'There is some evidence for prevention' is a half-sentence that easily slides into 'drink it when you have one'.",
+    "instead": "When urinary symptoms appear, cranberry juice is not a treatment. The NHS lists when to contact a doctor or 111 promptly: men, people aged 65 or over, children aged 15 or under, pregnancy, diabetes, a catheter or a weakened immune system, a high or low temperature or shivering, lower tummy pain or pain in the back just under the ribs, blood in the urine, frequent recurrences, or symptoms that worsen quickly or do not improve within 48 hours. If infections keep coming back and you are considering cranberry for prevention, it is worth discussing with a doctor; it can be high in sugar, the NHS advises asking a doctor first in pregnancy, and people taking warfarin should avoid it.",
+    "sources": [
+      {
+        "label": "Jepson, Mihaljevic & Craig, Cochrane Database Syst Rev 2023;12:CD001322 — Cranberries for treating urinary tract infections (no eligible randomised trials found)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38096261/"
+      },
+      {
+        "label": "Williams et al., Cochrane Database Syst Rev 2023;11:CD001321 — Cranberries for preventing urinary tract infections (50 studies, 8857 people)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37947276/"
+      },
+      {
+        "label": "NHS (UK) — Urinary tract infections (UTIs): when to get help; cranberry products",
+        "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/"
+      }
+    ]
+  },
+  "bed-rest-back-pain": {
+    "belief": "If you wrench your back, the best thing is to lie in bed for a few days",
+    "truth": "For acute low back pain, trials found advice to rest in bed no better than advice to stay active, and the latter slightly ahead. For sciatica the two were about the same.",
+    "detail": "A Cochrane review published in 2010 (searched to May 2009) pooled ten randomised trials comparing advice to rest in bed with advice to stay active. For acute low back pain, two trials (401 people in all) showed small advantages for staying active in pain relief (standardised mean difference 0.22, 95% CI 0.02–0.41) and in functional status (0.29, 0.09–0.49). For sciatica, moderate-quality evidence showed little or no difference between the two kinds of advice in pain (-0.03, -0.24–0.18) or function (0.19, -0.02–0.41). Compared with exercises or physiotherapy, low-quality evidence (three trials with 931 people for acute low back pain; one trial with 250 people for sciatica) also showed little or no difference.\n\nSo the fair summary is that bed rest showed no benefit and staying active did slightly better, by a small margin. The evidence for that edge in acute low back pain is only moderate, and the authors themselves wrote that further research is very likely to change confidence in the estimate. What was compared was the advice given, and 'stay active' means carrying on with ordinary daily things as far as you can, not pushing through training.\n\nThese studies are about acute low back pain and sciatica. They cannot be stretched to back pain caused by fractures, infection or tumours. The UK's NHS page likewise advises continuing daily activities and not staying in bed for long periods, and lists when to get help immediately: pain, tingling, weakness or numbness in both legs, loss of feeling around the genitals or anus, bladder or bowel changes such as difficulty peeing, chest pain, or back pain after a serious accident. Back pain with feeling hot, cold, shivery or generally unwell, or pain that is suddenly severe or quickly worsening, also calls for prompt contact with a doctor. Pain that does not improve after a few weeks of home care, stops you doing everyday tasks, is worse at night, or comes with unexplained weight loss or a lump should be booked in.",
+    "origin": "When moving hurts, the instinct to lie still is natural. The background section of the Cochrane review notes that acute low back pain is a common reason to see a GP and that debate has continued over whether advice to rest in bed or to stay active is better, which is why it was put to randomised trials.",
+    "instead": "In the first days of a back-pain flare, lying down for a rest when tired is fine. What the research argues against is treating long stretches in bed as the treatment. If you can walk around, carrying on with ordinary tasks, to the extent that does not make the pain worse, is what the trials favoured. Numb or weak legs, numbness around the groin, bowel or bladder changes, fever and feeling unwell, a serious injury, or pain that has not eased in a few weeks or is worse at night are all reasons to see a doctor rather than wait it out.",
+    "sources": [
+      {
+        "label": "Dahm, Brurberg, Jamtvedt & Hagen, Cochrane Database Syst Rev 2010;(6):CD007612 — Advice to rest in bed versus advice to stay active for acute low-back pain and sciatica",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20556780/"
+      },
+      {
+        "label": "NHS (UK) — Back pain: staying active and when to get help",
+        "url": "https://www.nhs.uk/conditions/back-pain/"
+      }
+    ]
+  },
+  "multivitamin-insurance": {
+    "belief": "A multivitamin a day is health insurance",
+    "truth": "In healthy adults with no known deficiency, vitamin and mineral supplements show little or no benefit for preventing cardiovascular disease, cancer or death. For multivitamins specifically, the US Preventive Services Task Force rated the evidence 'insufficient to assess' benefits and harms.",
+    "detail": "A 2022 evidence review for the US Preventive Services Task Force (USPSTF) included 84 studies (739,803 people) of adults with no known vitamin or mineral deficiency and no cardiovascular disease or cancer. Multivitamin use was linked to a lower incidence of any cancer in 4 randomised trials (48,859 people; OR 0.93, 95% CI 0.87–0.99; absolute risk difference about -0.2% to -1.2% in adequately powered trials) and of lung cancer in 2 trials (36,052 people; OR 0.75, 0.58–0.95). The authors stressed that this evidence had important limitations.\n\nResults for single supplements were clearer. Beta carotene (with or without vitamin A) was linked to more lung cancer in 4 trials (94,830 people; OR 1.20, 1.01–1.42) and more cardiovascular deaths in 5 trials (94,506 people; OR 1.10, 1.02–1.19), a particular concern for people at high risk of lung cancer. Vitamin D showed no significant link with all-cause mortality (OR 0.96, 0.91–1.02; 27 trials, 117,082 people), cardiovascular events or cancer; neither did vitamin E (all-cause mortality OR 1.02, 0.97–1.07; 9 trials, 107,772 people). Limited evidence suggested that some supplements may raise the risk of serious harms: hip fracture (vitamin A), haemorrhagic stroke (vitamin E) and kidney stones (vitamin C, calcium).\n\nIn its recommendation statement the same year, USPSTF advised against beta carotene or vitamin E for preventing cardiovascular disease or cancer (grade D), and said the evidence on multivitamins was insufficient to assess the balance of benefits and harms (an 'I statement'). 'Insufficient evidence' and 'shown not to work' are different things: nobody is saying multivitamins are harmful here, only that there is no reliable evidence that they help.\n\nRoom for doubt: the statement covers community-dwelling, non-pregnant adults, and the outcomes are cardiovascular disease, cancer and death. People with a diagnosed deficiency, people who are pregnant, and people whose doctor prescribed a supplement for a specific reason are outside these conclusions.",
+    "origin": "The USPSTF statement cites US survey data: 52% of adults had used at least one dietary supplement in the previous 30 days and 31% a multivitamin-mineral product, most often to support overall health and fill gaps in the diet. Inflammation and oxidative stress do play a part in heart disease and cancer, and supplements were proposed to have anti-inflammatory and antioxidant effects, so 'better than nothing' sounds reasonable.",
+    "instead": "As a way to prevent heart disease or cancer, there is currently no reliable evidence of benefit, so 'insurance' overstates it. The clearest findings concern a few high-dose single products: USPSTF advises against beta carotene and vitamin E for prevention, and people at high risk of lung cancer, such as smokers, have particular reason to avoid beta carotene. If you have a diagnosed deficiency, are pregnant, or your doctor recommended a supplement for your situation, follow that plan; these conclusions do not apply to those cases.",
+    "sources": [
+      {
+        "label": "O'Connor et al., JAMA 2022;327(23):2334-2347 — Vitamin and mineral supplements for primary prevention of cardiovascular disease and cancer: updated evidence report for the USPSTF",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35727272/"
+      },
+      {
+        "label": "US Preventive Services Task Force, JAMA 2022;327(23):2326-2333 — Vitamin, mineral, and multivitamin supplementation to prevent cardiovascular disease and cancer: recommendation statement",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35727271/"
+      }
+    ]
+  },
   "film-silencer": {
     "belief": "Put a silencer on a gun and all you hear is a soft 'pfft' — nobody nearby can hear a thing",
     "truth": "A suppressor makes a gunshot quieter, not quiet; the shooter's ears are still in a range that can damage hearing.",

@@ -31,6 +31,51 @@ PATCHES = {
   ('zh','detail'): [('\n\n另有搜索结果提到，丘吉尔中心表示没有人听到过丘吉尔这么说；我没有能打开该中心的页面核对，只能当作旁证。','')],
   ('en','detail'): [('\n\nA search result also mentioned that the Churchill Centre says there is no record of anyone hearing him say it; I could not open that page, so treat it as corroboration only.','')],
  },
+ # —— 2026-12-17 批次（复核后的改动，理由见 daily-2026-12-17.log.md）——
+ # 「大气摩擦」是常见的误说法：加热主要来自高速压缩，出处页面也没写「摩擦」。
+ 'film-meteorite-lands-red-hot': {
+  ('zh','truth'): [('大气摩擦只熔化最外面薄薄一层', '穿过大气时只熔化最外面薄薄一层')],
+  ('en','truth'): [('Atmospheric friction melts only a thin outer layer', 'Passing through the air melts only a thin outer layer')],
+ },
+ # NHM 页面称梅德门特为「Dr Susie Maidment」「Museum dinosaur experts」，没有称古生物学家。
+ # 另外体型来自保罗的少数派归并，鳞片外形来自当年主流看法，原稿把两者并成一句。
+ 'film-jurassic-park-raptor-real-velociraptor': {
+  ('zh','detail'): [('自然史博物馆的古生物学家苏茜·梅德门特（Susie Maidment）说', '自然史博物馆的恐龙专家苏茜·梅德门特（Susie Maidment）博士说')],
+  ('en','detail'): [("The Museum's palaeontologist Susie Maidment says", "Dr Susie Maidment, one of the Museum's dinosaur experts, says")],
+  ('zh','origin'): [('片中动物的体型和外形取自当年的少数派分类意见，又是当时对恐龙的普遍想象：像大蜥蜴一样的鳞片皮肤。', '片中动物的体型取自当年的一个少数派分类意见；一身鳞片的外形则来自当时对恐龙的主流想象。')],
+  ('en','origin'): [('the animals on screen took their size and shape from a minority classification of the day and from the then-common picture of dinosaurs as big scaly lizards.', 'the animals on screen took their size from a minority classification of the day, while their scaly look came from the mainstream picture of dinosaurs at the time.')],
+ },
+ # Plus 原文把「失真、距离难判断」列为代价，没有把「影像变小」列为代价；
+ # 「正立、缩小的虚像」这句出自 LibreTexts，按出处归位。
+ 'why-convex-mirror-closer-warning': {
+  ('zh','detail'): [('景物自然变小，镜中的东西看上去就比实际更远，文章把这列为凸面镜的代价。物理学教材《Geometric Optics》的「The Driving Mirror」一节也写到，副驾侧镜通常是凸面镜，镜上刻着这行警告。', '景物自然变小，镜中的东西看上去就比实际更远；文章把失真和距离难以判断列为凸面镜的代价。物理学教材《Geometric Optics》的「The Driving Mirror」一节也写到，副驾侧镜通常是凸面镜，成的是正立、缩小的虚像，镜上刻着这行警告。')],
+  ('en','detail'): [('so everything shrinks and objects appear farther away than they are, which the article lists as the downside of a convex mirror. The Physics LibreTexts section "The Driving Mirror" likewise says the passenger-side mirror is usually convex and carries this inscription.', 'so everything shrinks and objects appear farther away than they are; the article lists distortion and the difficulty of judging distance as the price of a convex mirror. The Physics LibreTexts section "The Driving Mirror" says the passenger-side mirror is usually convex, forms an erect, diminished, virtual image, and carries this inscription.')],
+ },
+ # Nigel Rees 的书不在出处列表里，维基语录才是实际核对到的页面；连载起止按维基百科原文。
+ 'quote-elementary-my-dear-watson': {
+  ('zh','detail'): [
+    ('该书 1910 年 1 月已在杂志上连载，1915 年出书', '该书 1909 年 10 月至 1910 年 2 月在杂志上连载，1915 年出书'),
+    ('1929 年的影片《福尔摩斯归来》，据 Nigel Rees 的《Brewer\'s Famous Quotations》记载，结尾处让福尔摩斯说了这句话', '维基语录记载，1929 年的影片《福尔摩斯归来》——第一部福尔摩斯有声片——结尾处让福尔摩斯说了这句话'),
+  ],
+  ('en','detail'): [("According to Nigel Rees's Brewer's Famous Quotations, the 1929 film The Return of Sherlock Holmes ends with Holmes saying it", 'Wikiquote records that the 1929 film The Return of Sherlock Holmes, the first Sherlock Holmes sound film, ends with Holmes saying it')],
+  # 核到的传播路径只有报刊（QI）、小说（伍德豪斯）和 1929 年影片（维基语录）；「舞台」没有打开过任何出处。
+  ('zh','truth'): [('再经舞台、报刊和电影传开的', '再经报刊、小说和电影传开的')],
+  ('en','truth'): [('then spread by newspaper jokes, a novel, the stage and film.', 'then spread by newspaper jokes, a novel and film.')],
+ },
+ # NASA 原页的顺序是：斯威格特报告 → 洛斯马请重复 → 洛弗尔补充；原稿把后两步写反了。
+ # 维基百科没有写「这句台词由汉克斯说出」，只在信息框里列出他饰演洛弗尔。
+ 'quote-houston-we-have-a-problem': {
+  ('zh','detail'): [
+    ('随后指令长吉姆·洛弗尔（Jim Lovell）接着汇报，说的是主 B 母线欠压（Main B Bus Undervolt），地面通信员杰克·洛斯马（Jack Lousma）请他们重复一遍。', '地面通信员杰克·洛斯马（Jack Lousma）请他们重复一遍，指令长吉姆·洛弗尔（Jim Lovell）接着补充：飞船出了问题，是主 B 母线欠压（Main B Bus Undervolt）。'),
+    ('把台词缩成了「Houston, we have a problem」，由汤姆·汉克斯饰演的洛弗尔说出。', '把台词缩成了「Houston, we have a problem」；片中的洛弗尔由汤姆·汉克斯饰演。'),
+  ],
+  ('en','detail'): [('Commander Jim Lovell followed with details of a main B bus undervolt, and the capsule communicator, Jack Lousma, asked them to repeat.', 'The capsule communicator, Jack Lousma, asked them to say again, and Commander Jim Lovell followed with the detail that they had had a main B bus undervolt.')],
+ },
+ # NHS 的紧急就医清单里还有「免疫功能低下」，原稿漏了一项。
+ 'cranberry-juice-uti': {
+  ('zh','instead'): [('糖尿病患者或使用导尿管者，发热或打寒战', '糖尿病患者、使用导尿管者或免疫功能低下者，发热或打寒战')],
+  ('en','instead'): [('diabetes or a catheter, a high or low temperature', 'diabetes, a catheter or a weakened immune system, a high or low temperature')],
+ },
  # —— 2026-12-16 批次 ——
  # 四条健康条目的 instead 末尾都挂了同一句免责模板；页脚已有免责声明，站内既有条目也不这样写，删掉。
  'ice-water-hurts-stomach': {
@@ -71,8 +116,16 @@ PATCHES = {
 # 已打开出处逐条复核的编辑覆盖；保留原始研究稿便于追溯。
 from pathlib import Path
 REVIEWED = json.loads((Path(__file__).parent / 'review-2026-10-06.json').read_text())
-EXTRA = {}
-SKIP = {'film-drowning-loud-splash'}  # 与现有 drowning-silent 重复
+EXTRA = {
+ # 本条讲的是「已经感染了该怎么办」并列了就医指征，属于医疗参考类。
+ # Play 个人开发者账号不能发布含医疗功能的应用（HANDOVER 第 13 节），Android 包排除 urgent/body，
+ # 所以归到 body，先不随远程内容进 Play 版。网站与 iOS 不受影响；Paul 要放回 life 随时可改。
+ 'cranberry-juice-uti': {'category': 'body'},
+}
+SKIP = {'film-drowning-loud-splash',  # 与现有 drowning-silent 重复
+        'word-wanren-kongxiang'}      # 2026-12-17：教育部修訂本收了宽式释义「形容擁擠、熱鬧的盛況」，
+                                      # 正文自己也承认「用到一般的拥挤场面，也有辞书依据」，
+                                      # 放进「这个词你用错了」站不住（同 登堂入室 的弃用理由）。留稿待 Paul 定。
 URL_FIX = {'http://www.diffordsguide.com/encyclopedia/2292/cocktails/origins-of-the-word-cocktail': 'https://www.diffordsguide.com/encyclopedia/2292/cocktails/origins-of-the-word-cocktail'}
 DROP_SOURCES = {'luxun-coffee-genius': 'http://taozhi.cn/a/96.htm', 'word-qiyue-liuhuo': 'https://dict.revised.moe.edu.tw/search.jsp?md=1&word=%E4%B8%83%E6%9C%88%E6%B5%81%E7%81%AB'}
 ADD_SOURCES = {

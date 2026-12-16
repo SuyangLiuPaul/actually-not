@@ -634,6 +634,256 @@ export const MYTHS_EXTRA: Myth[] = [
     ]
   },
   {
+    "id": "why-lego-brick-hollow-tubes",
+    "category": "why",
+    "belief": "乐高砖底下那几根空心圆柱，只是为了省塑料",
+    "truth": "在 1961 年授权的乐高砖专利里，这些圆管是连接件：每根正好卡在四个凸点围成的方格中央，与凸点互相夹紧，砖才能以各种错位方式拼在一起。",
+    "detail": "这项专利是美国专利 US 3,005,282《玩具积木》，发明人是丹麦的戈弗雷德·基尔克·克里斯蒂安森（Godtfred Kirk Christiansen），申请日 1958 年 7 月 28 日，1961 年 10 月 24 日授权，丹麦优先权日是 1958 年 1 月 28 日。说明书开头写明主要目的：提供改进的连接方式，把积木以任何想要的相对位置夹在一起，从而拼出种类繁多的组合。\n\n结构上，砖顶是一排凸点（专利称「主要凸起」），砖内部是空腔，腔里立着「次要凸起」，也就是那些圆管。圆管的位置有讲究：它们与四个凸点围成的正方形的中心同轴，截面刚好与这四个凸点的截面相切。说明书还说，此前已知的空心砖虽然也有内部凸起，但内部凸起与外面的凸点同轴；新设计与之不同。拼合时，一根圆管被相邻那块砖的四个凸点夹住，或者一对凸点被一根圆管与侧壁夹住。圆管上还可以开纵向的细缝，说明书说这样能增强夹紧效果。\n\n说明一下范围：这里引的是 1958 年的专利文本，量产产品的细节后来可能有改进。专利正文没有提到省料这个理由，它给出的设计理由是夹紧和拼法多样。",
+    "origin": "砖底是空的，里面立着一排圆柱，看上去很像注塑件为了省料而掏空。这是一种合理推断，没有查到明确的最早说法。",
+    "instead": "下次把乐高砖翻过来，看看中间那些圆管：它们是砖与砖之间的「夹子」，和上面的凸点配对工作。想知道一个小零件为什么长这样，翻专利往往比猜更快。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Christiansen / Interlego A.G., 美国专利 US 3,005,282《Toy Building Brick》 1961 —— 凸点与内部圆管的夹紧结构",
+        "url": "https://patents.google.com/patent/US3005282A/en"
+      }
+    ]
+  },
+  {
+    "id": "why-convex-mirror-closer-warning",
+    "category": "why",
+    "belief": "右侧后视镜上那行「物体比看起来更近」，只是厂家免责的套话",
+    "truth": "在美国联邦机动车安全标准里，用凸面镜当副驾侧后视镜就必须刻这句话。凸面镜换来更宽的视野，代价是影像缩小，看着比实际更远，所以才要提醒。",
+    "detail": "美国联邦机动车安全标准第 111 号（FMVSS 111，联邦法规 49 CFR 571.111）规定，乘用车副驾侧的外后视镜可以用等倍镜，也可以用凸面镜。凡是用凸面镜满足这一要求的，镜面下缘必须永久、不可擦除地标出「Objects in Mirror Are Closer Than They Appear」，字高在 4.8 到 6.4 毫米之间；标准还规定凸面镜的平均曲率半径要在 889 到 1,651 毫米之间。\n\n光学上的原因不神秘。凸面镜成的是正立、缩小的虚像。《Plus》杂志的科普文章提到，一面普通平面外后视镜的视野只有大约 15 到 20 度宽；做成凸面就能把更多后方景物挤进同样大小的镜子，景物自然变小，镜中的东西看上去就比实际更远；文章把失真和距离难以判断列为凸面镜的代价。物理学教材《Geometric Optics》的「The Driving Mirror」一节也写到，副驾侧镜通常是凸面镜，成的是正立、缩小的虚像，镜上刻着这行警告。\n\n这里引的是美国的联邦标准，其他国家和地区的后视镜规定各有不同，不一定要求同样的文字。",
+    "origin": "这行字确实长得像各种产品上的「小心烫伤」式免责声明，所以不少人顺手这样理解。但它的内容是一条光学事实，并且在美国由标准明文要求。",
+    "instead": "开车前先把副驾侧镜调好，并记住：凸面镜给的是宽视野，距离感要自己多留余量。变道前除了看镜子，再扫一眼盲区和转头确认，是更稳妥的习惯。",
+    "stakes": "risky",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "U.S. eCFR, 49 CFR 571.111 (FMVSS 111) —— 副驾侧镜可用凸面镜；凸面镜须标注警告语、曲率半径范围",
+        "url": "https://www.ecfr.gov/current/title-49/section-571.111"
+      },
+      {
+        "label": "Marianne Freiberger, Plus magazine 2012 —— Watch out, it's behind you!（平面镜视野仅 15–20 度；凸面镜视野更宽但影像更小）",
+        "url": "https://plus.maths.org/content/watch-out-its-behind-you"
+      },
+      {
+        "label": "Jeremy Tatum, Geometric Optics, Physics LibreTexts —— 3.1 The Driving Mirror",
+        "url": "https://phys.libretexts.org/Bookshelves/Optics/Geometric_Optics_(Tatum)/03%3A_Optical_Instruments/3.01%3A_The_Driving_Mirror"
+      }
+    ]
+  },
+  {
+    "id": "film-meteorite-lands-red-hot",
+    "category": "film",
+    "belief": "电影里陨石砸落地面时通红滚烫，冒着烟，谁碰谁被烫伤",
+    "truth": "陨石落地时通常是冷的，最多略温。穿过大气时只熔化最外面薄薄一层，热量来不及传进岩石内部，有些刚落下的陨石表面甚至结过霜。",
+    "detail": "华盛顿大学圣路易斯分校的陨石学者伦迪·科罗泰夫（Randy Korotev）在他的陨石信息网站上写得很直接：陨石落地时是冷的，或者稍微有点温，但不会烫。原因有几条：陨石来自寒冷的太空；穿过大气时外表面确实熔化（亚利桑那大学月球与行星实验室的页面说外层温度可达约 1000 摄氏度），但熔化的物质不断被吹走，热量难以深入；岩石本身又是热的不良导体；陨石在离地面大约 7 英里（约 11 公里）高处就不再发光，之后穿过的空气并不热。他还提到，有些刚落下的陨石外表曾被报告结霜。\n\n国际陨石学会的网页同样提醒：陨石不会发光，摸上去也不会异常发热，并说这与电影和小说里流传的形象相反。西得克萨斯农工大学的物理学副教授克里斯托弗·贝尔德（Christopher Baird）引用陨石学教材的说法：穿越大气只需大约一分钟，而石头甚至铁的热传导要慢得多，所以大气加热不会显著影响陨石内部。\n\n需要留余地：熔壳本身可能短暂偏温，科罗泰夫记录过一例，发现者觉得内部冰凉，带熔壳的侧面略温，温度很快就消退。这里讨论的是可以捡起来的陨石；足以砸出大型撞击坑的巨大天体是另一回事，不在此列。",
+    "origin": "流星划过天空时的火球画面太醒目，影视作品顺势把它延伸到落地之后：红光、浓烟、焦土。没有查到某一部电影是这个画面的源头，这是一种合理推断。",
+    "instead": "看电影时可以记一句：天上燃烧的火球，落到地上的往往是一块冰凉的黑石头，外面裹着一层薄薄的、像玻璃一样发亮的黑色熔壳。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Randy L. Korotev, Washington University in St. Louis, Some Meteorite Information —— Hot rock",
+        "url": "https://sites.wustl.edu/meteoritesite/items/hot-rock"
+      },
+      {
+        "label": "The Meteoritical Society —— Meteorites（不会发光，摸上去也不会异常发热）",
+        "url": "https://meteoritical.org/meteorites"
+      },
+      {
+        "label": "Christopher S. Baird, Science Questions with Surprising Answers 2012 —— What makes meteorites so hot that you can't touch them?",
+        "url": "https://wtamu.edu/~cbaird/sq/2012/12/13/what-makes-meteorites-so-hot-that-you-cant-touch-them/"
+      },
+      {
+        "label": "University of Arizona Lunar and Planetary Laboratory —— Meteorite Physical Characteristics（熔壳的形成）",
+        "url": "https://lpl.arizona.edu/outreach/meteorites/meteorite-physical-characteristics"
+      }
+    ]
+  },
+  {
+    "id": "film-jurassic-park-raptor-real-velociraptor",
+    "category": "film",
+    "belief": "《侏罗纪公园》里那种大个头、满身鳞片的迅猛龙，就是真实的迅猛龙",
+    "truth": "真实的迅猛龙大约火鸡大小，前臂骨上有羽毛附着的痕迹；电影里的那种体型，更接近它的近亲恐爪龙（Deinonychus）。",
+    "detail": "伦敦自然史博物馆（NHM）的资料说，真实的迅猛龙大小与一只火鸡差不多，电影里的明星更像近亲恐爪龙。美国自然历史博物馆 2007 年提供给 ScienceDaily 的材料给出的数字是：体长约 5 英尺（约 1.5 米），体重约 30 磅（约 14 公斤），不同研究的估计会有出入。\n\n羽毛方面有直接的化石证据。2007 年，特纳（Alan Turner）、马科维茨基（Peter Makovicky）和诺雷尔（Mark Norell）在《科学》杂志报告：蒙古迅猛龙（Velociraptor mongoliensis）的前臂骨上有羽茎瘤（quill knobs），这是次级飞羽附着的位置，是羽毛存在的直接证据，而它是一种不会飞的恐龙。自然史博物馆的恐龙专家苏茜·梅德门特（Susie Maidment）博士说，1993 年人们确实以为迅猛龙和恐爪龙是裸露的样子，但此后发现了大量带羽毛的恐龙，现在可以肯定它们身上覆盖着羽毛。要留一点余地：羽茎瘤直接证明的是前臂有羽毛，全身覆羽的程度是根据这一证据和有完整羽毛化石的近亲推出来的。\n\n电影的原型来自一个当年的少数派观点。科普作者达伦·诺什（Darren Naish）在《科学美国人》博客里写道，小说作者克莱顿采用了格雷戈里·保罗（Greg Paul）1988 年书中的意见，把恐爪龙归并进迅猛龙属，所以影片里的「迅猛龙」其实是稍微放大的恐爪龙。他同时指出，片中没有羽毛符合当年的主流观点。",
+    "origin": "1990 年的小说和 1993 年的电影让「迅猛龙」这个名字家喻户晓，片中动物的体型取自当年的一个少数派分类意见；一身鳞片的外形则来自当时对恐龙的主流想象。此后二十多年的化石发现改写了这幅图景，但银幕形象已深入人心。",
+    "instead": "下次听到「迅猛龙」，可以想象一只火鸡大小、前肢披着长羽毛的动物。电影里那种更大的猎手，对应的是恐爪龙，而且按今天的认识，它也很可能是有羽毛的。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Natural History Museum, London —— Velociraptor facts（火鸡大小，有羽毛）",
+        "url": "https://www.nhm.ac.uk/discover/velociraptor-facts.html"
+      },
+      {
+        "label": "Natural History Museum, London —— Debunking dinosaur myths and movie misconceptions",
+        "url": "https://www.nhm.ac.uk/discover/debunking-dinosaur-myths-and-movie-misconceptions.html"
+      },
+      {
+        "label": "Turner, Makovicky & Norell, Science 2007 —— Feather quill knobs in the dinosaur Velociraptor（PubMed 摘要）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17885130/"
+      },
+      {
+        "label": "Darren Naish, Scientific American Tetrapod Zoology —— 25 Years after Jurassic Park, Part 1",
+        "url": "https://www.scientificamerican.com/blog/tetrapod-zoology/25-years-after-jurassic-park-part-1/"
+      },
+      {
+        "label": "ScienceDaily 2007 —— Velociraptor had feathers（体长与体重）",
+        "url": "https://www.sciencedaily.com/releases/2007/09/070920145402.htm"
+      }
+    ]
+  },
+  {
+    "id": "quote-elementary-my-dear-watson",
+    "category": "quote",
+    "belief": "「很简单，我亲爱的华生。」（Elementary, my dear Watson）——夏洛克·福尔摩斯",
+    "truth": "在柯南·道尔写的 56 篇短篇和 4 部长篇里，福尔摩斯从没有完整地说过这句话；它是后人把原著里的两个说法拼到一起，再经报刊、小说和电影传开的。",
+    "detail": "最接近的一处在《弯腰人》（1893 年 7 月刊于《海滨杂志》）里。福尔摩斯深夜来访，猜中华生当天很忙，华生惊叹「太棒了」，福尔摩斯回的只有一个词：「Elementary」，随后解释推理过程。「my dear Watson」出现在上一段他的话里，两个说法隔着一段对话，顺序也是反的。另一处常被联想的是《巴斯克维尔的猎犬》（1901 年），福尔摩斯说的是「Interesting, though elementary」。\n\n完整的一句话要晚得多才在印刷品里露面。语源查证网站 Quote Investigator 追到的最早完全吻合的用例，是 1908 年 2 月 27 日伦敦《环球报》；1909 至 1911 年间美国报纸已把它当成一句现成的俏皮话使用。伍德豪斯的小说《Psmith, Journalist》第 19 章里，主角 Psmith 嘟囔「Elementary, my dear Watson, elementary」，该书 1909 年 10 月至 1910 年 2 月在杂志上连载，1915 年出书。维基语录记载，1929 年的影片《福尔摩斯归来》——第一部福尔摩斯有声片——结尾处让福尔摩斯说了这句话，此后它与福尔摩斯的形象牢牢绑在一起。\n\n谁最先把两句话拼在一起，目前查不出来，所以这里只能说「最早能查到」的是哪一年，不能断言是某个人发明的。",
+    "origin": "福尔摩斯确实常把自己的结论称为「elementary」，也常称呼华生为「my dear Watson」，读者记忆里这两个习惯很容易合成一句。20 世纪初的报刊戏仿把它写成现成句子，1915 年前后的小说、后来的电影再把它固定下来。Quote Investigator 的判断是，这句话由读者对原著的记忆演变而来，造句的人没有查到。",
+    "instead": "引用时可以说「这是后人概括的福尔摩斯口头禅」。想引原著，就引《弯腰人》里那个单独的「Elementary」，并注明出处；也可以直接写「福尔摩斯式的名句」，让读者知道它出自流行文化，道尔的原文里没有。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Project Gutenberg, Arthur Conan Doyle, The Memoirs of Sherlock Holmes（含《弯腰人》全文）",
+        "url": "https://gutenberg.org/cache/epub/834/pg834-images.html"
+      },
+      {
+        "label": "Quote Investigator, 2016 —— Elementary, My Dear Watson（最早用例时间线）",
+        "url": "https://quoteinvestigator.com/2016/07/14/watson/"
+      },
+      {
+        "label": "Wikiquote —— Sherlock Holmes 条目（原著中没有完整句，伍德豪斯与 1929 年影片）",
+        "url": "https://en.wikiquote.org/wiki/Sherlock_Holmes"
+      },
+      {
+        "label": "Project Gutenberg, P. G. Wodehouse, Psmith, Journalist（第 19 章）",
+        "url": "https://gutenberg.org/cache/epub/2607/pg2607-images.html"
+      },
+      {
+        "label": "Wikipedia —— Psmith, Journalist（连载与出版时间）",
+        "url": "https://en.wikipedia.org/wiki/Psmith,_Journalist"
+      }
+    ]
+  },
+  {
+    "id": "quote-houston-we-have-a-problem",
+    "category": "quote",
+    "belief": "「休斯敦，我们有麻烦了。」（Houston, we have a problem）——阿波罗 13 号宇航员",
+    "truth": "飞船上的真实通话是过去完成式的「Houston, we've had a problem here」，意思是「我们刚遇到了问题」；现在时的「we have a problem」是 1995 年电影的台词。",
+    "detail": "美国国家航空航天局（NASA）的历史页面记载，阿波罗 13 号飞行约 55 小时时，氧气罐发生故障，指令舱驾驶员杰克·斯威格特（Jack Swigert）先向地面报告：「Okay, Houston, we've had a problem here。」地面通信员杰克·洛斯马（Jack Lousma）请他们重复一遍，指令长吉姆·洛弗尔（Jim Lovell）接着补充：飞船出了问题，是主 B 母线欠压（Main B Bus Undervolt）。洛弗尔在 NASA 出版的《阿波罗登月之旅》第 13 章里也把这章命名为「Houston, We've Had a Problem」。\n\n维基百科的条目指出，1995 年朗·霍华德执导的电影《阿波罗 13 号》把台词缩成了「Houston, we have a problem」；片中的洛弗尔由汤姆·汉克斯饰演。据条目转述，编剧威廉·布罗伊尔斯认为原话的过去完成式听起来不够紧张，似乎事情已经过去，现在时则让人感到危机正在发生。\n\n两种说法意思相差不大，在日常口语里怎么说都行。值得知道的只是：电影为了戏剧效果改过台词，真实通话要平静得多。",
+    "origin": "电影台词比原话更短、更有冲击力，上映后广为引用，并逐渐取代了真实记录里的说法。维基百科还提到，现在时的改写在电影之前已经零星出现过，所以电影更像是把它推到了最广的受众面前。",
+    "instead": "引用真实通话，可以写「Houston, we've had a problem」，中文译成「休斯敦，我们刚遇到了问题」。如果说的是电影里的那一句，就标明「电影《阿波罗 13 号》台词」。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "NASA, 2020 —— 50 Years Ago: “Houston, We’ve Had a Problem”",
+        "url": "https://www.nasa.gov/history/houston-weve-had-a-problem/"
+      },
+      {
+        "label": "NASA SP-350, James A. Lovell, Apollo Expeditions to the Moon, 第 13 章 —— Houston, We've Had a Problem",
+        "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-13-1.html"
+      },
+      {
+        "label": "Wikipedia —— Houston, we have a problem（原话与电影台词的差别）",
+        "url": "https://en.wikipedia.org/wiki/Houston,_we_have_a_problem"
+      }
+    ]
+  },
+  {
+    "id": "origin-cinco-de-mayo-independence-day",
+    "category": "origin",
+    "belief": "5 月 5 日的 Cinco de Mayo 是墨西哥的独立日",
+    "truth": "Cinco de Mayo 纪念的是 1862 年 5 月 5 日的普埃布拉战役，墨西哥军队击败了入侵的法国军队；墨西哥独立日是 9 月 16 日。",
+    "detail": "据 History.com，5 月 5 日纪念的是 1862 年的普埃布拉战役：由出生在得克萨斯的伊格纳西奥·萨拉戈萨将军率领的墨西哥军队，打败了装备更好的法军。墨军人数估计在 2000 到 5000 之间，学界对数字有争议，法军约 6000 人；法军阵亡近 500 人，墨军不到 100 人。墨西哥独立日则在 9 月 16 日，纪念 1810 年米格尔·伊达尔戈发出反抗西班牙殖民统治的号召，比普埃布拉战役早了 50 多年。\n\n在墨西哥国内，这一天主要在普埃布拉州庆祝，有阅兵和战役重演，并不是全国性的法定假日，不少墨西哥人把它当作普通的一天。国家地理的文章称它在墨西哥只是零星庆祝，主要在普埃布拉和少数大城市。\n\n美国的情况大不相同。据国家地理，这个节日在 20 世纪 50 至 60 年代逐渐流行，部分得益于美国当时的睦邻政策；60 年代奇卡诺运动的参与者把它当作增强墨西哥裔自豪感的节日；到 80 年代商业推广兴起，企业瞄准日益壮大的拉美裔年轻消费群，它又成了许多人聚会的日子。",
+    "origin": "这一天在美国比在墨西哥热闹得多，名字又只写着日期，而墨西哥最大的节日在外人看来自然是独立日，两件事就很容易被合并。这一点是合理推断，没有哪份资料专门考证过误传的起点。",
+    "instead": "说「Cinco de Mayo 纪念 1862 年的普埃布拉战役」；说到墨西哥独立日，写 9 月 16 日。向墨西哥朋友问候时，也可以先问问他们家乡怎么过这一天，往往会得到比节日派对更有意思的答案。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "History.com —— Cinco de Mayo",
+        "url": "https://www.history.com/topics/holidays/cinco-de-mayo"
+      },
+      {
+        "label": "National Geographic —— Why Cinco de Mayo is celebrated more in the U.S. than Mexico",
+        "url": "https://www.nationalgeographic.com/history/article/cinco-de-mayo-history"
+      }
+    ]
+  },
+  {
+    "id": "cranberry-juice-uti",
+    "category": "body",
+    "belief": "得了膀胱炎，赶紧喝蔓越莓汁就能好",
+    "truth": "迄今没有找到检验「蔓越莓治疗尿路感染」的随机试验；它的证据在预防，而且只限于部分人群。",
+    "detail": "2023 年 12 月发表的 Cochrane 综述专门评价「蔓越莓用于治疗尿路感染」：检索到 2023 年 8 月 1 日，没有找到一项符合纳入标准的随机对照试验（7 项研究因设计不符、混合干预或没有相关结局而排除，另有 1 项进行中、状态不明）。作者的结论是，目前没有高质量证据表明它对治疗有效。这是「证据空白」，并不等于「试过了，没用」。\n\n预防是另一半故事。2023 年 11 月更新的 Cochrane 综述纳入 50 项研究、8857 名受试者。其中 26 项（6211 人）可以合并，蔓越莓制品使有症状且经培养确认的尿路感染风险降低（RR 0.70，95% 区间 0.58–0.84，中等确定性，但研究间差异较大，I² = 69%）。分人群看：反复发作尿路感染的女性 RR 0.74（0.55–0.99；8 项，1555 人），儿童 RR 0.46（0.32–0.68；5 项，504 人），因医疗操作而容易感染的人 RR 0.47（0.37–0.61；6 项，1434 人）。\n\n同一篇综述里也有没看到好处的人群：养老机构的老年人（RR 0.93，0.67–1.30；3 项，1489 人）、孕妇（RR 1.06，0.75–1.50；3 项，765 人）、因神经源性膀胱而排尿不尽的成年人（RR 0.97，0.78–1.19；3 项，464 人，低确定性）。与抗生素直接比较的 2 项研究（385 人）没有看出差别（RR 1.03，0.80–1.33）；果汁与片剂、不同剂量之间哪个更好，证据确定性很低，说不清。胃肠道不适与对照组相比可能没有差别（RR 1.33，1.00–1.77）。\n\n要留余地：这些结论针对「预防再次感染」，对象是特定人群，不能反过来推成「已经感染了喝一喝就好」。英国国民保健署（NHS）的页面也写明：蔓越莓制品可能帮助经常复发的人预防膀胱感染，但没有证据表明它能缓解症状或治疗已经开始的感染。",
+    "origin": "Cochrane 综述的背景部分写到：蔓越莓含原花青素（PAC），可抑制某类大肠杆菌黏附在膀胱内壁的上皮细胞；蔓越莓制品已被广泛用于预防（和治疗）尿路感染几十年。「预防有一些证据」这半句，传着传着很容易滑成「得了就喝」。",
+    "instead": "出现尿路感染症状时，别把蔓越莓汁当成治疗。NHS 列出应尽快联系医生或 111 的情形：男性、65 岁以上、15 岁以下儿童、孕妇、糖尿病患者、使用导尿管者或免疫功能低下者，发热或打寒战，下腹痛或肋骨下方背痛，尿里有血，经常复发，或症状迅速加重、48 小时内没有好转。如果是反复发作、想把蔓越莓当预防手段，可以和医生商量；它含糖可能较多，NHS 还提到孕期要先问医生，服用华法林的人应避免。",
+    "stakes": "risky",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Jepson, Mihaljevic & Craig, Cochrane Database Syst Rev 2023;12:CD001322 —— 蔓越莓治疗尿路感染（没有找到符合条件的随机试验）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38096261/"
+      },
+      {
+        "label": "Williams et al., Cochrane Database Syst Rev 2023;11:CD001321 —— 蔓越莓预防尿路感染（50 项研究，8857 人）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37947276/"
+      },
+      {
+        "label": "英国国民保健署 NHS —— 尿路感染（UTI）：何时就医；蔓越莓制品",
+        "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/"
+      }
+    ]
+  },
+  {
+    "id": "bed-rest-back-pain",
+    "category": "move",
+    "belief": "腰扭了、闪到腰，最好在床上躺几天",
+    "truth": "对急性腰痛，随机试验里「建议卧床」并不比「建议保持活动」好，后者还略占优势；坐骨神经痛两者差不多。",
+    "detail": "Cochrane 综述 2010 年发表（检索至 2009 年 5 月），汇总 10 项随机试验，比较「建议卧床休息」和「建议保持活动」。急性腰痛方面，2 项试验（共 401 人）显示建议保持活动在疼痛缓解（标准化均数差 0.22，95% 区间 0.02–0.41）和功能状态（0.29，0.09–0.49）上有小幅优势。坐骨神经痛方面，中等质量证据显示两种建议在疼痛（-0.03，-0.24–0.18）和功能（0.19，-0.02–0.41）上差别不大。与做运动或理疗相比，低质量证据（急性腰痛 3 项试验共 931 人；坐骨神经痛 1 项试验 250 人）也没有看出明显差别。\n\n所以准确的说法是：卧床没有显示出好处，保持活动略好一点，幅度不大。另一方面，这篇综述对急性腰痛的优势只有中等质量证据，作者自己写明「进一步研究很可能改变我们对效果估计的信心」。比较的对象是医生给的「建议」，「保持活动」指尽量照常做日常的事，没有说要硬撑着练。\n\n这些研究针对的是急性腰痛和坐骨神经痛，不能推到骨折、感染、肿瘤等原因引起的背痛。英国 NHS 的页面同样建议尽量继续日常活动、不要长时间卧床，并列出了需要立即就医的情形：双腿疼痛、刺痛、无力或麻木，生殖器或肛门周围失去感觉，大小便出现变化（如排尿困难），胸痛，严重意外之后出现的背痛；背痛同时觉得发热、发冷、浑身不适，或疼痛突然加剧、迅速加重，也要尽快联系医生。在家处理几周没有好转、影响日常事务、夜里更重、伴有不明原因的体重下降或背部出现肿块的，应约诊。",
+    "origin": "一动就痛，身体本能地想躺下不动，这个反应很自然。Cochrane 综述的背景部分提到，急性腰痛是全科门诊的常见原因，「卧床」和「保持活动」哪种建议更好，长期有争论，这也是它被拿来做随机试验的原因。",
+    "instead": "腰痛发作的头几天，累了躺一会儿没问题，研究提示的是别把「长时间卧床」当成治疗；能走动就照常做些日常的事，幅度以不加重疼痛为度。如果出现双腿麻木无力、会阴部发麻、大小便异常、发热不适、受过重伤，或者疼痛几周不见好、夜里加重，就属于要去看医生的情形，别在家硬扛。",
+    "stakes": "wasteful",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Dahm, Brurberg, Jamtvedt & Hagen, Cochrane Database Syst Rev 2010;(6):CD007612 —— 急性腰痛和坐骨神经痛：建议卧床 vs 建议保持活动",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20556780/"
+      },
+      {
+        "label": "英国国民保健署 NHS —— 背痛：保持活动、何时就医",
+        "url": "https://www.nhs.uk/conditions/back-pain/"
+      }
+    ]
+  },
+  {
+    "id": "multivitamin-insurance",
+    "category": "eat",
+    "belief": "每天一粒复合维生素，等于给健康上了一份保险",
+    "truth": "对没有缺乏症的健康成年人，维生素和矿物质补充剂在预防心血管病、癌症和死亡上基本看不到益处；复合维生素本身，美国预防服务工作组评的是「证据不足，无法判断」。",
+    "detail": "2022 年发表的、为美国预防服务工作组（USPSTF）做的证据综述，纳入 84 项研究（共 73.98 万人），对象是没有已知维生素或矿物质缺乏、也没有心血管病或癌症的成年人。复合维生素在 4 项随机试验（48,859 人）里与较低的任何癌症发病率相关（OR 0.93，95% 区间 0.87–0.99；证据充分的试验里绝对风险差约 -0.2% 到 -1.2%），在 2 项试验（36,052 人）里与较低的肺癌发病率相关（OR 0.75，0.58–0.95）；但作者强调这些证据有重要局限。\n\n单一补充剂的结果更明确。β-胡萝卜素（含或不含维生素 A）在 4 项试验（94,830 人）里与肺癌风险升高相关（OR 1.20，1.01–1.42），在 5 项试验（94,506 人）里与心血管死亡升高相关（OR 1.10，1.02–1.19），在肺癌高危人群中尤其值得警惕。维生素 D 与全因死亡（OR 0.96，0.91–1.02；27 项试验，117,082 人）、心血管事件和癌症都没有显著关联；维生素 E 也没有（全因死亡 OR 1.02，0.97–1.07；9 项试验，107,772 人）。有限的证据提示，一些补充剂可能带来更高的严重风险（维生素 A 与髋部骨折、维生素 E 与出血性卒中、维生素 C 和钙与肾结石）。\n\nUSPSTF 据此在同年的推荐声明里建议不要用 β-胡萝卜素或维生素 E 预防心血管病和癌症（D 级），对复合维生素则表示「证据不足以判断利弊」（I 声明）。「证据不足」和「已证明无效」是两回事：这里没有说复合维生素有害，只是没有可靠证据说明它能带来好处。\n\n要留余地：声明针对的是社区居住的非孕期成年人，看的结局是心血管病、癌症和死亡。已被诊断出缺乏某种营养素的人、孕期人群、医生因为具体情况开了补充剂的人，不在这些结论范围内。",
+    "origin": "USPSTF 声明引用美国调查数据：52% 的成年人在过去 30 天用过至少一种膳食补充剂，31% 用过复合维生素矿物质；最常见的理由是增进整体健康、填补饮食里的营养缺口。炎症和氧化应激在心血管病和癌症里确实起作用，补充剂也被设想有抗炎、抗氧化的作用，于是「吃了总比不吃强」听起来很合理。",
+    "instead": "想靠一粒复合维生素预防心脏病或癌症，目前找不到可靠的收益证据，也就谈不上「保险」。证据最明确的是少数几种大剂量单品：β-胡萝卜素和维生素 E 被 USPSTF 建议不要用于预防，吸烟者等肺癌高危人群尤其要避开 β-胡萝卜素。如果已经确诊缺乏、正在孕期，或者医生因病情建议补充，就按医生的方案来，上面的结论不适用于这些情形。",
+    "stakes": "wasteful",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "O'Connor et al., JAMA 2022;327(23):2334-2347 —— 维生素和矿物质补充剂用于心血管病与癌症一级预防：为 USPSTF 做的更新证据综述",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35727272/"
+      },
+      {
+        "label": "US Preventive Services Task Force, JAMA 2022;327(23):2326-2333 —— 维生素、矿物质和复合维生素补充剂预防心血管病与癌症：推荐声明",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35727271/"
+      }
+    ]
+  },
+  {
     "id": "film-silencer",
     "category": "film",
     "belief": "枪装上消音器，开火就只剩一声轻轻的「噗」，旁人什么也听不见",
