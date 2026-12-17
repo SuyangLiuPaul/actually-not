@@ -746,6 +746,178 @@ export const MYTHS_EN_EXTRA: Record<string, MythText> = {
       }
     ]
   },
+  "why-tyre-grooves-water-not-dry-grip": {
+    "belief": "The grooves in a tyre's tread are there to help it grip the road",
+    "truth": "The grooves mainly carry water out from between the tyre and the road. On a dry surface a smooth slick puts more rubber on the road, which is why racing cars and MotoGP bikes use them.",
+    "detail": "MotoGP's own explainer says its slick tyres have no tread or grooves at all; on a dry track, tread reduces the area of rubber touching the surface and so reduces grip, while a slick puts the maximum possible area of rubber on the track. It adds that the \"one purpose\" of grooves is to channel water away from the contact patch and prevent aquaplaning, and that slicks are dangerous in the wet because their smooth surface cannot displace the water film. Pirelli's F1 article says the same from the racing side: slicks have no tread pattern to give optimal contact between rubber and road, but they cannot make water disappear, while the channels on wet-weather tyres do the dispersing. Its figure is that at 300 km/h a single intermediate tyre can disperse around 35 to 40 litres of water per second.\n\nRoad cars are a different case, and racing tyres are no model for them. Continental says a new tyre can disperse up to 30 litres of water a second at 50 mph, and that the main job of the tread pattern is to expel water. In its braking tests, a tyre worn to the 1.6 mm legal limit needed 6.8 metres more to stop than a full 8 mm tyre, against only 2.2 metres more at 3 mm, and the risk of hydroplaning rises sharply beyond that point. So the lesson here is that tread earns its keep in the wet. It does not mean a worn tyre is fine on a dry road.\n\nOne caution: grip does not come from contact area alone. Rubber compound, tyre temperature and road surface all play a part, and the sources above do not go into any of that. The claims here are limited to sealed roads and to what these published sources say.",
+    "origin": "Tread looks a lot like the grippy sole of a boot, so people reasonably carry the idea across and assume deeper grooves bite harder. We could not find where the explanation first appeared.",
+    "instead": "Think of tread as a drainage system. It does its work in the rain, and once it is worn close to the legal limit, wet stopping distances grow noticeably. Check tread depth against your vehicle handbook and local rules.",
+    "sources": [
+      {
+        "label": "MotoGP.com, Why Do MotoGP Bikes Use Slick Tyres? The Science Behind Racing Rubber — slicks have no grooves; grooves exist only to clear water",
+        "url": "https://www.motogp.com/en/blog-articles/why-do-motogp-bikes-use-slick-tyres-the-science-behind-racing-rubber/1089039"
+      },
+      {
+        "label": "Pirelli, When it's time to change from slick to wet tyres in Formula 1 — slick contact and intermediate water dispersal",
+        "url": "https://www.pirelli.com/global/en-ww/race/racingspot/formula-1/when-it-s-time-to-change-from-slick-to-wet-tyres-in-formula-1-52943/"
+      },
+      {
+        "label": "Continental Tyres UK, Aquaplaning — tread depth, water dispersal and braking tests",
+        "url": "https://www.continental-tyres.co.uk/b2c/tyre-knowledge/aquaplaning/"
+      },
+      {
+        "label": "Tyresafe, Wet Traction — wet grip depends on grooves clearing water from the footprint",
+        "url": "https://www.tyresafe.org/tyre-testing/wet-traction/"
+      }
+    ]
+  },
+  "why-left-pedal-reverse-thread": {
+    "belief": "A bicycle's left pedal has a reverse thread because the pedal spins on its spindle and bearing friction would drag a normal thread loose",
+    "truth": "The reverse thread works against precession. In engineer Jobst Brandt's account, the downward pedalling load circles the pedal spindle and would slowly unscrew a right-hand-threaded left pedal. Sheldon Brown's page says bearing friction would itself tend to unscrew a pedal threaded that way, so friction does not explain the reverse thread.",
+    "detail": "The explanation comes from an article by the American engineer Jobst Brandt, \"Left Hand Threads\", hosted on Sheldon Brown's cycling site and cited by Wikipedia's entry on mechanical precession. It says the left pedal gets a left-hand thread because the mostly downward pedalling force effectively rotates about the spindle as the crank turns. Under load the threaded joint deforms slightly, enough to allow micro-motion, much like a round object rolling inside a ring, and that effect is called precession. Brandt writes that precession forces are strong enough that no thread-locking glue, short of welding, will stop them.\n\nSheldon Brown's pedals page addresses the usual misunderstanding head-on. The right pedal has a normal thread and the left pedal has a left (reverse) thread, and he says bearing friction would in fact tend to unscrew pedals threaded that way. What actually loosens them is precession. So the intuitive idea that the spinning pedal drags itself loose points the wrong way.\n\nTwo extra notes. Brandt says left-hand threads on bicycles appear mainly in three places: left pedals, the right-side bottom bracket bearing cups and freewheel cones. He also says a conical seat of the kind used on car wheels could have solved this on pedals too, and that the conical spindle face and crank eye matter mainly against fretting of the pedal eye, which he calls a worse problem than unscrewing. These are expert articles from the cycling world, not peer-reviewed papers.",
+    "origin": "The pedal visibly spins, so it feels natural to think the spin shakes it loose and that a reverse thread cancels it. We could not find who first said this; we only know Sheldon Brown's page sets out to correct that instinct.",
+    "instead": "When fitting pedals, tighten the right one in the usual direction and the left one the opposite way. The reverse thread is an engineering fix for the load, not a quirk. To understand why a screw is threaded as it is, start by asking what forces act on it.",
+    "sources": [
+      {
+        "label": "Jobst Brandt, Left Hand Threads — precession loosens the left pedal, so it takes a left-hand thread (hosted on Sheldon Brown's site)",
+        "url": "https://www.sheldonbrown.com/brandt/left.html"
+      },
+      {
+        "label": "Sheldon Brown, Bicycle Pedals — bearing friction is not what unscrews pedals; precession is",
+        "url": "https://www.sheldonbrown.com/pedals.html"
+      },
+      {
+        "label": "Wikipedia, Precession (mechanical) — pedals as a worked example, citing Brandt",
+        "url": "https://en.wikipedia.org/wiki/Precession_(mechanical)"
+      }
+    ]
+  },
+  "film-avalanche-shout": {
+    "belief": "In the movies, a shout or a gunshot is enough to set off an avalanche",
+    "truth": "Researchers at Switzerland's SLF concluded that the pressure from shouting or ordinary loud noise is about two orders of magnitude below known effective triggers, so sound can be ruled out as a trigger.",
+    "detail": "The conclusion comes from Benjamin Reuter and Jürg Schweizer of the WSL Institute for Snow and Avalanche Research SLF in Davos, in a 2009 International Snow Science Workshop paper, \"Avalanche Triggering by Sound: Myth and Truth\". Its abstract opens by calling noise-triggered avalanches a popular myth. The authors compare sound, sonic booms from low-flying military aircraft, and explosives, which produce high pressures and high rates of acceleration. Shouting or loud noise produces pressure amplitudes of only a few pascals, at least about two orders of magnitude below known effective triggers, so they rule out triggering by sound.\n\nThe Swiss magazine Powderguide, summarising the study, gives numbers: about 2 Pa for a loud scream and about 20 Pa for a jet plane, while a skier puts a dynamic load of roughly 200 to 1200 Pa on the snow. It adds that blast-range calculations assume at least about 1500 Pa. A person walking onto the slope presses on it far harder than a voice can.\n\nA little room for nuance: sonic booms have been tested, though only a few times. In a 1972 study, explosives simulating a sonic boom triggered avalanches in 3 of 4 cases, but at loads well over 500 Pa, and in another series of flights only a few small loose-snow avalanches appeared on 1 of 20 flights. Powderguide says it knows of no confirmed avalanche definitely triggered by a sonic boom. Either way, a human voice is nowhere near. What counts is the load on the snow, and a skier's own weight is a common trigger.",
+    "origin": "Films and comics often use a shout setting off an avalanche to build suspense. We did not check which work first did it. What we can confirm is that the 2009 paper calls the idea a popular myth.",
+    "instead": "In the mountains, the thing to watch is how stable the snowpack is, how steep the slope is and your own weight. Speaking loudly will not bring a slope down. Read the local avalanche forecast before you go, which is worth far more than whispering.",
+    "sources": [
+      {
+        "label": "Reuter & Schweizer (SLF), Avalanche Triggering by Sound: Myth and Truth, ISSW 2009 Proceedings pp. 330-333 (Montana State University archive page)",
+        "url": "https://arc.lib.montana.edu/snow-science/item/252"
+      },
+      {
+        "label": "Powderguide, World of science: avalanche discharge by sound — comparison of pressure figures",
+        "url": "https://powderguide.com/en/magazine/bergwissen/world-of-science-avalanche-discharge-by-sound"
+      }
+    ]
+  },
+  "film-chloroform-handkerchief-knockout": {
+    "belief": "In films, pressing a chloroform-soaked handkerchief over someone's face knocks them out in seconds",
+    "truth": "The medical record does not bear this out. The 19th-century physician John Snow pointed out that chloroform stings the nose and throat and a victim can hold their breath and fight, and the 1911 Encyclopaedia Britannica describes clinical induction as taking two minutes or more.",
+    "detail": "John Snow was one of the first physicians to study ether and chloroform anaesthesia systematically. In 1850, in an item reprinted from the London Medical Gazette in the Philadelphia Medical Examiner (now on PubMed Central), he answered two recent robbery cases in which newspapers claimed thieves had used chloroform to stupefy their victims. He wrote that there was no real evidence, yet the claim had gained great publicity and apparently made the sentences harsher. He argued that once the vapour is strong enough to affect anyone, the pungent sensation in the nose and throat is so distinctive that no one can take a single breath without knowing something unusual is happening; a person can hold their breath and resist, and since a 150-yard race can be run in one breath, the struggle would last long enough to draw a crowd.\n\nThe clinical record does not support \"seconds\" either. The 1911 Encyclopaedia Britannica article \"Anaesthesia\" says induction with chloroform is slow, occupying two or more minutes, with air freely admixed and the vapour strength raised gradually. A 2020 Wellcome Collection article likewise says chloroform would take longer than a few seconds to anaesthetise someone, and calls the rag-over-the-mouth scene in Conan Doyle's Sherlock Holmes story \"His Last Bow\" implausible.\n\nA note on scope: we read an 1850 commentary, a 1911 encyclopaedia entry and a popular history article. We did not find a modern controlled study giving a figure in minutes, so we give none. None of this makes chloroform harmless; it is a toxic substance and not something to try.",
+    "origin": "Snow's 1850 piece was already rebutting newspaper stories of thieves stupefying victims with chloroform, and the Wellcome article discusses chloroform as a crime-fiction plot device, so the impression is an old one. We did not check which films later reused it.",
+    "instead": "When a handkerchief drops someone in a single beat on screen, treat it as plot convenience. Real anaesthesia depends on a doctor controlling the dose and watching the breathing, which is why it stays in the operating theatre.",
+    "sources": [
+      {
+        "label": "John Snow, The Alleged Employment of Chloroform by Thieves, Medical Examiner (Philadelphia) 1850 (reprinted from the London Medical Gazette)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10309840/"
+      },
+      {
+        "label": "Encyclopaedia Britannica, 11th ed. (1911), vol. 1, \"Anaesthesia\" — chloroform induction takes two or more minutes (Wikisource page)",
+        "url": "https://en.wikisource.org/wiki/Page:EB1911_-_Volume_01.djvu/961"
+      },
+      {
+        "label": "David Jesudason, How chloroform shaped the murder mystery, Wellcome Collection, 2020",
+        "url": "https://content.www.wellcomecollection.org/stories/how-chloroform-shaped-the-murder-mystery"
+      }
+    ]
+  },
+  "word-junzi-yuan-paochu": {
+    "belief": "\"A gentleman keeps away from the kitchen\" (君子远庖厨): cooking is not a man's business",
+    "truth": "In the Mencius the line is about compassion. A gentleman who has seen an animal alive cannot bear to watch it die, so he stays away from the place where animals are killed. Taiwan's Ministry of Education Revised Dictionary glosses the phrase as \"a metaphor for the gentleman's benevolent heart\" and says nothing about who should cook.",
+    "detail": "The source is Mencius, Liang Hui Wang I. King Xuan of Qi had seen an ox being led off to be slaughtered for a bell-consecration ritual, trembling with fear, and ordered a sheep used instead. Mencius told him that this impulse was the root of benevolent government, and added: \"Where animals are concerned, a gentleman who has seen them alive cannot bear to see them die; having heard their cries, he cannot bear to eat their flesh. That is why the gentleman keeps away from the kitchen.\" The \"that is why\" ties the kitchen to the compassion in the sentence before it.\n\nThe Ministry of Education's Revised Dictionary has an entry for 君子远庖厨 and glosses it only as \"a metaphor for the gentleman's benevolent heart\", quoting the same passage. There is no mention of gender or of housework being beneath anyone. An article published on the Beijing Daily site on 25 October 2025 says the phrase is now often used as grounds for claiming that men need not do housework and that a gentleman should be above manual labour. It sums up the real point as not being able to bear the killing, and quotes the same Mencius passage as recorded in Zhu Xi's commentary on the Four Books.\n\nOne caution: Mencius says nothing about who should do the household chores, so the line cannot be turned around to claim he encouraged men to cook. All it shows is that the people using it as a shield are quoting a sentence about compassion.",
+    "origin": "Lifted out of its passage, the phrase is left with three words: gentleman, keep away, kitchen. The ox and the sheep drop out, 庖厨 is read as \"where meals are made\" and 远 as \"too good for it\", and the line turns into a proverb that backs up \"men don't cook\". No reliable record of when that reading took hold could be found, so we put no date on it.",
+    "instead": "Quote the first half as well, \"cannot bear to see them die\", so the meaning stays whole. The line is no help for an argument about who does the housework, but it works fine for saying a person has a compassionate heart.",
+    "sources": [
+      {
+        "label": "Mencius, Liang Hui Wang I (Chinese Wikisource)",
+        "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E6%A2%81%E6%83%A0%E7%8E%8B%E4%B8%8A"
+      },
+      {
+        "label": "Taiwan Ministry of Education, Revised Dictionary of Mandarin Chinese: 君子远庖厨",
+        "url": "https://dict.revised.moe.edu.tw/search.jsp?md=1&word=%E5%90%9B%E5%AD%90%E9%81%A0%E5%BA%96%E5%BB%9A"
+      },
+      {
+        "label": "Beijing Daily site, Yao Wen Jiao Zi column, 25 Oct 2025: the misused \"君子远庖厨\"",
+        "url": "https://news.bjd.com.cn/2025/10/25/11369884.shtml"
+      }
+    ]
+  },
+  "quote-churchill-five-minute-average-voter": {
+    "belief": "\"The best argument against democracy is a five-minute conversation with the average voter.\" —Winston Churchill",
+    "truth": "No one has found this line in Churchill's writings or speeches. The earliest record located is an August 1992 Usenet post that already credited him, with no source. Churchill died in 1965.",
+    "detail": "Quote Investigator's July 2026 article traces it. The earliest exact match it found is a post by Michael A. Chary to the Usenet group rec.arts.comics.misc on 13 August 1992, using the word \"talk\" and crediting Churchill without a source. In February 1993 another poster used \"conversation\" and also credited Churchill. Among the printed instances it lists in date order is Gary W. Tooze's Insights, Insults and Insanity (1997), also crediting Churchill. Between 1906 and 1938 American newspapers, books and journals carried jokes and arguments about uninformed voters, a similar theme, but none of those texts is this sentence.\n\nWikiquote's Churchill page carries it in the Misattributed section and notes that Langworth's Churchill By Himself debunks the attribution; the line Quote Investigator takes from that book is \"Commonly quoted, but without attribution.\" Richard M. Langworth is a senior fellow of the Hillsdale College Churchill Project, and in an April 2015 post on his own site he calls the line an ever-popular red herring Churchill never said, and quotes the start of Churchill's House of Commons speech of 31 October 1944, \"At the bottom of all the tributes paid to democracy is the little man\", and argues that Churchill's view of the ordinary voter was more complicated than this line suggests.\n\nWhat can be shown is that no source exists and that the earliest record comes almost thirty years after his death. It cannot be shown that he never muttered something like it to anyone, which is why the confidence here is marked limited.",
+    "origin": "The line sounds like Churchill: short, dry, a little cruel. The earliest version Quote Investigator found already carried his name and spread on an online forum, with no source. Later compilers copied it into quotation books, such as the 1997 one, and it was still turning up in newspapers on the eve of the 2015 British election.",
+    "instead": "If you want to use it, say \"as the saying goes\" and leave out the name. If you want Churchill on democracy, quote the 1944 Commons speech Langworth cites, or check the original speech text first.",
+    "sources": [
+      {
+        "label": "Quote Investigator, 2026: The Best Argument Against Democracy Is a Five-Minute Talk with the Average Voter",
+        "url": "https://quoteinvestigator.com/2026/07/10/democracy-five/"
+      },
+      {
+        "label": "Richard M. Langworth, 2015: Churchill's Average Voter",
+        "url": "https://richardlangworth.com/voter"
+      },
+      {
+        "label": "Wikiquote, Winston Churchill (Misattributed section)",
+        "url": "https://en.wikiquote.org/wiki/Winston_Churchill"
+      }
+    ]
+  },
+  "omega3-fish-oil-heart": {
+    "belief": "Taking a fish oil capsule every day protects your heart and prevents heart disease",
+    "truth": "For the general population, systematic reviews pooling large randomised trials find little or no effect of fish oil supplements on deaths or cardiovascular events. One other analysis still reports a small benefit, so researchers do not fully agree.",
+    "detail": "A Cochrane review published in November 2018 pooled 79 randomised controlled trials with 112,059 participants (searched to April 2017; trials ran 12 to 72 months, mostly using capsule supplements). Increasing EPA and DHA, the long-chain omega-3 fats in fish oil, made little or no difference to all-cause mortality (RR 0.98, 95% CI 0.90 to 1.03, high-quality evidence) or to cardiovascular events (RR 0.99, 0.94 to 1.04, high-quality evidence). Coronary heart disease events showed a small fall (RR 0.93, 0.88 to 0.97), but it did not hold up in sensitivity analyses. The authors concluded that earlier hints of benefit seemed to come from trials at higher risk of bias.\n\nThe argument has not completely settled. A 2019 meta-analysis of 13 trials with 127,477 participants reported that even after leaving out REDUCE-IT, marine omega-3 supplementation was linked to small reductions in myocardial infarction (RR 0.92, 0.86 to 0.99), coronary heart disease death (RR 0.92, 0.86 to 0.98) and total cardiovascular disease (RR 0.97, 0.94 to 0.99). The two reviews used different trials and methods and point in different directions, which is why this entry is marked as debated. What is settled is that any effect is small, and no trial pooling has shown that taking the capsules clearly protects the heart.\n\nREDUCE-IT is the exception often quoted. It enrolled 8179 patients already taking statins, with raised triglycerides and either cardiovascular disease or diabetes plus other risk factors. They took 4 grams a day of a purified prescription drug, icosapent ethyl. The primary end point occurred in 17.2% of that group and 22.0% of the placebo group (HR 0.75, 0.68 to 0.83), while hospitalisation for atrial fibrillation or flutter was higher (3.1% vs 2.1%). That is a prescription medicine, a specific patient group and a large dose, so it cannot be carried over to healthy people buying ordinary fish oil capsules. The trial was funded by the drug maker, Amarin.\n\nOne distinction matters: this entry is about capsule supplements. The NHS still advises two portions of fish a week, one of them oily, and says the long-chain omega-3 in oily fish may help to prevent heart disease. That is advice about the whole diet and is a separate question from what supplement trials show.",
+    "origin": "Fish oil's reputation grew from early observational research and some early trials. The background section of the Cochrane review says guidelines recommended omega-3-rich foods and sometimes supplements, but that recent trials had not confirmed the benefit. The step from 'people who eat fish have healthier hearts' to 'people who take capsules have healthier hearts' did not hold up in large trials.",
+    "instead": "Treat eating fish and taking fish oil capsules as two different things. General dietary advice still includes fish each week (NHS: 2 portions, 1 of them oily). There is no reliable evidence that capsules clearly protect the heart, so it is worth asking what you are paying for. People who already have heart disease, very high triglycerides or who take medicines should leave the choice of prescription-grade products and doses to their doctor. This entry describes population-level results only.",
+    "sources": [
+      {
+        "label": "Abdelhamid et al., Cochrane Database Syst Rev 2018;11:CD003177 — Omega-3 fatty acids for the primary and secondary prevention of cardiovascular disease",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30521670/"
+      },
+      {
+        "label": "Hu et al., J Am Heart Assoc 2019;8(19):e013543 — Marine omega-3 supplementation and cardiovascular disease: an updated meta-analysis of 13 randomised controlled trials",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31567003/"
+      },
+      {
+        "label": "Bhatt et al. (REDUCE-IT), N Engl J Med 2019;380(1):11-22 — Cardiovascular risk reduction with icosapent ethyl for hypertriglyceridemia",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30415628/"
+      },
+      {
+        "label": "NHS (UK) — Fish and shellfish",
+        "url": "https://www.nhs.uk/live-well/eat-well/food-types/fish-and-shellfish-nutrition/"
+      }
+    ]
+  },
+  "organic-more-nutritious": {
+    "belief": "Organic food is more nutritious and healthier than ordinary food",
+    "truth": "Reviews do not agree that organic food is more nutritious, and no difference in health outcomes has been found. The most consistent finding is fewer detectable pesticide residues, which is not the same as proven health benefit.",
+    "detail": "A 2012 systematic review in the Annals of Internal Medicine pooled 17 human studies and 223 studies of nutrient and contaminant levels in food. Only 3 of the human studies looked at clinical outcomes, and they found no significant difference between organic and conventional eaters for allergic outcomes (eczema, wheeze, sensitisation) or symptomatic Campylobacter infection. Nutrient and biomarker levels in adults' blood, urine, breast milk and semen showed no clinically meaningful differences. The authors concluded that the literature lacks strong evidence that organic foods are significantly more nutritious. Estimates for most nutrients were highly inconsistent; phosphorus was the one reliably higher, and not by a clinically significant amount.\n\nThe same review did find lower odds of detectable pesticide residues in organic produce (risk difference 30%, CI -37% to -23%), though the difference in exceeding legal maximum limits was small. It also found a lower risk of bacteria resistant to three or more antibiotics in organic chicken and pork (risk difference 33%, CI 21% to 45%). The authors acknowledged that studies were limited in number and heterogeneous, and publication bias may be present.\n\nThe nutrition question itself is contested. A 2014 meta-analysis in the British Journal of Nutrition (343 published studies) reported higher polyphenol antioxidants in organic crops (phenolic acids about 19% higher and several other polyphenol groups about 26% to 69% higher), less of the toxic metal cadmium, and pesticide residues found about four times as often in conventional crops. Its funder, the Sheepdrove Trust, supports research on organic and sustainable farming; the paper states the trust had no influence on the research, and one author owns a smallholding farmed organically. Importantly, the paper did not test whether those compositional differences change anyone's health.\n\nVictoria's Better Health Channel summarises it cautiously: most studies show no significant difference in key vitamins and minerals, some organic foods have lower nitrate and slightly higher vitamin C and some minerals, and organic residues are considerably lower but not absent.",
+    "origin": "'Organic means natural means better' is an easy chain of thought: no synthetic pesticides or fertilisers sounds cleaner and more nutritious. Better Health Channel notes that most people buy organic because they worry about pesticides, additives and antibiotics and believe it is healthier, with the environment and animal welfare as other common reasons. Some of those reasons have supporting evidence (lower residues), some are value judgements (environment, animal welfare), and 'more nutritious' has the weakest evidence.",
+    "instead": "Pull the reasons for buying organic apart. If the aim is fewer pesticide residues, there is evidence organic produce has fewer detectable ones, although residues on conventional produce are mostly within legal limits too. If the aim is the environment or animal welfare, that is a values choice that does not need nutrition to justify it. On 'more nutritious' alone, current research gives no reliable answer and no human study shows better health outcomes. On a tight budget, the decision can rest on the reasons and the price that matter to you.",
+    "sources": [
+      {
+        "label": "Smith-Spangler et al., Ann Intern Med 2012;157(5):348-366 — Are organic foods safer or healthier than conventional alternatives? A systematic review",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22944875/"
+      },
+      {
+        "label": "Barański et al., Br J Nutr 2014;112(5):794-811 — Higher antioxidant and lower cadmium concentrations and lower incidence of pesticide residues in organically grown crops: a systematic literature review and meta-analyses",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24968103/"
+      },
+      {
+        "label": "Better Health Channel (Victorian Government, Australia) — Organic food",
+        "url": "https://www.betterhealth.vic.gov.au/health/healthyliving/organic-food"
+      }
+    ]
+  },
   "film-silencer": {
     "belief": "Put a silencer on a gun and all you hear is a soft 'pfft' — nobody nearby can hear a thing",
     "truth": "A suppressor makes a gunshot quieter, not quiet; the shooter's ears are still in a range that can damage hearing.",

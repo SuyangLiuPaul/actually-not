@@ -1,0 +1,146 @@
+[
+  {
+    "id": "omega3-fish-oil-heart",
+    "category": "body",
+    "belief": "每天吃鱼油胶囊，能保护心脏、预防心脏病",
+    "truth": "对一般人群，汇总大型随机试验的系统综述看不出鱼油补充剂能降低死亡率或心血管事件；个别分析仍报告小幅获益，研究者之间有分歧。",
+    "detail": "2018 年 11 月的 Cochrane 综述汇总了 79 项随机对照试验、112,059 名受试者（检索到 2017 年 4 月，试验持续 12 至 72 个月，多数是胶囊补充剂）。结果显示，增加 EPA 和 DHA（鱼油里的长链 omega-3）对全因死亡率几乎没有影响（RR 0.98，95% 区间 0.90–1.03，高质量证据），对心血管事件也几乎没有影响（RR 0.99，0.94–1.04，高质量证据）。冠心病事件曾出现小幅下降（RR 0.93，0.88–0.97），但在敏感性分析中没能保持住。作者的结论是：以往关于获益的提示，多半来自偏倚风险较高的试验。\n\n争论并没有完全结束。2019 年发表的另一项荟萃分析纳入 13 项试验、127,477 名受试者，认为即使排除了 REDUCE-IT，海洋来源 omega-3 补充仍与心肌梗死（RR 0.92，0.86–0.99）、冠心病死亡（RR 0.92，0.86–0.98）和总心血管疾病（RR 0.97，0.94–0.99）的小幅降低有关。两篇综述纳入的试验和统计方法不同，结论的方向有差异，所以这条标为「学界有分歧」：确定的是效果即使存在也很小，没有出现过「吃了就能明显保护心脏」的结果。\n\nREDUCE-IT 是常被引用的例外：8179 名已在服用他汀、甘油三酯偏高、并有心血管病或糖尿病合并其他危险因素的患者，每天服用 4 克高纯度处方药 icosapent ethyl，主要终点事件发生率为 17.2%，安慰剂组为 22.0%（HR 0.75，0.68–0.83）；同时因心房颤动或扑动住院的比例更高（3.1% 对 2.1%）。这是处方药、特定人群、大剂量，结果不能直接推给在药店买普通鱼油胶囊的健康人（该试验由药厂 Amarin 资助）。\n\n另外要区分两件事：本条说的是胶囊补充剂。英国 NHS 的建议仍是每周吃 2 份鱼、其中 1 份是富含油脂的鱼，并指出油性鱼里的长链 omega-3「可能有助于预防心脏病」。这是对整体饮食的建议，与补充剂的试验结果是两个问题。",
+    "origin": "鱼油的名声来自早年的观察研究和一些早期试验。Cochrane 综述的背景部分写到，指南曾推荐多吃富含 omega-3 的食物、有时也推荐补充剂，但「近期的试验没有证实」。从「吃鱼的人心脏好」到「吃胶囊的人心脏好」，中间那一步后来在大型试验里没有得到支持。",
+    "instead": "把「吃鱼」和「吃鱼油胶囊」分开看：一般人群的饮食建议仍包括每周吃鱼（NHS：2 份，含 1 份油性鱼）。胶囊补充剂没有可靠证据表明能明显保护心脏，花钱前可以想清楚预期。已经有心脏病、甘油三酯很高或正在服药的人，是否用处方级制剂、用多大剂量，需要由医生根据个人情况决定，这里讲的只是人群层面的结果。",
+    "stakes": "wasteful",
+    "confidence": "debated",
+    "sources": [
+      {
+        "label": "Abdelhamid et al., Cochrane Database Syst Rev 2018;11:CD003177 —— 用于心血管疾病一级和二级预防的 omega-3 脂肪酸",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30521670/"
+      },
+      {
+        "label": "Hu et al., J Am Heart Assoc 2019;8(19):e013543 —— 海洋来源 omega-3 补充与心血管疾病：13 项随机对照试验的更新荟萃分析",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31567003/"
+      },
+      {
+        "label": "Bhatt et al. (REDUCE-IT), N Engl J Med 2019;380(1):11-22 —— Icosapent ethyl 降低高甘油三酯血症患者的心血管风险",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30415628/"
+      },
+      {
+        "label": "英国国民保健署 NHS —— 鱼和贝类（Fish and shellfish）",
+        "url": "https://www.nhs.uk/live-well/eat-well/food-types/fish-and-shellfish-nutrition/"
+      }
+    ],
+    "en": {
+      "belief": "Taking a fish oil capsule every day protects your heart and prevents heart disease",
+      "truth": "For the general population, systematic reviews pooling large randomised trials find little or no effect of fish oil supplements on deaths or cardiovascular events. One other analysis still reports a small benefit, so researchers do not fully agree.",
+      "detail": "A Cochrane review published in November 2018 pooled 79 randomised controlled trials with 112,059 participants (searched to April 2017; trials ran 12 to 72 months, mostly using capsule supplements). Increasing EPA and DHA, the long-chain omega-3 fats in fish oil, made little or no difference to all-cause mortality (RR 0.98, 95% CI 0.90 to 1.03, high-quality evidence) or to cardiovascular events (RR 0.99, 0.94 to 1.04, high-quality evidence). Coronary heart disease events showed a small fall (RR 0.93, 0.88 to 0.97), but it did not hold up in sensitivity analyses. The authors concluded that earlier hints of benefit seemed to come from trials at higher risk of bias.\n\nThe argument has not completely settled. A 2019 meta-analysis of 13 trials with 127,477 participants reported that even after leaving out REDUCE-IT, marine omega-3 supplementation was linked to small reductions in myocardial infarction (RR 0.92, 0.86 to 0.99), coronary heart disease death (RR 0.92, 0.86 to 0.98) and total cardiovascular disease (RR 0.97, 0.94 to 0.99). The two reviews used different trials and methods and point in different directions, which is why this entry is marked as debated. What is settled is that any effect is small, and no trial pooling has shown that taking the capsules clearly protects the heart.\n\nREDUCE-IT is the exception often quoted. It enrolled 8179 patients already taking statins, with raised triglycerides and either cardiovascular disease or diabetes plus other risk factors. They took 4 grams a day of a purified prescription drug, icosapent ethyl. The primary end point occurred in 17.2% of that group and 22.0% of the placebo group (HR 0.75, 0.68 to 0.83), while hospitalisation for atrial fibrillation or flutter was higher (3.1% vs 2.1%). That is a prescription medicine, a specific patient group and a large dose, so it cannot be carried over to healthy people buying ordinary fish oil capsules. The trial was funded by the drug maker, Amarin.\n\nOne distinction matters: this entry is about capsule supplements. The NHS still advises two portions of fish a week, one of them oily, and says the long-chain omega-3 in oily fish may help to prevent heart disease. That is advice about the whole diet and is a separate question from what supplement trials show.",
+      "origin": "Fish oil's reputation grew from early observational research and some early trials. The background section of the Cochrane review says guidelines recommended omega-3-rich foods and sometimes supplements, but that recent trials had not confirmed the benefit. The step from 'people who eat fish have healthier hearts' to 'people who take capsules have healthier hearts' did not hold up in large trials.",
+      "instead": "Treat eating fish and taking fish oil capsules as two different things. General dietary advice still includes fish each week (NHS: 2 portions, 1 of them oily). There is no reliable evidence that capsules clearly protect the heart, so it is worth asking what you are paying for. People who already have heart disease, very high triglycerides or who take medicines should leave the choice of prescription-grade products and doses to their doctor. This entry describes population-level results only.",
+      "sources": [
+        {
+          "label": "Abdelhamid et al., Cochrane Database Syst Rev 2018;11:CD003177 — Omega-3 fatty acids for the primary and secondary prevention of cardiovascular disease",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30521670/"
+        },
+        {
+          "label": "Hu et al., J Am Heart Assoc 2019;8(19):e013543 — Marine omega-3 supplementation and cardiovascular disease: an updated meta-analysis of 13 randomised controlled trials",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31567003/"
+        },
+        {
+          "label": "Bhatt et al. (REDUCE-IT), N Engl J Med 2019;380(1):11-22 — Cardiovascular risk reduction with icosapent ethyl for hypertriglyceridemia",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30415628/"
+        },
+        {
+          "label": "NHS (UK) — Fish and shellfish",
+          "url": "https://www.nhs.uk/live-well/eat-well/food-types/fish-and-shellfish-nutrition/"
+        }
+      ]
+    },
+    "scene": "a whole silver sardine beside three translucent golden softgel capsules, floating on plain background",
+    "verification": "efetch PubMed XML read in full: 30521670 (Cochrane CD003177, 2018;11(11), abstract: 79 RCTs/112,059; all-cause mortality RR 0.98 0.90-1.03 high quality; CVD events RR 0.99 0.94-1.04 high quality; CHD events RR 0.93 0.88-0.97 'not maintained in sensitivity analyses'; conclusion 'earlier suggestions of benefit spring from trials with higher risk of bias'; search to April 2017); 31567003 (Hu JAHA 2019;8(19):e013543: 13 trials/127,477; excl REDUCE-IT MI 0.92 [0.86,0.99], CHD death 0.92 [0.86,0.98], total CVD 0.97 [0.94,0.99]); 30415628 (REDUCE-IT NEJM 2019;380(1):11-22: 8179 pts, 4 g/d, 17.2% vs 22.0% HR 0.75 [0.68-0.83], AF hospitalisation 3.1 vs 2.1% P=0.004, funded Amarin). NHS fish-and-shellfish page opened via curl (HTTP 200): 'at least 2 portions of fish a week including 1 of oily fish' and 'long-chain omega-3 ... may help to prevent heart disease'. Origin paragraph: Cochrane background sentence ('Guidelines recommend ... but recent trials have not confirmed this') is verbatim in substance from the abstract; I removed an unsourced Greenland Inuit clause from origin. Confidence debated because the two meta-analyses disagree on direction/size of effect; not a 'myth proven false'. Routed to body: heart disease/prevention of CVD is clearly medical. Cochrane search ends April 2017: I did not find a newer Cochrane update of CD003177 in PubMed (search returned nothing newer), but a newer non-Cochrane meta-analysis could exist."
+  },
+  {
+    "id": "organic-more-nutritious",
+    "category": "eat",
+    "belief": "有机食品比普通食品营养更丰富、更健康",
+    "truth": "多项综述对「更有营养」没有一致结论，对健康结局没有查到差别；比较一致的只有农药残留检出率更低，而这并不等于已被证明对健康更有益。",
+    "detail": "2012 年发表在《内科学年鉴》的系统综述汇总了 17 项人体研究和 223 项食品成分研究。其中只有 3 项人体研究看临床结局，在过敏（湿疹、喘息、致敏）和有症状的弯曲菌感染上，有机与普通饮食人群没有显著差别；成年人血清、尿液、母乳、精液中的营养与生物标志物也没有出现有临床意义的差别。作者的结论是：没有强有力的证据表明有机食品营养明显更高。多数营养素的差异估计彼此高度不一致，唯一稳定的是磷含量更高，但差异没有临床意义。\n\n另一面：同一篇综述发现，有机蔬果检出农药残留的风险更低（风险差 30%，区间 -37% 至 -23%），但超过法定最高限量的风险差异很小；有机鸡肉和猪肉里分离到耐三种以上抗生素细菌的风险也更低（风险差 33%，21% 至 45%）。作者同时承认研究数量有限、差异大，可能存在发表偏倚。\n\n有分歧的是营养本身。2014 年《英国营养学杂志》的荟萃分析（343 项已发表研究）报告，有机作物的多酚类抗氧化物更高（酚酸约高 19%，其他几类多酚约高 26%–69%），含毒性金属镉更少，农药残留检出频率约为普通作物的四分之一。该研究的资助方 Sheepdrove 信托支持有机与可持续农业研究，论文声明资助方没有影响研究，作者之一同时拥有按有机方式管理的小农场。重要的是，这些成分差异能否转化为人的健康差异，在这篇论文里没有被检验。\n\n澳大利亚维多利亚州政府的 Better Health Channel 总结得很克制：多数研究显示关键维生素和矿物质含量没有显著差异，有的有机食品硝酸盐更低、维生素 C 和部分矿物质略高；有机食品的残留「明显更低」，但并非完全没有化学物。",
+    "origin": "「有机 = 自然 = 更好」这个联想很顺：没有合成农药和化肥，听上去当然更干净、更有营养。Better Health Channel 写到，人们买有机多半是担心农药、添加剂、抗生素，并相信它更健康；环保和动物福利也是常见理由。这些理由里，有的有证据支持（残留更低），有的是价值判断（环保、动物福利），而「营养更多」这一条证据最弱。",
+    "instead": "把有机的几个理由拆开看：想少摄入农药残留，有证据说有机检出更少（但普通蔬果的残留多数也在法定限量以内）；在意环保和动物福利，是价值选择，不需要营养作后盾；单说「营养更高」，现有研究没有给出可靠结论，也没有人体研究显示它改善健康结局。预算有限时，买不买有机可以按自己在意的理由和价格来定。",
+    "stakes": "wasteful",
+    "confidence": "debated",
+    "sources": [
+      {
+        "label": "Smith-Spangler et al., Ann Intern Med 2012;157(5):348-366 —— 有机食品比普通食品更安全或更健康吗？系统综述",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22944875/"
+      },
+      {
+        "label": "Barański et al., Br J Nutr 2014;112(5):794-811 —— 有机作物抗氧化物更高、镉更低、农药残留更少：系统文献综述与荟萃分析",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24968103/"
+      },
+      {
+        "label": "Better Health Channel（澳大利亚维多利亚州政府）—— 有机食品",
+        "url": "https://www.betterhealth.vic.gov.au/health/healthyliving/organic-food"
+      }
+    ],
+    "en": {
+      "belief": "Organic food is more nutritious and healthier than ordinary food",
+      "truth": "Reviews do not agree that organic food is more nutritious, and no difference in health outcomes has been found. The most consistent finding is fewer detectable pesticide residues, which is not the same as proven health benefit.",
+      "detail": "A 2012 systematic review in the Annals of Internal Medicine pooled 17 human studies and 223 studies of nutrient and contaminant levels in food. Only 3 of the human studies looked at clinical outcomes, and they found no significant difference between organic and conventional eaters for allergic outcomes (eczema, wheeze, sensitisation) or symptomatic Campylobacter infection. Nutrient and biomarker levels in adults' blood, urine, breast milk and semen showed no clinically meaningful differences. The authors concluded that the literature lacks strong evidence that organic foods are significantly more nutritious. Estimates for most nutrients were highly inconsistent; phosphorus was the one reliably higher, and not by a clinically significant amount.\n\nThe same review did find lower odds of detectable pesticide residues in organic produce (risk difference 30%, CI -37% to -23%), though the difference in exceeding legal maximum limits was small. It also found a lower risk of bacteria resistant to three or more antibiotics in organic chicken and pork (risk difference 33%, CI 21% to 45%). The authors acknowledged that studies were limited in number and heterogeneous, and publication bias may be present.\n\nThe nutrition question itself is contested. A 2014 meta-analysis in the British Journal of Nutrition (343 published studies) reported higher polyphenol antioxidants in organic crops (phenolic acids about 19% higher and several other polyphenol groups about 26% to 69% higher), less of the toxic metal cadmium, and pesticide residues found about four times as often in conventional crops. Its funder, the Sheepdrove Trust, supports research on organic and sustainable farming; the paper states the trust had no influence on the research, and one author owns a smallholding farmed organically. Importantly, the paper did not test whether those compositional differences change anyone's health.\n\nVictoria's Better Health Channel summarises it cautiously: most studies show no significant difference in key vitamins and minerals, some organic foods have lower nitrate and slightly higher vitamin C and some minerals, and organic residues are considerably lower but not absent.",
+      "origin": "'Organic means natural means better' is an easy chain of thought: no synthetic pesticides or fertilisers sounds cleaner and more nutritious. Better Health Channel notes that most people buy organic because they worry about pesticides, additives and antibiotics and believe it is healthier, with the environment and animal welfare as other common reasons. Some of those reasons have supporting evidence (lower residues), some are value judgements (environment, animal welfare), and 'more nutritious' has the weakest evidence.",
+      "instead": "Pull the reasons for buying organic apart. If the aim is fewer pesticide residues, there is evidence organic produce has fewer detectable ones, although residues on conventional produce are mostly within legal limits too. If the aim is the environment or animal welfare, that is a values choice that does not need nutrition to justify it. On 'more nutritious' alone, current research gives no reliable answer and no human study shows better health outcomes. On a tight budget, the decision can rest on the reasons and the price that matter to you.",
+      "sources": [
+        {
+          "label": "Smith-Spangler et al., Ann Intern Med 2012;157(5):348-366 — Are organic foods safer or healthier than conventional alternatives? A systematic review",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22944875/"
+        },
+        {
+          "label": "Barański et al., Br J Nutr 2014;112(5):794-811 — Higher antioxidant and lower cadmium concentrations and lower incidence of pesticide residues in organically grown crops: a systematic literature review and meta-analyses",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24968103/"
+        },
+        {
+          "label": "Better Health Channel (Victorian Government, Australia) — Organic food",
+          "url": "https://www.betterhealth.vic.gov.au/health/healthyliving/organic-food"
+        }
+      ]
+    },
+    "scene": "one red apple and one green apple side by side, the green one with a leaf attached",
+    "verification": "efetch 22944875 (Smith-Spangler Ann Intern Med 2012;157(5):348-66): abstract numbers copied (17 human studies, 223 composition studies, 3 clinical outcome studies, pesticide detectable risk difference 30% [-37,-23], antibiotic-resistant bacteria RD 33% [21,45], phosphorus only reliably different, 'lacks strong evidence that organic foods are significantly more nutritious'). efetch 24968103 (Barański Br J Nutr 2014;112(5):794-811): abstract 343 publications, phenolic acids +19%, flavanones +69%, stilbenes +28%, flavones +26%, flavonols +50%, anthocyanins +51%, pesticide residues four times as frequent in conventional, Cd higher in conventional. Detail says 'other polyphenol groups 26%-69%' (flavones 26, stilbenes 28, flavonols 50, anthocyanins 51, flavanones 69). Funding/conflict statement read from PMC4141693 full text via efetch db=pmc (Sheepdrove Trust; no influence; senior author C.L. owns conventional land in Germany AND an organic smallholding in Greece - I only mention organic smallholding, editors may add the conventional farm for balance). Better Health Channel page opened via curl HTTP 200; quotes 'most have shown no significant differences in key vitamin and minerals', lower nitrate, higher vitamin C, minerals. 'Residues on conventional produce are mostly within legal limits' derives from Smith-Spangler 'differences in risk for exceeding maximum allowed limits were small', which is weaker than 'mostly within limits'; editors may soften. NHS organic page URL 404; not used. Review 2 pooled 'composition', not health outcomes - stated. Search of Smith-Spangler ran MEDLINE to May 2011; newer reviews not searched exhaustively (PubMed query returned only unrelated hits)."
+  },
+  {
+    "id": "warm-bath-before-bed",
+    "category": "sleep",
+    "belief": "睡前洗热水澡会让人精神，反而更难入睡",
+    "truth": "一项荟萃分析发现，睡前 1–2 小时洗热水澡或淋浴，与更好的睡眠质量、更短的入睡时间相关；但相关研究数量有限。",
+    "detail": "2019 年发表在《睡眠医学综述》的系统综述与荟萃分析检索了多个数据库，从 5322 篇候选文献中纳入 17 项研究，其中 13 项有可合并的定量数据，评价睡前用热水淋浴或泡澡把身体加热对睡眠的影响。结果显示：40–42.5 ℃ 的热水与自评睡眠质量和睡眠效率的改善相关；如果安排在睡前 1–2 小时、哪怕只洗 10 分钟，入睡所需时间也明显缩短。\n\n研究者提出的机制，是热水使手脚血流增加、体表散热加快，核心体温随之下降得更多；而入睡本来就伴随核心体温的下降。Sleep Foundation 的页面也用同一思路建议：至少在睡前一个小时洗热水澡，身体先被加热，再随水分蒸发迅速降温，有助于产生困倦放松的感觉。\n\n要留余地：作者自己写明，相关研究的数量偏少，最佳时间、持续时长和确切机制还需要更多研究。摘要没有给出各项研究的受试人群细节，所以结果能否推广到所有人群，这里没有把握。「热水澡会让人精神」在某些情形下仍可能成立，比如水温很高、洗完立刻上床，但这些情形不在上述荟萃分析给出的结论之内。",
+    "origin": "这个说法的具体出处没有查到。一个可能的来由是：洗澡时心率和体温升高，人会觉得「热乎乎、精神了」，于是推想这样躺下更睡不着。这属于推测，没有文献可证。上述研究提示的关键在时间：升温之后的降温过程，大致发生在洗完后的一到两个小时内。",
+    "instead": "如果想试，研究里的做法是水温 40–42.5 ℃、在睡前 1–2 小时洗（最短 10 分钟也看到入睡时间缩短）；刚洗完就躺下、水温过高，不在研究结论的范围里。热水澡不是治失眠的方法；如果长期睡不好，应该去看医生。有心脏疾病、血压偏低、孕期、高龄或婴幼儿的人，热水浴是否适合，这里没有数据，需要向医生询问。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Haghayegh et al., Sleep Med Rev 2019;46:124-135 —— 睡前通过热水淋浴或泡澡被动加热身体以改善睡眠：系统综述与荟萃分析",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31102877/"
+      },
+      {
+        "label": "Sleep Foundation —— 睡前流程（Bedtime Routine）：「Take a Warm Bath」一节",
+        "url": "https://www.sleepfoundation.org/sleep-hygiene/bedtime-routine"
+      }
+    ],
+    "en": {
+      "belief": "A hot bath before bed wakes you up and makes it harder to fall asleep",
+      "truth": "A meta-analysis found that a warm shower or bath 1 to 2 hours before bed was linked to better sleep quality and a shorter time to fall asleep, although the number of studies is limited.",
+      "detail": "A 2019 systematic review and meta-analysis in Sleep Medicine Reviews searched several databases, found 5322 candidate articles and included 17 studies, 13 of which had quantitative data that could be pooled. It looked at what happens when a warm shower or bath heats the body before bedtime. Water at 40 to 42.5 °C was associated with better self-rated sleep quality and sleep efficiency, and when scheduled 1 to 2 hours before bed, even a bath of only 10 minutes significantly shortened the time taken to fall asleep.\n\nThe authors' proposed mechanism is that warm water increases blood flow to the palms and soles, speeding heat loss from the skin so that core body temperature falls further. Falling core temperature is a normal part of going to sleep. The Sleep Foundation page follows the same reasoning, suggesting a warm bath at least an hour before bed so the body heats up and then cools quickly as the water evaporates, which creates a tired, relaxed feeling.\n\nA caution about the evidence: the authors themselves say the number of relevant studies is small, and the best timing, duration and exact mechanisms need more research. The abstract gives no detail on who the participants were, so I cannot say how far the result extends to everyone. A hot bath can still feel stimulating in some situations, such as very hot water or getting straight into bed afterwards, but those situations are outside what the meta-analysis concluded.",
+      "origin": "I could not find where this belief started. One plausible explanation is that heart rate and body temperature rise in a bath, you feel warm and alert, and it seems natural to expect that you would then sleep worse. That is a guess with no document behind it. What the research points to is timing: the cooling that follows heating happens roughly in the hour or two after the bath.",
+      "instead": "If you want to try it, the studies used water of 40 to 42.5 °C taken 1 to 2 hours before bed (as little as 10 minutes was linked to a shorter time to fall asleep). Getting into bed straight after, or using very hot water, is outside the findings. A bath is not a treatment for insomnia; if poor sleep continues, see a doctor. For people with heart conditions, low blood pressure, pregnancy, older age or for babies and young children, there is no data here on whether hot baths suit them, so ask a doctor.",
+      "sources": [
+        {
+          "label": "Haghayegh et al., Sleep Med Rev 2019;46:124-135 — Before-bedtime passive body heating by warm shower or bath to improve sleep: a systematic review and meta-analysis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31102877/"
+        },
+        {
+          "label": "Sleep Foundation — Bedtime Routine: 'Take a Warm Bath' section",
+          "url": "https://www.sleepfoundation.org/sleep-hygiene/bedtime-routine"
+        }
+      ]
+    },
+    "scene": "a yellow rubber duck resting on a folded white towel with curls of steam",
+    "verification": "efetch 31102877 (Haghayegh Sleep Med Rev 2019;46:124-135): abstract read in full: 5322 candidates, 17 included, 13 quantitative; 40-42.5 C associated with improved self-rated sleep quality and sleep efficiency; 1-2 h before bed 'for as little as 10 min' significant shortening of sleep onset latency; mechanism distal-to-proximal skin temp gradient; authors say limited by scarcity of research. No effect sizes in abstract so none cited (PMC full text not read). Sleep Foundation bedtime-routine page opened via curl HTTP 200 (the /bath-before-bed URL was 404, not used): 'Take a warm bath at least an hour before you go to sleep ... cool down quickly as the water evaporates'. Origin: I found NO source for the belief itself; origin paragraph states this and labels the reason as guess. Belief prevalence is therefore unverified - I included it because the meta-analysis contradicts the intuition; editors may drop the entry if they judge the belief not widespread enough. Confidence 'limited' = few studies (authors' own caveat), direction is consistently towards benefit. (Removed unsourced cold-shower clause.) Sleep category (not body): ordinary bathing habit, no disease or treatment; the insomnia sentence only says see a doctor."
+  }
+]

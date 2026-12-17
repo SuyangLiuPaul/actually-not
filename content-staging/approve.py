@@ -31,6 +31,98 @@ PATCHES = {
   ('zh','detail'): [('\n\n另有搜索结果提到，丘吉尔中心表示没有人听到过丘吉尔这么说；我没有能打开该中心的页面核对，只能当作旁证。','')],
   ('en','detail'): [('\n\nA search result also mentioned that the Churchill Centre says there is no record of anyone hearing him say it; I could not open that page, so treat it as corroboration only.','')],
  },
+  # —— 2026-12-18 批次（复核后的改动，理由见 daily-2026-12-18.log.md）——
+ # Sheldon Brown 的踏板页原话是「Bearing friction would, in fact, tend to unscrew pedals threaded in this manner」，
+ # 即轴承摩擦也朝松开的方向，不是「朝相反的方向」。原稿的 truth 把方向写反了（detail 里反而是对的）。
+ 'why-left-pedal-reverse-thread': {
+  # 原稿的 belief 说的是「蹬车的转动会把它拧松」——这跟正确答案（蹬踏力的进动）几乎是同一句话，
+  # 卡片就变成没有纠正任何东西。Sheldon Brown 真正反驳的是「踏板在轴上转、轴承摩擦把它带松」这个直觉，
+  # 所以 belief 改成点名摩擦。
+  ('zh','belief'): [('自行车左脚踏板是反牙的，只是因为蹬车的转动会把它拧松，所以反着拧来抵消', '自行车左脚踏板是反牙的，因为踏板一直在轴上转，轴承的摩擦会把正牙的踏板带松，所以反过来拧')],
+  ('en','belief'): [("A bicycle's left pedal has a reverse thread just to cancel out the way it turns while you ride", "A bicycle's left pedal has a reverse thread because the pedal spins on its spindle and bearing friction would drag a normal thread loose")],
+  ('zh','truth'): [('轴承摩擦产生的力其实朝相反的方向，却不是主因。', '按 Sheldon Brown 的页面，轴承摩擦同样会把这样的反牙踏板拧松，所以它解释不了反牙的由来。')],
+  ('en','truth'): [('Bearing friction pushes the other way and is not the main cause.', 'Sheldon Brown\'s page says bearing friction would itself tend to unscrew a pedal threaded that way, so friction does not explain the reverse thread.')],
+  # Brandt 原文是 freewheel cones（飞轮的锥形轴承件），不是「飞轮芯」；
+  # 锥形座（汽车轮毂那种）才是「可以免掉左旋螺纹」的那一项，锥形轴端与曲柄孔原文说的是解决微动磨损。
+  ('zh','detail'): [
+    ('即左踏板、右侧中轴轴承碗和飞轮芯；他还说，圆锥形的轴端和曲柄孔能免掉对左旋螺纹的需要，踏板孔的微动磨损才是更严重的问题。',
+     '即左踏板、右侧中轴轴承碗和飞轮的锥形轴承件；他还说，如果采用汽车轮毂那样的锥形座，左踏板本来可以不需要左旋螺纹，而锥形的轴端和曲柄孔更主要是为了对付踏板孔的微动磨损——他认为那才是比松脱更严重的问题。'),
+  ],
+  ('en','detail'): [
+    ('left pedals, the right-side bottom bracket bearing cups and freewheel cones. He also says a conical spindle and crank eye would remove the need for left-hand pedal threads, and that fretting of the pedal eye is the more serious problem.',
+     'left pedals, the right-side bottom bracket bearing cups and freewheel cones. He also says a conical seat of the kind used on car wheels could have solved this on pedals too, and that the conical spindle face and crank eye matter mainly against fretting of the pedal eye, which he calls a worse problem than unscrewing.'),
+  ],
+ },
+ # 这一段转述的是维基百科对一篇赛车工程文章的概括，那篇文章本次没有打开，出处里也没有登记维基百科。删掉，改为不指名的留白。
+ 'why-tyre-grooves-water-not-dry-grip': {
+  ('zh','detail'): [
+    ('还要留一点余地：抓地力并不只由接触面积决定。维基百科转述赛车工程资料说，抓地来自橡胶嵌入路面纹理和分子黏附两种机制，还与温度等有关，接触面积是原因之一，不是唯一的原因。上面的说法限于铺装路面和这些公开资料所写的范围。',
+     '还要留一点余地：抓地力并不只由接触面积决定，橡胶配方、胎温、路面材质都有份，这一点上面几份出处都没有展开。以上说法限于铺装路面和这些公开资料所写的范围。'),
+  ],
+  ('en','detail'): [
+    ('One caution: grip does not come from contact area alone. Wikipedia, summarising racing-engineering sources, says grip arises from rubber keying into the road texture and from molecular adhesion, and also depends on temperature. Contact area is one factor among several. The claims above are limited to sealed roads and to what these published sources say.',
+     'One caution: grip does not come from contact area alone. Rubber compound, tyre temperature and road surface all play a part, and the sources above do not go into any of that. The claims here are limited to sealed roads and to what these published sources say.'),
+  ],
+ },
+ # 摘要只写炸药「产生高压和高加速度」，没有「雪崩防控的标准手段」这句；
+ # Powderguide 的 1500Pa 是计算爆破影响范围时假定的取值，不是测到的输出压力。
+ 'film-avalanche-shout': {
+  ('zh','detail'): [
+    ('炸药产生高压和高加速度，是雪崩防控的标准手段。', '炸药产生高压和高的加速度。'),
+    ('同一篇文章说，爆炸物产生的压力超过 1500 帕。', '同一篇文章说，计算爆破的影响范围时，一般按至少约 1500 帕来取值。'),
+  ],
+  ('en','detail'): [
+    ('explosives, which produce high pressures and acceleration and are the standard tool of avalanche control.', 'explosives, which produce high pressures and high rates of acceleration.'),
+    ('It puts explosive bursts above 1500 Pa.', 'It adds that blast-range calculations assume at least about 1500 Pa.'),
+  ],
+ },
+ # 北京日报客户端那篇文章来源署「北京号」，正文没有署《咬文嚼字》；也没有「贬低厨师和家政工作者」这一句；
+ # 朱熹那处只是引了《孟子》原文，没有给出朱熹自己的注解。按页面实际内容改写。
+ 'word-junzi-yuan-paochu': {
+  ('zh','detail'): [
+    ('北京日报客户端转载的《咬文嚼字》栏目文章（2025 年 10 月）同样指出，这句话常被拿来说男人不必做家务、君子不事劳作，甚至被用来贬低厨师和家政工作者；文章把本意概括为不忍杀生，并引了朱熹《四书章句集注》的解释。',
+     '北京日报客户端 2025 年 10 月 25 日《被曲解误用的「君子远庖厨」》一文同样指出，这句话「如今常被当作『男性不必做家务』『君子应脱离体力劳动』的理论依据」；文章把本意概括为「不忍杀生」，并引了朱熹《四书章句集注》里所录的这段《孟子》原文。'),
+  ],
+  ('en','origin'): [
+    ("I could not find a reliable record of when that reading took hold, so I won't put a date on it.",
+     'No reliable record of when that reading took hold could be found, so we put no date on it.'),
+  ],
+  ('en','detail'): [
+    ('A 2025 article from the Beijing Daily site\'s column on Chinese usage (Yao Wen Jiao Zi) says the phrase is often taken out of context to argue that men need not do housework, that gentlemen avoid manual labour, or even to look down on cooks and domestic workers. The article sums up the real point as not bearing to take life, and cites Zhu Xi\'s commentary.',
+     'An article published on the Beijing Daily site on 25 October 2025 says the phrase is now often used as grounds for claiming that men need not do housework and that a gentleman should be above manual labour. It sums up the real point as not being able to bear the killing, and quotes the same Mencius passage as recorded in Zhu Xi\'s commentary on the Four Books.'),
+  ],
+ },
+ # 研究员口吻：改成站点口吻，并写明核对范围。
+ 'word-shangxia-qishou': {
+  ('zh','detail'): [
+    ('我只查了教育部的这部辞典，其他辞书是否已经收了新义，这里没有核对。', '本次只核对了教育部的这部辞典，其他辞书是否已经收了这个新义，没有查。'),
+  ],
+  ('en','detail'): [
+    ('I checked only the Taiwanese Ministry of Education dictionary; I did not compare other dictionaries to see whether they have added the new sense.',
+     'Only the Ministry of Education dictionary was checked here; whether other dictionaries have since added the newer sense was not looked into.'),
+  ],
+  ('en','origin'): [
+    ('The column calls this reading the text at face value; when it began, I could not find.', 'The column calls this reading the characters at face value. When it began could not be established.'),
+  ],
+ },
+ # QI 没有说那本 1997 年的书是「最早的印刷用例」，只是按年代列出；1906–1938 的四处里有书和期刊，不全是报纸。
+ # 《Churchill By Himself》列为误引这一点，是 Quote Investigator 与维基语录转述的，richardlangworth.com 那页没写；出版年本次未核。
+ 'quote-churchill-five-minute-average-voter': {
+  ('zh','detail'): [
+    ('印刷品里最早标丘吉尔的，是 1997 年 Gary W. Tooze 的《Insights, Insults and Insanity》。更早的 1906 年到 1938 年之间，美国报刊上有讽刺选民无知的段子，主题相近，但那文字不是这句话。',
+     '它按年代列出的印刷用例里，有 1997 年 Gary W. Tooze 的《Insights, Insults and Insanity》，同样署丘吉尔。更早的 1906 年到 1938 年之间，美国的报纸、书和期刊上有过讽刺选民无知的段子，主题相近，但那些文字都不是这句话。'),
+    ('丘吉尔研究者 Richard M. Langworth 在 2008 年的《Churchill By Himself》里把它列为误引，英文维基语录的「丘吉尔」条在「误归」部分也写了这一条。',
+     '英文维基语录的「丘吉尔」条把它收在「误归」一节，并写明 Langworth 的《Churchill By Himself》已经推翻了这个归属；Quote Investigator 引的该书原话是「常被引用，但没有出处」。Langworth 是希尔斯代尔学院丘吉尔项目的资深研究员。'),
+    ('Langworth 在自己网站 2015 年的文章里还摘了丘吉尔 1944 年 10 月 31 日在下议院说的一句话',
+     '他在自己网站 2015 年 4 月的文章里把这句话称作「丘吉尔根本没说过」的老套误引，并摘了丘吉尔 1944 年 10 月 31 日在下议院说的一句话'),
+  ],
+  ('en','detail'): [
+    ('The earliest printed appearance crediting him is Gary W. Tooze\'s Insights, Insults and Insanity (1997). Between 1906 and 1938 American newspapers and journals had jokes and arguments about uninformed voters, a similar theme, but none of those texts is this sentence.',
+     'Among the printed instances it lists in date order is Gary W. Tooze\'s Insights, Insults and Insanity (1997), also crediting Churchill. Between 1906 and 1938 American newspapers, books and journals carried jokes and arguments about uninformed voters, a similar theme, but none of those texts is this sentence.'),
+    ('Churchill authority Richard M. Langworth lists it as a misquotation in Churchill By Himself (2008), and the Misattributed section of Wikiquote\'s Churchill page carries it too. In a 2015 post on his own site, Langworth quotes',
+     'Wikiquote\'s Churchill page carries it in the Misattributed section and notes that Langworth\'s Churchill By Himself debunks the attribution; the line Quote Investigator takes from that book is "Commonly quoted, but without attribution." Richard M. Langworth is a senior fellow of the Hillsdale College Churchill Project, and in an April 2015 post on his own site he calls the line an ever-popular red herring Churchill never said, and quotes'),
+  ],
+ },
  # —— 2026-12-17 批次（复核后的改动，理由见 daily-2026-12-17.log.md）——
  # 「大气摩擦」是常见的误说法：加热主要来自高速压缩，出处页面也没写「摩擦」。
  'film-meteorite-lands-red-hot': {
@@ -123,6 +215,14 @@ EXTRA = {
  'cranberry-juice-uti': {'category': 'body'},
 }
 SKIP = {'film-drowning-loud-splash',  # 与现有 drowning-silent 重复
+        # 2026-12-18：研究扎实但本轮不合并，理由见 daily-2026-12-18.log.md，留稿等 Paul 定。
+        'origin-rule-of-thumb-wife-beating',  # 词源考据本身可靠，但卡片正面要摆出「丈夫可以打老婆」的旧传闻，
+                                              # 和频道「正面、不恶心、会被做成 Shorts」的调性不合，交 Paul 判断。
+        'warm-bath-before-bed',               # Haghayegh 2019 摘要开头自称「睡前热水澡常被推荐用来改善睡眠」，
+                                              # 也就是说常见说法本来就是「助眠」，卡片正面那句「会让人精神」查无出处。
+        'word-shangxia-qishou',               # 2026-12-18 复核：教育部《國語辭典簡編本》第二义收了「對人做肢體上的碰觸、騷擾。」，
+                                              # 《成語典》也收了「或形容帶有邪念，不禮貌地觸摸他人身體。」——
+                                              # 也就是说辞书已经收了那个「误用」，和 万人空巷 同一种情形，留稿。
         'word-wanren-kongxiang'}      # 2026-12-17：教育部修訂本收了宽式释义「形容擁擠、熱鬧的盛況」，
                                       # 正文自己也承认「用到一般的拥挤场面，也有辞书依据」，
                                       # 放进「这个词你用错了」站不住（同 登堂入室 的弃用理由）。留稿待 Paul 定。

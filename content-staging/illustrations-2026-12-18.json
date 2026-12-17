@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-18",
+  "source": "ChatGPT 网页版（Chrome profile paul95，GPT-6.2 Sol 图像生成）。接着 12-15／12-16／12-17 那同一个对话（标题 Toy Car Illustration）往下生成，每张都用「Same house style exactly. New scene: …」，保证与前三批同一套风格。每张点 Share image → Image only → 下载按钮存到 ~/Downloads，再用 scripts/illu-import.mjs 裁成 960×400 webp。当天配额够用，没有用到 SVG 兜底。",
+  "original_size": "1536×1024 png",
+  "style_prompt": "Flat minimalist editorial illustration; plain warm cream paper background filling the whole frame; no table, no desk, no ground, no floor, no horizon line, no surface band, no border, no scenery; objects float on the empty cream background with only a faint soft shadow directly beneath them; muted earthy palette of sand, clay, slate, olive and warm wood brown with exactly ONE small red accent; soft rounded shapes, subtle paper grain, hand-drawn editorial feel, flat vector look, not a 3D render, no gloss, no photo realism; no text, no letters, no numbers, no people, no faces, no hands, no logos, no watermark; objects centred in the middle horizontal third with generous empty cream space above and below; landscape 3:2. Scene: …",
+  "note": "场景里一律不写桌面、地面、托盘、标签和带刻度的表盘。本批另加的禁令：轮胎（胎侧必须完全空白，不能出现任何字母、品牌名、数字或胎纹深度刻度）、折屏（屏面必须全空白，不能有汉字）、投票箱（箱体不能有任何标记或标签）、鱼（整条、干净，不剖开、不血腥）、苹果（一红一绿，红苹果就是那一个红色点缀，不贴标签）。8 张已用 illu-sheet 拼图目视检查：无文字、无人物、无水印，主体居中、横幅裁切完整，与 12-15／12-16／12-17 三批风格一致。",
+  "chatgpt_account": "该 Chrome profile（paul95）里的 ChatGPT 登录的是 Paul 的 Monash EDU workspace（monash-university-prod），12-15 起三批插画都是在这个账号的同一个对话里生成的，本批沿用。另外两个 macOS profile：一个 ChatGPT 未登录，一个是同一个 EDU 账号。如果 Paul 想改用私人账号，换账号后新开一个对话、把 style_prompt 整段贴上去即可。",
+  "scenes": {
+    "why-tyre-grooves-water-not-dry-grip": "a smooth racing slick tyre beside a deeply grooved rain tyre, both sidewalls plain and blank",
+    "why-left-pedal-reverse-thread": "a bicycle crank arm with a threaded pedal spindle and a loose pedal floating beside it",
+    "film-avalanche-shout": "a snow-laden pine tree, a floating cracked slab of snow and a plain blank megaphone",
+    "film-chloroform-handkerchief-knockout": "a folded white handkerchief beside a plain unlabelled amber glass bottle with cork and an hourglass",
+    "word-junzi-yuan-paochu": "a small clay ox figurine beside a bronze bell and a folded screen, screen completely blank",
+    "quote-churchill-five-minute-average-voter": "a plain unmarked wooden ballot box, a pencil and a small hourglass",
+    "omega3-fish-oil-heart": "a whole silver sardine beside three translucent golden softgel capsules, floating on plain background",
+    "organic-more-nutritious": "one red apple and one green apple side by side, the green one with a leaf attached"
+  }
+}

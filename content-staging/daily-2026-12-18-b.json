@@ -1,0 +1,202 @@
+[
+  {
+    "id": "word-junzi-yuan-paochu",
+    "category": "word",
+    "belief": "「君子远庖厨」：真正的君子不下厨房，做饭是女人（或下人）的事",
+    "truth": "《孟子》这句话讲的是不忍心：君子见过牲畜活着的样子，就不忍看它被杀，所以离杀牲的地方远一点。教育部《重编国语辞典修订本》把它解释为「比喻君子有仁心」，没有一个字在谈谁该做饭。",
+    "detail": "原文在《孟子·梁惠王上》。齐宣王看见有人牵着一头牛去宰了祭钟，牛吓得发抖，他不忍心，吩咐用羊代替。孟子听说后指出，这份不忍就是推行仁政的根子。他接着说：「君子之于禽兽也，见其生，不忍见其死；闻其声，不忍食其肉。是以君子远庖厨也。」前一句讲的是人对眼前生命的恻隐之心，后一句的「是以」把「远庖厨」接成这份恻隐的结果。\n\n教育部《重编国语辞典修订本》收了「君子远庖厨」，释义只有一句「比喻君子有仁心」，并引了上面这段《孟子》。整条里没有性别，也没有「体面人不干家务」的意思。北京日报客户端转载的《咬文嚼字》栏目文章（2025 年 10 月）同样指出，这句话常被拿来说男人不必做家务、君子不事劳作，甚至被用来贬低厨师和家政工作者；文章把本意概括为不忍杀生，并引了朱熹《四书章句集注》的解释。\n\n还要说一句：孟子本人没有谈过「家务该谁做」，所以不能反过来说他「提倡男人下厨」。这条只能证明，拿「君子远庖厨」当挡箭牌的人，引的是一句本来讲仁心的话。",
+    "origin": "这句话单独摘出来，字面上只剩「君子」「远」「庖厨」三个词，上文那头牛和那只羊都被丢掉了。后世把「庖厨」读成「做饭的地方」，把「远」读成「不屑于」，于是它变成了一句替「男人不下厨」撑腰的格言。具体从哪个年代开始这样用，我没有查到可靠的记录，这里不下断语。",
+    "instead": "引用时带上前半句「见其生，不忍见其死」，意思才完整。想说「男人不必做家务」，这句话帮不上忙。想说「君子有恻隐之心」，倒可以放心用。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "《孟子·梁惠王上》（维基文库）",
+        "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E6%A2%81%E6%83%A0%E7%8E%8B%E4%B8%8A"
+      },
+      {
+        "label": "教育部《重编国语辞典修订本》—— 君子远庖厨",
+        "url": "https://dict.revised.moe.edu.tw/search.jsp?md=1&word=%E5%90%9B%E5%AD%90%E9%81%A0%E5%BA%96%E5%BB%9A"
+      },
+      {
+        "label": "北京日报客户端，《咬文嚼字》栏目 2025-10-25 —— 被曲解误用的“君子远庖厨”",
+        "url": "https://news.bjd.com.cn/2025/10/25/11369884.shtml"
+      }
+    ],
+    "en": {
+      "belief": "\"A gentleman keeps away from the kitchen\" (君子远庖厨): cooking is not a man's business",
+      "truth": "In the Mencius the line is about compassion. A gentleman who has seen an animal alive cannot bear to watch it die, so he stays away from the place where animals are killed. Taiwan's Ministry of Education Revised Dictionary glosses the phrase as \"a metaphor for the gentleman's benevolent heart\" and says nothing about who should cook.",
+      "detail": "The source is Mencius, Liang Hui Wang I. King Xuan of Qi had seen an ox being led off to be slaughtered for a bell-consecration ritual, trembling with fear, and ordered a sheep used instead. Mencius told him that this impulse was the root of benevolent government, and added: \"Where animals are concerned, a gentleman who has seen them alive cannot bear to see them die; having heard their cries, he cannot bear to eat their flesh. That is why the gentleman keeps away from the kitchen.\" The \"that is why\" ties the kitchen to the compassion in the sentence before it.\n\nThe Ministry of Education's Revised Dictionary has an entry for 君子远庖厨 and glosses it only as \"a metaphor for the gentleman's benevolent heart\", quoting the same passage. There is no mention of gender or of housework being beneath anyone. A 2025 article from the Beijing Daily site's column on Chinese usage (Yao Wen Jiao Zi) says the phrase is often taken out of context to argue that men need not do housework, that gentlemen avoid manual labour, or even to look down on cooks and domestic workers. The article sums up the real point as not bearing to take life, and cites Zhu Xi's commentary.\n\nOne caution: Mencius says nothing about who should do the household chores, so the line cannot be turned around to claim he encouraged men to cook. All it shows is that the people using it as a shield are quoting a sentence about compassion.",
+      "origin": "Lifted out of its passage, the phrase is left with three words: gentleman, keep away, kitchen. The ox and the sheep drop out, 庖厨 is read as \"where meals are made\" and 远 as \"too good for it\", and the line turns into a proverb that backs up \"men don't cook\". I could not find a reliable record of when that reading took hold, so I won't put a date on it.",
+      "instead": "Quote the first half as well, \"cannot bear to see them die\", so the meaning stays whole. The line is no help for an argument about who does the housework, but it works fine for saying a person has a compassionate heart.",
+      "sources": [
+        {
+          "label": "Mencius, Liang Hui Wang I (Chinese Wikisource)",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E6%A2%81%E6%83%A0%E7%8E%8B%E4%B8%8A"
+        },
+        {
+          "label": "Taiwan Ministry of Education, Revised Dictionary of Mandarin Chinese: 君子远庖厨",
+          "url": "https://dict.revised.moe.edu.tw/search.jsp?md=1&word=%E5%90%9B%E5%AD%90%E9%81%A0%E5%BA%96%E5%BB%9A"
+        },
+        {
+          "label": "Beijing Daily site, Yao Wen Jiao Zi column, 25 Oct 2025: the misused \"君子远庖厨\"",
+          "url": "https://news.bjd.com.cn/2025/10/25/11369884.shtml"
+        }
+      ]
+    },
+    "scene": "a small clay ox figurine beside a bronze bell and a folded screen, screen completely blank",
+    "verification": "Opened (WebFetch) dict.revised.moe.edu.tw search.jsp word=君子遠庖廚 -> 釋義 '比喻君子有仁心。《孟子．梁惠王上》：「君子之於禽獸也…是以君子遠庖廚也。」' (source: 重編國語辭典修訂本 2021). zh.wikisource 孟子/梁惠王上 raw wikitext fetched with curl (action=raw) and grepped: lines containing 牽牛而過堂下者 / 以羊易之 / 君子之於禽獸也，見其生，不忍見其死；聞其聲，不忍食其肉。是以君子遠庖廚也 — read context in full. news.bjd.com.cn article (WebFetch): popular misreading (men need not do housework, gentlemen avoid manual labour, belittling cooks), correct reading 不忍杀生, cites 朱熹《四书章句集注》; article cites no dictionaries. Article date taken from URL path (2025/10/25), I did not see a dateline or the author's name. The Zhu Xi point rests on the article's report only; I did not open Zhu Xi. Dating of when the misuse began: not found, explicitly left open. The English wording of the Mencius quote is my own translation."
+  },
+  {
+    "id": "word-shangxia-qishou",
+    "category": "word",
+    "belief": "「上下其手」就是对人动手动脚、乱摸",
+    "truth": "「上下其手」出自《左传》，原指一个楚国大臣借抬手、放手的暗号，给俘虏递话，替一方作弊。教育部《重编国语辞典修订本》收的后起义是「玩弄手段，暗中作弊」，没有一条是讲身体接触的。",
+    "detail": "《左传·襄公二十六年》记了这件事：楚军打败郑军，穿封戌俘获了郑国的皇颉。公子围也想把功劳算到自己头上，两人争执不下，请伯州犁来裁断。伯州犁先让皇颉站出来，说：「所争，君子也，其何不知？」然后抬高手说：「夫子为王子围，寡君之贵介弟也。」再放低手说：「此子为穿封戌，方城外之县尹也。」两只手一上一下，指的分别是王子和一个县尹，等于告诉俘虏该认哪一边。皇颉心领神会，答道：「颉遇王子弱焉。」穿封戌气得拿起戈追打王子围，没有追上。\n\n所以「手」在原文里是递暗号的手，「上下」是抬高和放低。教育部《重编国语辞典修订本》的释义写明本义是这段典故，后起的比喻义是「玩弄手段，暗中作弊」，并引了《旧唐书》「昔州黎上下其手，楚国之法遂差」，意思是朝中有人从中舞弊，把法度弄歪。\n\n望文生义的用法是真实存在的。香港恒生管理学院中文系讲师苏泽民在《文汇报》专栏里就以「上下其手」为例，说它原意是玩弄手段、暗中作弊，多用于人事斗争或政治操作，后来有人只看字面，才有了「非礼时抚摸他人身体」的意思，原义因此越来越少人记得。我只查了教育部的这部辞典，其他辞书是否已经收了新义，这里没有核对。",
+    "origin": "「上下」二字容易让人联想到手在人身上移动，「其手」又缺了典故里的上下文，所以字面读起来就像「手上手下地摸」。再加上它多出现在新闻和闲谈里，很少有人回头看《左传》，新的读法就顺着字面一路传开。苏泽民的专栏把这一点概括为望文生义，具体从哪个年代开始，没有查到。",
+    "instead": "想说「作弊、暗中操纵」，用「上下其手」。想形容有人伸手乱摸，用「动手动脚」「毛手毛脚」这些更直白的说法，避免读到的人按典故理解成另一回事。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "《春秋左氏传·襄公》（维基文库，襄公二十六年）",
+        "url": "https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E8%A5%84%E5%85%AC"
+      },
+      {
+        "label": "教育部《重编国语辞典修订本》—— 上下其手",
+        "url": "https://dict.revised.moe.edu.tw/search.jsp?md=1&word=%E4%B8%8A%E4%B8%8B%E5%85%B6%E6%89%8B"
+      },
+      {
+        "label": "苏泽民（香港恒生管理学院中文系讲师），《文汇报》专栏，2017 年 1 月 —— 望文生义易用错",
+        "url": "https://www.hsu.edu.hk/old/images/People/Media/MediaResources/HSMCinNews/2017/news_20170106_WenWeiPo.pdf"
+      }
+    ],
+    "en": {
+      "belief": "\"Shàng xià qí shǒu\" (上下其手) means groping someone, or letting your hands wander",
+      "truth": "The phrase comes from the Zuozhuan, where a Chu official raised and lowered his hand to signal a prisoner how to answer, tilting a dispute his way. The Ministry of Education's Revised Dictionary gives the later sense as \"playing tricks and cheating in secret\", and nothing in the entry is about touching anyone.",
+      "detail": "The story is in the Zuozhuan, Duke Xiang, year 26. After a Chu victory over Zheng, Chuanfeng Xu captured a Zheng officer, Huang Jie. Prince Wei wanted the credit as well, and the two men took the quarrel to Bo Zhouli to decide. Bo Zhouli had the prisoner brought forward and said: the people in this dispute are gentlemen, so how could you fail to know them? Raising his hand, he said, \"This gentleman is Prince Wei, the beloved younger brother of our lord.\" Lowering it, he said, \"This one is Chuanfeng Xu, a county governor outside Fangcheng.\" One hand up for the prince, one hand down for the county governor: the prisoner got the message and said he had been bested by the prince. Chuanfeng Xu was furious, grabbed a dagger-axe and chased the prince, but did not catch him.\n\nSo the \"hand\" in the phrase is a hand giving a secret signal, and \"up and down\" is raising and lowering it. The Revised Dictionary explains this story as the source and gives the later figurative sense as \"to play tricks, to cheat in secret\", quoting a line from the Old Book of Tang about a corrupt official who bent the law.\n\nThe literal reading is real, though. A lecturer in Chinese at Hang Seng Management College, Su Zemin, used the phrase as an example in a Wen Wei Po column: its original meaning is trickery and cheating, mostly in office politics, but people read the characters at face value and it picked up a sense of indecent touching, while the original sense faded. I checked only the Taiwanese Ministry of Education dictionary; I did not compare other dictionaries to see whether they have added the new sense.",
+      "origin": "\"Up\" and \"down\" next to \"hand\" suggests a hand moving over a body, and without the Zuozhuan story nothing in the four characters says otherwise. The phrase turns up mostly in news and chat, where few people look back at the source, so the face-value reading spread easily. The column calls this reading the text at face value; when it began, I could not find.",
+      "instead": "Use 上下其手 for cheating or secret manipulation. For someone with wandering hands, a plainer phrase such as 动手动脚 or 毛手毛脚 avoids being read the other way by someone who knows the story.",
+      "sources": [
+        {
+          "label": "Zuozhuan, Duke Xiang (Chinese Wikisource), year 26",
+          "url": "https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E8%A5%84%E5%85%AC"
+        },
+        {
+          "label": "Taiwan Ministry of Education, Revised Dictionary of Mandarin Chinese: 上下其手",
+          "url": "https://dict.revised.moe.edu.tw/search.jsp?md=1&word=%E4%B8%8A%E4%B8%8B%E5%85%B6%E6%89%8B"
+        },
+        {
+          "label": "Su Zemin, lecturer in Chinese, Hang Seng Management College, Wen Wei Po column, January 2017: words easily misused by reading them literally",
+          "url": "https://www.hsu.edu.hk/old/images/People/Media/MediaResources/HSMCinNews/2017/news_20170106_WenWeiPo.pdf"
+        }
+      ]
+    },
+    "scene": "brass balance scales with one pan raised beside a rolled bamboo scroll",
+    "verification": "Opened dict.revised.moe.edu.tw search.jsp word=上下其手 (WebFetch): 釋義 gives original sense (Chu official, raised/lowered hand) and later '後比喻玩弄手段，暗中作弊'; 典源 《左傳．襄公二十六年》; examples 《舊唐書．卷七一．魏徵傳》「昔州黎上下其手，楚國之法遂差」 and 《文明小史》; no 辨識 section. Fetched zh.wikisource 春秋左氏傳/襄公 raw wikitext with curl and read line: 楚子．秦人．侵吳…穿封戌囚皇頡．公子圍與之爭之．正於伯州犁．伯州犁曰：請問於囚…所爭．君子也．其何不知．上其手曰：夫子為王子圍．寡君之貴介弟也．下其手曰：此子為穿封戌．方城外之縣尹也．誰獲子．囚曰：頡遇王子弱焉．戌怒．抽戈逐王子圍．弗及. The text names only 伯州犁 (I did not write his title 太宰). Misuse documented by one source only: WenWeiPo column PDF hosted at hsu.edu.hk (WebFetch could not parse; I ran pdftotext on the saved file and read: '例如「上下其手」，其原意為玩弄手段，暗中作弊，多用於人事鬥爭或政治操作方面，後來人們曲解其意，只看字面解釋，才有「非禮時撫摸他人身體」之意，集非勝是之下，原有的意思反而因愈來愈少用而被人逐漸遺忘。' signed 中文系講師 蘇澤民). Newspaper and date taken from the file name (news_20170106_WenWeiPo.pdf) and PDF metadata (printed 6 Jan 2017); the PDF text itself has no explicit dateline I saw, and the lecturer's institution (香港恒生管理學院) comes from the hosting domain hsu.edu.hk plus a search-result summary; reviewer should confirm. NOT checked: 现代汉语词典, 汉典 and other dictionaries, so whether any has accepted the groping sense is unknown (stated in the text). English translation of the Zuozhuan passage is my own. 'Dagger-axe' = 戈, 'county governor' = 縣尹 (my rendering)."
+  },
+  {
+    "id": "origin-rule-of-thumb-wife-beating",
+    "category": "origin",
+    "belief": "英语「rule of thumb」（经验法则）来自一条旧法律：丈夫可以用不比拇指粗的棍子打老婆",
+    "truth": "这条法律从未写进英国法律；「rule of thumb」在 17 世纪 80 年代已经有印刷用例，意思是凭经验估个大概，当时和打人毫无关系。把它和家暴挂钩，要到 1970 年代才出现。词的真正来历尚无定论，较可能和用拇指量长度有关。",
+    "detail": "几部词源工具书的结论一致。维基百科「Rule of thumb」条写明，这种说法是后来才有的民间词源，容许丈夫用拇指粗的棍子打妻子的规则「从未写进法律」。Michael Quinion 的 World Wide Words 说这个故事「几乎可以肯定不是真的」。wordorigins.org 把它归为「folklaw」（民间的法律传说），并说从来没有一条规定棍子粗细的规则。\n\n最早的印刷用例都在这个故事之前。据维基百科，苏格兰牧师 James Durham 的讲道集在 1685 年身后出版，书里写到靠「by rule of thumb」做事；wordorigins.org 另列出 1680 年 John Alexander 的一本小册子，同样用它指「靠猜和粗估」。这几处都和妻子无关，说的是凭经验大致估摸。\n\n故事的线头有两个。一个是 1782 年传说英国法官 Francis Buller 说过丈夫可以用不比拇指粗的棍子管教妻子；Quinion 指出 Foss 1864 年的《英国法官传记辞典》没有找到他说过这话的证据，而 1782 年 11 月 27 日 Gillray 画了讽刺漫画，称他为「Judge Thumb」。另一个是 1976 年 Del Martin 的家暴研究报告，书中写到「拇指粗的鞭子」，并附上一句「a rule of thumb, so to speak」；wordorigins.org 与 Quinion 都认为这句话被读者当了真，后来 1977 年 Terry Davidson 的文章、1982 年美国民权委员会的报告《Under the Rule of Thumb》又把它当成词源转述。奥勒冈大学 Freyd 与 Johnson 的文章补充说，「拇指」的标准在 18、19 世纪的民间确实有人相信，1824 年美国密西西比州的 Bradley 案判词里就提到过，但法官当时是拒绝接受的。所以「拇指粗的棍子」这个说法本身有过，但它不是「rule of thumb」这个词的出处。\n\n至于词到底从哪来，Quinion 认为最可能是用身体部位量长度，「rule」指尺子，拇指的第一节约一英寸，同时认为用拇指试酿酒温度的说法不太可能。这是推测，没有定论。需要强调的是，历史上丈夫殴打妻子是真实存在的问题，这一条只是在纠正词源。",
+    "origin": "1976 年 Del Martin 写家暴史时，用「a rule of thumb, so to speak」带了一句双关。这句话被后来的作者和报告当成词源，1982 年美国民权委员会的报告标题又用了「Under the Rule of Thumb」，此后「拇指粗的棍子」成了人人听过的词源故事。更早的线头是 1782 年围绕法官 Buller 的传闻和讽刺漫画，那时漫画嘲笑的是这个传闻，没有人把它和这个词联系起来。",
+    "instead": "说「rule of thumb」时可以放心用，它就是「凭经验的大致规则」。讲词源时可以这样说：这个词在 17 世纪就有了，和打人的传说无关，较可能来自用拇指量长度，不过这一点只是最合理的推测。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Wikipedia —— Rule of thumb（最早印刷用例、Buller 传闻、Del Martin 1976、民权委员会 1982）",
+        "url": "https://en.wikipedia.org/wiki/Rule_of_thumb"
+      },
+      {
+        "label": "Michael Quinion, World Wide Words —— Rule of thumb",
+        "url": "https://www.worldwidewords.org/qa-rul1.html"
+      },
+      {
+        "label": "wordorigins.org（The Big List）—— Rule of thumb",
+        "url": "https://www.wordorigins.org/big-list-entries/rule-of-thumb"
+      },
+      {
+        "label": "Jennifer Freyd 与 JQ Johnson（俄勒冈大学）, 1998 —— Domestic Violence, Folk Etymologies, & \"Rule of Thumb\"",
+        "url": "https://pages.uoregon.edu/dynamic/jjf/essays/ruleofthumb.html"
+      }
+    ],
+    "en": {
+      "belief": "\"Rule of thumb\" comes from an old English law that let a husband beat his wife with a stick no thicker than his thumb",
+      "truth": "No such law was ever written into English law, and \"rule of thumb\" was already in print in the 1680s meaning a rough, experience-based estimate. The link to wife-beating only appears in the 1970s. The real origin is unsettled, with measuring by the thumb the likeliest guess.",
+      "detail": "The reference works agree. Wikipedia's article on the phrase calls the story a later folk etymology and says a rule allowing a man to beat his wife with a stick no thicker than his thumb \"was never codified in law\". Michael Quinion's World Wide Words says the story is \"quite certainly untrue\". Wordorigins.org files it under \"folklaw\" and says no rule about the thickness of a stick existed.\n\nThe earliest printed uses come well before the story. According to Wikipedia, the sermons of the Scottish minister James Durham, published after his death in 1685, speak of doing things \"by rule of thumb\"; wordorigins.org also lists a 1680 tract by John Alexander using \"Guess and Rule of Thumb\". None of these has anything to do with wives. They mean working roughly, by experience.\n\nThere are two threads behind the story. One is a rumour in 1782 that the judge Sir Francis Buller had said a husband could chastise his wife with a stick no thicker than his thumb. Quinion notes that Edward Foss, in his 1864 Biographical Dictionary of the Judges of England, found no evidence that Buller said it, and the cartoonist James Gillray mocked him as \"Judge Thumb\" on 27 November 1782. The other is the 1976 report by Del Martin on battered wives, which wrote of a switch no bigger than the husband's thumb and added \"a rule of thumb, so to speak\". Wordorigins.org and Quinion both say readers took the wordplay literally; Terry Davidson repeated it in 1977, and in 1982 the US Commission on Civil Rights published a report titled \"Under the Rule of Thumb\". Freyd and Johnson of the University of Oregon add that a \"thumb\" standard really was believed in some quarters in the 18th and 19th centuries, and a Mississippi judge mentioned it in Bradley v. State (1824) while rejecting it. So the thumb-sized stick idea did exist, but it is not where the phrase comes from.\n\nWhere the phrase does come from is unsettled. Quinion thinks the likeliest source is measuring with parts of the body, with \"rule\" meaning a ruler and the first joint of the thumb being about an inch, and he doubts the story of testing brew temperature with a thumb. That is a best guess, not a proven fact. Husbands beating wives was a real and serious problem; this entry only corrects the word history.",
+      "origin": "In 1976 Del Martin, writing a history of domestic violence, added a pun, \"a rule of thumb, so to speak\". Later writers and reports treated it as the word's origin, a 1982 US commission report took \"Under the Rule of Thumb\" as its title, and the stick-and-thumb story became a familiar piece of word history. The older thread is the 1782 rumour about Judge Buller; the cartoons of the time mocked that rumour, and nobody tied it to the phrase.",
+      "instead": "Go ahead and use \"rule of thumb\" for a rough, experience-based guideline. When someone asks about the history, you can say the phrase is at least from the 1680s, has no known link to wife-beating law, and probably comes from measuring with the thumb, though that last part is only the best guess.",
+      "sources": [
+        {
+          "label": "Wikipedia, Rule of thumb (earliest printed uses, the Buller rumour, Del Martin 1976, civil rights commission 1982)",
+          "url": "https://en.wikipedia.org/wiki/Rule_of_thumb"
+        },
+        {
+          "label": "Michael Quinion, World Wide Words: Rule of thumb",
+          "url": "https://www.worldwidewords.org/qa-rul1.html"
+        },
+        {
+          "label": "wordorigins.org (The Big List): Rule of thumb",
+          "url": "https://www.wordorigins.org/big-list-entries/rule-of-thumb"
+        },
+        {
+          "label": "Jennifer Freyd and JQ Johnson (University of Oregon), 1998: Domestic Violence, Folk Etymologies, & \"Rule of Thumb\"",
+          "url": "https://pages.uoregon.edu/dynamic/jjf/essays/ruleofthumb.html"
+        }
+      ]
+    },
+    "scene": "a folding wooden ruler beside a spool of thread and a brass thimble",
+    "verification": "WebFetch of en.wikipedia Rule_of_thumb: 'never codified in law', earliest print 1685 James Durham sermons ('by rule of thumb (as we use to speak)'), Hope's Compleat Fencing Master (I wrote only 'earliest uses', no Hope year because sources differ: Wikipedia/wordorigins vs Quinion '1692'), Kelly 1721, Buller 1782 no record, Gillray 'Judge Thumb', Del Martin 1976 'a rule of thumb, so to speak', Davidson 1977, US Commission on Civil Rights report 'Under the Rule of Thumb' Jan 1982. WebFetch of worldwidewords.org/qa-rul1.html: 'quite certainly untrue', Buller 1782, Gillray 27 Nov 1782, Foss 1864 found no evidence, linked to wife-beating only in 1976 through wordplay readers misunderstood, most likely measuring with body parts / first joint of thumb ~inch, brewing explanation 'unlikely'. WebFetch of wordorigins.org entry: 'folklaw', Durham (published 1685), 1680 John Alexander anti-Quaker tract, 1691 Hope, 1721 Kelly, 1970s Martin/Davidson misread; NOTE the 1685 vs 1680 discrepancy about the earliest use is written into the text. WebFetch of Freyd & Johnson (UO, 1998): Kelly 1994, Bradley v. State (Miss. 1824) acknowledged then rejected a popular thumb standard, State v. Rhodes 1868; they differ from Kelly in saying a popular thumb belief existed by 1782. I summarised their Bradley point; I did not read the case. Wikipedia says 'Wikipedia: State v. Oliver 1873' which I left out. 'Dating of Davidson 1977 and Martin 1976' relies on Wikipedia and wordorigins. I did not read Martin's report or the 1982 commission report myself, nor OED, nor Durham's sermons. Confidence is limited: true origin (thumb measurement) is only Quinion's 'most likely'. The line 'wordorigins and Quinion both say readers took the wordplay literally' paraphrases Quinion (explicit) and wordorigins ('misread'). Sensitive topic: kept to word history, stated that domestic violence is a real issue (wordorigins stresses the same)."
+  },
+  {
+    "id": "quote-churchill-five-minute-average-voter",
+    "category": "quote",
+    "belief": "「反对民主最好的论据，是和普通选民聊五分钟。」——丘吉尔",
+    "truth": "丘吉尔著作和演讲里查不到这句话。目前能找到的最早文字记录是 1992 年 8 月网络新闻组里的一个帖子，当时就把它算在丘吉尔头上，没有给出处；丘吉尔 1965 年就去世了。",
+    "detail": "引语考据网站 Quote Investigator 2026 年 7 月的专文梳理了这句话：最早与之完全吻合的文字，是 1992 年 8 月 13 日 Michael A. Chary 在 Usenet 的 rec.arts.comics.misc 版发的帖子（用的是「talk」），帖子把它归给丘吉尔，没有给出处；1993 年 2 月又有人在另一个版发了「conversation」的版本，同样标丘吉尔。印刷品里最早标丘吉尔的，是 1997 年 Gary W. Tooze 的《Insights, Insults and Insanity》。更早的 1906 年到 1938 年之间，美国报刊上有讽刺选民无知的段子，主题相近，但那文字不是这句话。\n\n丘吉尔研究者 Richard M. Langworth 在 2008 年的《Churchill By Himself》里把它列为误引，英文维基语录的「丘吉尔」条在「误归」部分也写了这一条。Langworth 在自己网站 2015 年的文章里还摘了丘吉尔 1944 年 10 月 31 日在下议院说的一句话，开头是：「一切对民主的颂词背后，是那个小人物……」，说明丘吉尔对普通选民的态度比这句话要复杂得多。\n\n要说明的是，这里能证明的只是「查不到出处，最早的记录离他去世近三十年」，不能证明他一辈子没有对谁这么嘀咕过。所以这条标「研究有限」。",
+    "origin": "这句话的味道和「民主制度的缺点」这类老话很像，读起来像丘吉尔的风格：短、刻薄、带点英式幽默。Quote Investigator 追到的最早版本已经带着丘吉尔的名字，而且是在网络论坛上传开的，传的人没有给出处，后来者把它抄进名言集（如 1997 年那本），又一路传到 2015 年英国大选前夕的报纸上。",
+    "instead": "想引用，写成「有句常见的话说……」，别署名丘吉尔。想引丘吉尔谈民主，可以引 Langworth 文中摘出的 1944 年下议院发言开头，或者查他的演讲原文再引。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Quote Investigator, 2026 —— The Best Argument Against Democracy Is a Five-Minute Talk with the Average Voter",
+        "url": "https://quoteinvestigator.com/2026/07/10/democracy-five/"
+      },
+      {
+        "label": "Richard M. Langworth, 2015 —— Churchill's Average Voter",
+        "url": "https://richardlangworth.com/voter"
+      },
+      {
+        "label": "Wikiquote —— Winston Churchill（Misattributed 部分）",
+        "url": "https://en.wikiquote.org/wiki/Winston_Churchill"
+      }
+    ],
+    "en": {
+      "belief": "\"The best argument against democracy is a five-minute conversation with the average voter.\" —Winston Churchill",
+      "truth": "No one has found this line in Churchill's writings or speeches. The earliest record located is an August 1992 Usenet post that already credited him, with no source. Churchill died in 1965.",
+      "detail": "Quote Investigator's July 2026 article traces it. The earliest exact match it found is a post by Michael A. Chary to the Usenet group rec.arts.comics.misc on 13 August 1992, using the word \"talk\" and crediting Churchill without a source. In February 1993 another poster used \"conversation\" and also credited Churchill. The earliest printed appearance crediting him is Gary W. Tooze's Insights, Insults and Insanity (1997). Between 1906 and 1938 American newspapers and journals had jokes and arguments about uninformed voters, a similar theme, but none of those texts is this sentence.\n\nChurchill authority Richard M. Langworth lists it as a misquotation in Churchill By Himself (2008), and the Misattributed section of Wikiquote's Churchill page carries it too. In a 2015 post on his own site, Langworth quotes the start of Churchill's House of Commons speech of 31 October 1944, \"At the bottom of all the tributes paid to democracy is the little man\", and argues that Churchill's view of the ordinary voter was more complicated than this line suggests.\n\nWhat can be shown is that no source exists and that the earliest record comes almost thirty years after his death. It cannot be shown that he never muttered something like it to anyone, which is why the confidence here is marked limited.",
+      "origin": "The line sounds like Churchill: short, dry, a little cruel. The earliest version Quote Investigator found already carried his name and spread on an online forum, with no source. Later compilers copied it into quotation books, such as the 1997 one, and it was still turning up in newspapers on the eve of the 2015 British election.",
+      "instead": "If you want to use it, say \"as the saying goes\" and leave out the name. If you want Churchill on democracy, quote the 1944 Commons speech Langworth cites, or check the original speech text first.",
+      "sources": [
+        {
+          "label": "Quote Investigator, 2026: The Best Argument Against Democracy Is a Five-Minute Talk with the Average Voter",
+          "url": "https://quoteinvestigator.com/2026/07/10/democracy-five/"
+        },
+        {
+          "label": "Richard M. Langworth, 2015: Churchill's Average Voter",
+          "url": "https://richardlangworth.com/voter"
+        },
+        {
+          "label": "Wikiquote, Winston Churchill (Misattributed section)",
+          "url": "https://en.wikiquote.org/wiki/Winston_Churchill"
+        }
+      ]
+    },
+    "scene": "a plain unmarked wooden ballot box, a pencil and a small hourglass",
+    "verification": "WebFetch quoteinvestigator.com/2026/07/10/democracy-five/ (page says posted 10 Jul 2026, updated 22 Jul 2026): earliest match 13 Aug 1992 Michael A. Chary, Usenet rec.arts.comics.misc, 'talk', credits Churchill, no source; Feb 1993 Christopher Stone 'conversation' alt.fan.rush-limbaugh; 1997 Tooze Insights, Insults and Insanity; 2000 Fu Quote This!!!; 2003 Arizona Republic '10-minute'; 1906 Latrobe Bulletin, 1914 Topeka Daily Capital, 1936 Plain Talk, 1938 Social Education, 1969 Dick Tuck all 'related theme, not the quotation'; Langworth 2008 Churchill By Himself lists as misquotation. I did not open the Usenet posts (Wikiquote links an archived 1992 post but I only read the Wikiquote text). Wikiquote Winston_Churchill: fetched raw wikitext with curl and grepped: in '== Misattributed ==' section (line ~1825) 'Attribution debunked in Langworth's Churchill by Himself. First known appearance is in a 1992 usenet post.' WebFetch richardlangworth.com/voter (dated 28 April 2015): Metro UK line before the 2015 election, Commons speech 31 Oct 1944 'At the bottom of all the tributes paid to democracy is the little man', cites essay 'Mass Effects in Modern Life', page gives no earliest citation. Note: the Langworth page is on Churchill's 1944 speech: I quote only the fragment the page quoted. 1965 death year is general knowledge and not read on any page I opened (QI says 'more than 25 years after Churchill died in 1965'). My text says 'almost thirty years' (1992 minus 1965 = 27). 'Wikiquote also lists' ok. Not checked: Hansard 31 Oct 1944 itself, Churchill Centre pages (WebSearch found them but I did not open). Churchill is deceased, no contemporary politician involved. The wording in 'origin' about 'dry, a little cruel' is my characterisation."
+  }
+]

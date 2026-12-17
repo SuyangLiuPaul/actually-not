@@ -884,6 +884,210 @@ export const MYTHS_EXTRA: Myth[] = [
     ]
   },
   {
+    "id": "why-tyre-grooves-water-not-dry-grip",
+    "category": "why",
+    "belief": "轮胎上的花纹沟槽，是为了在路面上抓得更牢",
+    "truth": "沟槽的主要工作是把水从轮胎和路面之间排走。路面干燥时，没有沟槽的光面胎反而能让更多橡胶接触路面，赛车和 MotoGP 都用这种胎。",
+    "detail": "摩托车赛事 MotoGP 的官方文章说，赛道上用的光面胎没有任何花纹和沟槽；干燥路面上，花纹会减少橡胶与路面的接触面积，从而减少抓地力，光面胎则让尽可能多的橡胶贴在路面上。文章还说，沟槽的「唯一用途」是把水引离接触区，防止漂水（水滑）；光面胎在湿路上很危险，因为光滑的表面没有办法排开水膜。倍耐力（Pirelli）的 F1 技术文章也写到：光面胎没有花纹，目的是让橡胶与路面有最佳接触，但它们排不走水；雨胎和半雨胎上的纹路则负责疏水。该文给出的数字是，300 公里/时下，一条半雨胎每秒能排开约 35 至 40 升水。\n\n普通家用车的情形不同，也不能照搬赛车。大陆（Continental）轮胎的页面说，花纹的首要作用是排水：新胎在时速 50 英里（约 80 公里）下每秒可排水最多约 30 升；该公司的制动测试里，花纹磨到 1.6 毫米的法定下限时，相比 8 毫米的全新花纹，制动距离多出 6.8 米，磨到 3 毫米时只多 2.2 米，并指出过了那一点之后水滑的风险会急剧上升。所以这一条的意思是：花纹的价值主要在下雨天，不是说磨光的旧胎在干路上没问题。\n\n还要留一点余地：抓地力并不只由接触面积决定，橡胶配方、胎温、路面材质都有份，这一点上面几份出处都没有展开。以上说法限于铺装路面和这些公开资料所写的范围。",
+    "origin": "花纹看上去像鞋底的防滑纹，人们顺手类比，就以为沟槽越深越能咬住地面。这是一种自然的联想，我们没有查到这个说法最早出自何处。",
+    "instead": "看到轮胎花纹，可以想成一套排水系统：下雨天要靠它把水挤出去，磨到接近法定下限，雨天的制动距离就明显变长。检查胎纹深度，请按车辆手册和当地规定来。",
+    "stakes": "risky",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "MotoGP.com, Why Do MotoGP Bikes Use Slick Tyres? The Science Behind Racing Rubber —— 光面胎无沟槽、沟槽只用于排水",
+        "url": "https://www.motogp.com/en/blog-articles/why-do-motogp-bikes-use-slick-tyres-the-science-behind-racing-rubber/1089039"
+      },
+      {
+        "label": "Pirelli, When it's time to change from slick to wet tyres in Formula 1 —— 光面胎的接触与半雨胎的排水量",
+        "url": "https://www.pirelli.com/global/en-ww/race/racingspot/formula-1/when-it-s-time-to-change-from-slick-to-wet-tyres-in-formula-1-52943/"
+      },
+      {
+        "label": "Continental Tyres UK, Aquaplaning —— 花纹深度与排水、制动距离测试",
+        "url": "https://www.continental-tyres.co.uk/b2c/tyre-knowledge/aquaplaning/"
+      },
+      {
+        "label": "Tyresafe, Wet Traction —— 湿地抓地依赖沟槽把水排出接触区",
+        "url": "https://www.tyresafe.org/tyre-testing/wet-traction/"
+      }
+    ]
+  },
+  {
+    "id": "why-left-pedal-reverse-thread",
+    "category": "why",
+    "belief": "自行车左脚踏板是反牙的，因为踏板一直在轴上转，轴承的摩擦会把正牙的踏板带松，所以反过来拧",
+    "truth": "左踏板反牙，是为了对抗「进动」。按工程师 Jobst Brandt 的解释，蹬车的下压力绕着踏板轴旋转，会把正牙的左踏板慢慢拧松；按 Sheldon Brown 的页面，轴承摩擦同样会把这样的反牙踏板拧松，所以它解释不了反牙的由来。",
+    "detail": "这个解释来自美国工程师 Jobst Brandt 的文章《Left Hand Threads》，收在 Sheldon Brown 的自行车网站上，维基百科的「进动（机械）」词条也引用它。文章说，左踏板用左旋螺纹，是因为踏板轴随曲柄转动时，主要向下的蹬踏力相对踏板轴不断「转圈」，螺纹连接处在受力下会产生微小形变，足以让零件发生微动，效果像一个圆形物体在圆环内滚动，这种现象叫进动。他写道，进动的力大到连螺纹胶都挡不住，除非焊死。\n\nSheldon Brown 的踏板页面则专门点出了常见的误会：右踏板是正常螺纹，左踏板是左旋（反牙）螺纹，而按他的说法，轴承摩擦其实反过来会倾向于把这样的反牙踏板拧松；真正让踏板自己松开的，要看进动。也就是说，凭直觉把原因归给「踏板转动带来的拖拽」，方向就想反了。\n\n补充两点：Brandt 同一篇文章里说，左旋螺纹在自行车上主要用在三个地方，即左踏板、右侧中轴轴承碗和飞轮的锥形轴承件；他还说，如果采用汽车轮毂那样的锥形座，左踏板本来可以不需要左旋螺纹，而锥形的轴端和曲柄孔更主要是为了对付踏板孔的微动磨损——他认为那才是比松脱更严重的问题。这里依据的是两位自行车工程领域的专家文章，不是同行评议的论文。",
+    "origin": "人们看到踏板在转，很自然地认为转动把它「甩松」或「拧松」，于是反牙显得是为了对着转向来抵消。我们没有查到这种说法最早是谁讲的，只知道 Sheldon Brown 的页面明确在纠正这个直觉。",
+    "instead": "装自行车踏板时记住：右踏板按常规方向拧紧，左踏板方向相反。这个设计是工程上的对策，不是品牌随意的做法。想知道一颗螺丝为什么这样旋，先问「它受的力是什么样的」。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Jobst Brandt, Left Hand Threads —— 进动让左踏板松动，故用左旋螺纹（Sheldon Brown 网站）",
+        "url": "https://www.sheldonbrown.com/brandt/left.html"
+      },
+      {
+        "label": "Sheldon Brown, Bicycle Pedals —— 轴承摩擦并非踏板自松的原因，进动才是",
+        "url": "https://www.sheldonbrown.com/pedals.html"
+      },
+      {
+        "label": "Wikipedia, Precession (mechanical) —— 踏板作为进动的实例，并引用 Brandt",
+        "url": "https://en.wikipedia.org/wiki/Precession_(mechanical)"
+      }
+    ]
+  },
+  {
+    "id": "film-avalanche-shout",
+    "category": "film",
+    "belief": "电影里，一声大喊或一声枪响，就能引发雪崩",
+    "truth": "瑞士雪崩研究所 SLF 研究者的结论是：喊叫或普通的大声响产生的压力，比已知有效的触发因素低大约两个数量级，声音可以排除为触发原因。",
+    "detail": "这个结论出自 Benjamin Reuter 和 Jürg Schweizer（瑞士联邦雪与雪崩研究所 SLF，达沃斯）2009 年国际雪科学研讨会（ISSW）论文《Avalanche Triggering by Sound: Myth and Truth》。摘要开头写道，「雪崩可以被噪声触发」仍是一个流行的迷思。他们把声音、低空军机造成的音爆和炸药放在一起比较；炸药产生高压和高的加速度。结论是：喊叫或大声响的压力幅度只有几帕斯卡，比已知有效的触发因素至少小两个数量级，所以声音可以排除为触发方式。\n\n瑞士登山向导杂志 Powderguide 整理这项研究时给了具体数字：响亮的尖叫约 2 帕，喷气式飞机约 20 帕；而滑雪者对雪面造成的动态压力约 200 到 1200 帕。也就是说，人踩上去的力，比你喊出来的声音大得多。同一篇文章说，计算爆破的影响范围时，一般按至少约 1500 帕来取值。\n\n留一点余地：音爆（超音速飞行）的情形有过零星试验，1972 年的一项研究里，模拟音爆的炸药在 4 次中触发了 3 次，但压力远高于 500 帕；另一些飞行试验里，20 次飞行只有 1 次出现了一些小的松雪雪崩。Powderguide 称，据其所知，没有确认的由音爆触发雪崩的案例。无论如何，人的喊叫差得很远。雪面承受的压力才是关键，滑雪者自己的重量就是常见的触发来源。",
+    "origin": "影视和漫画里常用「一声喊叫引发雪崩」制造紧张气氛。我们没有逐部核查具体是哪部作品最早这样演，能确认的是，2009 年的论文把它称作仍然流行的迷思。",
+    "instead": "在雪山里，真正要留意的是雪层本身的稳定性、坡度和自己的重量，大声说话并不会让雪坡塌下来。出发前看当地雪崩预报，这比压低声音有用得多。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Reuter & Schweizer (SLF), Avalanche Triggering by Sound: Myth and Truth, ISSW 2009 Proceedings pp. 330-333（Montana State University 馆藏页）",
+        "url": "https://arc.lib.montana.edu/snow-science/item/252"
+      },
+      {
+        "label": "Powderguide, World of science: avalanche discharge by sound —— 各类压力数值的对比",
+        "url": "https://powderguide.com/en/magazine/bergwissen/world-of-science-avalanche-discharge-by-sound"
+      }
+    ]
+  },
+  {
+    "id": "film-chloroform-handkerchief-knockout",
+    "category": "film",
+    "belief": "电影里，用浸了氯仿的手帕捂一下口鼻，几秒钟就能把人迷晕",
+    "truth": "麻醉史上的记录与此不符：19 世纪的医生约翰·斯诺就指出，氯仿气味刺鼻、人可以屏住呼吸反抗；《大英百科全书》1911 年版写的临床诱导麻醉也要两分钟或更久。",
+    "detail": "约翰·斯诺（John Snow）是英国最早系统研究乙醚和氯仿麻醉的医生。1850 年，他在《伦敦医学公报》上写文章，针对当时报上说「窃贼用氯仿迷晕受害者」的两起抢劫案提出反驳，文章后来转载于美国《Medical Examiner》（费城），可在 PubMed Central 查到。他写道：这两起案子并没有真正的证据，却被报纸大肆宣传，甚至让对被告的判决更重。他指出，氯仿的蒸气浓到足以起作用时，鼻腔和咽喉的刺激感又强又特别，没有人能吸一口气而不察觉自己吸入了异常的东西；人可以屏住呼吸，拼命反抗，而一口气能跑完 150 码，足够挣扎到引来路人围观。\n\n另一方面，临床资料也不支持「几秒钟」。《大英百科全书》1911 年版「Anaesthesia」词条写道，氯仿麻醉的诱导是缓慢的，需要两分钟或更久，而且给药时要保证空气自由混入，蒸气浓度是逐步提高的。惠康收藏馆（Wellcome Collection）2020 年的文章也说，氯仿让人失去知觉需要的时间比几秒钟长，还提到福尔摩斯小说《最后一鞠躬》里用浸氯仿的布捂住对方嘴巴的情节，被文章称为不太可信。\n\n要留意范围：我们读到的是 1850 年的评论、1911 年的百科条目和一篇科普文章，没有找到一项现代的对照实验给出「多少分钟」这类具体的数字，所以不写具体几分钟。这条不代表氯仿无害，它毒性很强，也不应被拿来尝试。",
+    "origin": "斯诺 1850 年的文章已经在反驳「窃贼用氯仿迷晕受害者」的报纸传闻，惠康收藏馆的文章也谈到氯仿在侦探小说里被当作剧情道具，可见这个印象由来已久。后来的影视是否沿用，我们没有逐部核查。",
+    "instead": "再看到「手帕一捂就倒」的镜头，可以当作剧情需要。现实里的麻醉要靠医生控制浓度，并监测呼吸，这也是它在手术室之外不能随便用的原因。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "John Snow, The Alleged Employment of Chloroform by Thieves, Medical Examiner (Philadelphia) 1850（转载自 London Medical Gazette）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10309840/"
+      },
+      {
+        "label": "Encyclopaedia Britannica 11th ed. (1911), vol. 1, 词条 Anaesthesia —— 氯仿诱导需两分钟或更久（维基文库页）",
+        "url": "https://en.wikisource.org/wiki/Page:EB1911_-_Volume_01.djvu/961"
+      },
+      {
+        "label": "David Jesudason, How chloroform shaped the murder mystery, Wellcome Collection 2020",
+        "url": "https://content.www.wellcomecollection.org/stories/how-chloroform-shaped-the-murder-mystery"
+      }
+    ]
+  },
+  {
+    "id": "word-junzi-yuan-paochu",
+    "category": "word",
+    "belief": "「君子远庖厨」：真正的君子不下厨房，做饭是女人（或下人）的事",
+    "truth": "《孟子》这句话讲的是不忍心：君子见过牲畜活着的样子，就不忍看它被杀，所以离杀牲的地方远一点。教育部《重编国语辞典修订本》把它解释为「比喻君子有仁心」，没有一个字在谈谁该做饭。",
+    "detail": "原文在《孟子·梁惠王上》。齐宣王看见有人牵着一头牛去宰了祭钟，牛吓得发抖，他不忍心，吩咐用羊代替。孟子听说后指出，这份不忍就是推行仁政的根子。他接着说：「君子之于禽兽也，见其生，不忍见其死；闻其声，不忍食其肉。是以君子远庖厨也。」前一句讲的是人对眼前生命的恻隐之心，后一句的「是以」把「远庖厨」接成这份恻隐的结果。\n\n教育部《重编国语辞典修订本》收了「君子远庖厨」，释义只有一句「比喻君子有仁心」，并引了上面这段《孟子》。整条里没有性别，也没有「体面人不干家务」的意思。北京日报客户端 2025 年 10 月 25 日《被曲解误用的「君子远庖厨」》一文同样指出，这句话「如今常被当作『男性不必做家务』『君子应脱离体力劳动』的理论依据」；文章把本意概括为「不忍杀生」，并引了朱熹《四书章句集注》里所录的这段《孟子》原文。\n\n还要说一句：孟子本人没有谈过「家务该谁做」，所以不能反过来说他「提倡男人下厨」。这条只能证明，拿「君子远庖厨」当挡箭牌的人，引的是一句本来讲仁心的话。",
+    "origin": "这句话单独摘出来，字面上只剩「君子」「远」「庖厨」三个词，上文那头牛和那只羊都被丢掉了。后世把「庖厨」读成「做饭的地方」，把「远」读成「不屑于」，于是它变成了一句替「男人不下厨」撑腰的格言。具体从哪个年代开始这样用，本站没有查到可靠的记录，这里不下断语。",
+    "instead": "引用时带上前半句「见其生，不忍见其死」，意思才完整。想说「男人不必做家务」，这句话帮不上忙。想说「君子有恻隐之心」，倒可以放心用。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "《孟子·梁惠王上》（维基文库）",
+        "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E6%A2%81%E6%83%A0%E7%8E%8B%E4%B8%8A"
+      },
+      {
+        "label": "教育部《重编国语辞典修订本》—— 君子远庖厨",
+        "url": "https://dict.revised.moe.edu.tw/search.jsp?md=1&word=%E5%90%9B%E5%AD%90%E9%81%A0%E5%BA%96%E5%BB%9A"
+      },
+      {
+        "label": "北京日报客户端，《咬文嚼字》栏目 2025-10-25 —— 被曲解误用的“君子远庖厨”",
+        "url": "https://news.bjd.com.cn/2025/10/25/11369884.shtml"
+      }
+    ]
+  },
+  {
+    "id": "quote-churchill-five-minute-average-voter",
+    "category": "quote",
+    "belief": "「反对民主最好的论据，是和普通选民聊五分钟。」——丘吉尔",
+    "truth": "丘吉尔著作和演讲里查不到这句话。目前能找到的最早文字记录是 1992 年 8 月网络新闻组里的一个帖子，当时就把它算在丘吉尔头上，没有给出处；丘吉尔 1965 年就去世了。",
+    "detail": "引语考据网站 Quote Investigator 2026 年 7 月的专文梳理了这句话：最早与之完全吻合的文字，是 1992 年 8 月 13 日 Michael A. Chary 在 Usenet 的 rec.arts.comics.misc 版发的帖子（用的是「talk」），帖子把它归给丘吉尔，没有给出处；1993 年 2 月又有人在另一个版发了「conversation」的版本，同样标丘吉尔。它按年代列出的印刷用例里，有 1997 年 Gary W. Tooze 的《Insights, Insults and Insanity》，同样署丘吉尔。更早的 1906 年到 1938 年之间，美国的报纸、书和期刊上有过讽刺选民无知的段子，主题相近，但那些文字都不是这句话。\n\n英文维基语录的「丘吉尔」条把它收在「误归」一节，并写明 Langworth 的《Churchill By Himself》已经推翻了这个归属；Quote Investigator 引的该书原话是「常被引用，但没有出处」。Langworth 是希尔斯代尔学院丘吉尔项目的资深研究员。他在自己网站 2015 年 4 月的文章里把这句话称作「丘吉尔根本没说过」的老套误引，并摘了丘吉尔 1944 年 10 月 31 日在下议院说的一句话，开头是：「一切对民主的颂词背后，是那个小人物……」，说明丘吉尔对普通选民的态度比这句话要复杂得多。\n\n要说明的是，这里能证明的只是「查不到出处，最早的记录离他去世近三十年」，不能证明他一辈子没有对谁这么嘀咕过。所以这条标「研究有限」。",
+    "origin": "这句话的味道和「民主制度的缺点」这类老话很像，读起来像丘吉尔的风格：短、刻薄、带点英式幽默。Quote Investigator 追到的最早版本已经带着丘吉尔的名字，而且是在网络论坛上传开的，传的人没有给出处，后来者把它抄进名言集（如 1997 年那本），又一路传到 2015 年英国大选前夕的报纸上。",
+    "instead": "想引用，写成「有句常见的话说……」，别署名丘吉尔。想引丘吉尔谈民主，可以引 Langworth 文中摘出的 1944 年下议院发言开头，或者查他的演讲原文再引。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Quote Investigator, 2026 —— The Best Argument Against Democracy Is a Five-Minute Talk with the Average Voter",
+        "url": "https://quoteinvestigator.com/2026/07/10/democracy-five/"
+      },
+      {
+        "label": "Richard M. Langworth, 2015 —— Churchill's Average Voter",
+        "url": "https://richardlangworth.com/voter"
+      },
+      {
+        "label": "Wikiquote —— Winston Churchill（Misattributed 部分）",
+        "url": "https://en.wikiquote.org/wiki/Winston_Churchill"
+      }
+    ]
+  },
+  {
+    "id": "omega3-fish-oil-heart",
+    "category": "body",
+    "belief": "每天吃鱼油胶囊，能保护心脏、预防心脏病",
+    "truth": "对一般人群，汇总大型随机试验的系统综述看不出鱼油补充剂能降低死亡率或心血管事件；个别分析仍报告小幅获益，研究者之间有分歧。",
+    "detail": "2018 年 11 月的 Cochrane 综述汇总了 79 项随机对照试验、112,059 名受试者（检索到 2017 年 4 月，试验持续 12 至 72 个月，多数是胶囊补充剂）。结果显示，增加 EPA 和 DHA（鱼油里的长链 omega-3）对全因死亡率几乎没有影响（RR 0.98，95% 区间 0.90–1.03，高质量证据），对心血管事件也几乎没有影响（RR 0.99，0.94–1.04，高质量证据）。冠心病事件曾出现小幅下降（RR 0.93，0.88–0.97），但在敏感性分析中没能保持住。作者的结论是：以往关于获益的提示，多半来自偏倚风险较高的试验。\n\n争论并没有完全结束。2019 年发表的另一项荟萃分析纳入 13 项试验、127,477 名受试者，认为即使排除了 REDUCE-IT，海洋来源 omega-3 补充仍与心肌梗死（RR 0.92，0.86–0.99）、冠心病死亡（RR 0.92，0.86–0.98）和总心血管疾病（RR 0.97，0.94–0.99）的小幅降低有关。两篇综述纳入的试验和统计方法不同，结论的方向有差异，所以这条标为「学界有分歧」：确定的是效果即使存在也很小，没有出现过「吃了就能明显保护心脏」的结果。\n\nREDUCE-IT 是常被引用的例外：8179 名已在服用他汀、甘油三酯偏高、并有心血管病或糖尿病合并其他危险因素的患者，每天服用 4 克高纯度处方药 icosapent ethyl，主要终点事件发生率为 17.2%，安慰剂组为 22.0%（HR 0.75，0.68–0.83）；同时因心房颤动或扑动住院的比例更高（3.1% 对 2.1%）。这是处方药、特定人群、大剂量，结果不能直接推给在药店买普通鱼油胶囊的健康人（该试验由药厂 Amarin 资助）。\n\n另外要区分两件事：本条说的是胶囊补充剂。英国 NHS 的建议仍是每周吃 2 份鱼、其中 1 份是富含油脂的鱼，并指出油性鱼里的长链 omega-3「可能有助于预防心脏病」。这是对整体饮食的建议，与补充剂的试验结果是两个问题。",
+    "origin": "鱼油的名声来自早年的观察研究和一些早期试验。Cochrane 综述的背景部分写到，指南曾推荐多吃富含 omega-3 的食物、有时也推荐补充剂，但「近期的试验没有证实」。从「吃鱼的人心脏好」到「吃胶囊的人心脏好」，中间那一步后来在大型试验里没有得到支持。",
+    "instead": "把「吃鱼」和「吃鱼油胶囊」分开看：一般人群的饮食建议仍包括每周吃鱼（NHS：2 份，含 1 份油性鱼）。胶囊补充剂没有可靠证据表明能明显保护心脏，花钱前可以想清楚预期。已经有心脏病、甘油三酯很高或正在服药的人，是否用处方级制剂、用多大剂量，需要由医生根据个人情况决定，这里讲的只是人群层面的结果。",
+    "stakes": "wasteful",
+    "confidence": "debated",
+    "sources": [
+      {
+        "label": "Abdelhamid et al., Cochrane Database Syst Rev 2018;11:CD003177 —— 用于心血管疾病一级和二级预防的 omega-3 脂肪酸",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30521670/"
+      },
+      {
+        "label": "Hu et al., J Am Heart Assoc 2019;8(19):e013543 —— 海洋来源 omega-3 补充与心血管疾病：13 项随机对照试验的更新荟萃分析",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31567003/"
+      },
+      {
+        "label": "Bhatt et al. (REDUCE-IT), N Engl J Med 2019;380(1):11-22 —— Icosapent ethyl 降低高甘油三酯血症患者的心血管风险",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30415628/"
+      },
+      {
+        "label": "英国国民保健署 NHS —— 鱼和贝类（Fish and shellfish）",
+        "url": "https://www.nhs.uk/live-well/eat-well/food-types/fish-and-shellfish-nutrition/"
+      }
+    ]
+  },
+  {
+    "id": "organic-more-nutritious",
+    "category": "eat",
+    "belief": "有机食品比普通食品营养更丰富、更健康",
+    "truth": "多项综述对「更有营养」没有一致结论，对健康结局没有查到差别；比较一致的只有农药残留检出率更低，而这并不等于已被证明对健康更有益。",
+    "detail": "2012 年发表在《内科学年鉴》的系统综述汇总了 17 项人体研究和 223 项食品成分研究。其中只有 3 项人体研究看临床结局，在过敏（湿疹、喘息、致敏）和有症状的弯曲菌感染上，有机与普通饮食人群没有显著差别；成年人血清、尿液、母乳、精液中的营养与生物标志物也没有出现有临床意义的差别。作者的结论是：没有强有力的证据表明有机食品营养明显更高。多数营养素的差异估计彼此高度不一致，唯一稳定的是磷含量更高，但差异没有临床意义。\n\n另一面：同一篇综述发现，有机蔬果检出农药残留的风险更低（风险差 30%，区间 -37% 至 -23%），但超过法定最高限量的风险差异很小；有机鸡肉和猪肉里分离到耐三种以上抗生素细菌的风险也更低（风险差 33%，21% 至 45%）。作者同时承认研究数量有限、差异大，可能存在发表偏倚。\n\n有分歧的是营养本身。2014 年《英国营养学杂志》的荟萃分析（343 项已发表研究）报告，有机作物的多酚类抗氧化物更高（酚酸约高 19%，其他几类多酚约高 26%–69%），含毒性金属镉更少，农药残留检出频率约为普通作物的四分之一。该研究的资助方 Sheepdrove 信托支持有机与可持续农业研究，论文声明资助方没有影响研究，作者之一同时拥有按有机方式管理的小农场。重要的是，这些成分差异能否转化为人的健康差异，在这篇论文里没有被检验。\n\n澳大利亚维多利亚州政府的 Better Health Channel 总结得很克制：多数研究显示关键维生素和矿物质含量没有显著差异，有的有机食品硝酸盐更低、维生素 C 和部分矿物质略高；有机食品的残留「明显更低」，但并非完全没有化学物。",
+    "origin": "「有机 = 自然 = 更好」这个联想很顺：没有合成农药和化肥，听上去当然更干净、更有营养。Better Health Channel 写到，人们买有机多半是担心农药、添加剂、抗生素，并相信它更健康；环保和动物福利也是常见理由。这些理由里，有的有证据支持（残留更低），有的是价值判断（环保、动物福利），而「营养更多」这一条证据最弱。",
+    "instead": "把有机的几个理由拆开看：想少摄入农药残留，有证据说有机检出更少（但普通蔬果的残留多数也在法定限量以内）；在意环保和动物福利，是价值选择，不需要营养作后盾；单说「营养更高」，现有研究没有给出可靠结论，也没有人体研究显示它改善健康结局。预算有限时，买不买有机可以按自己在意的理由和价格来定。",
+    "stakes": "wasteful",
+    "confidence": "debated",
+    "sources": [
+      {
+        "label": "Smith-Spangler et al., Ann Intern Med 2012;157(5):348-366 —— 有机食品比普通食品更安全或更健康吗？系统综述",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22944875/"
+      },
+      {
+        "label": "Barański et al., Br J Nutr 2014;112(5):794-811 —— 有机作物抗氧化物更高、镉更低、农药残留更少：系统文献综述与荟萃分析",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24968103/"
+      },
+      {
+        "label": "Better Health Channel（澳大利亚维多利亚州政府）—— 有机食品",
+        "url": "https://www.betterhealth.vic.gov.au/health/healthyliving/organic-food"
+      }
+    ]
+  },
+  {
     "id": "film-silencer",
     "category": "film",
     "belief": "枪装上消音器，开火就只剩一声轻轻的「噗」，旁人什么也听不见",

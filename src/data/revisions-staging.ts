@@ -136,6 +136,38 @@ export const STAGING_REVISIONS: Record<string, { added: string; updated: string 
     "added": "2026-12-17",
     "updated": "2026-12-17"
   },
+  "why-tyre-grooves-water-not-dry-grip": {
+    "added": "2026-12-18",
+    "updated": "2026-12-18"
+  },
+  "why-left-pedal-reverse-thread": {
+    "added": "2026-12-18",
+    "updated": "2026-12-18"
+  },
+  "film-avalanche-shout": {
+    "added": "2026-12-18",
+    "updated": "2026-12-18"
+  },
+  "film-chloroform-handkerchief-knockout": {
+    "added": "2026-12-18",
+    "updated": "2026-12-18"
+  },
+  "word-junzi-yuan-paochu": {
+    "added": "2026-12-18",
+    "updated": "2026-12-18"
+  },
+  "quote-churchill-five-minute-average-voter": {
+    "added": "2026-12-18",
+    "updated": "2026-12-18"
+  },
+  "omega3-fish-oil-heart": {
+    "added": "2026-12-18",
+    "updated": "2026-12-18"
+  },
+  "organic-more-nutritious": {
+    "added": "2026-12-18",
+    "updated": "2026-12-18"
+  },
   "origin-kongming-lantern": {
     "added": "2026-10-11",
     "updated": "2026-10-11"

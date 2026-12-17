@@ -1,0 +1,538 @@
+[
+  {
+    "id": "why-tyre-grooves-water-not-dry-grip",
+    "category": "why",
+    "belief": "轮胎上的花纹沟槽，是为了在路面上抓得更牢",
+    "truth": "沟槽的主要工作是把水从轮胎和路面之间排走。路面干燥时，没有沟槽的光面胎反而能让更多橡胶接触路面，赛车和 MotoGP 都用这种胎。",
+    "detail": "摩托车赛事 MotoGP 的官方文章说，赛道上用的光面胎没有任何花纹和沟槽；干燥路面上，花纹会减少橡胶与路面的接触面积，从而减少抓地力，光面胎则让尽可能多的橡胶贴在路面上。文章还说，沟槽的「唯一用途」是把水引离接触区，防止漂水（水滑）；光面胎在湿路上很危险，因为光滑的表面没有办法排开水膜。倍耐力（Pirelli）的 F1 技术文章也写到：光面胎没有花纹，目的是让橡胶与路面有最佳接触，但它们排不走水；雨胎和半雨胎上的纹路则负责疏水。该文给出的数字是，300 公里/时下，一条半雨胎每秒能排开约 35 至 40 升水。\n\n普通家用车的情形不同，也不能照搬赛车。大陆（Continental）轮胎的页面说，花纹的首要作用是排水：新胎在时速 50 英里（约 80 公里）下每秒可排水最多约 30 升；该公司的制动测试里，花纹磨到 1.6 毫米的法定下限时，相比 8 毫米的全新花纹，制动距离多出 6.8 米，磨到 3 毫米时只多 2.2 米，并指出过了那一点之后水滑的风险会急剧上升。所以这一条的意思是：花纹的价值主要在下雨天，不是说磨光的旧胎在干路上没问题。\n\n还要留一点余地：抓地力并不只由接触面积决定。维基百科转述赛车工程资料说，抓地来自橡胶嵌入路面纹理和分子黏附两种机制，还与温度等有关，接触面积是原因之一，不是唯一的原因。上面的说法限于铺装路面和这些公开资料所写的范围。",
+    "origin": "花纹看上去像鞋底的防滑纹，人们顺手类比，就以为沟槽越深越能咬住地面。这是一种自然的联想，我们没有查到这个说法最早出自何处。",
+    "instead": "看到轮胎花纹，可以想成一套排水系统：下雨天要靠它把水挤出去，磨到接近法定下限，雨天的制动距离就明显变长。检查胎纹深度，请按车辆手册和当地规定来。",
+    "stakes": "risky",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "MotoGP.com, Why Do MotoGP Bikes Use Slick Tyres? The Science Behind Racing Rubber —— 光面胎无沟槽、沟槽只用于排水",
+        "url": "https://www.motogp.com/en/blog-articles/why-do-motogp-bikes-use-slick-tyres-the-science-behind-racing-rubber/1089039"
+      },
+      {
+        "label": "Pirelli, When it's time to change from slick to wet tyres in Formula 1 —— 光面胎的接触与半雨胎的排水量",
+        "url": "https://www.pirelli.com/global/en-ww/race/racingspot/formula-1/when-it-s-time-to-change-from-slick-to-wet-tyres-in-formula-1-52943/"
+      },
+      {
+        "label": "Continental Tyres UK, Aquaplaning —— 花纹深度与排水、制动距离测试",
+        "url": "https://www.continental-tyres.co.uk/b2c/tyre-knowledge/aquaplaning/"
+      },
+      {
+        "label": "Tyresafe, Wet Traction —— 湿地抓地依赖沟槽把水排出接触区",
+        "url": "https://www.tyresafe.org/tyre-testing/wet-traction/"
+      }
+    ],
+    "en": {
+      "belief": "The grooves in a tyre's tread are there to help it grip the road",
+      "truth": "The grooves mainly carry water out from between the tyre and the road. On a dry surface a smooth slick puts more rubber on the road, which is why racing cars and MotoGP bikes use them.",
+      "detail": "MotoGP's own explainer says its slick tyres have no tread or grooves at all; on a dry track, tread reduces the area of rubber touching the surface and so reduces grip, while a slick puts the maximum possible area of rubber on the track. It adds that the \"one purpose\" of grooves is to channel water away from the contact patch and prevent aquaplaning, and that slicks are dangerous in the wet because their smooth surface cannot displace the water film. Pirelli's F1 article says the same from the racing side: slicks have no tread pattern to give optimal contact between rubber and road, but they cannot make water disappear, while the channels on wet-weather tyres do the dispersing. Its figure is that at 300 km/h a single intermediate tyre can disperse around 35 to 40 litres of water per second.\n\nRoad cars are a different case, and racing tyres are no model for them. Continental says a new tyre can disperse up to 30 litres of water a second at 50 mph, and that the main job of the tread pattern is to expel water. In its braking tests, a tyre worn to the 1.6 mm legal limit needed 6.8 metres more to stop than a full 8 mm tyre, against only 2.2 metres more at 3 mm, and the risk of hydroplaning rises sharply beyond that point. So the lesson here is that tread earns its keep in the wet. It does not mean a worn tyre is fine on a dry road.\n\nOne caution: grip does not come from contact area alone. Wikipedia, summarising racing-engineering sources, says grip arises from rubber keying into the road texture and from molecular adhesion, and also depends on temperature. Contact area is one factor among several. The claims above are limited to sealed roads and to what these published sources say.",
+      "origin": "Tread looks a lot like the grippy sole of a boot, so people reasonably carry the idea across and assume deeper grooves bite harder. We could not find where the explanation first appeared.",
+      "instead": "Think of tread as a drainage system. It does its work in the rain, and once it is worn close to the legal limit, wet stopping distances grow noticeably. Check tread depth against your vehicle handbook and local rules.",
+      "sources": [
+        {
+          "label": "MotoGP.com, Why Do MotoGP Bikes Use Slick Tyres? The Science Behind Racing Rubber — slicks have no grooves; grooves exist only to clear water",
+          "url": "https://www.motogp.com/en/blog-articles/why-do-motogp-bikes-use-slick-tyres-the-science-behind-racing-rubber/1089039"
+        },
+        {
+          "label": "Pirelli, When it's time to change from slick to wet tyres in Formula 1 — slick contact and intermediate water dispersal",
+          "url": "https://www.pirelli.com/global/en-ww/race/racingspot/formula-1/when-it-s-time-to-change-from-slick-to-wet-tyres-in-formula-1-52943/"
+        },
+        {
+          "label": "Continental Tyres UK, Aquaplaning — tread depth, water dispersal and braking tests",
+          "url": "https://www.continental-tyres.co.uk/b2c/tyre-knowledge/aquaplaning/"
+        },
+        {
+          "label": "Tyresafe, Wet Traction — wet grip depends on grooves clearing water from the footprint",
+          "url": "https://www.tyresafe.org/tyre-testing/wet-traction/"
+        }
+      ]
+    },
+    "scene": "a smooth racing slick tyre beside a deeply grooved rain tyre, both sidewalls plain and blank",
+    "verification": "Opened via WebFetch: MotoGP.com article (slicks have no tread/grooves; tread reduces rubber area in contact in dry; grooves' one purpose is to channel water; slicks dangerous in wet). Pirelli F1 page (slicks no tread for optimal contact, cannot disperse water; intermediate 35-40 L/s at 300 kph). Continental UK aquaplaning page (new tyre up to 30 L/s at 50 mph; 1.6 mm = +6.8 m vs 8 mm, 3 mm = +2.2 m; primary job of tread pattern is to expel water). Tyresafe Wet Traction (wet grip depends on grooves/voids clearing footprint; page says nothing on dry or slicks). Wikipedia Racing slick (read for the caveat that grip also comes from indentation, adhesion, temperature; it cites Racecar Engineering 'Tyre grip', which I did NOT open - only used as a hedge, not a cited source). Michelin UK tread-depth URL returned 404, not used. Zh text says 'Wikipedia relays' and en says the same; reviewer may drop that sentence if unwanted. Note the 'belief' is a folk assumption, no earliest source found (stated as such in origin)."
+  },
+  {
+    "id": "why-left-pedal-reverse-thread",
+    "category": "why",
+    "belief": "自行车左脚踏板是反牙的，只是因为蹬车的转动会把它拧松，所以反着拧来抵消",
+    "truth": "左踏板反牙，是为了对抗「进动」。按工程师 Jobst Brandt 的解释，蹬车的下压力绕着踏板轴旋转，会把正牙的左踏板慢慢拧松；轴承摩擦产生的力其实朝相反的方向，却不是主因。",
+    "detail": "这个解释来自美国工程师 Jobst Brandt 的文章《Left Hand Threads》，收在 Sheldon Brown 的自行车网站上，维基百科的「进动（机械）」词条也引用它。文章说，左踏板用左旋螺纹，是因为踏板轴随曲柄转动时，主要向下的蹬踏力相对踏板轴不断「转圈」，螺纹连接处在受力下会产生微小形变，足以让零件发生微动，效果像一个圆形物体在圆环内滚动，这种现象叫进动。他写道，进动的力大到连螺纹胶都挡不住，除非焊死。\n\nSheldon Brown 的踏板页面则专门点出了常见的误会：右踏板是正常螺纹，左踏板是左旋（反牙）螺纹，而按他的说法，轴承摩擦其实反过来会倾向于把这样的反牙踏板拧松；真正让踏板自己松开的，要看进动。也就是说，凭直觉把原因归给「踏板转动带来的拖拽」，方向就想反了。\n\n补充两点：Brandt 同一篇文章里说，左旋螺纹在自行车上主要用在三个地方，即左踏板、右侧中轴轴承碗和飞轮芯；他还说，圆锥形的轴端和曲柄孔能免掉对左旋螺纹的需要，踏板孔的微动磨损才是更严重的问题。这里依据的是两位自行车工程领域的专家文章，不是同行评议的论文。",
+    "origin": "人们看到踏板在转，很自然地认为转动把它「甩松」或「拧松」，于是反牙显得是为了对着转向来抵消。我们没有查到这种说法最早是谁讲的，只知道 Sheldon Brown 的页面明确在纠正这个直觉。",
+    "instead": "装自行车踏板时记住：右踏板按常规方向拧紧，左踏板方向相反。这个设计是工程上的对策，不是品牌随意的做法。想知道一颗螺丝为什么这样旋，先问「它受的力是什么样的」。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Jobst Brandt, Left Hand Threads —— 进动让左踏板松动，故用左旋螺纹（Sheldon Brown 网站）",
+        "url": "https://www.sheldonbrown.com/brandt/left.html"
+      },
+      {
+        "label": "Sheldon Brown, Bicycle Pedals —— 轴承摩擦并非踏板自松的原因，进动才是",
+        "url": "https://www.sheldonbrown.com/pedals.html"
+      },
+      {
+        "label": "Wikipedia, Precession (mechanical) —— 踏板作为进动的实例，并引用 Brandt",
+        "url": "https://en.wikipedia.org/wiki/Precession_(mechanical)"
+      }
+    ],
+    "en": {
+      "belief": "A bicycle's left pedal has a reverse thread just to cancel out the way it turns while you ride",
+      "truth": "The reverse thread works against precession. In engineer Jobst Brandt's account, the downward pedalling load circles the pedal spindle and would slowly unscrew a right-hand-threaded left pedal. Bearing friction pushes the other way and is not the main cause.",
+      "detail": "The explanation comes from an article by the American engineer Jobst Brandt, \"Left Hand Threads\", hosted on Sheldon Brown's cycling site and cited by Wikipedia's entry on mechanical precession. It says the left pedal gets a left-hand thread because the mostly downward pedalling force effectively rotates about the spindle as the crank turns. Under load the threaded joint deforms slightly, enough to allow micro-motion, much like a round object rolling inside a ring, and that effect is called precession. Brandt writes that precession forces are strong enough that no thread-locking glue, short of welding, will stop them.\n\nSheldon Brown's pedals page addresses the usual misunderstanding head-on. The right pedal has a normal thread and the left pedal has a left (reverse) thread, and he says bearing friction would in fact tend to unscrew pedals threaded that way. What actually loosens them is precession. So the intuitive idea that the spinning pedal drags itself loose points the wrong way.\n\nTwo extra notes. Brandt says left-hand threads on bicycles appear mainly in three places: left pedals, the right-side bottom bracket bearing cups and freewheel cones. He also says a conical spindle and crank eye would remove the need for left-hand pedal threads, and that fretting of the pedal eye is the more serious problem. These are expert articles from the cycling world, not peer-reviewed papers.",
+      "origin": "The pedal visibly spins, so it feels natural to think the spin shakes it loose and that a reverse thread cancels it. We could not find who first said this; we only know Sheldon Brown's page sets out to correct that instinct.",
+      "instead": "When fitting pedals, tighten the right one in the usual direction and the left one the opposite way. The reverse thread is an engineering fix for the load, not a quirk. To understand why a screw is threaded as it is, start by asking what forces act on it.",
+      "sources": [
+        {
+          "label": "Jobst Brandt, Left Hand Threads — precession loosens the left pedal, so it takes a left-hand thread (hosted on Sheldon Brown's site)",
+          "url": "https://www.sheldonbrown.com/brandt/left.html"
+        },
+        {
+          "label": "Sheldon Brown, Bicycle Pedals — bearing friction is not what unscrews pedals; precession is",
+          "url": "https://www.sheldonbrown.com/pedals.html"
+        },
+        {
+          "label": "Wikipedia, Precession (mechanical) — pedals as a worked example, citing Brandt",
+          "url": "https://en.wikipedia.org/wiki/Precession_(mechanical)"
+        }
+      ]
+    },
+    "scene": "a bicycle crank arm with a threaded pedal spindle and a loose pedal floating beside it",
+    "verification": "Opened via WebFetch: sheldonbrown.com/brandt/left.html (Brandt, 'Left Hand Threads'; mechanism = downward load rotates about spindle, micro-deformation, 'round object rolling inside circular ring', glue cannot stop it short of welding; three places for LH threads: left pedals, right BB cups, freewheel cones; conical spindle/eye would remove need, fretting more serious). sheldonbrown.com/pedals.html (exact: right pedal normal, left pedal left (reverse); bearing friction would tend to unscrew pedals threaded in this manner; it is not bearing friction but precession). Wikipedia Precession (mechanical): bicycle pedal example, cites Brandt 2004 only. Weakness: the whole account rests on Brandt/Brown web articles, no peer-reviewed paper or standard found; the 'common belief' is inferred from Brown's page correcting it, no dated source for the folk explanation. Brandt's phrase 'the left pedal's load would unscrew a right-hand thread' was a fetch-summary paraphrase; I did not re-confirm exact wording. The zh belief wording describes a rotation/drag explanation - reviewer may soften."
+  },
+  {
+    "id": "film-avalanche-shout",
+    "category": "film",
+    "belief": "电影里，一声大喊或一声枪响，就能引发雪崩",
+    "truth": "瑞士雪崩研究所 SLF 研究者的结论是：喊叫或普通的大声响产生的压力，比已知有效的触发因素低大约两个数量级，声音可以排除为触发原因。",
+    "detail": "这个结论出自 Benjamin Reuter 和 Jürg Schweizer（瑞士联邦雪与雪崩研究所 SLF，达沃斯）2009 年国际雪科学研讨会（ISSW）论文《Avalanche Triggering by Sound: Myth and Truth》。摘要开头写道，「雪崩可以被噪声触发」仍是一个流行的迷思。他们把声音、低空军机造成的音爆和炸药放在一起比较；炸药产生高压和高加速度，是雪崩防控的标准手段。结论是：喊叫或大声响的压力幅度只有几帕斯卡，比已知有效的触发因素至少小两个数量级，所以声音可以排除为触发方式。\n\n瑞士登山向导杂志 Powderguide 整理这项研究时给了具体数字：响亮的尖叫约 2 帕，喷气式飞机约 20 帕；而滑雪者对雪面造成的动态压力约 200 到 1200 帕。也就是说，人踩上去的力，比你喊出来的声音大得多。同一篇文章说，爆炸物产生的压力超过 1500 帕。\n\n留一点余地：音爆（超音速飞行）的情形有过零星试验，1972 年的一项研究里，模拟音爆的炸药在 4 次中触发了 3 次，但压力远高于 500 帕；另一些飞行试验里，20 次飞行只有 1 次出现了一些小的松雪雪崩。Powderguide 称，据其所知，没有确认的由音爆触发雪崩的案例。无论如何，人的喊叫差得很远。雪面承受的压力才是关键，滑雪者自己的重量就是常见的触发来源。",
+    "origin": "影视和漫画里常用「一声喊叫引发雪崩」制造紧张气氛。我们没有逐部核查具体是哪部作品最早这样演，能确认的是，2009 年的论文把它称作仍然流行的迷思。",
+    "instead": "在雪山里，真正要留意的是雪层本身的稳定性、坡度和自己的重量，大声说话并不会让雪坡塌下来。出发前看当地雪崩预报，这比压低声音有用得多。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Reuter & Schweizer (SLF), Avalanche Triggering by Sound: Myth and Truth, ISSW 2009 Proceedings pp. 330-333（Montana State University 馆藏页）",
+        "url": "https://arc.lib.montana.edu/snow-science/item/252"
+      },
+      {
+        "label": "Powderguide, World of science: avalanche discharge by sound —— 各类压力数值的对比",
+        "url": "https://powderguide.com/en/magazine/bergwissen/world-of-science-avalanche-discharge-by-sound"
+      }
+    ],
+    "en": {
+      "belief": "In the movies, a shout or a gunshot is enough to set off an avalanche",
+      "truth": "Researchers at Switzerland's SLF concluded that the pressure from shouting or ordinary loud noise is about two orders of magnitude below known effective triggers, so sound can be ruled out as a trigger.",
+      "detail": "The conclusion comes from Benjamin Reuter and Jürg Schweizer of the WSL Institute for Snow and Avalanche Research SLF in Davos, in a 2009 International Snow Science Workshop paper, \"Avalanche Triggering by Sound: Myth and Truth\". Its abstract opens by calling noise-triggered avalanches a popular myth. The authors compare sound, sonic booms from low-flying military aircraft, and explosives, which produce high pressures and acceleration and are the standard tool of avalanche control. Shouting or loud noise produces pressure amplitudes of only a few pascals, at least about two orders of magnitude below known effective triggers, so they rule out triggering by sound.\n\nThe Swiss magazine Powderguide, summarising the study, gives numbers: about 2 Pa for a loud scream and about 20 Pa for a jet plane, while a skier puts a dynamic load of roughly 200 to 1200 Pa on the snow. It puts explosive bursts above 1500 Pa. A person walking onto the slope presses on it far harder than a voice can.\n\nA little room for nuance: sonic booms have been tested, though only a few times. In a 1972 study, explosives simulating a sonic boom triggered avalanches in 3 of 4 cases, but at loads well over 500 Pa, and in another series of flights only a few small loose-snow avalanches appeared on 1 of 20 flights. Powderguide says it knows of no confirmed avalanche definitely triggered by a sonic boom. Either way, a human voice is nowhere near. What counts is the load on the snow, and a skier's own weight is a common trigger.",
+      "origin": "Films and comics often use a shout setting off an avalanche to build suspense. We did not check which work first did it. What we can confirm is that the 2009 paper calls the idea a popular myth.",
+      "instead": "In the mountains, the thing to watch is how stable the snowpack is, how steep the slope is and your own weight. Speaking loudly will not bring a slope down. Read the local avalanche forecast before you go, which is worth far more than whispering.",
+      "sources": [
+        {
+          "label": "Reuter & Schweizer (SLF), Avalanche Triggering by Sound: Myth and Truth, ISSW 2009 Proceedings pp. 330-333 (Montana State University archive page)",
+          "url": "https://arc.lib.montana.edu/snow-science/item/252"
+        },
+        {
+          "label": "Powderguide, World of science: avalanche discharge by sound — comparison of pressure figures",
+          "url": "https://powderguide.com/en/magazine/bergwissen/world-of-science-avalanche-discharge-by-sound"
+        }
+      ]
+    },
+    "scene": "a snow-laden pine tree, a floating cracked slab of snow and a plain blank megaphone",
+    "verification": "Opened via WebFetch: arc.lib.montana.edu/snow-science/item/252 (title, authors Reuter & Schweizer, ISSW 2009 Davos pp. 330-333, 'It remains a popular myth that avalanches can be triggered by noise'; pressure from shouting/loud noise a few Pa, about two orders of magnitude lower than known triggers; ruled out). powderguide.com article (scream 2 Pa, jet 20 Pa, skier 200-1200 Pa, explosives >1500 Pa; 1972 study explosives simulating sonic boom 3 of 4, well over 500 Pa; Operation Bangavalanches small loose-snow avalanches on one of 20 flights; no confirmed example of sonic-boom avalanche). I only read the Montana page summary, not the full ISSW PDF; the abstract wording is paraphrased from the tool output, not copied. The 'film' side is NOT verified: TV Tropes returned 403 and no specific film was confirmed, so origin says so and names no film; reviewer may want to add a verified film example. The 'skier weight is a common trigger' remark rests only on the skier-load numbers in Powderguide."
+  },
+  {
+    "id": "film-chloroform-handkerchief-knockout",
+    "category": "film",
+    "belief": "电影里，用浸了氯仿的手帕捂一下口鼻，几秒钟就能把人迷晕",
+    "truth": "麻醉史上的记录与此不符：19 世纪的医生约翰·斯诺就指出，氯仿气味刺鼻、人可以屏住呼吸反抗；《大英百科全书》1911 年版写的临床诱导麻醉也要两分钟或更久。",
+    "detail": "约翰·斯诺（John Snow）是英国最早系统研究乙醚和氯仿麻醉的医生。1850 年，他在《伦敦医学公报》上写文章，针对当时报上说「窃贼用氯仿迷晕受害者」的两起抢劫案提出反驳，文章后来转载于美国《Medical Examiner》（费城），可在 PubMed Central 查到。他写道：这两起案子并没有真正的证据，却被报纸大肆宣传，甚至让对被告的判决更重。他指出，氯仿的蒸气浓到足以起作用时，鼻腔和咽喉的刺激感又强又特别，没有人能吸一口气而不察觉自己吸入了异常的东西；人可以屏住呼吸，拼命反抗，而一口气能跑完 150 码，足够挣扎到引来路人围观。\n\n另一方面，临床资料也不支持「几秒钟」。《大英百科全书》1911 年版「Anaesthesia」词条写道，氯仿麻醉的诱导是缓慢的，需要两分钟或更久，而且给药时要保证空气自由混入，蒸气浓度是逐步提高的。惠康收藏馆（Wellcome Collection）2020 年的文章也说，氯仿让人失去知觉需要的时间比几秒钟长，还提到福尔摩斯小说《最后一鞠躬》里用浸氯仿的布捂住对方嘴巴的情节，被文章称为不太可信。\n\n要留意范围：我们读到的是 1850 年的评论、1911 年的百科条目和一篇科普文章，没有找到一项现代的对照实验给出「多少分钟」这类具体的数字，所以不写具体几分钟。这条不代表氯仿无害，它毒性很强，也不应被拿来尝试。",
+    "origin": "斯诺 1850 年的文章已经在反驳「窃贼用氯仿迷晕受害者」的报纸传闻，惠康收藏馆的文章也谈到氯仿在侦探小说里被当作剧情道具，可见这个印象由来已久。后来的影视是否沿用，我们没有逐部核查。",
+    "instead": "再看到「手帕一捂就倒」的镜头，可以当作剧情需要。现实里的麻醉要靠医生控制浓度，并监测呼吸，这也是它在手术室之外不能随便用的原因。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "John Snow, The Alleged Employment of Chloroform by Thieves, Medical Examiner (Philadelphia) 1850（转载自 London Medical Gazette）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10309840/"
+      },
+      {
+        "label": "Encyclopaedia Britannica 11th ed. (1911), vol. 1, 词条 Anaesthesia —— 氯仿诱导需两分钟或更久（维基文库页）",
+        "url": "https://en.wikisource.org/wiki/Page:EB1911_-_Volume_01.djvu/961"
+      },
+      {
+        "label": "David Jesudason, How chloroform shaped the murder mystery, Wellcome Collection 2020",
+        "url": "https://content.www.wellcomecollection.org/stories/how-chloroform-shaped-the-murder-mystery"
+      }
+    ],
+    "en": {
+      "belief": "In films, pressing a chloroform-soaked handkerchief over someone's face knocks them out in seconds",
+      "truth": "The medical record does not bear this out. The 19th-century physician John Snow pointed out that chloroform stings the nose and throat and a victim can hold their breath and fight, and the 1911 Encyclopaedia Britannica describes clinical induction as taking two minutes or more.",
+      "detail": "John Snow was one of the first physicians to study ether and chloroform anaesthesia systematically. In 1850, in an item reprinted from the London Medical Gazette in the Philadelphia Medical Examiner (now on PubMed Central), he answered two recent robbery cases in which newspapers claimed thieves had used chloroform to stupefy their victims. He wrote that there was no real evidence, yet the claim had gained great publicity and apparently made the sentences harsher. He argued that once the vapour is strong enough to affect anyone, the pungent sensation in the nose and throat is so distinctive that no one can take a single breath without knowing something unusual is happening; a person can hold their breath and resist, and since a 150-yard race can be run in one breath, the struggle would last long enough to draw a crowd.\n\nThe clinical record does not support \"seconds\" either. The 1911 Encyclopaedia Britannica article \"Anaesthesia\" says induction with chloroform is slow, occupying two or more minutes, with air freely admixed and the vapour strength raised gradually. A 2020 Wellcome Collection article likewise says chloroform would take longer than a few seconds to anaesthetise someone, and calls the rag-over-the-mouth scene in Conan Doyle's Sherlock Holmes story \"His Last Bow\" implausible.\n\nA note on scope: we read an 1850 commentary, a 1911 encyclopaedia entry and a popular history article. We did not find a modern controlled study giving a figure in minutes, so we give none. None of this makes chloroform harmless; it is a toxic substance and not something to try.",
+      "origin": "Snow's 1850 piece was already rebutting newspaper stories of thieves stupefying victims with chloroform, and the Wellcome article discusses chloroform as a crime-fiction plot device, so the impression is an old one. We did not check which films later reused it.",
+      "instead": "When a handkerchief drops someone in a single beat on screen, treat it as plot convenience. Real anaesthesia depends on a doctor controlling the dose and watching the breathing, which is why it stays in the operating theatre.",
+      "sources": [
+        {
+          "label": "John Snow, The Alleged Employment of Chloroform by Thieves, Medical Examiner (Philadelphia) 1850 (reprinted from the London Medical Gazette)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10309840/"
+        },
+        {
+          "label": "Encyclopaedia Britannica, 11th ed. (1911), vol. 1, \"Anaesthesia\" — chloroform induction takes two or more minutes (Wikisource page)",
+          "url": "https://en.wikisource.org/wiki/Page:EB1911_-_Volume_01.djvu/961"
+        },
+        {
+          "label": "David Jesudason, How chloroform shaped the murder mystery, Wellcome Collection, 2020",
+          "url": "https://content.www.wellcomecollection.org/stories/how-chloroform-shaped-the-murder-mystery"
+        }
+      ]
+    },
+    "scene": "a folded white handkerchief beside a plain unlabelled amber glass bottle with cork and an hourglass",
+    "verification": "PMC10309840: WebFetch returned only a browser-check page, so I pulled the full text via NCBI E-utilities efetch (db=pmc, id=10309840): 'The alleged employment of Chloroform by thieves. By John Snow, M.D.', Medical Examiner (Philadelphia), year 1850 in metadata, ends 'London Medical Gazette'. Text read in full: no real evidence, publicity, sentences more severe, pungency in nostrils/throat, can hold breath, 150 yards in one breath, crowd. Human URL pmc.ncbi.nlm.nih.gov/articles/PMC10309840/ shows a browser check to bots; open in a browser. EB1911: Wikisource page djvu/961 via WebFetch: 'The induction is slow, occupying two or more minutes' under chloroform, article Anaesthesia, printed p.908. Wellcome Collection (Jesudason, 21 Jan 2020): 'longer than a few seconds', His Last Bow called implausible. NOT verified: the specific 1865 Lancet challenge (search found nothing); Project MUSE Stratmann book page was a bot wall (only seen in search snippet, not used); ScienceABC's '5 minutes' is unsourced and not used. Month/volume of Snow's piece not confirmed beyond year 1850 (An unverified 1847 line was removed from origin before delivery.) The film side: no specific film verified (Wellcome only covers a Holmes story)."
+  },
+  {
+    "id": "word-junzi-yuan-paochu",
+    "category": "word",
+    "belief": "「君子远庖厨」：真正的君子不下厨房，做饭是女人（或下人）的事",
+    "truth": "《孟子》这句话讲的是不忍心：君子见过牲畜活着的样子，就不忍看它被杀，所以离杀牲的地方远一点。教育部《重编国语辞典修订本》把它解释为「比喻君子有仁心」，没有一个字在谈谁该做饭。",
+    "detail": "原文在《孟子·梁惠王上》。齐宣王看见有人牵着一头牛去宰了祭钟，牛吓得发抖，他不忍心，吩咐用羊代替。孟子听说后指出，这份不忍就是推行仁政的根子。他接着说：「君子之于禽兽也，见其生，不忍见其死；闻其声，不忍食其肉。是以君子远庖厨也。」前一句讲的是人对眼前生命的恻隐之心，后一句的「是以」把「远庖厨」接成这份恻隐的结果。\n\n教育部《重编国语辞典修订本》收了「君子远庖厨」，释义只有一句「比喻君子有仁心」，并引了上面这段《孟子》。整条里没有性别，也没有「体面人不干家务」的意思。北京日报客户端转载的《咬文嚼字》栏目文章（2025 年 10 月）同样指出，这句话常被拿来说男人不必做家务、君子不事劳作，甚至被用来贬低厨师和家政工作者；文章把本意概括为不忍杀生，并引了朱熹《四书章句集注》的解释。\n\n还要说一句：孟子本人没有谈过「家务该谁做」，所以不能反过来说他「提倡男人下厨」。这条只能证明，拿「君子远庖厨」当挡箭牌的人，引的是一句本来讲仁心的话。",
+    "origin": "这句话单独摘出来，字面上只剩「君子」「远」「庖厨」三个词，上文那头牛和那只羊都被丢掉了。后世把「庖厨」读成「做饭的地方」，把「远」读成「不屑于」，于是它变成了一句替「男人不下厨」撑腰的格言。具体从哪个年代开始这样用，我没有查到可靠的记录，这里不下断语。",
+    "instead": "引用时带上前半句「见其生，不忍见其死」，意思才完整。想说「男人不必做家务」，这句话帮不上忙。想说「君子有恻隐之心」，倒可以放心用。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "《孟子·梁惠王上》（维基文库）",
+        "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E6%A2%81%E6%83%A0%E7%8E%8B%E4%B8%8A"
+      },
+      {
+        "label": "教育部《重编国语辞典修订本》—— 君子远庖厨",
+        "url": "https://dict.revised.moe.edu.tw/search.jsp?md=1&word=%E5%90%9B%E5%AD%90%E9%81%A0%E5%BA%96%E5%BB%9A"
+      },
+      {
+        "label": "北京日报客户端，《咬文嚼字》栏目 2025-10-25 —— 被曲解误用的“君子远庖厨”",
+        "url": "https://news.bjd.com.cn/2025/10/25/11369884.shtml"
+      }
+    ],
+    "en": {
+      "belief": "\"A gentleman keeps away from the kitchen\" (君子远庖厨): cooking is not a man's business",
+      "truth": "In the Mencius the line is about compassion. A gentleman who has seen an animal alive cannot bear to watch it die, so he stays away from the place where animals are killed. Taiwan's Ministry of Education Revised Dictionary glosses the phrase as \"a metaphor for the gentleman's benevolent heart\" and says nothing about who should cook.",
+      "detail": "The source is Mencius, Liang Hui Wang I. King Xuan of Qi had seen an ox being led off to be slaughtered for a bell-consecration ritual, trembling with fear, and ordered a sheep used instead. Mencius told him that this impulse was the root of benevolent government, and added: \"Where animals are concerned, a gentleman who has seen them alive cannot bear to see them die; having heard their cries, he cannot bear to eat their flesh. That is why the gentleman keeps away from the kitchen.\" The \"that is why\" ties the kitchen to the compassion in the sentence before it.\n\nThe Ministry of Education's Revised Dictionary has an entry for 君子远庖厨 and glosses it only as \"a metaphor for the gentleman's benevolent heart\", quoting the same passage. There is no mention of gender or of housework being beneath anyone. A 2025 article from the Beijing Daily site's column on Chinese usage (Yao Wen Jiao Zi) says the phrase is often taken out of context to argue that men need not do housework, that gentlemen avoid manual labour, or even to look down on cooks and domestic workers. The article sums up the real point as not bearing to take life, and cites Zhu Xi's commentary.\n\nOne caution: Mencius says nothing about who should do the household chores, so the line cannot be turned around to claim he encouraged men to cook. All it shows is that the people using it as a shield are quoting a sentence about compassion.",
+      "origin": "Lifted out of its passage, the phrase is left with three words: gentleman, keep away, kitchen. The ox and the sheep drop out, 庖厨 is read as \"where meals are made\" and 远 as \"too good for it\", and the line turns into a proverb that backs up \"men don't cook\". I could not find a reliable record of when that reading took hold, so I won't put a date on it.",
+      "instead": "Quote the first half as well, \"cannot bear to see them die\", so the meaning stays whole. The line is no help for an argument about who does the housework, but it works fine for saying a person has a compassionate heart.",
+      "sources": [
+        {
+          "label": "Mencius, Liang Hui Wang I (Chinese Wikisource)",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E6%A2%81%E6%83%A0%E7%8E%8B%E4%B8%8A"
+        },
+        {
+          "label": "Taiwan Ministry of Education, Revised Dictionary of Mandarin Chinese: 君子远庖厨",
+          "url": "https://dict.revised.moe.edu.tw/search.jsp?md=1&word=%E5%90%9B%E5%AD%90%E9%81%A0%E5%BA%96%E5%BB%9A"
+        },
+        {
+          "label": "Beijing Daily site, Yao Wen Jiao Zi column, 25 Oct 2025: the misused \"君子远庖厨\"",
+          "url": "https://news.bjd.com.cn/2025/10/25/11369884.shtml"
+        }
+      ]
+    },
+    "scene": "a small clay ox figurine beside a bronze bell and a folded screen, screen completely blank",
+    "verification": "Opened (WebFetch) dict.revised.moe.edu.tw search.jsp word=君子遠庖廚 -> 釋義 '比喻君子有仁心。《孟子．梁惠王上》：「君子之於禽獸也…是以君子遠庖廚也。」' (source: 重編國語辭典修訂本 2021). zh.wikisource 孟子/梁惠王上 raw wikitext fetched with curl (action=raw) and grepped: lines containing 牽牛而過堂下者 / 以羊易之 / 君子之於禽獸也，見其生，不忍見其死；聞其聲，不忍食其肉。是以君子遠庖廚也 — read context in full. news.bjd.com.cn article (WebFetch): popular misreading (men need not do housework, gentlemen avoid manual labour, belittling cooks), correct reading 不忍杀生, cites 朱熹《四书章句集注》; article cites no dictionaries. Article date taken from URL path (2025/10/25), I did not see a dateline or the author's name. The Zhu Xi point rests on the article's report only; I did not open Zhu Xi. Dating of when the misuse began: not found, explicitly left open. The English wording of the Mencius quote is my own translation."
+  },
+  {
+    "id": "word-shangxia-qishou",
+    "category": "word",
+    "belief": "「上下其手」就是对人动手动脚、乱摸",
+    "truth": "「上下其手」出自《左传》，原指一个楚国大臣借抬手、放手的暗号，给俘虏递话，替一方作弊。教育部《重编国语辞典修订本》收的后起义是「玩弄手段，暗中作弊」，没有一条是讲身体接触的。",
+    "detail": "《左传·襄公二十六年》记了这件事：楚军打败郑军，穿封戌俘获了郑国的皇颉。公子围也想把功劳算到自己头上，两人争执不下，请伯州犁来裁断。伯州犁先让皇颉站出来，说：「所争，君子也，其何不知？」然后抬高手说：「夫子为王子围，寡君之贵介弟也。」再放低手说：「此子为穿封戌，方城外之县尹也。」两只手一上一下，指的分别是王子和一个县尹，等于告诉俘虏该认哪一边。皇颉心领神会，答道：「颉遇王子弱焉。」穿封戌气得拿起戈追打王子围，没有追上。\n\n所以「手」在原文里是递暗号的手，「上下」是抬高和放低。教育部《重编国语辞典修订本》的释义写明本义是这段典故，后起的比喻义是「玩弄手段，暗中作弊」，并引了《旧唐书》「昔州黎上下其手，楚国之法遂差」，意思是朝中有人从中舞弊，把法度弄歪。\n\n望文生义的用法是真实存在的。香港恒生管理学院中文系讲师苏泽民在《文汇报》专栏里就以「上下其手」为例，说它原意是玩弄手段、暗中作弊，多用于人事斗争或政治操作，后来有人只看字面，才有了「非礼时抚摸他人身体」的意思，原义因此越来越少人记得。我只查了教育部的这部辞典，其他辞书是否已经收了新义，这里没有核对。",
+    "origin": "「上下」二字容易让人联想到手在人身上移动，「其手」又缺了典故里的上下文，所以字面读起来就像「手上手下地摸」。再加上它多出现在新闻和闲谈里，很少有人回头看《左传》，新的读法就顺着字面一路传开。苏泽民的专栏把这一点概括为望文生义，具体从哪个年代开始，没有查到。",
+    "instead": "想说「作弊、暗中操纵」，用「上下其手」。想形容有人伸手乱摸，用「动手动脚」「毛手毛脚」这些更直白的说法，避免读到的人按典故理解成另一回事。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "《春秋左氏传·襄公》（维基文库，襄公二十六年）",
+        "url": "https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E8%A5%84%E5%85%AC"
+      },
+      {
+        "label": "教育部《重编国语辞典修订本》—— 上下其手",
+        "url": "https://dict.revised.moe.edu.tw/search.jsp?md=1&word=%E4%B8%8A%E4%B8%8B%E5%85%B6%E6%89%8B"
+      },
+      {
+        "label": "苏泽民（香港恒生管理学院中文系讲师），《文汇报》专栏，2017 年 1 月 —— 望文生义易用错",
+        "url": "https://www.hsu.edu.hk/old/images/People/Media/MediaResources/HSMCinNews/2017/news_20170106_WenWeiPo.pdf"
+      }
+    ],
+    "en": {
+      "belief": "\"Shàng xià qí shǒu\" (上下其手) means groping someone, or letting your hands wander",
+      "truth": "The phrase comes from the Zuozhuan, where a Chu official raised and lowered his hand to signal a prisoner how to answer, tilting a dispute his way. The Ministry of Education's Revised Dictionary gives the later sense as \"playing tricks and cheating in secret\", and nothing in the entry is about touching anyone.",
+      "detail": "The story is in the Zuozhuan, Duke Xiang, year 26. After a Chu victory over Zheng, Chuanfeng Xu captured a Zheng officer, Huang Jie. Prince Wei wanted the credit as well, and the two men took the quarrel to Bo Zhouli to decide. Bo Zhouli had the prisoner brought forward and said: the people in this dispute are gentlemen, so how could you fail to know them? Raising his hand, he said, \"This gentleman is Prince Wei, the beloved younger brother of our lord.\" Lowering it, he said, \"This one is Chuanfeng Xu, a county governor outside Fangcheng.\" One hand up for the prince, one hand down for the county governor: the prisoner got the message and said he had been bested by the prince. Chuanfeng Xu was furious, grabbed a dagger-axe and chased the prince, but did not catch him.\n\nSo the \"hand\" in the phrase is a hand giving a secret signal, and \"up and down\" is raising and lowering it. The Revised Dictionary explains this story as the source and gives the later figurative sense as \"to play tricks, to cheat in secret\", quoting a line from the Old Book of Tang about a corrupt official who bent the law.\n\nThe literal reading is real, though. A lecturer in Chinese at Hang Seng Management College, Su Zemin, used the phrase as an example in a Wen Wei Po column: its original meaning is trickery and cheating, mostly in office politics, but people read the characters at face value and it picked up a sense of indecent touching, while the original sense faded. I checked only the Taiwanese Ministry of Education dictionary; I did not compare other dictionaries to see whether they have added the new sense.",
+      "origin": "\"Up\" and \"down\" next to \"hand\" suggests a hand moving over a body, and without the Zuozhuan story nothing in the four characters says otherwise. The phrase turns up mostly in news and chat, where few people look back at the source, so the face-value reading spread easily. The column calls this reading the text at face value; when it began, I could not find.",
+      "instead": "Use 上下其手 for cheating or secret manipulation. For someone with wandering hands, a plainer phrase such as 动手动脚 or 毛手毛脚 avoids being read the other way by someone who knows the story.",
+      "sources": [
+        {
+          "label": "Zuozhuan, Duke Xiang (Chinese Wikisource), year 26",
+          "url": "https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E8%A5%84%E5%85%AC"
+        },
+        {
+          "label": "Taiwan Ministry of Education, Revised Dictionary of Mandarin Chinese: 上下其手",
+          "url": "https://dict.revised.moe.edu.tw/search.jsp?md=1&word=%E4%B8%8A%E4%B8%8B%E5%85%B6%E6%89%8B"
+        },
+        {
+          "label": "Su Zemin, lecturer in Chinese, Hang Seng Management College, Wen Wei Po column, January 2017: words easily misused by reading them literally",
+          "url": "https://www.hsu.edu.hk/old/images/People/Media/MediaResources/HSMCinNews/2017/news_20170106_WenWeiPo.pdf"
+        }
+      ]
+    },
+    "scene": "brass balance scales with one pan raised beside a rolled bamboo scroll",
+    "verification": "Opened dict.revised.moe.edu.tw search.jsp word=上下其手 (WebFetch): 釋義 gives original sense (Chu official, raised/lowered hand) and later '後比喻玩弄手段，暗中作弊'; 典源 《左傳．襄公二十六年》; examples 《舊唐書．卷七一．魏徵傳》「昔州黎上下其手，楚國之法遂差」 and 《文明小史》; no 辨識 section. Fetched zh.wikisource 春秋左氏傳/襄公 raw wikitext with curl and read line: 楚子．秦人．侵吳…穿封戌囚皇頡．公子圍與之爭之．正於伯州犁．伯州犁曰：請問於囚…所爭．君子也．其何不知．上其手曰：夫子為王子圍．寡君之貴介弟也．下其手曰：此子為穿封戌．方城外之縣尹也．誰獲子．囚曰：頡遇王子弱焉．戌怒．抽戈逐王子圍．弗及. The text names only 伯州犁 (I did not write his title 太宰). Misuse documented by one source only: WenWeiPo column PDF hosted at hsu.edu.hk (WebFetch could not parse; I ran pdftotext on the saved file and read: '例如「上下其手」，其原意為玩弄手段，暗中作弊，多用於人事鬥爭或政治操作方面，後來人們曲解其意，只看字面解釋，才有「非禮時撫摸他人身體」之意，集非勝是之下，原有的意思反而因愈來愈少用而被人逐漸遺忘。' signed 中文系講師 蘇澤民). Newspaper and date taken from the file name (news_20170106_WenWeiPo.pdf) and PDF metadata (printed 6 Jan 2017); the PDF text itself has no explicit dateline I saw, and the lecturer's institution (香港恒生管理學院) comes from the hosting domain hsu.edu.hk plus a search-result summary; reviewer should confirm. NOT checked: 现代汉语词典, 汉典 and other dictionaries, so whether any has accepted the groping sense is unknown (stated in the text). English translation of the Zuozhuan passage is my own. 'Dagger-axe' = 戈, 'county governor' = 縣尹 (my rendering)."
+  },
+  {
+    "id": "origin-rule-of-thumb-wife-beating",
+    "category": "origin",
+    "belief": "英语「rule of thumb」（经验法则）来自一条旧法律：丈夫可以用不比拇指粗的棍子打老婆",
+    "truth": "这条法律从未写进英国法律；「rule of thumb」在 17 世纪 80 年代已经有印刷用例，意思是凭经验估个大概，当时和打人毫无关系。把它和家暴挂钩，要到 1970 年代才出现。词的真正来历尚无定论，较可能和用拇指量长度有关。",
+    "detail": "几部词源工具书的结论一致。维基百科「Rule of thumb」条写明，这种说法是后来才有的民间词源，容许丈夫用拇指粗的棍子打妻子的规则「从未写进法律」。Michael Quinion 的 World Wide Words 说这个故事「几乎可以肯定不是真的」。wordorigins.org 把它归为「folklaw」（民间的法律传说），并说从来没有一条规定棍子粗细的规则。\n\n最早的印刷用例都在这个故事之前。据维基百科，苏格兰牧师 James Durham 的讲道集在 1685 年身后出版，书里写到靠「by rule of thumb」做事；wordorigins.org 另列出 1680 年 John Alexander 的一本小册子，同样用它指「靠猜和粗估」。这几处都和妻子无关，说的是凭经验大致估摸。\n\n故事的线头有两个。一个是 1782 年传说英国法官 Francis Buller 说过丈夫可以用不比拇指粗的棍子管教妻子；Quinion 指出 Foss 1864 年的《英国法官传记辞典》没有找到他说过这话的证据，而 1782 年 11 月 27 日 Gillray 画了讽刺漫画，称他为「Judge Thumb」。另一个是 1976 年 Del Martin 的家暴研究报告，书中写到「拇指粗的鞭子」，并附上一句「a rule of thumb, so to speak」；wordorigins.org 与 Quinion 都认为这句话被读者当了真，后来 1977 年 Terry Davidson 的文章、1982 年美国民权委员会的报告《Under the Rule of Thumb》又把它当成词源转述。奥勒冈大学 Freyd 与 Johnson 的文章补充说，「拇指」的标准在 18、19 世纪的民间确实有人相信，1824 年美国密西西比州的 Bradley 案判词里就提到过，但法官当时是拒绝接受的。所以「拇指粗的棍子」这个说法本身有过，但它不是「rule of thumb」这个词的出处。\n\n至于词到底从哪来，Quinion 认为最可能是用身体部位量长度，「rule」指尺子，拇指的第一节约一英寸，同时认为用拇指试酿酒温度的说法不太可能。这是推测，没有定论。需要强调的是，历史上丈夫殴打妻子是真实存在的问题，这一条只是在纠正词源。",
+    "origin": "1976 年 Del Martin 写家暴史时，用「a rule of thumb, so to speak」带了一句双关。这句话被后来的作者和报告当成词源，1982 年美国民权委员会的报告标题又用了「Under the Rule of Thumb」，此后「拇指粗的棍子」成了人人听过的词源故事。更早的线头是 1782 年围绕法官 Buller 的传闻和讽刺漫画，那时漫画嘲笑的是这个传闻，没有人把它和这个词联系起来。",
+    "instead": "说「rule of thumb」时可以放心用，它就是「凭经验的大致规则」。讲词源时可以这样说：这个词在 17 世纪就有了，和打人的传说无关，较可能来自用拇指量长度，不过这一点只是最合理的推测。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Wikipedia —— Rule of thumb（最早印刷用例、Buller 传闻、Del Martin 1976、民权委员会 1982）",
+        "url": "https://en.wikipedia.org/wiki/Rule_of_thumb"
+      },
+      {
+        "label": "Michael Quinion, World Wide Words —— Rule of thumb",
+        "url": "https://www.worldwidewords.org/qa-rul1.html"
+      },
+      {
+        "label": "wordorigins.org（The Big List）—— Rule of thumb",
+        "url": "https://www.wordorigins.org/big-list-entries/rule-of-thumb"
+      },
+      {
+        "label": "Jennifer Freyd 与 JQ Johnson（俄勒冈大学）, 1998 —— Domestic Violence, Folk Etymologies, & \"Rule of Thumb\"",
+        "url": "https://pages.uoregon.edu/dynamic/jjf/essays/ruleofthumb.html"
+      }
+    ],
+    "en": {
+      "belief": "\"Rule of thumb\" comes from an old English law that let a husband beat his wife with a stick no thicker than his thumb",
+      "truth": "No such law was ever written into English law, and \"rule of thumb\" was already in print in the 1680s meaning a rough, experience-based estimate. The link to wife-beating only appears in the 1970s. The real origin is unsettled, with measuring by the thumb the likeliest guess.",
+      "detail": "The reference works agree. Wikipedia's article on the phrase calls the story a later folk etymology and says a rule allowing a man to beat his wife with a stick no thicker than his thumb \"was never codified in law\". Michael Quinion's World Wide Words says the story is \"quite certainly untrue\". Wordorigins.org files it under \"folklaw\" and says no rule about the thickness of a stick existed.\n\nThe earliest printed uses come well before the story. According to Wikipedia, the sermons of the Scottish minister James Durham, published after his death in 1685, speak of doing things \"by rule of thumb\"; wordorigins.org also lists a 1680 tract by John Alexander using \"Guess and Rule of Thumb\". None of these has anything to do with wives. They mean working roughly, by experience.\n\nThere are two threads behind the story. One is a rumour in 1782 that the judge Sir Francis Buller had said a husband could chastise his wife with a stick no thicker than his thumb. Quinion notes that Edward Foss, in his 1864 Biographical Dictionary of the Judges of England, found no evidence that Buller said it, and the cartoonist James Gillray mocked him as \"Judge Thumb\" on 27 November 1782. The other is the 1976 report by Del Martin on battered wives, which wrote of a switch no bigger than the husband's thumb and added \"a rule of thumb, so to speak\". Wordorigins.org and Quinion both say readers took the wordplay literally; Terry Davidson repeated it in 1977, and in 1982 the US Commission on Civil Rights published a report titled \"Under the Rule of Thumb\". Freyd and Johnson of the University of Oregon add that a \"thumb\" standard really was believed in some quarters in the 18th and 19th centuries, and a Mississippi judge mentioned it in Bradley v. State (1824) while rejecting it. So the thumb-sized stick idea did exist, but it is not where the phrase comes from.\n\nWhere the phrase does come from is unsettled. Quinion thinks the likeliest source is measuring with parts of the body, with \"rule\" meaning a ruler and the first joint of the thumb being about an inch, and he doubts the story of testing brew temperature with a thumb. That is a best guess, not a proven fact. Husbands beating wives was a real and serious problem; this entry only corrects the word history.",
+      "origin": "In 1976 Del Martin, writing a history of domestic violence, added a pun, \"a rule of thumb, so to speak\". Later writers and reports treated it as the word's origin, a 1982 US commission report took \"Under the Rule of Thumb\" as its title, and the stick-and-thumb story became a familiar piece of word history. The older thread is the 1782 rumour about Judge Buller; the cartoons of the time mocked that rumour, and nobody tied it to the phrase.",
+      "instead": "Go ahead and use \"rule of thumb\" for a rough, experience-based guideline. When someone asks about the history, you can say the phrase is at least from the 1680s, has no known link to wife-beating law, and probably comes from measuring with the thumb, though that last part is only the best guess.",
+      "sources": [
+        {
+          "label": "Wikipedia, Rule of thumb (earliest printed uses, the Buller rumour, Del Martin 1976, civil rights commission 1982)",
+          "url": "https://en.wikipedia.org/wiki/Rule_of_thumb"
+        },
+        {
+          "label": "Michael Quinion, World Wide Words: Rule of thumb",
+          "url": "https://www.worldwidewords.org/qa-rul1.html"
+        },
+        {
+          "label": "wordorigins.org (The Big List): Rule of thumb",
+          "url": "https://www.wordorigins.org/big-list-entries/rule-of-thumb"
+        },
+        {
+          "label": "Jennifer Freyd and JQ Johnson (University of Oregon), 1998: Domestic Violence, Folk Etymologies, & \"Rule of Thumb\"",
+          "url": "https://pages.uoregon.edu/dynamic/jjf/essays/ruleofthumb.html"
+        }
+      ]
+    },
+    "scene": "a folding wooden ruler beside a spool of thread and a brass thimble",
+    "verification": "WebFetch of en.wikipedia Rule_of_thumb: 'never codified in law', earliest print 1685 James Durham sermons ('by rule of thumb (as we use to speak)'), Hope's Compleat Fencing Master (I wrote only 'earliest uses', no Hope year because sources differ: Wikipedia/wordorigins vs Quinion '1692'), Kelly 1721, Buller 1782 no record, Gillray 'Judge Thumb', Del Martin 1976 'a rule of thumb, so to speak', Davidson 1977, US Commission on Civil Rights report 'Under the Rule of Thumb' Jan 1982. WebFetch of worldwidewords.org/qa-rul1.html: 'quite certainly untrue', Buller 1782, Gillray 27 Nov 1782, Foss 1864 found no evidence, linked to wife-beating only in 1976 through wordplay readers misunderstood, most likely measuring with body parts / first joint of thumb ~inch, brewing explanation 'unlikely'. WebFetch of wordorigins.org entry: 'folklaw', Durham (published 1685), 1680 John Alexander anti-Quaker tract, 1691 Hope, 1721 Kelly, 1970s Martin/Davidson misread; NOTE the 1685 vs 1680 discrepancy about the earliest use is written into the text. WebFetch of Freyd & Johnson (UO, 1998): Kelly 1994, Bradley v. State (Miss. 1824) acknowledged then rejected a popular thumb standard, State v. Rhodes 1868; they differ from Kelly in saying a popular thumb belief existed by 1782. I summarised their Bradley point; I did not read the case. Wikipedia says 'Wikipedia: State v. Oliver 1873' which I left out. 'Dating of Davidson 1977 and Martin 1976' relies on Wikipedia and wordorigins. I did not read Martin's report or the 1982 commission report myself, nor OED, nor Durham's sermons. Confidence is limited: true origin (thumb measurement) is only Quinion's 'most likely'. The line 'wordorigins and Quinion both say readers took the wordplay literally' paraphrases Quinion (explicit) and wordorigins ('misread'). Sensitive topic: kept to word history, stated that domestic violence is a real issue (wordorigins stresses the same)."
+  },
+  {
+    "id": "quote-churchill-five-minute-average-voter",
+    "category": "quote",
+    "belief": "「反对民主最好的论据，是和普通选民聊五分钟。」——丘吉尔",
+    "truth": "丘吉尔著作和演讲里查不到这句话。目前能找到的最早文字记录是 1992 年 8 月网络新闻组里的一个帖子，当时就把它算在丘吉尔头上，没有给出处；丘吉尔 1965 年就去世了。",
+    "detail": "引语考据网站 Quote Investigator 2026 年 7 月的专文梳理了这句话：最早与之完全吻合的文字，是 1992 年 8 月 13 日 Michael A. Chary 在 Usenet 的 rec.arts.comics.misc 版发的帖子（用的是「talk」），帖子把它归给丘吉尔，没有给出处；1993 年 2 月又有人在另一个版发了「conversation」的版本，同样标丘吉尔。印刷品里最早标丘吉尔的，是 1997 年 Gary W. Tooze 的《Insights, Insults and Insanity》。更早的 1906 年到 1938 年之间，美国报刊上有讽刺选民无知的段子，主题相近，但那文字不是这句话。\n\n丘吉尔研究者 Richard M. Langworth 在 2008 年的《Churchill By Himself》里把它列为误引，英文维基语录的「丘吉尔」条在「误归」部分也写了这一条。Langworth 在自己网站 2015 年的文章里还摘了丘吉尔 1944 年 10 月 31 日在下议院说的一句话，开头是：「一切对民主的颂词背后，是那个小人物……」，说明丘吉尔对普通选民的态度比这句话要复杂得多。\n\n要说明的是，这里能证明的只是「查不到出处，最早的记录离他去世近三十年」，不能证明他一辈子没有对谁这么嘀咕过。所以这条标「研究有限」。",
+    "origin": "这句话的味道和「民主制度的缺点」这类老话很像，读起来像丘吉尔的风格：短、刻薄、带点英式幽默。Quote Investigator 追到的最早版本已经带着丘吉尔的名字，而且是在网络论坛上传开的，传的人没有给出处，后来者把它抄进名言集（如 1997 年那本），又一路传到 2015 年英国大选前夕的报纸上。",
+    "instead": "想引用，写成「有句常见的话说……」，别署名丘吉尔。想引丘吉尔谈民主，可以引 Langworth 文中摘出的 1944 年下议院发言开头，或者查他的演讲原文再引。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Quote Investigator, 2026 —— The Best Argument Against Democracy Is a Five-Minute Talk with the Average Voter",
+        "url": "https://quoteinvestigator.com/2026/07/10/democracy-five/"
+      },
+      {
+        "label": "Richard M. Langworth, 2015 —— Churchill's Average Voter",
+        "url": "https://richardlangworth.com/voter"
+      },
+      {
+        "label": "Wikiquote —— Winston Churchill（Misattributed 部分）",
+        "url": "https://en.wikiquote.org/wiki/Winston_Churchill"
+      }
+    ],
+    "en": {
+      "belief": "\"The best argument against democracy is a five-minute conversation with the average voter.\" —Winston Churchill",
+      "truth": "No one has found this line in Churchill's writings or speeches. The earliest record located is an August 1992 Usenet post that already credited him, with no source. Churchill died in 1965.",
+      "detail": "Quote Investigator's July 2026 article traces it. The earliest exact match it found is a post by Michael A. Chary to the Usenet group rec.arts.comics.misc on 13 August 1992, using the word \"talk\" and crediting Churchill without a source. In February 1993 another poster used \"conversation\" and also credited Churchill. The earliest printed appearance crediting him is Gary W. Tooze's Insights, Insults and Insanity (1997). Between 1906 and 1938 American newspapers and journals had jokes and arguments about uninformed voters, a similar theme, but none of those texts is this sentence.\n\nChurchill authority Richard M. Langworth lists it as a misquotation in Churchill By Himself (2008), and the Misattributed section of Wikiquote's Churchill page carries it too. In a 2015 post on his own site, Langworth quotes the start of Churchill's House of Commons speech of 31 October 1944, \"At the bottom of all the tributes paid to democracy is the little man\", and argues that Churchill's view of the ordinary voter was more complicated than this line suggests.\n\nWhat can be shown is that no source exists and that the earliest record comes almost thirty years after his death. It cannot be shown that he never muttered something like it to anyone, which is why the confidence here is marked limited.",
+      "origin": "The line sounds like Churchill: short, dry, a little cruel. The earliest version Quote Investigator found already carried his name and spread on an online forum, with no source. Later compilers copied it into quotation books, such as the 1997 one, and it was still turning up in newspapers on the eve of the 2015 British election.",
+      "instead": "If you want to use it, say \"as the saying goes\" and leave out the name. If you want Churchill on democracy, quote the 1944 Commons speech Langworth cites, or check the original speech text first.",
+      "sources": [
+        {
+          "label": "Quote Investigator, 2026: The Best Argument Against Democracy Is a Five-Minute Talk with the Average Voter",
+          "url": "https://quoteinvestigator.com/2026/07/10/democracy-five/"
+        },
+        {
+          "label": "Richard M. Langworth, 2015: Churchill's Average Voter",
+          "url": "https://richardlangworth.com/voter"
+        },
+        {
+          "label": "Wikiquote, Winston Churchill (Misattributed section)",
+          "url": "https://en.wikiquote.org/wiki/Winston_Churchill"
+        }
+      ]
+    },
+    "scene": "a plain unmarked wooden ballot box, a pencil and a small hourglass",
+    "verification": "WebFetch quoteinvestigator.com/2026/07/10/democracy-five/ (page says posted 10 Jul 2026, updated 22 Jul 2026): earliest match 13 Aug 1992 Michael A. Chary, Usenet rec.arts.comics.misc, 'talk', credits Churchill, no source; Feb 1993 Christopher Stone 'conversation' alt.fan.rush-limbaugh; 1997 Tooze Insights, Insults and Insanity; 2000 Fu Quote This!!!; 2003 Arizona Republic '10-minute'; 1906 Latrobe Bulletin, 1914 Topeka Daily Capital, 1936 Plain Talk, 1938 Social Education, 1969 Dick Tuck all 'related theme, not the quotation'; Langworth 2008 Churchill By Himself lists as misquotation. I did not open the Usenet posts (Wikiquote links an archived 1992 post but I only read the Wikiquote text). Wikiquote Winston_Churchill: fetched raw wikitext with curl and grepped: in '== Misattributed ==' section (line ~1825) 'Attribution debunked in Langworth's Churchill by Himself. First known appearance is in a 1992 usenet post.' WebFetch richardlangworth.com/voter (dated 28 April 2015): Metro UK line before the 2015 election, Commons speech 31 Oct 1944 'At the bottom of all the tributes paid to democracy is the little man', cites essay 'Mass Effects in Modern Life', page gives no earliest citation. Note: the Langworth page is on Churchill's 1944 speech: I quote only the fragment the page quoted. 1965 death year is general knowledge and not read on any page I opened (QI says 'more than 25 years after Churchill died in 1965'). My text says 'almost thirty years' (1992 minus 1965 = 27). 'Wikiquote also lists' ok. Not checked: Hansard 31 Oct 1944 itself, Churchill Centre pages (WebSearch found them but I did not open). Churchill is deceased, no contemporary politician involved. The wording in 'origin' about 'dry, a little cruel' is my characterisation."
+  },
+  {
+    "id": "omega3-fish-oil-heart",
+    "category": "body",
+    "belief": "每天吃鱼油胶囊，能保护心脏、预防心脏病",
+    "truth": "对一般人群，汇总大型随机试验的系统综述看不出鱼油补充剂能降低死亡率或心血管事件；个别分析仍报告小幅获益，研究者之间有分歧。",
+    "detail": "2018 年 11 月的 Cochrane 综述汇总了 79 项随机对照试验、112,059 名受试者（检索到 2017 年 4 月，试验持续 12 至 72 个月，多数是胶囊补充剂）。结果显示，增加 EPA 和 DHA（鱼油里的长链 omega-3）对全因死亡率几乎没有影响（RR 0.98，95% 区间 0.90–1.03，高质量证据），对心血管事件也几乎没有影响（RR 0.99，0.94–1.04，高质量证据）。冠心病事件曾出现小幅下降（RR 0.93，0.88–0.97），但在敏感性分析中没能保持住。作者的结论是：以往关于获益的提示，多半来自偏倚风险较高的试验。\n\n争论并没有完全结束。2019 年发表的另一项荟萃分析纳入 13 项试验、127,477 名受试者，认为即使排除了 REDUCE-IT，海洋来源 omega-3 补充仍与心肌梗死（RR 0.92，0.86–0.99）、冠心病死亡（RR 0.92，0.86–0.98）和总心血管疾病（RR 0.97，0.94–0.99）的小幅降低有关。两篇综述纳入的试验和统计方法不同，结论的方向有差异，所以这条标为「学界有分歧」：确定的是效果即使存在也很小，没有出现过「吃了就能明显保护心脏」的结果。\n\nREDUCE-IT 是常被引用的例外：8179 名已在服用他汀、甘油三酯偏高、并有心血管病或糖尿病合并其他危险因素的患者，每天服用 4 克高纯度处方药 icosapent ethyl，主要终点事件发生率为 17.2%，安慰剂组为 22.0%（HR 0.75，0.68–0.83）；同时因心房颤动或扑动住院的比例更高（3.1% 对 2.1%）。这是处方药、特定人群、大剂量，结果不能直接推给在药店买普通鱼油胶囊的健康人（该试验由药厂 Amarin 资助）。\n\n另外要区分两件事：本条说的是胶囊补充剂。英国 NHS 的建议仍是每周吃 2 份鱼、其中 1 份是富含油脂的鱼，并指出油性鱼里的长链 omega-3「可能有助于预防心脏病」。这是对整体饮食的建议，与补充剂的试验结果是两个问题。",
+    "origin": "鱼油的名声来自早年的观察研究和一些早期试验。Cochrane 综述的背景部分写到，指南曾推荐多吃富含 omega-3 的食物、有时也推荐补充剂，但「近期的试验没有证实」。从「吃鱼的人心脏好」到「吃胶囊的人心脏好」，中间那一步后来在大型试验里没有得到支持。",
+    "instead": "把「吃鱼」和「吃鱼油胶囊」分开看：一般人群的饮食建议仍包括每周吃鱼（NHS：2 份，含 1 份油性鱼）。胶囊补充剂没有可靠证据表明能明显保护心脏，花钱前可以想清楚预期。已经有心脏病、甘油三酯很高或正在服药的人，是否用处方级制剂、用多大剂量，需要由医生根据个人情况决定，这里讲的只是人群层面的结果。",
+    "stakes": "wasteful",
+    "confidence": "debated",
+    "sources": [
+      {
+        "label": "Abdelhamid et al., Cochrane Database Syst Rev 2018;11:CD003177 —— 用于心血管疾病一级和二级预防的 omega-3 脂肪酸",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30521670/"
+      },
+      {
+        "label": "Hu et al., J Am Heart Assoc 2019;8(19):e013543 —— 海洋来源 omega-3 补充与心血管疾病：13 项随机对照试验的更新荟萃分析",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31567003/"
+      },
+      {
+        "label": "Bhatt et al. (REDUCE-IT), N Engl J Med 2019;380(1):11-22 —— Icosapent ethyl 降低高甘油三酯血症患者的心血管风险",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30415628/"
+      },
+      {
+        "label": "英国国民保健署 NHS —— 鱼和贝类（Fish and shellfish）",
+        "url": "https://www.nhs.uk/live-well/eat-well/food-types/fish-and-shellfish-nutrition/"
+      }
+    ],
+    "en": {
+      "belief": "Taking a fish oil capsule every day protects your heart and prevents heart disease",
+      "truth": "For the general population, systematic reviews pooling large randomised trials find little or no effect of fish oil supplements on deaths or cardiovascular events. One other analysis still reports a small benefit, so researchers do not fully agree.",
+      "detail": "A Cochrane review published in November 2018 pooled 79 randomised controlled trials with 112,059 participants (searched to April 2017; trials ran 12 to 72 months, mostly using capsule supplements). Increasing EPA and DHA, the long-chain omega-3 fats in fish oil, made little or no difference to all-cause mortality (RR 0.98, 95% CI 0.90 to 1.03, high-quality evidence) or to cardiovascular events (RR 0.99, 0.94 to 1.04, high-quality evidence). Coronary heart disease events showed a small fall (RR 0.93, 0.88 to 0.97), but it did not hold up in sensitivity analyses. The authors concluded that earlier hints of benefit seemed to come from trials at higher risk of bias.\n\nThe argument has not completely settled. A 2019 meta-analysis of 13 trials with 127,477 participants reported that even after leaving out REDUCE-IT, marine omega-3 supplementation was linked to small reductions in myocardial infarction (RR 0.92, 0.86 to 0.99), coronary heart disease death (RR 0.92, 0.86 to 0.98) and total cardiovascular disease (RR 0.97, 0.94 to 0.99). The two reviews used different trials and methods and point in different directions, which is why this entry is marked as debated. What is settled is that any effect is small, and no trial pooling has shown that taking the capsules clearly protects the heart.\n\nREDUCE-IT is the exception often quoted. It enrolled 8179 patients already taking statins, with raised triglycerides and either cardiovascular disease or diabetes plus other risk factors. They took 4 grams a day of a purified prescription drug, icosapent ethyl. The primary end point occurred in 17.2% of that group and 22.0% of the placebo group (HR 0.75, 0.68 to 0.83), while hospitalisation for atrial fibrillation or flutter was higher (3.1% vs 2.1%). That is a prescription medicine, a specific patient group and a large dose, so it cannot be carried over to healthy people buying ordinary fish oil capsules. The trial was funded by the drug maker, Amarin.\n\nOne distinction matters: this entry is about capsule supplements. The NHS still advises two portions of fish a week, one of them oily, and says the long-chain omega-3 in oily fish may help to prevent heart disease. That is advice about the whole diet and is a separate question from what supplement trials show.",
+      "origin": "Fish oil's reputation grew from early observational research and some early trials. The background section of the Cochrane review says guidelines recommended omega-3-rich foods and sometimes supplements, but that recent trials had not confirmed the benefit. The step from 'people who eat fish have healthier hearts' to 'people who take capsules have healthier hearts' did not hold up in large trials.",
+      "instead": "Treat eating fish and taking fish oil capsules as two different things. General dietary advice still includes fish each week (NHS: 2 portions, 1 of them oily). There is no reliable evidence that capsules clearly protect the heart, so it is worth asking what you are paying for. People who already have heart disease, very high triglycerides or who take medicines should leave the choice of prescription-grade products and doses to their doctor. This entry describes population-level results only.",
+      "sources": [
+        {
+          "label": "Abdelhamid et al., Cochrane Database Syst Rev 2018;11:CD003177 — Omega-3 fatty acids for the primary and secondary prevention of cardiovascular disease",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30521670/"
+        },
+        {
+          "label": "Hu et al., J Am Heart Assoc 2019;8(19):e013543 — Marine omega-3 supplementation and cardiovascular disease: an updated meta-analysis of 13 randomised controlled trials",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31567003/"
+        },
+        {
+          "label": "Bhatt et al. (REDUCE-IT), N Engl J Med 2019;380(1):11-22 — Cardiovascular risk reduction with icosapent ethyl for hypertriglyceridemia",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30415628/"
+        },
+        {
+          "label": "NHS (UK) — Fish and shellfish",
+          "url": "https://www.nhs.uk/live-well/eat-well/food-types/fish-and-shellfish-nutrition/"
+        }
+      ]
+    },
+    "scene": "a whole silver sardine beside three translucent golden softgel capsules, floating on plain background",
+    "verification": "efetch PubMed XML read in full: 30521670 (Cochrane CD003177, 2018;11(11), abstract: 79 RCTs/112,059; all-cause mortality RR 0.98 0.90-1.03 high quality; CVD events RR 0.99 0.94-1.04 high quality; CHD events RR 0.93 0.88-0.97 'not maintained in sensitivity analyses'; conclusion 'earlier suggestions of benefit spring from trials with higher risk of bias'; search to April 2017); 31567003 (Hu JAHA 2019;8(19):e013543: 13 trials/127,477; excl REDUCE-IT MI 0.92 [0.86,0.99], CHD death 0.92 [0.86,0.98], total CVD 0.97 [0.94,0.99]); 30415628 (REDUCE-IT NEJM 2019;380(1):11-22: 8179 pts, 4 g/d, 17.2% vs 22.0% HR 0.75 [0.68-0.83], AF hospitalisation 3.1 vs 2.1% P=0.004, funded Amarin). NHS fish-and-shellfish page opened via curl (HTTP 200): 'at least 2 portions of fish a week including 1 of oily fish' and 'long-chain omega-3 ... may help to prevent heart disease'. Origin paragraph: Cochrane background sentence ('Guidelines recommend ... but recent trials have not confirmed this') is verbatim in substance from the abstract; I removed an unsourced Greenland Inuit clause from origin. Confidence debated because the two meta-analyses disagree on direction/size of effect; not a 'myth proven false'. Routed to body: heart disease/prevention of CVD is clearly medical. Cochrane search ends April 2017: I did not find a newer Cochrane update of CD003177 in PubMed (search returned nothing newer), but a newer non-Cochrane meta-analysis could exist."
+  },
+  {
+    "id": "organic-more-nutritious",
+    "category": "eat",
+    "belief": "有机食品比普通食品营养更丰富、更健康",
+    "truth": "多项综述对「更有营养」没有一致结论，对健康结局没有查到差别；比较一致的只有农药残留检出率更低，而这并不等于已被证明对健康更有益。",
+    "detail": "2012 年发表在《内科学年鉴》的系统综述汇总了 17 项人体研究和 223 项食品成分研究。其中只有 3 项人体研究看临床结局，在过敏（湿疹、喘息、致敏）和有症状的弯曲菌感染上，有机与普通饮食人群没有显著差别；成年人血清、尿液、母乳、精液中的营养与生物标志物也没有出现有临床意义的差别。作者的结论是：没有强有力的证据表明有机食品营养明显更高。多数营养素的差异估计彼此高度不一致，唯一稳定的是磷含量更高，但差异没有临床意义。\n\n另一面：同一篇综述发现，有机蔬果检出农药残留的风险更低（风险差 30%，区间 -37% 至 -23%），但超过法定最高限量的风险差异很小；有机鸡肉和猪肉里分离到耐三种以上抗生素细菌的风险也更低（风险差 33%，21% 至 45%）。作者同时承认研究数量有限、差异大，可能存在发表偏倚。\n\n有分歧的是营养本身。2014 年《英国营养学杂志》的荟萃分析（343 项已发表研究）报告，有机作物的多酚类抗氧化物更高（酚酸约高 19%，其他几类多酚约高 26%–69%），含毒性金属镉更少，农药残留检出频率约为普通作物的四分之一。该研究的资助方 Sheepdrove 信托支持有机与可持续农业研究，论文声明资助方没有影响研究，作者之一同时拥有按有机方式管理的小农场。重要的是，这些成分差异能否转化为人的健康差异，在这篇论文里没有被检验。\n\n澳大利亚维多利亚州政府的 Better Health Channel 总结得很克制：多数研究显示关键维生素和矿物质含量没有显著差异，有的有机食品硝酸盐更低、维生素 C 和部分矿物质略高；有机食品的残留「明显更低」，但并非完全没有化学物。",
+    "origin": "「有机 = 自然 = 更好」这个联想很顺：没有合成农药和化肥，听上去当然更干净、更有营养。Better Health Channel 写到，人们买有机多半是担心农药、添加剂、抗生素，并相信它更健康；环保和动物福利也是常见理由。这些理由里，有的有证据支持（残留更低），有的是价值判断（环保、动物福利），而「营养更多」这一条证据最弱。",
+    "instead": "把有机的几个理由拆开看：想少摄入农药残留，有证据说有机检出更少（但普通蔬果的残留多数也在法定限量以内）；在意环保和动物福利，是价值选择，不需要营养作后盾；单说「营养更高」，现有研究没有给出可靠结论，也没有人体研究显示它改善健康结局。预算有限时，买不买有机可以按自己在意的理由和价格来定。",
+    "stakes": "wasteful",
+    "confidence": "debated",
+    "sources": [
+      {
+        "label": "Smith-Spangler et al., Ann Intern Med 2012;157(5):348-366 —— 有机食品比普通食品更安全或更健康吗？系统综述",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22944875/"
+      },
+      {
+        "label": "Barański et al., Br J Nutr 2014;112(5):794-811 —— 有机作物抗氧化物更高、镉更低、农药残留更少：系统文献综述与荟萃分析",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24968103/"
+      },
+      {
+        "label": "Better Health Channel（澳大利亚维多利亚州政府）—— 有机食品",
+        "url": "https://www.betterhealth.vic.gov.au/health/healthyliving/organic-food"
+      }
+    ],
+    "en": {
+      "belief": "Organic food is more nutritious and healthier than ordinary food",
+      "truth": "Reviews do not agree that organic food is more nutritious, and no difference in health outcomes has been found. The most consistent finding is fewer detectable pesticide residues, which is not the same as proven health benefit.",
+      "detail": "A 2012 systematic review in the Annals of Internal Medicine pooled 17 human studies and 223 studies of nutrient and contaminant levels in food. Only 3 of the human studies looked at clinical outcomes, and they found no significant difference between organic and conventional eaters for allergic outcomes (eczema, wheeze, sensitisation) or symptomatic Campylobacter infection. Nutrient and biomarker levels in adults' blood, urine, breast milk and semen showed no clinically meaningful differences. The authors concluded that the literature lacks strong evidence that organic foods are significantly more nutritious. Estimates for most nutrients were highly inconsistent; phosphorus was the one reliably higher, and not by a clinically significant amount.\n\nThe same review did find lower odds of detectable pesticide residues in organic produce (risk difference 30%, CI -37% to -23%), though the difference in exceeding legal maximum limits was small. It also found a lower risk of bacteria resistant to three or more antibiotics in organic chicken and pork (risk difference 33%, CI 21% to 45%). The authors acknowledged that studies were limited in number and heterogeneous, and publication bias may be present.\n\nThe nutrition question itself is contested. A 2014 meta-analysis in the British Journal of Nutrition (343 published studies) reported higher polyphenol antioxidants in organic crops (phenolic acids about 19% higher and several other polyphenol groups about 26% to 69% higher), less of the toxic metal cadmium, and pesticide residues found about four times as often in conventional crops. Its funder, the Sheepdrove Trust, supports research on organic and sustainable farming; the paper states the trust had no influence on the research, and one author owns a smallholding farmed organically. Importantly, the paper did not test whether those compositional differences change anyone's health.\n\nVictoria's Better Health Channel summarises it cautiously: most studies show no significant difference in key vitamins and minerals, some organic foods have lower nitrate and slightly higher vitamin C and some minerals, and organic residues are considerably lower but not absent.",
+      "origin": "'Organic means natural means better' is an easy chain of thought: no synthetic pesticides or fertilisers sounds cleaner and more nutritious. Better Health Channel notes that most people buy organic because they worry about pesticides, additives and antibiotics and believe it is healthier, with the environment and animal welfare as other common reasons. Some of those reasons have supporting evidence (lower residues), some are value judgements (environment, animal welfare), and 'more nutritious' has the weakest evidence.",
+      "instead": "Pull the reasons for buying organic apart. If the aim is fewer pesticide residues, there is evidence organic produce has fewer detectable ones, although residues on conventional produce are mostly within legal limits too. If the aim is the environment or animal welfare, that is a values choice that does not need nutrition to justify it. On 'more nutritious' alone, current research gives no reliable answer and no human study shows better health outcomes. On a tight budget, the decision can rest on the reasons and the price that matter to you.",
+      "sources": [
+        {
+          "label": "Smith-Spangler et al., Ann Intern Med 2012;157(5):348-366 — Are organic foods safer or healthier than conventional alternatives? A systematic review",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22944875/"
+        },
+        {
+          "label": "Barański et al., Br J Nutr 2014;112(5):794-811 — Higher antioxidant and lower cadmium concentrations and lower incidence of pesticide residues in organically grown crops: a systematic literature review and meta-analyses",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24968103/"
+        },
+        {
+          "label": "Better Health Channel (Victorian Government, Australia) — Organic food",
+          "url": "https://www.betterhealth.vic.gov.au/health/healthyliving/organic-food"
+        }
+      ]
+    },
+    "scene": "one red apple and one green apple side by side, the green one with a leaf attached",
+    "verification": "efetch 22944875 (Smith-Spangler Ann Intern Med 2012;157(5):348-66): abstract numbers copied (17 human studies, 223 composition studies, 3 clinical outcome studies, pesticide detectable risk difference 30% [-37,-23], antibiotic-resistant bacteria RD 33% [21,45], phosphorus only reliably different, 'lacks strong evidence that organic foods are significantly more nutritious'). efetch 24968103 (Barański Br J Nutr 2014;112(5):794-811): abstract 343 publications, phenolic acids +19%, flavanones +69%, stilbenes +28%, flavones +26%, flavonols +50%, anthocyanins +51%, pesticide residues four times as frequent in conventional, Cd higher in conventional. Detail says 'other polyphenol groups 26%-69%' (flavones 26, stilbenes 28, flavonols 50, anthocyanins 51, flavanones 69). Funding/conflict statement read from PMC4141693 full text via efetch db=pmc (Sheepdrove Trust; no influence; senior author C.L. owns conventional land in Germany AND an organic smallholding in Greece - I only mention organic smallholding, editors may add the conventional farm for balance). Better Health Channel page opened via curl HTTP 200; quotes 'most have shown no significant differences in key vitamin and minerals', lower nitrate, higher vitamin C, minerals. 'Residues on conventional produce are mostly within legal limits' derives from Smith-Spangler 'differences in risk for exceeding maximum allowed limits were small', which is weaker than 'mostly within limits'; editors may soften. NHS organic page URL 404; not used. Review 2 pooled 'composition', not health outcomes - stated. Search of Smith-Spangler ran MEDLINE to May 2011; newer reviews not searched exhaustively (PubMed query returned only unrelated hits)."
+  },
+  {
+    "id": "warm-bath-before-bed",
+    "category": "sleep",
+    "belief": "睡前洗热水澡会让人精神，反而更难入睡",
+    "truth": "一项荟萃分析发现，睡前 1–2 小时洗热水澡或淋浴，与更好的睡眠质量、更短的入睡时间相关；但相关研究数量有限。",
+    "detail": "2019 年发表在《睡眠医学综述》的系统综述与荟萃分析检索了多个数据库，从 5322 篇候选文献中纳入 17 项研究，其中 13 项有可合并的定量数据，评价睡前用热水淋浴或泡澡把身体加热对睡眠的影响。结果显示：40–42.5 ℃ 的热水与自评睡眠质量和睡眠效率的改善相关；如果安排在睡前 1–2 小时、哪怕只洗 10 分钟，入睡所需时间也明显缩短。\n\n研究者提出的机制，是热水使手脚血流增加、体表散热加快，核心体温随之下降得更多；而入睡本来就伴随核心体温的下降。Sleep Foundation 的页面也用同一思路建议：至少在睡前一个小时洗热水澡，身体先被加热，再随水分蒸发迅速降温，有助于产生困倦放松的感觉。\n\n要留余地：作者自己写明，相关研究的数量偏少，最佳时间、持续时长和确切机制还需要更多研究。摘要没有给出各项研究的受试人群细节，所以结果能否推广到所有人群，这里没有把握。「热水澡会让人精神」在某些情形下仍可能成立，比如水温很高、洗完立刻上床，但这些情形不在上述荟萃分析给出的结论之内。",
+    "origin": "这个说法的具体出处没有查到。一个可能的来由是：洗澡时心率和体温升高，人会觉得「热乎乎、精神了」，于是推想这样躺下更睡不着。这属于推测，没有文献可证。上述研究提示的关键在时间：升温之后的降温过程，大致发生在洗完后的一到两个小时内。",
+    "instead": "如果想试，研究里的做法是水温 40–42.5 ℃、在睡前 1–2 小时洗（最短 10 分钟也看到入睡时间缩短）；刚洗完就躺下、水温过高，不在研究结论的范围里。热水澡不是治失眠的方法；如果长期睡不好，应该去看医生。有心脏疾病、血压偏低、孕期、高龄或婴幼儿的人，热水浴是否适合，这里没有数据，需要向医生询问。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Haghayegh et al., Sleep Med Rev 2019;46:124-135 —— 睡前通过热水淋浴或泡澡被动加热身体以改善睡眠：系统综述与荟萃分析",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31102877/"
+      },
+      {
+        "label": "Sleep Foundation —— 睡前流程（Bedtime Routine）：「Take a Warm Bath」一节",
+        "url": "https://www.sleepfoundation.org/sleep-hygiene/bedtime-routine"
+      }
+    ],
+    "en": {
+      "belief": "A hot bath before bed wakes you up and makes it harder to fall asleep",
+      "truth": "A meta-analysis found that a warm shower or bath 1 to 2 hours before bed was linked to better sleep quality and a shorter time to fall asleep, although the number of studies is limited.",
+      "detail": "A 2019 systematic review and meta-analysis in Sleep Medicine Reviews searched several databases, found 5322 candidate articles and included 17 studies, 13 of which had quantitative data that could be pooled. It looked at what happens when a warm shower or bath heats the body before bedtime. Water at 40 to 42.5 °C was associated with better self-rated sleep quality and sleep efficiency, and when scheduled 1 to 2 hours before bed, even a bath of only 10 minutes significantly shortened the time taken to fall asleep.\n\nThe authors' proposed mechanism is that warm water increases blood flow to the palms and soles, speeding heat loss from the skin so that core body temperature falls further. Falling core temperature is a normal part of going to sleep. The Sleep Foundation page follows the same reasoning, suggesting a warm bath at least an hour before bed so the body heats up and then cools quickly as the water evaporates, which creates a tired, relaxed feeling.\n\nA caution about the evidence: the authors themselves say the number of relevant studies is small, and the best timing, duration and exact mechanisms need more research. The abstract gives no detail on who the participants were, so I cannot say how far the result extends to everyone. A hot bath can still feel stimulating in some situations, such as very hot water or getting straight into bed afterwards, but those situations are outside what the meta-analysis concluded.",
+      "origin": "I could not find where this belief started. One plausible explanation is that heart rate and body temperature rise in a bath, you feel warm and alert, and it seems natural to expect that you would then sleep worse. That is a guess with no document behind it. What the research points to is timing: the cooling that follows heating happens roughly in the hour or two after the bath.",
+      "instead": "If you want to try it, the studies used water of 40 to 42.5 °C taken 1 to 2 hours before bed (as little as 10 minutes was linked to a shorter time to fall asleep). Getting into bed straight after, or using very hot water, is outside the findings. A bath is not a treatment for insomnia; if poor sleep continues, see a doctor. For people with heart conditions, low blood pressure, pregnancy, older age or for babies and young children, there is no data here on whether hot baths suit them, so ask a doctor.",
+      "sources": [
+        {
+          "label": "Haghayegh et al., Sleep Med Rev 2019;46:124-135 — Before-bedtime passive body heating by warm shower or bath to improve sleep: a systematic review and meta-analysis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31102877/"
+        },
+        {
+          "label": "Sleep Foundation — Bedtime Routine: 'Take a Warm Bath' section",
+          "url": "https://www.sleepfoundation.org/sleep-hygiene/bedtime-routine"
+        }
+      ]
+    },
+    "scene": "a yellow rubber duck resting on a folded white towel with curls of steam",
+    "verification": "efetch 31102877 (Haghayegh Sleep Med Rev 2019;46:124-135): abstract read in full: 5322 candidates, 17 included, 13 quantitative; 40-42.5 C associated with improved self-rated sleep quality and sleep efficiency; 1-2 h before bed 'for as little as 10 min' significant shortening of sleep onset latency; mechanism distal-to-proximal skin temp gradient; authors say limited by scarcity of research. No effect sizes in abstract so none cited (PMC full text not read). Sleep Foundation bedtime-routine page opened via curl HTTP 200 (the /bath-before-bed URL was 404, not used): 'Take a warm bath at least an hour before you go to sleep ... cool down quickly as the water evaporates'. Origin: I found NO source for the belief itself; origin paragraph states this and labels the reason as guess. Belief prevalence is therefore unverified - I included it because the meta-analysis contradicts the intuition; editors may drop the entry if they judge the belief not widespread enough. Confidence 'limited' = few studies (authors' own caveat), direction is consistently towards benefit. (Removed unsourced cold-shower clause.) Sleep category (not body): ordinary bathing habit, no disease or treatment; the insomnia sentence only says see a doctor."
+  }
+]
