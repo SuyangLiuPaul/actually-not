@@ -7,7 +7,7 @@
 <description>每天一点点，世界不遥远。周一到周五，每天早上一期：几分钟聊聊科技、生活和身边的好消息，查一个正在流传的说法，最后送你一个冷知识。周五晚上再加一期「先别急着信」：挑一个流行说法，对着证据从头查一遍。信不信，查过再说。</description>
 <language>zh-cn</language>
 <copyright>© 2026 先别急着信</copyright>
-<lastBuildDate>Thu, 17 Dec 2026 05:00:00 +1100</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 08:52:00 +1100</lastBuildDate>
 <itunes:author>先别急着信</itunes:author>
 <itunes:summary>每天一点点，世界不遥远。周一到周五，每天早上一期：几分钟聊聊科技、生活和身边的好消息，查一个正在流传的说法，最后送你一个冷知识。周五晚上再加一期「先别急着信」：挑一个流行说法，对着证据从头查一遍。信不信，查过再说。</itunes:summary>
 <itunes:subtitle>每天一点点，世界不遥远。</itunes:subtitle>
@@ -23,6 +23,140 @@
 <itunes:type>episodic</itunes:type>
 <podcast:guid>bb04d56e-8ce1-52ad-a864-b9699ceff3b6</podcast:guid>
 <podcast:locked>no</podcast:locked>
+<item>
+  <title>零下三度开始超导，前提是两百万个大气压｜每天一点点</title>
+  <description>&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-18/01.jpg&quot; alt=&quot;图1&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;每天一点点，世界不遥远。这一期：一种由镧、钪和氢组成的材料，在零下三度上下就开始转入超导——前提是把它压进两百万个大气压里，吉林大学两个团队的论文和另一个团队的论文同一天登在《自然》上；中科院植物所用冷冻电镜看清了光合生物里那套「接光装置」怎么互相搭桥；机器人要有二十位的「身份证」了；大西洋深处发现一条近路，一团一九九六年被做了记号的水，沿着断裂带往上爬了两千米。再查一条被重新发了三次的旧消息——「时间本身有个小毛病」；最后送一个关于一九二三年那罐澳大利亚抹酱的冷知识。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-18/02.jpg&quot; alt=&quot;图2&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-18/03.jpg&quot; alt=&quot;图3&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;1. 零下三度开始超导，代价是两百万个大气压：吉林大学物理学院刘广韬、黄晓丽两个科研团队「分别独立观测到 270K 及以上的超导转变，突破此前的超导转变温度纪录」；「两项成果分别以独立论文形式于北京时间 12 月 17 日同期发表于国际学术期刊《自然》」。（新华网 12 月 17 日 08:16；人民网同日转发）&lt;/p&gt;
+&lt;p&gt;材料与来历：一种由镧、钪和氢组成的笼型富氢化合物 LaSc₂H₂₄。新华网写明，它是先有理论、后有材料——吉林大学刘寒雨教授 2024 年通过理论计算预测它「具有潜在的高温超导特性」，「随后，刘广韬团队在高压条件下成功制备出这种材料，并在十余组独立样品中重复观测到 270K 以上的超导转变」。&lt;/p&gt;
+&lt;p&gt;一个细节：「用质量更大的氘替换氢后，超导转变温度降低约 72K，说明氢原子的振动与该材料的超导现象密切相关。」&lt;/p&gt;
+&lt;p&gt;口径提醒一（压强）：新华网那一页只写「在高压条件下」，没有给数字。论文摘要给的是：把镧钪合金与氨硼烷放进激光加热的金刚石对顶砧，压到「两兆巴以上」；超导出现在 195–268 GPa，换算约 192 万–265 万个大气压。摘要同时交代了此前的纪录：氢基超导（如 CaH₆、LaH₁₀）此前把临界温度推到「约 250K」。这是高压下的结果，不是常压室温超导。&lt;/p&gt;
+&lt;p&gt;口径提醒二（这是两个温度）：同一天《自然》上一共有三篇关于 La–Sc–H 的论文，来自三个团队，题目都以「Evidence for」（证据）起头。「起始转变温度（onset Tc）」和「电阻真正降到零的温度」并不是一回事，三篇给的数字也不一致——&lt;/p&gt;
+&lt;p&gt;· doi:10.1038/s41586-026-11438-y（刘广韬、马琰铭等）：onset Tc 超过 270K；最高零电阻温度降温时 262K、升温时 287K；14 组独立样品。&lt;/p&gt;
+&lt;p&gt;· doi:10.1038/s41586-026-11437-z（Xiaoli Huang 黄晓丽、Tian Cui 等）：onset 约 270K。&lt;/p&gt;
+&lt;p&gt;· doi:10.1038/s41586-026-11367-w（另一团队，开放获取）：onset 258–267K，零电阻最高 243K，压强 240–260 GPa，样品稳定超过 280 天；该团队还写明，X 射线分析显示样品里存在多种晶体相，目前还不清楚是哪一相在起作用。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-18/04.jpg&quot; alt=&quot;图4&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-18/05.jpg&quot; alt=&quot;图5&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;2. 光合生物怎么「随机应变」：「中国科学院植物研究所韩广业研究团队与合作者利用冷冻电镜技术，最近成功解析原核蓝藻（嗜热蓝藻）、真核绿藻（莱茵衣藻）和陆生裸子植物（挪威云杉）三种代表性光合生物中光系统 I-光系统 II（PSI-PSII）超大复合体的精细结构」。两个光系统「主要通过直接连接型和捕光天线桥接型两种方式进行连接」。论文于「北京时间 12 月 17 日凌晨」在《自然》上线。（中新网 12 月 17 日 00:03；科技日报 12 月 17 日 07:42）&lt;/p&gt;
+&lt;p&gt;云杉那一条的原话：「而在挪威云杉中，激发能不仅能够借助外围捕光天线由光系统 II 传递至光系统 I，还具备通过两个光系统核心叶绿素分子之间直接传递的潜能。」&lt;/p&gt;
+&lt;p&gt;口径提醒：是「潜能」，说的是结构上存在这种可能。科技日报写的前景用的是「有望」为人工优化光系统间的能量分配、提高作物、饲草和林木的光能利用效率及抗逆性提供理论依据——说的是方向，不是已经做到的事。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-18/06.jpg&quot; alt=&quot;图6&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;3. 机器人要有二十位的「身份证」：「市场监管总局批准发布《机器人产品标识码》国家标准，于 2027 年 2 月 1 日起实施。」「机器人产品标识码采用 20 位字符编码，包括 5 位制造商识别代码、7 位产品说明代码、6 位产品顺序号代码，以及由扩展位和校验码构成的 2 位其他字段。」「标准实施后，将通过『一机一码』赋予机器人数字身份，实现个体精准识别，产品信息可查、质量责任可溯。」（中新网转央视新闻客户端 12 月 17 日 11:05）&lt;/p&gt;
+&lt;p&gt;口径提醒：标准已发布，但要到 2027 年 2 月 1 日才实施。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-18/07.jpg&quot; alt=&quot;图7&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;4. 大西洋深处的一条近路：《自然》12 月 16 日上线的开放获取论文 A shortcut in Atlantic overturning（Marie-José Messias、Herlé Mercier，doi:10.1038/s41586-026-11426-2）。&lt;/p&gt;
+&lt;p&gt;用的是 1996 年在巴西海盆释放的示踪气体六氟化硫，它标记了中大西洋海岭侧翼的底层水。摘要原话：22 年的记录在印证原有的深渊上升模型之外，「also led to the discovery of a substantial eastward shortcut along the Rio de Janeiro Fracture Zone (RJFZ). There, tracer-tagged waters rise 2,000 m from the abyss to the ridge crest, the largest vertical ascent yet observed for dense waters」——被标记的水沿里约热内卢断裂带从深渊一路上升 2000 米到海岭顶，是迄今观测到的高密度水体最大的一次垂直上升；之后以约 1200 米厚的一层进入安哥拉海盆。&lt;/p&gt;
+&lt;p&gt;研究者 Messias 的话（埃克塞特大学提供的稿件）：「Since the 1960s, scientists have been trying to discover how, why and where abyssal waters rise toward the surface in the AMOC.」&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-18/08.jpg&quot; alt=&quot;图8&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;5. 先别急着信：「时间本身有个小毛病，任何钟都逃不掉」——同一篇论文，一年里被重新发了三次。&lt;/p&gt;
+&lt;p&gt;源头：Fundamental limits on clock precision from spacetime uncertainty in quantum collapse models（Nicola Bortolotti、Catalina Curceanu、Lajos Diósi、Simone Manti、Kristian Piscicchia），Physical Review Research 7, 043166，doi:10.1103/p6tj-lg8l，页面上写的是「Published 13 November, 2025」——一年多以前。&lt;/p&gt;
+&lt;p&gt;同一篇论文在一个科学新闻汇总网站上出现过三次，三页的 Source 栏都是 Foundational Questions Institute (FQXi)，底部的参考文献完全相同：&lt;/p&gt;
+&lt;p&gt;· 2026-05-03「Physicists just found a tiny flaw in time itself」&lt;/p&gt;
+&lt;p&gt;· 2026-09-11「Physicists just found a tiny glitch in time itself」&lt;/p&gt;
+&lt;p&gt;· 2026-12-13「Time itself may have a tiny flaw that no clock can escape」&lt;/p&gt;
+&lt;p&gt;作者自己的话（FQXi 发布的稿件，2026-01-20）：Curceanu 说「The uncertainty is many orders of magnitude below anything we can currently measure, so it has no practical consequences for everyday timekeeping」；Piscicchia 说「Our results explicitly show that modern timekeeping technologies are entirely unaffected」。论文摘要的结尾同样写着「the resulting clock-time uncertainty remains negligible for all contemporary timekeeping devices, including atomic clocks」。&lt;/p&gt;
+&lt;p&gt;还有一个前提容易被漏掉：这项研究算的是「假如自发波函数坍缩模型成立」会怎样，而这些模型本身到今天还没有被证实。三个转载页都没有给出任何具体数值，只有「many orders of magnitude below anything we can currently measure」这样的定性描述。&lt;/p&gt;
+&lt;p&gt;所以这条消息不假，它只是老了。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-18/09.jpg&quot; alt=&quot;图9&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;6. 冷知识：一九二三年上架的那罐酱。按莫纳什大学 Lens 网站 2023 年 7 月 14 日的一篇文章（作者 Hannah Viney）：一战期间运往澳大利亚的英国补给中断，英国那种酵母抹酱从货架上消失；「Due to the conditions of its patent, Marmite could only be manufactured in Britain.」（受专利条件所限，那种酱只能在英国生产。）此后墨尔本的 Fred Walker 公司「hired food technologist Cyril P. Callister to create a homegrown yeast spread」，用的是「brewer's yeast from the Carlton Brewery」——啤酒厂酿完酒剩下的酵母。&lt;/p&gt;
+&lt;p&gt;「Vegemite first hit Australian supermarket shelves in 1923, but it took a while to find its feet.」（维吉麦 1923 年摆上澳大利亚的货架，但花了好一阵子才站稳脚跟。）&lt;/p&gt;
+&lt;p&gt;说明：这一条只挂在这一个出处上，1922 年的开发年份只见于其他二手资料，口播里没有用。&lt;/p&gt;
+&lt;p&gt;今天：12 月 18 日（周五）。本期四条新闻里有三条的论文都在同一天上线——Nature 页面标的是 2026 年 12 月 16 日，北京时间是 12 月 17 日凌晨。&lt;/p&gt;
+&lt;p&gt;说明：本期 4 条新闻的时间窗是 12 月 16 日晚到 12 月 17 日。「先别急着信」用的是一篇 2025 年 11 月上线的论文和三个有日期的转载页，这一段讲的是「同一条消息被反复发」，不是报当天的新闻。当天核过的其他科研消息，或者发表日期落在窗口之外、或者只有单一来源、或者关键数字无法从原始页面核实，按本节目的规矩没有采用。&lt;/p&gt;
+&lt;p&gt;内容依据：新华网、人民网、中新网、央视新闻客户端、科技日报；Nature（doi:10.1038/s41586-026-11438-y、-11437-z、-11367-w、-11426-2）；Physical Review Research 7, 043166；Foundational Questions Institute (FQXi)；Monash University Lens。细节以原始来源为准。&lt;/p&gt;
+&lt;p&gt;资料截至 2026 年 12 月 17 日；有新的研究或证据，欢迎指出，我们会核实更新。&lt;/p&gt;
+&lt;p&gt;配图：标题卡自制；4 张为新闻页面的文字截图（已避开页面照片），2 张为《自然》论文页截图，1 张为三个转载页的标题与日期栏截图；云杉与维吉麦为可自由使用的照片（CC BY 4.0 / CC BY-SA 2.0）并已署名。未使用任何通讯社照片。&lt;/p&gt;
+&lt;p&gt;音乐：吉他「Calm Fireplace Guitar Song」ShggothSlave（CC0）；莫扎特 K.525 浪漫曲（Musopen，公有领域）；巴赫《哥德堡变奏曲》咏叹调（Musopen，CC0）；维瓦尔第《春》快板（Musopen，公有领域）&lt;/p&gt;</description>
+  <content:encoded>&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-18/01.jpg&quot; alt=&quot;图1&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;每天一点点，世界不遥远。这一期：一种由镧、钪和氢组成的材料，在零下三度上下就开始转入超导——前提是把它压进两百万个大气压里，吉林大学两个团队的论文和另一个团队的论文同一天登在《自然》上；中科院植物所用冷冻电镜看清了光合生物里那套「接光装置」怎么互相搭桥；机器人要有二十位的「身份证」了；大西洋深处发现一条近路，一团一九九六年被做了记号的水，沿着断裂带往上爬了两千米。再查一条被重新发了三次的旧消息——「时间本身有个小毛病」；最后送一个关于一九二三年那罐澳大利亚抹酱的冷知识。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-18/02.jpg&quot; alt=&quot;图2&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-18/03.jpg&quot; alt=&quot;图3&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;1. 零下三度开始超导，代价是两百万个大气压：吉林大学物理学院刘广韬、黄晓丽两个科研团队「分别独立观测到 270K 及以上的超导转变，突破此前的超导转变温度纪录」；「两项成果分别以独立论文形式于北京时间 12 月 17 日同期发表于国际学术期刊《自然》」。（新华网 12 月 17 日 08:16；人民网同日转发）&lt;/p&gt;
+&lt;p&gt;材料与来历：一种由镧、钪和氢组成的笼型富氢化合物 LaSc₂H₂₄。新华网写明，它是先有理论、后有材料——吉林大学刘寒雨教授 2024 年通过理论计算预测它「具有潜在的高温超导特性」，「随后，刘广韬团队在高压条件下成功制备出这种材料，并在十余组独立样品中重复观测到 270K 以上的超导转变」。&lt;/p&gt;
+&lt;p&gt;一个细节：「用质量更大的氘替换氢后，超导转变温度降低约 72K，说明氢原子的振动与该材料的超导现象密切相关。」&lt;/p&gt;
+&lt;p&gt;口径提醒一（压强）：新华网那一页只写「在高压条件下」，没有给数字。论文摘要给的是：把镧钪合金与氨硼烷放进激光加热的金刚石对顶砧，压到「两兆巴以上」；超导出现在 195–268 GPa，换算约 192 万–265 万个大气压。摘要同时交代了此前的纪录：氢基超导（如 CaH₆、LaH₁₀）此前把临界温度推到「约 250K」。这是高压下的结果，不是常压室温超导。&lt;/p&gt;
+&lt;p&gt;口径提醒二（这是两个温度）：同一天《自然》上一共有三篇关于 La–Sc–H 的论文，来自三个团队，题目都以「Evidence for」（证据）起头。「起始转变温度（onset Tc）」和「电阻真正降到零的温度」并不是一回事，三篇给的数字也不一致——&lt;/p&gt;
+&lt;p&gt;· doi:10.1038/s41586-026-11438-y（刘广韬、马琰铭等）：onset Tc 超过 270K；最高零电阻温度降温时 262K、升温时 287K；14 组独立样品。&lt;/p&gt;
+&lt;p&gt;· doi:10.1038/s41586-026-11437-z（Xiaoli Huang 黄晓丽、Tian Cui 等）：onset 约 270K。&lt;/p&gt;
+&lt;p&gt;· doi:10.1038/s41586-026-11367-w（另一团队，开放获取）：onset 258–267K，零电阻最高 243K，压强 240–260 GPa，样品稳定超过 280 天；该团队还写明，X 射线分析显示样品里存在多种晶体相，目前还不清楚是哪一相在起作用。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-18/04.jpg&quot; alt=&quot;图4&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-18/05.jpg&quot; alt=&quot;图5&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;2. 光合生物怎么「随机应变」：「中国科学院植物研究所韩广业研究团队与合作者利用冷冻电镜技术，最近成功解析原核蓝藻（嗜热蓝藻）、真核绿藻（莱茵衣藻）和陆生裸子植物（挪威云杉）三种代表性光合生物中光系统 I-光系统 II（PSI-PSII）超大复合体的精细结构」。两个光系统「主要通过直接连接型和捕光天线桥接型两种方式进行连接」。论文于「北京时间 12 月 17 日凌晨」在《自然》上线。（中新网 12 月 17 日 00:03；科技日报 12 月 17 日 07:42）&lt;/p&gt;
+&lt;p&gt;云杉那一条的原话：「而在挪威云杉中，激发能不仅能够借助外围捕光天线由光系统 II 传递至光系统 I，还具备通过两个光系统核心叶绿素分子之间直接传递的潜能。」&lt;/p&gt;
+&lt;p&gt;口径提醒：是「潜能」，说的是结构上存在这种可能。科技日报写的前景用的是「有望」为人工优化光系统间的能量分配、提高作物、饲草和林木的光能利用效率及抗逆性提供理论依据——说的是方向，不是已经做到的事。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-18/06.jpg&quot; alt=&quot;图6&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;3. 机器人要有二十位的「身份证」：「市场监管总局批准发布《机器人产品标识码》国家标准，于 2027 年 2 月 1 日起实施。」「机器人产品标识码采用 20 位字符编码，包括 5 位制造商识别代码、7 位产品说明代码、6 位产品顺序号代码，以及由扩展位和校验码构成的 2 位其他字段。」「标准实施后，将通过『一机一码』赋予机器人数字身份，实现个体精准识别，产品信息可查、质量责任可溯。」（中新网转央视新闻客户端 12 月 17 日 11:05）&lt;/p&gt;
+&lt;p&gt;口径提醒：标准已发布，但要到 2027 年 2 月 1 日才实施。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-18/07.jpg&quot; alt=&quot;图7&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;4. 大西洋深处的一条近路：《自然》12 月 16 日上线的开放获取论文 A shortcut in Atlantic overturning（Marie-José Messias、Herlé Mercier，doi:10.1038/s41586-026-11426-2）。&lt;/p&gt;
+&lt;p&gt;用的是 1996 年在巴西海盆释放的示踪气体六氟化硫，它标记了中大西洋海岭侧翼的底层水。摘要原话：22 年的记录在印证原有的深渊上升模型之外，「also led to the discovery of a substantial eastward shortcut along the Rio de Janeiro Fracture Zone (RJFZ). There, tracer-tagged waters rise 2,000 m from the abyss to the ridge crest, the largest vertical ascent yet observed for dense waters」——被标记的水沿里约热内卢断裂带从深渊一路上升 2000 米到海岭顶，是迄今观测到的高密度水体最大的一次垂直上升；之后以约 1200 米厚的一层进入安哥拉海盆。&lt;/p&gt;
+&lt;p&gt;研究者 Messias 的话（埃克塞特大学提供的稿件）：「Since the 1960s, scientists have been trying to discover how, why and where abyssal waters rise toward the surface in the AMOC.」&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-18/08.jpg&quot; alt=&quot;图8&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;5. 先别急着信：「时间本身有个小毛病，任何钟都逃不掉」——同一篇论文，一年里被重新发了三次。&lt;/p&gt;
+&lt;p&gt;源头：Fundamental limits on clock precision from spacetime uncertainty in quantum collapse models（Nicola Bortolotti、Catalina Curceanu、Lajos Diósi、Simone Manti、Kristian Piscicchia），Physical Review Research 7, 043166，doi:10.1103/p6tj-lg8l，页面上写的是「Published 13 November, 2025」——一年多以前。&lt;/p&gt;
+&lt;p&gt;同一篇论文在一个科学新闻汇总网站上出现过三次，三页的 Source 栏都是 Foundational Questions Institute (FQXi)，底部的参考文献完全相同：&lt;/p&gt;
+&lt;p&gt;· 2026-05-03「Physicists just found a tiny flaw in time itself」&lt;/p&gt;
+&lt;p&gt;· 2026-09-11「Physicists just found a tiny glitch in time itself」&lt;/p&gt;
+&lt;p&gt;· 2026-12-13「Time itself may have a tiny flaw that no clock can escape」&lt;/p&gt;
+&lt;p&gt;作者自己的话（FQXi 发布的稿件，2026-01-20）：Curceanu 说「The uncertainty is many orders of magnitude below anything we can currently measure, so it has no practical consequences for everyday timekeeping」；Piscicchia 说「Our results explicitly show that modern timekeeping technologies are entirely unaffected」。论文摘要的结尾同样写着「the resulting clock-time uncertainty remains negligible for all contemporary timekeeping devices, including atomic clocks」。&lt;/p&gt;
+&lt;p&gt;还有一个前提容易被漏掉：这项研究算的是「假如自发波函数坍缩模型成立」会怎样，而这些模型本身到今天还没有被证实。三个转载页都没有给出任何具体数值，只有「many orders of magnitude below anything we can currently measure」这样的定性描述。&lt;/p&gt;
+&lt;p&gt;所以这条消息不假，它只是老了。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-18/09.jpg&quot; alt=&quot;图9&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;6. 冷知识：一九二三年上架的那罐酱。按莫纳什大学 Lens 网站 2023 年 7 月 14 日的一篇文章（作者 Hannah Viney）：一战期间运往澳大利亚的英国补给中断，英国那种酵母抹酱从货架上消失；「Due to the conditions of its patent, Marmite could only be manufactured in Britain.」（受专利条件所限，那种酱只能在英国生产。）此后墨尔本的 Fred Walker 公司「hired food technologist Cyril P. Callister to create a homegrown yeast spread」，用的是「brewer's yeast from the Carlton Brewery」——啤酒厂酿完酒剩下的酵母。&lt;/p&gt;
+&lt;p&gt;「Vegemite first hit Australian supermarket shelves in 1923, but it took a while to find its feet.」（维吉麦 1923 年摆上澳大利亚的货架，但花了好一阵子才站稳脚跟。）&lt;/p&gt;
+&lt;p&gt;说明：这一条只挂在这一个出处上，1922 年的开发年份只见于其他二手资料，口播里没有用。&lt;/p&gt;
+&lt;p&gt;今天：12 月 18 日（周五）。本期四条新闻里有三条的论文都在同一天上线——Nature 页面标的是 2026 年 12 月 16 日，北京时间是 12 月 17 日凌晨。&lt;/p&gt;
+&lt;p&gt;说明：本期 4 条新闻的时间窗是 12 月 16 日晚到 12 月 17 日。「先别急着信」用的是一篇 2025 年 11 月上线的论文和三个有日期的转载页，这一段讲的是「同一条消息被反复发」，不是报当天的新闻。当天核过的其他科研消息，或者发表日期落在窗口之外、或者只有单一来源、或者关键数字无法从原始页面核实，按本节目的规矩没有采用。&lt;/p&gt;
+&lt;p&gt;内容依据：新华网、人民网、中新网、央视新闻客户端、科技日报；Nature（doi:10.1038/s41586-026-11438-y、-11437-z、-11367-w、-11426-2）；Physical Review Research 7, 043166；Foundational Questions Institute (FQXi)；Monash University Lens。细节以原始来源为准。&lt;/p&gt;
+&lt;p&gt;资料截至 2026 年 12 月 17 日；有新的研究或证据，欢迎指出，我们会核实更新。&lt;/p&gt;
+&lt;p&gt;配图：标题卡自制；4 张为新闻页面的文字截图（已避开页面照片），2 张为《自然》论文页截图，1 张为三个转载页的标题与日期栏截图；云杉与维吉麦为可自由使用的照片（CC BY 4.0 / CC BY-SA 2.0）并已署名。未使用任何通讯社照片。&lt;/p&gt;
+&lt;p&gt;音乐：吉他「Calm Fireplace Guitar Song」ShggothSlave（CC0）；莫扎特 K.525 浪漫曲（Musopen，公有领域）；巴赫《哥德堡变奏曲》咏叹调（Musopen，CC0）；维瓦尔第《春》快板（Musopen，公有领域）&lt;/p&gt;</content:encoded>
+  <itunes:summary>每天一点点，世界不遥远。2026年12月18日（周五）这一期：
+
+00:00 开场
+00:18 零下三度开始超导，代价是两百万个大气压
+03:23 光合生物怎么「随机应变」
+05:04 机器人要有二十位的「身份证」
+05:54 大西洋深处的一条近路
+07:06 先别急着信：同一篇论文，一年发了三次
+09:24 冷知识：一九二三年上架的那罐酱
+10:06 今天：十二月十八号
+10:22 结尾
+
+要点：
+- 零下三度开始超导，代价是两百万个大气压：吉林大学物理学院刘广韬、黄晓丽两个科研团队「分别独立观测到 270K 及以上的超导转变，突破此前的超导转变温度纪录」，两项成果以独立论文形式于北京时间 12 月 17 日同期发表于《自然》。材料是一种由镧、钪和氢组成的笼型富氢化合物 LaSc₂H₂₄；新华网写明，它先由吉林大学刘寒雨教授在 2024 年通过理论计算预测「具有潜在的高温超导特性」，随后刘广韬团队「在高压条件下成功制备出这种材料，并在十余组独立样品中重复观测到 270K 以上的超导转变」。「用质量更大的氘替换氢后，超导转变温度降低约 72K，说明氢原子的振动与该材料的超导现象密切相关。」（新华网 12 月 17 日 08:16；人民网同日转发）
+  口径提醒一（压强）：新华网那一页只写「在高压条件下」，没有给数字。论文摘要给的是：把镧钪合金与氨硼烷放进激光加热的金刚石对顶砧，压到「两兆巴以上」，超导出现在 195–268 GPa（约 192 万–265 万个大气压）。摘要同时写明此前的纪录：氢基超导（如 CaH₆、LaH₁₀）此前把临界温度推到「约 250K」。所以这是高压下的结果，不是常压室温超导。
+  口径提醒二（两个温度）：同一天《自然》上一共有三篇关于 La–Sc–H 的论文，来自三个团队，题目都以「Evidence for」（证据）起头。「起始转变温度（onset Tc）」与「电阻真正降到零的温度」是两回事，而且三篇的数字并不一致——10.1038/s41586-026-11438-y：onset Tc 超过 270K，最高零电阻温度降温 262K、升温 287K，14 组独立样品；10.1038/s41586-026-11367-w（另一团队，开放获取）：onset 258–267K，零电阻最高 243K，240–260 GPa，样品稳定超过 280 天，并写明「X 射线分析显示样品里存在多种晶体相，目前还不清楚是哪一相在起作用」；10.1038/s41586-026-11437-z：onset 约 270K。
+- 光合生物怎么「随机应变」：中国科学院植物研究所韩广业研究团队与合作者「利用冷冻电镜技术，最近成功解析原核蓝藻（嗜热蓝藻）、真核绿藻（莱茵衣藻）和陆生裸子植物（挪威云杉）三种代表性光合生物中光系统 I-光系统 II（PSI-PSII）超大复合体的精细结构」，两个光系统「主要通过直接连接型和捕光天线桥接型两种方式进行连接」。论文于北京时间 12 月 17 日凌晨在《自然》上线。（中新网 12 月 17 日 00:03；科技日报 12 月 17 日 07:42）
+  口径提醒：挪威云杉那一条，原文写的是「还具备通过两个光系统核心叶绿素分子之间直接传递的潜能」——是「潜能」，即结构上存在这种可能。科技日报写的应用前景用的是「有望」为人工优化光系统间的能量分配、提高作物与林木光能利用效率提供理论依据，说的是方向，不是已经做到的事。
+- 机器人要有二十位的「身份证」：市场监管总局批准发布《机器人产品标识码》国家标准，「于 2027 年 2 月 1 日起实施」。「机器人产品标识码采用 20 位字符编码，包括 5 位制造商识别代码、7 位产品说明代码、6 位产品顺序号代码，以及由扩展位和校验码构成的 2 位其他字段。」「标准实施后，将通过『一机一码』赋予机器人数字身份，实现个体精准识别，产品信息可查、质量责任可溯。」（中新网转央视新闻客户端 12 月 17 日 11:05。标准已发布但尚未实施。）
+- 大西洋深处的一条近路：《自然》12 月 16 日上线的开放获取论文 A shortcut in Atlantic overturning（Marie-José Messias、Herlé Mercier，doi:10.1038/s41586-026-11426-2）。研究用的是 1996 年在巴西海盆释放、标记了中大西洋海岭侧翼底层水的示踪气体（六氟化硫）。摘要原话：22 年的记录「also led to the discovery of a substantial eastward shortcut along the Rio de Janeiro Fracture Zone (RJFZ). There, tracer-tagged waters rise 2,000 m from the abyss to the ridge crest, the largest vertical ascent yet observed for dense waters」——被标记的水沿里约热内卢断裂带从深渊上升 2000 米到海岭顶，是迄今观测到的高密度水体最大的一次垂直上升；之后以约 1200 米厚的一层进入安哥拉海盆。
+- 先别急着信：「时间本身有个小毛病，任何钟都逃不掉」——同一篇论文，一年里被重新发了三次。论文是 Fundamental limits on clock precision from spacetime uncertainty in quantum collapse models（Bortolotti、Curceanu、Diósi、Manti、Piscicchia），Physical Review Research 7, 043166，doi:10.1103/p6tj-lg8l，上线日期是 2025 年 11 月 13 日。同一篇论文在一个科学新闻汇总网站上出现过三次：2026-05-03「Physicists just found a tiny flaw in time itself」、2026-09-11「Physicists just found a tiny glitch in time itself」、2026-12-13「Time itself may have a tiny flaw that no clock can escape」。三页的 Source 栏都是 Foundational Questions Institute (FQXi)，底部的参考文献完全相同。
+  作者自己的话（FQXi 稿，2026-01-20）：Curceanu——「The uncertainty is many orders of magnitude below anything we can currently measure, so it has no practical consequences for everyday timekeeping.」Piscicchia——「Our results explicitly show that modern timekeeping technologies are entirely unaffected.」论文摘要结尾也写着：「the resulting clock-time uncertainty remains negligible for all contemporary timekeeping devices, including atomic clocks.」
+  还有一个前提：这项研究算的是「假如自发波函数坍缩模型成立」会怎样，而这些模型本身尚未被证实。三个转载页都没有给出任何具体数值，只有「many orders of magnitude below anything we can currently measure」这样的定性描述。
+- 冷知识：一九二三年上架的那罐酱。按莫纳什大学 Lens 网站 2023 年 7 月 14 日的一篇文章（作者 Hannah Viney），一战期间运往澳大利亚的英国补给中断，英国那种酵母抹酱从货架上消失；「Due to the conditions of its patent, Marmite could only be manufactured in Britain.」此后墨尔本的 Fred Walker 公司「hired food technologist Cyril P. Callister to create a homegrown yeast spread」，用的是「brewer's yeast from the Carlton Brewery」。「Vegemite first hit Australian supermarket shelves in 1923, but it took a while to find its feet.」
+
+今天：12 月 18 日（周五）。本期四条新闻里有三条的论文都在同一天上线——Nature 页面标的是 2026 年 12 月 16 日，北京时间是 12 月 17 日凌晨。
+
+说明：本期 4 条新闻的时间窗是 12 月 16 日晚到 12 月 17 日。「先别急着信」用的是一篇 2025 年 11 月上线的论文和三个有日期的转载页，这一段讲的是「同一条消息被反复发」，不是报当天的新闻。当天核过的其他科研消息，或者发表日期落在窗口之外、或者只有单一来源、或者关键数字无法从原始页面核实，按本节目的规矩没有采用。
+
+内容依据：新华网、人民网、中新网、央视新闻客户端、科技日报；Nature（doi:10.1038/s41586-026-11438-y、-11437-z、-11367-w、-11426-2）；Physical Review Research 7, 043166；Foundational Questions Institute (FQXi)；Monash University Lens。细节以原始来源为准。
+
+资料截至 2026 年 12 月 17 日；有新的研究或证据，欢迎指出，我们会核实更新。
+
+配图：标题卡自制；4 张为新闻页面的文字截图（已避开页面照片），2 张为《自然》论文页截图，1 张为三个转载页的标题与日期栏截图；云杉与维吉麦为可自由使用的照片（CC BY 4.0 / CC BY-SA 2.0）并已署名。未使用任何通讯社照片。
+音乐：吉他「Calm Fireplace Guitar Song」ShggothSlave（CC0）；莫扎特 K.525 浪漫曲（Musopen，公有领域）；巴赫《哥德堡变奏曲》咏叹调（Musopen，CC0）；维瓦尔第《春》快板（Musopen，公有领域）</itunes:summary>
+  <guid isPermaLink="false">meitianyidiandian-2026-12-18</guid>
+  <pubDate>Fri, 18 Dec 2026 08:52:00 +1100</pubDate>
+  <enclosure url="https://actually-not.com/podcast/meitianyidiandian/episodes/2026-12-18.mp3" length="10109640" type="audio/mpeg"/>
+  <itunes:duration>10:32</itunes:duration>
+  <itunes:episode>15</itunes:episode>
+  <itunes:episodeType>full</itunes:episodeType>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:image href="https://actually-not.com/podcast/meitianyidiandian/cover.jpg"/>
+</item>
 <item>
   <title>破冰三十小时，为了送什么上岸｜每天一点点</title>
   <description>&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-17/01.jpg&quot; alt=&quot;图1&quot;/&gt;&lt;/p&gt;
@@ -99,36 +233,43 @@
 &lt;p&gt;资料截至 2026 年 12 月 16 日；有新的研究或证据，欢迎指出，我们会核实更新。&lt;/p&gt;
 &lt;p&gt;配图：标题卡自制；4 张为新闻页面的文字截图（已避开页面照片），1 张为 arXiv 论文页截图；其余为可自由使用的图片（CC / CC0 / 公有领域）并已署名。未使用任何通讯社照片。标注「示意图」的，并不是新闻里的那一条船、那一个天体。&lt;/p&gt;
 &lt;p&gt;音乐：吉他「Calm Fireplace Guitar Song」ShggothSlave（CC0）；莫扎特 K.525 浪漫曲（Musopen，公有领域）；巴赫《哥德堡变奏曲》咏叹调（Musopen，CC0）；维瓦尔第《春》快板（Musopen，公有领域）&lt;/p&gt;</content:encoded>
-  <itunes:summary>每天一点点，世界不遥远。2026年12月17日（周四）这一期：
-
-00:00 开场
-00:20 破冰三十小时：两条船在南极会合
-01:51 海上一箭双星，头一回低倾角入轨
-03:00 「钢城」长出氢链条
-04:18 京剧《江州行》与「湖广填四川」
-05:29 先别急着信：标题上那两个字「候选」
-07:36 冷知识：那一次飞行只有十二秒
-08:25 今天：持续低温与零度线南压
-09:22 结尾
-
-要点：
-- 破冰三十小时，两条船在南极会合：正在执行中国第 43 次南极考察任务的「雪龙2」号抵达南极中山站外围陆缘冰区域，经过 30 个小时的连续破冰，将「雪龙」号引航至距离中山站 8 公里的作业点，两船一起破冰约 34 公里，协同展开卸货作业。破冰的方式是靠船体「用自己几千吨甚至上万吨的体重往下压」；「雪龙2」号是全球首艘能够船首、船尾双向破冰的极地科考破冰船。随船队员说，海冰上的探冰路线以往「可能是探到 20 公里」，今年「探冰探到了将近 38 公里的地方」。内陆科考队的昆仑站距离出发基地 1260 公里，开过去往往要十几天；队员们预计于本月 18 日前陆续挺进南极内陆。队员闵东说，昆仑站「1 月底之后温度会下降到 -50℃」——这是预计，不是实测。（中新网转央视新闻客户端 12 月 16 日；两船汇合的具体时间报道只写「日前」，12 月 16 日是报道日期。）
-- 海上一箭双星，头一回低倾角入轨：北京时间 12 月 16 日 11 时 21 分，我国太原卫星发射中心在山东日照附近海域使用力箭一号遥十六运载火箭，将中国移动 03 星、泰景六号卫星发射升空。此次任务是力箭一号运载火箭第 18 次飞行，也是它首次实施低倾角轨道发射。总设计师卢丹表示，低倾角入轨「能够节约推进剂，释放火箭运力，降低卫星入轨后轨道面调整的燃料消耗」。12 月 1 日，力箭一号刚在广东阳江附近海域实现首次海上机动发射；副总指挥孟祥福说，「半个月左右时间内，力箭一号运载火箭先后在南海、黄海不同海域连续实施发射」。力箭一号 2026 年度 7 次发射任务全部成功，累计已将 124 颗卫星送入太空（中科宇航统计口径）。（中新社 12 月 16 日；央视新闻客户端 12 月 16 日。请注意：「遥十六」是箭体编号，「第 18 次飞行」是飞行序次，是两套数；「首次」只限低倾角轨道，海上机动发射 12 月 1 日已做过一次。）
-- 「钢城」长出氢链条：河北唐山依托钢铁焦化产业产生的焦炉煤气，提纯回收工业副产氢。迁安的一家企业「接收焦化厂送来的焦炉煤气后，先去除杂质，再采用 PSA（变压吸附）提纯工艺提炼出燃料电池所用的高纯氢气，目前年产燃料电池氢可达 5350 吨」。迁安市发展和改革局副局长张志军介绍，当地「目前年制氢能力达到 2.4 万吨，已建成加氢站 5 座，另有 5 座在建，区域内投放氢能重卡 1400 余辆」。唐山全市已建成制氢项目 7 个，「初步形成以工业副产氢为主、可再生能源制氢为辅的多元制氢体系」。（中新网 12 月 16 日。请注意口径：5350 吨是一家企业的产能、2.4 万吨是当地、7 个项目是全市；「可达」是产能表述，不是实际产量；这里的氢以工业副产氢回收为主，与可再生能源电解水制的「绿氢」是两回事。）
-- 京剧《江州行》与「湖广填四川」：新编京剧《江州行》将于 12 月 25 日至 26 日在重庆首演，以清代「湖广填四川」移民潮为历史背景，讲述福建客家女子宁徙举家迁至重庆的故事；改编自长篇小说《填四川》，由原著作者王雨担任编剧。「江州」是重庆的古称。音乐上「巧妙化用川渝民歌《太阳出来喜洋洋》的旋律并贯穿全剧」，「同时运用川剧帮腔」；舞美「以极简笔触勾勒屋檐、山峦与河渠」。（中新社 12 月 16 日。首演尚未举行，本期只做介绍。）帮腔的说明另据中国非物质文化遗产网川剧项目页（川剧五种声腔中，高腔讲究「帮、打、唱相结合」）与人民日报客户端四川频道、川观新闻的报道（帮腔演员在幕后帮唱，像画外音或旁白，从旁推进剧情、介绍故事背景，也能反映人物心理状态）。
-- 先别急着信：「人类第一次看到系外卫星」——标题上那两个字是「候选」。12 月 8 日同一天上传的两篇 arXiv 论文（同一组作者，JWST 猎户座星云团时域监测专题）：arXiv:2612.13876 的摘要第一句写着「More than 6,000 exoplanets have been confirmed, yet no exomoon has achieved unambiguous confirmation」（已确认的系外行星超过 6000 颗，却没有一颗系外卫星得到毫无疑义的确认）；对象 STORM 58 是「a young, ~8.5 M_J self-luminous planetary-mass member of the Orion Nebula Cluster」——它自己会发光、并不绕恒星转，正因如此才能直接看到掩食。该文对四次掩食做了三项统计检验，matched-filter 显著性为 4.1σ、10.0σ、23.8σ、4.7σ。arXiv:2612.13875 据此推断出三颗「候选」系外卫星，并写明「while transiting clumps of dust could explain the signals, their morphology is more consistent with transiting exomoons」（尘埃团同样能解释这些信号，只是形态上更像卫星凌过），结尾是「— if confirmed — would provide a first glimpse at satellite formation beyond the solar system」（如果得到确认，才会是第一次窥见太阳系以外的卫星形成）。两篇论文的标题里都写着 candidate。这一期用的办法是「追到源头，看原文」。
-- 冷知识：1903 年 12 月 17 日上午，在北卡罗来纳州的沙滩上，莱特兄弟飞起来了。美国国家公园管理局的页面把这个「第一次」限定得很细：「But for the first time, a manned, heavier-than-air machine left the ground by its own power, moved forward under control without losing speed, and landed on a point as high as that from which it started.」同页另写：「The flight lasted only 12 seconds, and the distance covered was less than the total length of a modern passenger airliner.」笼统的一句「人类第一次动力飞行」，把这个「第一」说宽了；NPS 自己用的那一串条件才是它的真正内容。莱特兄弟国家纪念地官网的说法是「the first successful airplane flights on December 17, 1903」。今天是第 123 周年。（nps.gov/articles/firstflight.htm；nps.gov/wrbr/index.htm）
-
-今天：12 月 17 日（周四）。按中央气象台 12 月 16 日 08 时签发的每日天气提示，「未来一周，中东部大部地区气温仍然低迷……气温持续偏低 5～7℃；20 日前后，最低气温 0℃线将南压至华南北部一带」。「最低气温 0℃线」是天气预报图上把一天最低气温 0℃以上与以下分开的那条线，图上填的是距地面约 1.5 米处的气温（中国气象局科普），中国天气网也称之为「冰冻线」；它与「雨雪分界线」「霜冻线」是三条不同的线。同一份提示的标题是「17日起新一轮雨雪冰冻天气将影响南方地区」。南方的朋友这两天出门，记得多穿一件，也留意脚下。
-
-说明：本期 4 条新闻全部来自国内来源；「先别急着信」用的是 12 月 8 日上传的两篇 arXiv 论文，这一段不是报当天的新闻。当天核过的几条国外科研消息，或者正式发表日期落在窗口之外、或者只有单一来源、或者关键数字无法从原始页面核实，按本节目的规矩没有采用。
-
-内容依据：中新网、中新社、央视新闻客户端；中国非物质文化遗产网（川剧）、人民日报客户端四川频道、川观新闻（帮腔）；arXiv:2612.13875、arXiv:2612.13876；美国国家公园管理局；中央气象台、中国气象局、中国天气网。细节以原始来源为准。
-
-资料截至 2026 年 12 月 16 日；有新的研究或证据，欢迎指出，我们会核实更新。
-
-配图：标题卡自制；新闻 4 张为新闻页面的文字截图（已避开页面照片），1 张为 arXiv 论文页截图；其余为可自由使用的图片（CC / CC0 / 公有领域）并已署名。未使用任何通讯社照片。标注「示意图」的，并非新闻里的那一条船、那一个天体。
-音乐：吉他「Calm Fireplace Guitar Song」ShggothSlave（CC0）；莫扎特 K.525 浪漫曲（Musopen，公有领域）；巴赫《哥德堡变奏曲》咏叹调（Musopen，CC0）；维瓦尔第《春》快板（Musopen，公有领域）</itunes:summary>
+  <itunes:summary>&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-17/01.jpg&quot; alt=&quot;图1&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;每天一点点，世界不遥远。这一期：两条中国的破冰船在南极陆缘冰上会合，一条为另一条连着破了三十个小时的冰；力箭一号在山东日照附近海域海上「一箭双星」，头一回执行低倾角轨道发射；河北唐山把钢铁焦化产业的焦炉煤气提纯成氢；新编京剧《江州行》把「湖广填四川」搬上舞台。再查一条很容易被说大的天文消息——「人类第一次看到系外卫星」，两篇论文的标题上写的都是「候选」；最后送一个关于一九〇三年十二月十七号的冷知识。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-17/02.jpg&quot; alt=&quot;图2&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-17/03.jpg&quot; alt=&quot;图3&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;1. 破冰三十小时，两条船在南极会合：正在执行中国第 43 次南极考察任务的「雪龙2」号抵达南极中山站外围陆缘冰区域，经过 30 个小时的连续破冰，将「雪龙」号引航至距离中山站 8 公里的作业点；两船一起破冰约 34 公里，协同展开卸货作业。（中新网转央视新闻客户端 12 月 16 日）&lt;/p&gt;
+&lt;p&gt;破冰船怎么破冰：报道里的原话是靠船体「用自己几千吨甚至上万吨的体重往下压」。船头先压上冰面，用自身的重量把冰压裂，再往前推一段。「雪龙2」号是全球首艘能够船首、船尾双向破冰的极地科考破冰船。&lt;/p&gt;
+&lt;p&gt;探冰：货物要走海冰运到站上，所以要先在冰上探出路线。随船队员说，以往「可能是探到 20 公里」，今年「探冰探到了将近 38 公里的地方」。&lt;/p&gt;
+&lt;p&gt;为什么赶时间：内陆科考队要去的昆仑站距离出发基地 1260 公里，开过去往往要十几天；队员们预计于本月 18 日前陆续挺进南极内陆。队员闵东说，昆仑站「1 月底之后温度会下降到 -50℃」——这是对 1 月底的预计，不是实测；现场报道时是 -10℃ 的冰原。&lt;/p&gt;
+&lt;p&gt;口径提醒：两船汇合的具体时间，报道只写「日前」，12 月 16 日是报道日期。34 公里是两船合计破冰距离、38 公里是今年的探冰路线长度、8 公里是作业点到中山站的距离，三个数不是一回事。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-17/04.jpg&quot; alt=&quot;图4&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;2. 海上一箭双星，头一回低倾角入轨：北京时间 12 月 16 日 11 时 21 分，我国太原卫星发射中心在山东日照附近海域使用力箭一号遥十六运载火箭，将中国移动 03 星、泰景六号卫星发射升空。此次任务是力箭一号运载火箭第 18 次飞行，也是它首次实施低倾角轨道发射。（中新社 12 月 16 日；央视新闻客户端 12 月 16 日）&lt;/p&gt;
+&lt;p&gt;轨道倾角说的是卫星轨道面与赤道面之间的夹角，倾角越小，轨道越贴着赤道转。总设计师卢丹表示，低倾角入轨「能够节约推进剂，释放火箭运力，降低卫星入轨后轨道面调整的燃料消耗」。&lt;/p&gt;
+&lt;p&gt;12 月 1 日，力箭一号刚在广东阳江附近海域实现首次海上机动发射；副总指挥孟祥福说，「半个月左右时间内，力箭一号运载火箭先后在南海、黄海不同海域连续实施发射」。力箭一号 2026 年度的 7 次发射任务全部成功，累计已将 124 颗卫星送入太空（中科宇航的统计口径）。&lt;/p&gt;
+&lt;p&gt;口径提醒：「遥十六」是箭体编号，「第 18 次飞行」是飞行序次，这是两套数，不要混成「第十六次」；「首次」只限低倾角轨道，海上机动发射 12 月 1 日已经做过一次。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-17/05.jpg&quot; alt=&quot;图5&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;3.「钢城」长出氢链条：河北唐山依托钢铁焦化产业产生的焦炉煤气，提纯回收工业副产氢。迁安的唐山中溶科技「接收焦化厂送来的焦炉煤气后，先去除杂质，再采用 PSA（变压吸附）提纯工艺提炼出燃料电池所用的高纯氢气，目前年产燃料电池氢可达 5350 吨」。迁安市发展和改革局副局长张志军介绍，当地「目前年制氢能力达到 2.4 万吨，已建成加氢站 5 座，另有 5 座在建，区域内投放氢能重卡 1400 余辆」。唐山全市已建成制氢项目 7 个，「初步形成以工业副产氢为主、可再生能源制氢为辅的多元制氢体系」。（中新网 12 月 16 日）&lt;/p&gt;
+&lt;p&gt;口径提醒：5350 吨是一家企业的产能，2.4 万吨是当地，7 个项目是全市，三级数字不要混；「可达」是产能表述，报道没有给出实际产量；这里的氢以工业副产氢回收为主，和用风电、光伏电解水制的「绿氢」是两本账。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-17/06.jpg&quot; alt=&quot;图6&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;4. 京剧《江州行》与「湖广填四川」：新编京剧《江州行》将于 12 月 25 日至 26 日在重庆首演，以清代「湖广填四川」移民潮为历史背景，讲述福建客家女子宁徙举家迁至重庆的故事；改编自长篇小说《填四川》，由原著作者王雨担任编剧。「江州」是重庆的古称。音乐上「巧妙化用川渝民歌《太阳出来喜洋洋》的旋律并贯穿全剧」，「同时运用川剧帮腔」；舞美「以极简笔触勾勒屋檐、山峦与河渠」。（中新社 12 月 16 日。首演尚未举行，本期只做介绍。）&lt;/p&gt;
+&lt;p&gt;帮腔是什么：中国非物质文化遗产网的川剧项目页写明，川剧有高腔、胡琴、弹戏、昆曲、灯调五种声腔，其中高腔讲究「帮、打、唱相结合」。据人民日报客户端四川频道与川观新闻的报道，帮腔由专职的帮腔演员在幕后帮唱，像画外音或旁白，从旁推进剧情、介绍故事背景，也能反映人物的心理状态。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-17/07.jpg&quot; alt=&quot;图7&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-17/08.jpg&quot; alt=&quot;图8&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;5. 先别急着信：「人类第一次看到系外卫星」——两篇论文的标题上写的都是「候选」。&lt;/p&gt;
+&lt;p&gt;12 月 8 日同一天上传的两篇 arXiv 论文出自同一组作者，属于 JWST 猎户座星云团时域监测专题。&lt;/p&gt;
+&lt;p&gt;arXiv:2612.13876 的摘要第一句写着：「More than 6,000 exoplanets have been confirmed, yet no exomoon has achieved unambiguous confirmation.」（已确认的系外行星超过 6000 颗，却没有一颗系外卫星得到过毫无疑义的确认。）&lt;/p&gt;
+&lt;p&gt;研究对象 STORM 58 是「a young, ~8.5 M_J self-luminous planetary-mass member of the Orion Nebula Cluster」——猎户座星云星团里一个约 8.5 倍木星质量、自己会发光的行星质量天体。它并不绕着某颗恒星转；正因为它自己发光，有东西从它前面经过挡住一点光时，才能被直接看出来。该文对四次掩食做了三项统计检验，matched-filter 显著性分别是 4.1σ、10.0σ、23.8σ、4.7σ。&lt;/p&gt;
+&lt;p&gt;arXiv:2612.13875 据此推断出三颗「候选」系外卫星，并写明：「while transiting clumps of dust could explain the signals, their morphology is more consistent with transiting exomoons」（从它前面经过的尘埃团同样能解释这些信号，只是形态上更像是卫星凌过）；摘要结尾是「— if confirmed — would provide a first glimpse at satellite formation beyond the solar system」（如果得到确认，才会是第一次窥见太阳系以外的卫星是怎么形成的）。&lt;/p&gt;
+&lt;p&gt;这一期用的办法：追到源头，看原文。这一回连正文都不用读——「候选」两个字就写在标题上。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-17/09.jpg&quot; alt=&quot;图9&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;6. 冷知识：1903 年 12 月 17 日上午，在北卡罗来纳州的沙滩上，莱特兄弟飞起来了。美国国家公园管理局的页面把这个「第一次」限定得很细：「But for the first time, a manned, heavier-than-air machine left the ground by its own power, moved forward under control without losing speed, and landed on a point as high as that from which it started.」（头一回，一台载人的、比空气重的机器靠自身动力离开地面，受控地往前飞、速度没有掉下来，最后落在和起点一样高的地方。）莱特兄弟国家纪念地官网的说法是「the first successful airplane flights on December 17, 1903」。同页另写：「The flight lasted only 12 seconds, and the distance covered was less than the total length of a modern passenger airliner.」（这次飞行只持续了 12 秒，飞过的距离比今天一架客机的全长还要短。）今天正好是第 123 周年。&lt;/p&gt;
+&lt;p&gt;为什么要把限定语写全：笼统的一句「人类第一次动力飞行」，把这个「第一」说宽了。NPS 自己用的那一串条件（载人、比空气重、靠自身动力、受控、速度不掉、落在和起点一样高的地方）才是它的真正内容。（nps.gov/articles/firstflight.htm；nps.gov/wrbr/index.htm）&lt;/p&gt;
+&lt;p&gt;今天：12 月 17 日（周四）。按中央气象台 12 月 16 日 08 时签发的每日天气提示，「未来一周，中东部大部地区气温仍然低迷……气温持续偏低 5～7℃；20 日前后，最低气温 0℃线将南压至华南北部一带」。「最低气温 0℃线」是天气预报图上把一天里最低气温 0℃以上和以下分开的那条线，图上填的是距地面约 1.5 米处的气温（中国气象局科普页），中国天气网也把它叫作「冰冻线」；要注意它与「雨雪分界线」「霜冻线」是三条不同的线。同一份提示的标题是「17日起新一轮雨雪冰冻天气将影响南方地区」。南方的朋友这两天出门，记得多穿一件，也留意脚下。&lt;/p&gt;
+&lt;p&gt;说明：本期 4 条新闻全部来自国内来源。「先别急着信」用的是 12 月 8 日上传的两篇 arXiv 论文，这一段不是报当天的新闻。当天核过的几条国外科研消息，或者正式发表日期落在窗口之外、或者只有单一来源、或者关键数字无法从原始页面核实，按本节目的规矩没有采用。&lt;/p&gt;
+&lt;p&gt;内容依据：中新网、中新社、央视新闻客户端；中国非物质文化遗产网（川剧）、人民日报客户端四川频道、川观新闻（帮腔）；arXiv:2612.13875、arXiv:2612.13876；美国国家公园管理局；中央气象台、中国气象局、中国天气网。研究与统计的细节，以原始来源为准。&lt;/p&gt;
+&lt;p&gt;资料截至 2026 年 12 月 16 日；有新的研究或证据，欢迎指出，我们会核实更新。&lt;/p&gt;
+&lt;p&gt;配图：标题卡自制；4 张为新闻页面的文字截图（已避开页面照片），1 张为 arXiv 论文页截图；其余为可自由使用的图片（CC / CC0 / 公有领域）并已署名。未使用任何通讯社照片。标注「示意图」的，并不是新闻里的那一条船、那一个天体。&lt;/p&gt;
+&lt;p&gt;音乐：吉他「Calm Fireplace Guitar Song」ShggothSlave（CC0）；莫扎特 K.525 浪漫曲（Musopen，公有领域）；巴赫《哥德堡变奏曲》咏叹调（Musopen，CC0）；维瓦尔第《春》快板（Musopen，公有领域）&lt;/p&gt;</itunes:summary>
   <guid isPermaLink="false">meitianyidiandian-2026-12-17</guid>
   <pubDate>Thu, 17 Dec 2026 05:00:00 +1100</pubDate>
   <enclosure url="https://actually-not.com/podcast/meitianyidiandian/episodes/2026-12-17.mp3" length="9147080" type="audio/mpeg"/>
