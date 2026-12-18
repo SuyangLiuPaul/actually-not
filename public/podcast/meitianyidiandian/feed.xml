@@ -7,7 +7,7 @@
 <description>每天一点点，世界不遥远。周一到周五，每天早上一期：几分钟聊聊科技、生活和身边的好消息，查一个正在流传的说法，最后送你一个冷知识。周五晚上再加一期「先别急着信」：挑一个流行说法，对着证据从头查一遍。信不信，查过再说。</description>
 <language>zh-cn</language>
 <copyright>© 2026 先别急着信</copyright>
-<lastBuildDate>Sat, 19 Dec 2026 10:46:00 +1100</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 10:47:00 +1100</lastBuildDate>
 <itunes:author>先别急着信</itunes:author>
 <itunes:summary>每天一点点，世界不遥远。周一到周五，每天早上一期：几分钟聊聊科技、生活和身边的好消息，查一个正在流传的说法，最后送你一个冷知识。周五晚上再加一期「先别急着信」：挑一个流行说法，对着证据从头查一遍。信不信，查过再说。</itunes:summary>
 <itunes:subtitle>每天一点点，世界不遥远。</itunes:subtitle>
@@ -23,6 +23,29 @@
 <itunes:type>episodic</itunes:type>
 <podcast:guid>bb04d56e-8ce1-52ad-a864-b9699ceff3b6</podcast:guid>
 <podcast:locked>no</podcast:locked>
+<item>
+  <title>先别急着信｜圣诞老人的红衣服，是可口可乐发明的吗？</title>
+  <description>圣诞老人的红衣服，是可口可乐发明的？先别急着信。可口可乐公司自己的网站和历史页说，没有：在桑德布洛姆 1931 年作画之前，圣诞老人就已经穿红外套了。这一期当一次小小的历史考据：红衣服的来历，“圣诞老人”这个名字的由来，还有 Xmas 里的那个 X。
+
+出处：可口可乐公司 FAQ 与历史页；美国诗人学会《圣尼古拉来访》(1823)；国家地理；美国战场信托（托马斯·纳斯特，《哈珀周刊》1863-01-03）；Homestead Museum (2016-12-12)；St. Nicholas Center；JSTOR Daily &quot;What Santa Claus Looks Like&quot;；History.com &quot;Santa Claus&quot;；Medievalists.net（介绍 Adam English 2012 年的书）；Campbell 大学新闻稿；Grammarphobia、OED、Word Histories（Xmas）。
+资料截至 2026年11月。有新的研究或证据，欢迎指出，我们会核实更新。
+
+音乐：《We Wish You a Merry Christmas》（器乐）美国空军乐队 Starlifter and Roots in Blue（公有领域）；《Joy to the World》（器乐）John Bartmann（CC0）；《Hark! The Herald Angels Sing》（器乐）美国空军遗产乐队 Heritage of America Band（公有领域）。</description>
+  <itunes:summary>圣诞老人的红衣服，是可口可乐发明的？先别急着信。可口可乐公司自己的网站和历史页说，没有：在桑德布洛姆 1931 年作画之前，圣诞老人就已经穿红外套了。这一期当一次小小的历史考据：红衣服的来历，“圣诞老人”这个名字的由来，还有 Xmas 里的那个 X。
+
+出处：可口可乐公司 FAQ 与历史页；美国诗人学会《圣尼古拉来访》(1823)；国家地理；美国战场信托（托马斯·纳斯特，《哈珀周刊》1863-01-03）；Homestead Museum (2016-12-12)；St. Nicholas Center；JSTOR Daily &quot;What Santa Claus Looks Like&quot;；History.com &quot;Santa Claus&quot;；Medievalists.net（介绍 Adam English 2012 年的书）；Campbell 大学新闻稿；Grammarphobia、OED、Word Histories（Xmas）。
+资料截至 2026年11月。有新的研究或证据，欢迎指出，我们会核实更新。
+
+音乐：《We Wish You a Merry Christmas》（器乐）美国空军乐队 Starlifter and Roots in Blue（公有领域）；《Joy to the World》（器乐）John Bartmann（CC0）；《Hark! The Herald Angels Sing》（器乐）美国空军遗产乐队 Heritage of America Band（公有领域）。</itunes:summary>
+  <guid isPermaLink="false">meitianyidiandian-2026-12-19-b</guid>
+  <pubDate>Sat, 19 Dec 2026 10:47:00 +1100</pubDate>
+  <enclosure url="https://actually-not.com/podcast/meitianyidiandian/episodes/2026-12-19-b.mp3" length="7544728" type="audio/mpeg"/>
+  <itunes:duration>07:51</itunes:duration>
+  <itunes:episode>17</itunes:episode>
+  <itunes:episodeType>full</itunes:episodeType>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:image href="https://actually-not.com/podcast/meitianyidiandian/cover.jpg"/>
+</item>
 <item>
   <title>先别急着信｜睡觉开门窗还是关着好？</title>
   <description>睡觉把卧室门开着，空气就新鲜了？先别急着信。丹麦的研究里，开窗的晚上二氧化碳降了、睡得更久；开门的晚上二氧化碳也降了，睡眠却没看出变化。这期把几件事查了一遍：关窗睡，空气到底会差多少；开窗睡，会不会着凉、面瘫；门，到底该开还是该关。
