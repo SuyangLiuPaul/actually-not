@@ -918,6 +918,212 @@ export const MYTHS_EN_EXTRA: Record<string, MythText> = {
       }
     ]
   },
+  "film-knight-armour-cannot-get-up": {
+    "belief": "A knight in full armour can barely move, and once he falls over he can never get up again.",
+    "truth": "Field armour usually weighed 20–25 kg and was built from articulated plates. A Met Museum arms-and-armour curator calls the 'can't get up' idea groundless. Armour is tiring to wear, but a man in it can move, rise and mount a horse unaided.",
+    "detail": "Dirk Breiding of the Metropolitan Museum of Art's Department of Arms and Armor, in a 2004 essay, lists the idea that a man in armour could hardly move and, once fallen, could not rise as being without foundation. His figures: a full suit of field armour usually weighed 20–25 kg (45–55 lb), the helmet 2–4 kg, which is less than a firefighter's gear with oxygen or what most modern soldiers have carried into battle since the nineteenth century. A well-fitted suit spreads its weight over the whole body, whereas modern kit hangs mostly from the shoulders and waist. Plate armour is built from separate elements for each limb, made of lames and plates joined by movable rivets and leather straps, so it allows practically all of the body's movements.\n\nBreiding adds that the French knight Boucicaut is recorded as climbing up the underside of a ladder in full armour using only his hands; that medieval and Renaissance pictures show men in full armour mounting horses with no ladder or crane; and that modern experiments with genuine and accurate copies show even an untrained man in well-fitted armour can mount and dismount, sit or lie on the ground, get up again and run, moving his limbs freely. A 2016 study in Historical Methods (reported by Smithsonian Magazine, led by Daniel Jaquet) put a volunteer in replica 15th-century-style armour on a treadmill with 3-D gait analysis, and he kept most of his range of motion. In the accompanying video he climbed a ladder and vaulted onto a pommel horse to mimic mounting. The report does not mention getting up from the ground.\n\nThat said, armour is not easy to wear. A 2012 study in Proceedings of the Royal Society B had four Royal Armouries fight-interpreters walk and run in replica 15th-century armour averaging about 35 kg. At the same speed the metabolic cost of walking was 2.1–2.3 times, and of running 1.9 times, the unarmoured cost, and the authors judged this a significant limit on a soldier's performance. That study measured energy, stride and breathing, not getting up. Breiding also notes exceptions: some tournament armour was extremely heavy and nearly locked the wearer into one posture, worn only for short periods with a squire's or a step's help to mount. So the fair picture is mobile and able to rise, but tiring.",
+    "origin": "Breiding traces such legends to a lack of knowledge of genuine objects and their background. A suit standing alone in a gallery looks stiff and clumsy, and films that show a toppled knight needing help reinforce that look. A close cousin is the idea that a knight had to be winched onto his horse. Robert C. Woosnam-Savage of the Royal Armouries traces that to a satirical report in Punch of 23 November 1843 on London’s Lord Mayor’s Day, which mentions “Crane charges for hoisting the knights into their saddles”; Arthur Moreland’s cartoon in Humors of History (1898) fixed the image, and the 1931 film A Connecticut Yankee first put it on screen, played for laughs. The Met essay adds that Laurence Olivier’s Henry V (1944) is what lodged it in the popular mind. Woosnam-Savage also found only six such scenes among more than 900 “medieval movies” made between about 1900 and 2006, and concludes the notion was never as widespread as people say.",
+    "instead": "Treat the upended knight on screen as a dramatic device. A fair mental picture of a field suit is a large hiking pack's worth of weight spread over the whole body: movement stays free, and it is hard work.",
+    "sources": [
+      {
+        "label": "Dirk H. Breiding (Metropolitan Museum of Art, Arms and Armor), Heilbrunn Timeline of Art History, 2004: Arms and Armor: Common Misconceptions and Frequently Asked Questions",
+        "url": "https://www.metmuseum.org/essays/arms-and-armor-common-misconceptions-and-frequently-asked-questions"
+      },
+      {
+        "label": "Askew GN, Formenti F, Minetti AE, Proc R Soc B 2012;279:640–644: Limitations imposed by wearing armour on Medieval soldiers' locomotor performance (PMC full text)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3248716"
+      },
+      {
+        "label": "Smithsonian Magazine, 2016: Study Shows Knights Were Pretty Spry in Their Suits of Armor (reports Jaquet et al.'s replica-armour experiment)",
+        "url": "https://www.smithsonianmag.com/smart-news/study-shows-knights-were-pretty-spry-their-suits-armor-180959699/"
+      }
+    ]
+  },
+  "film-medieval-sword-heavy-iron-bar": {
+    "belief": "Medieval swords were crude, heavy iron bars that took brute strength to swing.",
+    "truth": "Surviving medieval and Renaissance one-handed swords average roughly 0.9–1.8 kg. Even large war swords top out at roughly 3–4.5 kg by the sources' own figures, and a weighted pommel balances the blade so it handles lightly.",
+    "detail": "Dirk Breiding of the Metropolitan Museum of Art devotes an item of his 2004 essay to the idea that swords were heavy and crude, and calls it wrong. His figures: a single-handed sword weighed on average 2–4 lb (about 0.9–1.8 kg), and even the large two-handed 'swords of war' of the fourteenth to sixteenth centuries rarely weighed more than 10 lb (about 4.5 kg). With the blade counterbalanced by the pommel, he says, these swords were light and sophisticated. He also explains where the impression comes from: genuine swords are rare, so few people have handled one, and nearly all survivors are excavated and corroded, which looks crude, like a burnt-out car that has lost its former glory.\n\nA compilation by J. Clements for ARMA, an enthusiasts' group (early 2000s), collects museum weighings and expert figures at second hand. It reports that in the Wallace Collection catalogue (London) it is hard to find a sword over 4 lb; that Ewart Oakeshott put normal-sized medieval swords at 2.5–3.5 lb; that Timothy Dawson's survey of three museum collections, including the Stibbert Museum in Florence, found no single-hand sword over 3.5 lb and no greatsword over 6 lb; and it quotes a private letter from Keith Ducklin of the Royal Armouries giving about 2 lb for a single-handed fighting sword and 4.5 lb for a two-handed one. The essay also disputes a televised claim of 40 lb swords and the notion that they weighed 10 or 15 pounds and more. These are secondhand figures from an enthusiasts' site, not the museums' own publications.\n\nOne caution: the sources disagree on the ceiling for big two-handed swords (the Met says they rarely exceeded 10 lb; the ARMA compilation gives lower figures), so the safe statement is that nearly all fighting swords fall under about 2 kg and even the biggest are nowhere near an iron bar. Parade and ceremonial swords and later heavy executioner's swords are a separate matter; this entry is about fighting swords.",
+    "origin": "Breiding's explanation is rarity of genuine pieces and the crude look of excavated, corroded survivors. Screen swordplay that shows heavy, brute-force swings keeps the picture alive. No reliable record of a particular film that started it has been found.",
+    "instead": "A medieval one-handed sword sits in the hand at about the weight of a 1.5-litre bottle of water, and the skill lay in timing and balance. When someone claims a sword weighed dozens of pounds, ask for a recorded weighing and a collection number.",
+    "sources": [
+      {
+        "label": "Dirk H. Breiding (Metropolitan Museum of Art, Arms and Armor), Heilbrunn Timeline of Art History, 2004: Arms and Armor: Common Misconceptions and Frequently Asked Questions (item 16, swords are heavy and crude)",
+        "url": "https://www.metmuseum.org/essays/arms-and-armor-common-misconceptions-and-frequently-asked-questions"
+      },
+      {
+        "label": "J. Clements (ARMA, an enthusiasts' group): What did Historical Swords Weigh? (a secondhand compilation of museum weighings and expert figures)",
+        "url": "https://thearma.org/essays/weights.htm"
+      }
+    ]
+  },
+  "why-sword-blood-groove-fuller": {
+    "belief": "The long groove down a sword blade is a 'blood groove', there to let blood out so the blade pulls free easily.",
+    "truth": "The groove lightens the blade without weakening it or reducing its flexibility. A Met Museum arms-and-armour curator says it has nothing to do with blood flow or withdrawing the blade, and its proper name is a fuller.",
+    "detail": "Dirk Breiding of the Metropolitan Museum of Art addresses this in his 2004 essay. Swords, and some daggers, European, Islamic or Asian, often carry one or more grooves down the faces of the blade. These have been wrongly called 'blood grooves' or 'blood channels', and the folk explanations are that they speed up bleeding or break suction so the blade comes out more easily. His verdict is blunt: however entertaining those theories are, the actual function of the groove is simply to lighten the blade, reducing its mass without weakening it or diminishing its flexibility. So 'groove' or 'fuller' is the correct term.\n\nA popular-history article from the UK site Tastes of History reaches the same view. It describes the groove as a sophisticated forging technique that lightens the blade and, on longer blades, stiffens it, and says there is no evidence that the suction in the story ever really happens, putting it plainly: if the blade can cut its way in, it can cut its way out again, groove or no groove. It names no testers, so it is supporting evidence only.\n\nOne more detail: some blades have perforations in the groove that are said to hold poison. Breiding's explanation is equally plain: the perforations also lose material, so they lighten the blade, and they are often arranged in decorative patterns. Most sit close to the hilt, which is not where you would put poison.",
+    "origin": "The name does most of the work: 'blood groove' arrives with its own explanation built in, while 'fuller' means nothing to most people. Breiding traces misconceptions of this kind to a lack of knowledge of genuine objects and their background. Which book or period fixed the nickname in popular use has not been traced.",
+    "instead": "Think of the groove as the same trick as an I-beam: less steel for the same stiffness. Calling it a fuller is more informative than calling it a blood groove.",
+    "sources": [
+      {
+        "label": "Dirk H. Breiding (Metropolitan Museum of Art, Arms and Armor), Heilbrunn Timeline of Art History, 2004: Arms and Armor: Common Misconceptions and Frequently Asked Questions (item 17, blood grooves and poisoned blades)",
+        "url": "https://www.metmuseum.org/essays/arms-and-armor-common-misconceptions-and-frequently-asked-questions"
+      },
+      {
+        "label": "Tastes of History: Dispelling Some Myths: Blood Grooves (popular-history article, supporting evidence)",
+        "url": "https://www.tastesofhistory.co.uk/post/dispelling-some-myths-blood-grooves"
+      }
+    ]
+  },
+  "why-space-no-gravity-float": {
+    "belief": "Astronauts float inside the space station because there is no gravity in space.",
+    "truth": "At the station's height, gravity is still about 90% of its strength on the ground. Astronauts float because they and the station are in continuous free fall around the Earth.",
+    "detail": "NASA's microgravity page says outright that many people mistakenly think gravity does not exist in space. It gives the figure that, at about 250 miles (roughly 400 km) up, Earth's gravitational field is 88.8 percent of its strength at the surface; NASA's student material says the International Space Station orbits at 200 to 250 miles, where Earth's gravity is about 90 percent of its surface value. That is more than enough to hold the station in orbit.\n\nThe floating comes from free fall. NASA says microgravity occurs whenever an object is in free fall, and that objects in free fall or orbit are weightless. The station, its crew and everything aboard are falling toward the Earth while moving sideways so fast that the ground keeps curving away beneath them. Because everything accelerates together, nothing presses against anything else, which is why no weight is felt. ESA astronaut Tim Peake's FAQ makes the same point: 'We are not floating, we are actually falling.' It calls 'no gravity in space' a very common misconception and points to gravity holding the Moon in orbit as proof.\n\nAs for wording, NASA's page says objects aboard appear to float in a state called 'zero gravity' (0g), or more accurately microgravity. 'Weightless' or 'microgravity' describe what the crew feels. Neither phrase means the pull has gone.",
+    "origin": "The mistake is easy to make: the pictures show people drifting, and the common names are 'zero gravity' and 'weightlessness'. NASA's own page admits the 0g label is in everyday use while noting microgravity is more accurate. No reliable record of when or through which film the idea took hold has been found.",
+    "instead": "Say 'weightless' or 'in microgravity' to mean that the crew feel no weight. Gravity is still there, and the floating is the feeling of falling together with the station.",
+    "sources": [
+      {
+        "label": "NASA: What Is Microgravity? (microgravity arises from free fall; gravity at about 250 miles is 88.8 percent of surface strength)",
+        "url": "https://www.nasa.gov/general/what-is-microgravity/"
+      },
+      {
+        "label": "NASA student material: What Is Microgravity? Grades 5-8 (station at 200-250 miles, gravity about 90 percent of surface, crew float because of free fall)",
+        "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/"
+      },
+      {
+        "label": "ESA, Tim Peake blog, 2016: Frequently Asked Questions (calls 'no gravity in space' a common misconception; astronauts are falling)",
+        "url": "https://blogs.esa.int/tim-peake/2016/03/27/frequently-asked-questions/"
+      }
+    ]
+  },
+  "quote-luke-i-am-your-father": {
+    "belief": "“Luke, I am your father.” — Darth Vader, The Empire Strikes Back",
+    "truth": "Vader never says Luke's name in that line, and never says the whole sentence. He says “No. I am your father.” The opening No answers the accusation Luke has just made.",
+    "detail": "Lucasfilm's own “Defining Moments” feature states that the popular version, “Luke, I am your father”, is wrong. The line in the film is “No, I am your father” (Wikiquote sets the I in italics to mark the stress). The context runs like this: Vader says Obi-Wan never told Luke what happened to his father; Luke replies that Obi-Wan told him enough, that he said Vader killed him; and Vader answers, No. I am your father. Wikiquote's list of commonly misquoted lines sets out the exchange in full and marks the popular version as not the original.\n\nLucasfilm's piece also describes how tightly the twist was guarded. Director Irvin Kershner was not told until months into pre-production, David Prowse, inside the Vader costume, spoke placeholder dialogue, Mark Hamill learned the truth moments before the scene was shot, and James Earl Jones kept it inside his recording booth.\n\nThis entry compares the English original only. Subtitles and translations in other languages treat the line in their own ways.",
+    "origin": "An April 2020 essay on Film Threat, written from the author's own memory of watching TV aged nine, places the birth of the misquote in Rick Overton's Star Wars routine on HBO's The 6th Annual Young Comedians special on New Year's Eve 1981. It is one person's recollection with no second independent source, so it counts as a lead only. Later comedy, advertising and online parodies kept repeating the shortened version until it replaced the real line.",
+    "instead": "Quote the real line: “No. I am your father.” To describe the scene, simply say Vader reveals he is Luke's father; no quotation marks needed.",
+    "sources": [
+      {
+        "label": "Lucasfilm, Defining Moments: “I Am Your Father”, official page giving the correct line and the misquote",
+        "url": "https://www.lucasfilm.com/news/defining-moments-i-am-your-father/"
+      },
+      {
+        "label": "Wikiquote, Misquotations: the “Luke, I am Your Father” entry, with the full exchange",
+        "url": "https://en.wikiquote.org/wiki/Misquotations"
+      },
+      {
+        "label": "Film Threat, The Secret Origin of “Luke, I am your father.” (2020): the author's own recollection of where the misquote began",
+        "url": "https://filmthreat.com/features/the-secret-origin-of-luke-i-am-your-father/"
+      }
+    ]
+  },
+  "quote-beam-me-up-scotty": {
+    "belief": "“Beam me up, Scotty!” — Captain Kirk, Star Trek",
+    "truth": "Kirk never says that exact sentence in the original Star Trek series. The nearest lines are “Scotty, beam us up” in the live-action series, “Beam us up, Scotty” in the animated series, and “Scotty, beam me up” in Star Trek IV.",
+    "detail": "Wikipedia's article is explicit: “Beam me up, Scotty” was never spoken word for word in any Star Trek episode or film. It lists the closest cases: in the original series' “The Gamesters of Triskelion” and “The Savage Curtain”, Kirk says “Scotty, beam us up”; in “This Side of Paradise” he says “Beam me up”; in “The Cloud Minders” it is “Mr. Scott, beam us up”; the animated series has “Beam us up, Scotty” in “The Lorelei Signal” and “The Infinite Vulcan”; and the film Star Trek IV has “Scotty, beam me up”.\n\nWikiquote agrees. The original series uses several wordings, such as “Energize”, “Beam me aboard” and “Two to beam up”, but never the full phrase. William Shatner did say the full phrase in the audio adaptation of his non-canon novel Star Trek: The Ashes of Eden, but that is neither a TV episode nor a film. James Doohan, who played Scotty, later used it as the title of his 1996 autobiography.\n\nOne caution: the conclusion rests on compilations of every episode and film, and the two sources agree with each other, but a claim of “never said” can only mean that nobody has found it.",
+    "origin": "The phrase looks like a smoothed-over blend of several similar lines. It was later stretched into the bumper-sticker and T-shirt version, “Beam me up, Scotty, there's no intelligent life down here!”, which was never a line on the show either. An early printed use cited by Wikipedia appears in a British aeronautical society journal in the mid-1970s, about ten years after the series first aired, but nobody can say it is the earliest.",
+    "instead": "Quote a line the show really has, such as “Scotty, beam us up”. Using the famous version as a joke is fine; just do not present it as Kirk's actual line.",
+    "sources": [
+      {
+        "label": "Wikipedia, Beam me up, Scotty: never spoken verbatim; lists the closest episodes and films",
+        "url": "https://en.wikipedia.org/wiki/Beam_me_up,_Scotty"
+      },
+      {
+        "label": "Wikiquote, Misquotations: the “Beam me up, Scotty” entry",
+        "url": "https://en.wikiquote.org/wiki/Misquotations"
+      }
+    ]
+  },
+  "origin-pizza-margherita-queen": {
+    "belief": "Pizza Margherita was invented in Naples in 1889 for Queen Margherita, its red, white and green copying the Italian flag, and it was named in her honour",
+    "truth": "The story has no contemporary record behind it, and the royal thank-you letter that supports it raises doubts. Pizzas with tomato and mozzarella are described in writing in the mid-19th century, and the name Margherita was only widely promoted in the 1930s and 1940s.",
+    "detail": "National Geographic's history magazine first tells the legend: in 1889 King Umberto and Queen Margherita were in Naples, and the chef Raffaele Esposito was called to the palace to make three pizzas. The red, white and green one, with tomato, mozzarella and basil, was the queen's favourite, so he named it after her. A letter said to be from the royal household's Camillo Galli praising the pizzas is still displayed in the shop.\n\nThe same article lists the doubts. In the mid-19th century Emanuele Rocco was already writing about a pizza with basil, mozzarella and tomato (National Geographic gives 1853 and Wikipedia gives 1849; the entry only claims the mid-19th century). The Gazette of the Kingdom of Italy, which reported royal news, never mentions the visit or the letter, and no contemporary local record has been found. Samples of Galli's handwriting do not match the signature, and the letter is addressed to “Raffaele Esposito Brandi”, though Esposito's wife's maiden name was Brandi and two of her nephews took the pizzeria over in 1932. One theory is that the letter was forged later to drum up business. A similar tale of a queen praising a pizza maker had also appeared in the newspaper Il Bersagliere in 1880.\n\nSome parts do check out: the royals were in Naples in 1889, and Esposito had renamed his shop the Queen of Italy Pizzeria six years earlier. Wikipedia adds that later research puts the promotion of the story and of the name Margherita in the 1930s and 1940s, without a more precise date. The fair summary is that the tale is probably a later marketing legend, though nobody can prove whether the queen ever tasted the pizza.",
+    "origin": "We could not find when the story was first written down. Three leads stand: a similar tale about a queen praising a pizza maker ran in Il Bersagliere in 1880; Esposito renamed his shop for the Queen of Italy six years before 1889; and later research places the promotion of the story and of the name Margherita in the 1930s and 1940s.",
+    "instead": "Say “it is said to have been made for Queen Margherita”, and leave it as a story. The tomato-and-mozzarella combination and the flag colours were already around before 1889.",
+    "sources": [
+      {
+        "label": "National Geographic, Pizza Margherita may be fit for a queen, but was it really named after one?: the legend and the doubts (Gazette, handwriting, recipient, earlier writing)",
+        "url": "https://www.nationalgeographic.com/history/history-magazine/article/pizza-margherita-may-be-fit-for-a-queen-but-was-it-named-after-one"
+      },
+      {
+        "label": "Wikipedia, Pizza Margherita: the legend, earlier tomato-and-mozzarella pizzas, when the story and name were promoted",
+        "url": "https://en.wikipedia.org/wiki/Pizza_Margherita"
+      }
+    ]
+  },
+  "sea-salt-healthier-than-table-salt": {
+    "belief": "Sea salt, rock salt and Himalayan pink salt contain minerals, so they are healthier than ordinary table salt",
+    "truth": "They are all mostly sodium chloride, and the trace minerals are too small to change the fact that too much sodium is the issue.",
+    "detail": "Victoria's Better Health Channel addresses this directly on its salt page: some people believe sea salt is a healthier alternative to table salt, but both are composed of sodium chloride. Australia's Healthdirect says some brands claim to be healthier because of added minerals, but those minerals may only be present in very small amounts, and other foods in your diet usually supply enough. The Harvard Nutrition Source likewise describes sea salt as mostly sodium chloride, sometimes with small amounts of minerals such as potassium, zinc and iron depending on where it was harvested.\n\nAn Italian study used mass spectrometry on 10 specialty salts sold in shops (including Atlantic grey, Guérande and Himalayan pink) and found that trace element levels varied widely by type and origin. The abstract also reports that lead exceeded the study's maximum level in all of the samples, and the authors call for more monitoring of specialty salts. The abstract gives no figures converted to a normal serving, so the fair reading is limited to this: 'unrefined' does not mean 'cleaner'. Nothing can be said about risk at normal serving sizes.\n\nOne detail is easy to miss. Harvard's table shows sodium per teaspoon varies with grain size (about 2,120 mg for fine sea salt, 1,560 mg for coarse sea salt, 2,300 mg for fine iodised table salt). That is a volume effect from grain size: the same weight of sodium chloride carries the same amount of sodium. One caution: no trials compare the health outcomes of different salt types, so these conclusions rest on composition data and the combined view of health agencies.",
+    "origin": "Sea salt and rock salt are often described as natural, unrefined and rich in dozens of minerals, set against 'chemical' refined table salt. That fits a common wariness of processed food, and mineral lists and pink colouring on the packaging strengthen the impression. Health agencies in Victoria and across Australia have written pages responding to the claim, which suggests how widespread it is.",
+    "instead": "Choose a salt for flavour and texture: coarse flakes give a crunch on finished dishes, fine salt suits cooking. What matters is total sodium, including the hidden salt in processed foods. People with high blood pressure or similar conditions should follow their doctor's or dietitian's advice.",
+    "sources": [
+      {
+        "label": "Better Health Channel (Victoria, Australia) — Salt",
+        "url": "https://www.betterhealth.vic.gov.au/health/healthyliving/salt"
+      },
+      {
+        "label": "Healthdirect Australia — Salt (last reviewed October 2025)",
+        "url": "https://www.healthdirect.gov.au/salt"
+      },
+      {
+        "label": "Harvard T.H. Chan School of Public Health, The Nutrition Source — Salt and Sodium",
+        "url": "https://nutritionsource.hsph.harvard.edu/salt-and-sodium/"
+      },
+      {
+        "label": "Di Salvo et al., Toxics 2023 — Gourmet Table Salts: The Mineral Composition Showdown",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37624210/"
+      }
+    ]
+  },
+  "coconut-oil-superfood": {
+    "belief": "Coconut oil is a 'superfood' and healthier than other cooking oils",
+    "truth": "In trials, coconut oil raises LDL cholesterol more than non-tropical vegetable oils such as olive or canola oil, and no reliable trial supports the 'superfood' label.",
+    "detail": "The Harvard Nutrition Source cites a survey in which 72% of Americans rated coconut oil as healthy but only 37% of nutrition experts agreed. Coconut oil is roughly 80–90% saturated fat. In May 2025 the Heart Foundation (Australia) wrote that it contains around 90% saturated fat and that, although some of its saturated fats behave differently in the body, it still raises LDL cholesterol; it recommends oils high in unsaturated fats instead.\n\nThe trial evidence needs to be read in layers. A 2020 systematic review in Circulation (Neelakantan et al.) pooled 16 clinical trials (searched to June 2019). Compared with non-tropical vegetable oils, coconut oil raised LDL cholesterol by 10.47 mg/dL (95% CI 3.01 to 17.94, I² = 84%) and HDL cholesterol by 4.00 mg/dL (2.26 to 5.73), with no significant effect on glycaemia, inflammation or body fat measures.\n\nThe picture is not one-sided. A 2022 review by Duarte and colleagues (7 randomised trials, 515 people, searched to April 2022, with mixed comparison fats) found no significant change in LDL (−1.67 mg/dL, 95% CI −6.93 to 3.59) or body weight (−0.24 kg, 95% CI −0.83 to 0.34), and a small HDL rise (3.28 mg/dL), but the authors rated the risk of bias as high and the certainty of evidence as very low. A late-2025 review of virgin coconut oil (14 randomised trials, 1,049 people) found triglycerides fell by 12.12 mg/dL (95% CI −23.14 to −1.09) and HDL rose by 7.91 mg/dL (4.41 to 11.40), with no significant change in the other lipid markers, and the authors called for larger, longer trials. These reviews pooled risk markers such as blood lipids and body measures, and did not look at heart attacks or strokes. On the wider question of swapping saturated fat for unsaturated fat, the American Heart Association’s 2017 presidential advisory concluded that randomised trials which lowered saturated fat and replaced it with polyunsaturated vegetable oil reduced cardiovascular disease by about 30%. The safest summary is that the evidence is divided, and none of it supports 'superfood'.",
+    "origin": "Many of the touted benefits come from research on a specially made medium-chain triglyceride (MCT) oil. Harvard points out that ordinary coconut oil is mostly lauric acid, which is not an MCT and is metabolised more like other long-chain fats, so those results do not transfer. Traditional diets built around whole coconut also include plenty of fish, fruit and vegetables, so low heart disease rates in those populations could have many other explanations. Celebrity endorsements and the keto and paleo trends amplified the claim.",
+    "instead": "Coconut oil has a distinctive flavour, and a spoonful in a curry or dessert is fine. As an everyday cooking oil, the reviews and the Heart Foundation's advice point towards oils rich in unsaturated fat, such as olive or canola. People with cholesterol problems should follow their doctor's advice.",
+    "sources": [
+      {
+        "label": "Neelakantan, Seah & van Dam, Circulation 2020 — The Effect of Coconut Oil Consumption on Cardiovascular Risk Factors: A Systematic Review and Meta-Analysis of Clinical Trials",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31928080/"
+      },
+      {
+        "label": "Duarte et al., Lipids in Health and Disease 2022 — The effects of coconut oil on the cardiometabolic profile: a systematic review and meta-analysis of randomized clinical trials",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36045407/"
+      },
+      {
+        "label": "Zhang et al., Diabetology & Metabolic Syndrome 2025 — The effect of virgin coconut oil on cardiovascular disease risk factors: a systematic review and meta-analysis",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41444640/"
+      },
+      {
+        "label": "Heart Foundation (Australia), 2025 — Sorting fact from fiction: seed oils and coconut oil",
+        "url": "https://www.heartfoundation.org.au/blog/seed-oils-coconut-oil"
+      },
+      {
+        "label": "Harvard T.H. Chan School of Public Health, The Nutrition Source — Coconut Oil",
+        "url": "https://nutritionsource.hsph.harvard.edu/food-features/coconut-oil"
+      },
+      {
+        "label": "Sacks et al., Circulation 2017 — Dietary Fats and Cardiovascular Disease: A Presidential Advisory From the American Heart Association",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28620111/"
+      }
+    ]
+  },
+  "brown-eggs-more-nutritious": {
+    "belief": "Brown-shelled eggs are more nutritious than white ones",
+    "truth": "Shell colour is set by the hen's breed, and any nutritional differences are small and point in different directions, so neither colour comes out ahead.",
+    "detail": "RSPCA Assured, a UK farm animal welfare assurance scheme, calls 'are brown eggs healthier?' one of the most common egg myths. Its article says shell colour has no influence on nutritional value, that all eggs contain similar amounts of protein, vitamins and minerals, fat and calories, and that the colour is mainly set by the hen's genetics.\n\nA controlled study by Anderson (North Carolina State University, Poultry Science 2013) compared cage-produced eggs from four commercial strains, two brown and two white, with each sample made from a pool of 12 eggs. It did find differences, but they were small and went both ways: white eggs had 0.70% more total fat and more vitamin A, while brown eggs had more vitamin E, and strains of the same colour also differed from one another. The author concluded that strain and moulting influence nutrient composition, which suggests the differences track the breed, and shell colour alone does not predict nutrition.\n\nA note of caution: this rests on one study plus an organisation's plain-language advice. No systematic review on shell colour and nutrition was found, and the result should not be stretched to say every breed's eggs are identical.",
+    "origin": "Brown eggs look darker and more 'natural', which invites the idea that they must be more nutritious. RSPCA Assured says shell colour simply reflects the breed of hen, and that some producers are now moving to white-egg breeds because they can be more efficient and need less feed, which is why both colours sit on supermarket shelves. Treating colour as a sign of quality is a common way the misunderstanding persists.",
+    "instead": "Freshness, storage and the farm information on the label tell you more than shell colour does. If you want to pay extra, check the label for how the hens were kept. Between brown and white, choose by preference and price.",
+    "sources": [
+      {
+        "label": "RSPCA Assured — Why are eggs different colours?",
+        "url": "https://www.rspcaassured.org.uk/blog/eggs-different-colours"
+      },
+      {
+        "label": "Anderson, Poultry Science 2013 — Comparison of fatty acid, cholesterol, vitamin A and E composition, and trans fats in eggs from brown and white egg strains that were molted or nonmolted",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24235237/"
+      }
+    ]
+  },
   "film-silencer": {
     "belief": "Put a silencer on a gun and all you hear is a soft 'pfft' — nobody nearby can hear a thing",
     "truth": "A suppressor makes a gunshot quieter, not quiet; the shooter's ears are still in a range that can damage hearing.",

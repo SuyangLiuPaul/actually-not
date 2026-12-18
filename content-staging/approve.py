@@ -215,6 +215,72 @@ PATCHES = {
   ('zh','detail'): [('美国农场局联合会的传播主管在', '美国农场局联合会的一位传播总监在')],
  },
 }
+# —— 2026-12-19 批次（本次会话逐条重开出处复核后的改动，理由见 daily-2026-12-19.log.md）——
+PATCHES.update({
+ # Askew 2012 全文（PMC3248716）写的是复制盔甲平均 35±5 kg，没有「30–50 千克」这个区间；删掉。
+ 'film-knight-armour-cannot-get-up': {
+  ('zh','detail'): [('所以更准确的画面是：能动、能起身，但很累；而且各来源给的盔甲重量范围略有出入（研究论文引的是 30–50 千克）。', '所以更准确的画面是：能动、能起身，但很累。')],
+  ('en','detail'): [(" So the fair picture is mobile and able to rise, but tiring. Sources also differ a little on weight (the journal paper quotes 30–50 kg for medieval field armour).", ' So the fair picture is mobile and able to rise, but tiring.')],
+  # 原稿写「没有查到哪一部影视作品让这个画面流行」，但大都会文章第 5 条自己就点名了 1944 年奥利弗版《亨利五世》，
+  # 皇家军械博物馆 Woosnam-Savage 的论文（本次已开，books.openedition.org/efr/28460）还给出了完整的追溯链。
+  ('zh','origin'): [('展厅里的盔甲孤零零摆着，让人觉得又笨又硬，影视里再把骑士拍成要被人扶起来的样子，观感就固定下来。具体是哪一部影视作品让这个画面流行，目前没有查到可靠的记载。', '展厅里的盔甲孤零零摆着，让人觉得又笨又硬，影视里再把骑士拍成要被人扶起来的样子，观感就固定下来。和它同源的还有「骑士得用起重机吊上马」这一说：皇家军械博物馆的伍斯南-萨维奇查到，最早的记录是 1843 年 11 月 23 日《Punch》杂志对伦敦市长就职日游行的讽刺报道（「给骑士们吊上马鞍的起重机费用」），1898 年莫兰德的漫画《历史的幽默》把画面定了型，1931 年的电影《康州美国佬》第一次把它拍出来，当笑料用；大都会那篇文章则说，1944 年奥利弗版《亨利五世》让这个画面深入人心。顺带一提，伍斯南-萨维奇在 1900 到 2006 年间九百多部「中世纪电影」里只找到六部有这类场景，他因此认为这个说法其实没有人们说的那么流行。')],
+  ('en','origin'): [('Breiding traces such legends to a lack of knowledge of genuine objects and their background. A suit standing alone in a gallery looks stiff and clumsy, and films that show a toppled knight needing help reinforce that look. No reliable record of which film made this image popular has been found.', 'Breiding traces such legends to a lack of knowledge of genuine objects and their background. A suit standing alone in a gallery looks stiff and clumsy, and films that show a toppled knight needing help reinforce that look. A close cousin is the idea that a knight had to be winched onto his horse. Robert C. Woosnam-Savage of the Royal Armouries traces that to a satirical report in Punch of 23 November 1843 on London’s Lord Mayor’s Day, which mentions “Crane charges for hoisting the knights into their saddles”; Arthur Moreland’s cartoon in Humors of History (1898) fixed the image, and the 1931 film A Connecticut Yankee first put it on screen, played for laughs. The Met essay adds that Laurence Olivier’s Henry V (1944) is what lodged it in the popular mind. Woosnam-Savage also found only six such scenes among more than 900 “medieval movies” made between about 1900 and 2006, and concludes the notion was never as widespread as people say.')],
+ },
+ 'film-medieval-sword-heavy-iron-bar': {
+  # Wallace Collection 的通行中文名是「华莱士收藏馆」。
+  ('zh','detail'): [('温莱斯（Wallace Collection，伦敦）', '华莱士收藏馆（Wallace Collection，伦敦）'),
+   # ARMA 原文点名的是电视上「40 pounds」那句，以及「10 or 15 pounds and more」，没有「20–30 磅」。
+   ('该文还点名批评过「40 磅」「20–30 磅」这类说法。', '该文还点名批评过电视上「40 磅」那种说法，以及「10 磅、15 磅甚至更重」的讲法。')],
+  ('en','detail'): [('The essay also names and disputes claims of 20–40 lb swords.', 'The essay also disputes a televised claim of 40 lb swords and the notion that they weighed 10 or 15 pounds and more.')],
+  # 「装满水的大电水壶约 1.5 千克」是研究员自己估的，满壶水远不止这个数。换成可核对的参照物。
+  ('zh','instead'): [('想象中世纪单手剑，可以对照一把装满水的大电水壶（约 1.5 千克）；', '想象中世纪单手剑，可以对照一瓶 1.5 升的矿泉水——大多数单手剑就在这个重量上下；')],
+  ('en','instead'): [('A medieval one-handed sword is closer to a full kettle in the hand than to an iron bar, and the skill lay in timing and balance.', 'A medieval one-handed sword sits in the hand at about the weight of a 1.5-litre bottle of water, and the skill lay in timing and balance.')],
+ },
+ 'why-sword-blood-groove-fuller': {
+  # Tastes of History 原文没有「检验过的人反复报告」这类话，它说的是「刃既然能切进去，也就能切出来」。
+  ('zh','detail'): [('文章说没有证据显示它起放血作用，也没有证据显示传说里的吸附真的会发生，检验过这个说法的人反复报告，有没有凹槽，拔出剑的难易没有区别。', '文章说没有证据显示传说里的吸附真的会发生，并直接写道：刀刃既然能切进去，也就能同样切出来，有没有凹槽都一样。')],
+  ('en','detail'): [('and says there is no evidence that the suction in the story ever really happens. According to the article, people who have tested the idea repeatedly report no difference in how hard it is to withdraw a blade. It names no specific testers, so it is only supporting evidence.', 'and says there is no evidence that the suction in the story ever really happens, putting it plainly: if the blade can cut its way in, it can cut its way out again, groove or no groove. It names no testers, so it is supporting evidence only.')],
+ },
+ 'why-space-no-gravity-float': {
+  # NASA 页面写的是「zero gravity (0g), or more accurately microgravity」，没有说这个叫法「容易引起误会」；
+  # 末句的「……并不是……」也是要避开的句式。
+  ('zh','detail'): [('术语上，NASA 把这种状态叫作「零重力」（0g）或者更准确的「微重力」，同时说「零重力」这个叫法容易引起误会。所以更准确的说法是「失重」或「微重力」；失重说的是人感觉不到重量，并不是那里没有引力。', '术语上，NASA 的页面写道：舱内的东西看上去飘着，这种状态被叫作「零重力」（0g），而更准确的说法是「微重力」。所以描述这件事时用「失重」或「微重力」更稳妥：它们说的是人感觉不到重量，而引力本身依旧在那里。')],
+ },
+ 'quote-luke-i-am-your-father': {
+  # 「I 要重读」出自维基语录的斜体标记，不是卢卡斯影业那页说的；「最少人听过的一句」是研究员的推论。
+  ('zh','detail'): [('片中的台词是 “No, I am your father”，（维基语录的排版把 I 标为重读）。', '片中的台词是 “No, I am your father”（维基语录的排版把 I 标成斜体，表示重读）。'),
+   ('马克·哈米尔在开拍前不久才得知真相', '马克·哈米尔在拍这场戏前一刻才得知真相'),
+   ('，配音的詹姆斯·厄尔·琼斯则把它留在录音棚里。所以这句话在拍摄时就是整部片子里最少人听过的一句。', '，配音的詹姆斯·厄尔·琼斯则把它留在录音棚里。')],
+  ('en','detail'): [("The line in the film is “No, I am your father”, (Wikiquote's layout italicises the I).", "The line in the film is “No, I am your father” (Wikiquote sets the I in italics to mark the stress)."),
+   ('Mark Hamill learned the truth shortly before shooting', 'Mark Hamill learned the truth moments before the scene was shot'),
+   (' and James Earl Jones kept it inside his recording booth. In effect it was the least-heard line in the whole production.', ' and James Earl Jones kept it inside his recording booth.')],
+ },
+ 'quote-beam-me-up-scotty': {
+  # 《The Savage Curtain》的中文片名不是《最后的战场》；另补上维基百科提到的那个例外（非正史有声书）。
+  ('zh','detail'): [('《最后的战场》（The Savage Curtain）', '《野蛮的帷幕》（The Savage Curtain）')],
+  ('zh','truth'): [('最接近的是「Scotty, beam us up」「Beam us up, Scotty」，以及电影四里的「Scotty, beam me up」。', '最接近的是剧集里的「Scotty, beam us up」、动画版里的「Beam us up, Scotty」，以及电影四里的「Scotty, beam me up」。')],
+  ('en','truth'): [('The nearest lines are “Scotty, beam us up” and “Beam us up, Scotty” (animated series), and “Scotty, beam me up” in Star Trek IV.', 'The nearest lines are “Scotty, beam us up” in the live-action series, “Beam us up, Scotty” in the animated series, and “Scotty, beam me up” in Star Trek IV.')],
+ },
+ 'coconut-oil-superfood': {
+  # 出处里列了 AHA 2017 的声明却没有在正文里用到；补一句，让每条出处都对应到正文。
+  ('zh','detail'): [('这些综述汇总的是血脂、体重等风险指标，没有涉及心脏病发作或中风等结局。', '这些综述汇总的是血脂、体重等风险指标，没有涉及心脏病发作或中风等结局。至于把饱和脂肪换成不饱和脂肪这件事本身，美国心脏协会 2017 年的主席声明给出的结论是：随机试验里用多不饱和植物油替换饱和脂肪，心血管疾病下降约 30%。')],
+  ('en','detail'): [('These reviews pooled risk markers such as blood lipids and body measures, and did not look at heart attacks or strokes.', 'These reviews pooled risk markers such as blood lipids and body measures, and did not look at heart attacks or strokes. On the wider question of swapping saturated fat for unsaturated fat, the American Heart Association’s 2017 presidential advisory concluded that randomised trials which lowered saturated fat and replaced it with polyunsaturated vegetable oil reduced cardiovascular disease by about 30%.')],
+ },
+})
+# 场景按 12-18 定的禁令收紧：不出现桌面、地面、工作台、托盘、标签、刻度、商标与任何可辨认的影视造型。
+EXTRA_SCENES = {
+ 'film-knight-armour-cannot-get-up': 'a plain steel helmet and a pair of articulated steel gauntlets floating side by side, no markings',
+ 'film-medieval-sword-heavy-iron-bar': 'a plain cruciform steel sword floating beside a thick dark iron bar of similar length',
+ 'why-sword-blood-groove-fuller': 'a polished steel blade floating flat, a long central groove running down it, no markings',
+ 'why-space-no-gravity-float': 'a small blue globe with an apple and a pencil floating above it',
+ 'quote-luke-i-am-your-father': 'a plain black fencing mask and a coiled film reel floating side by side',
+ 'quote-beam-me-up-scotty': 'a plain silver saucer-shaped toy craft floating above a soft glowing ring of light',
+ 'quote-me-tarzan-you-jane': 'a coiled jungle vine and a single broad palm leaf floating side by side',
+ 'origin-pizza-margherita-queen': 'a single basil sprig, a ball of white mozzarella and one small red tomato with a small paper crown',
+ 'sea-salt-healthier-than-table-salt': 'two small plain bowls floating, one of coarse white crystals and one of fine white crystals',
+ 'coconut-oil-superfood': 'a halved coconut beside a plain unlabelled glass jar of solid white oil and a plain olive oil bottle',
+ 'brown-eggs-more-nutritious': 'one brown egg and one white egg floating side by side with a small plain bowl',
+}
 # 已打开出处逐条复核的编辑覆盖；保留原始研究稿便于追溯。
 from pathlib import Path
 REVIEWED = json.loads((Path(__file__).parent / 'review-2026-10-06.json').read_text())
@@ -224,6 +290,7 @@ EXTRA = {
  # 所以归到 body，先不随远程内容进 Play 版。网站与 iOS 不受影响；Paul 要放回 life 随时可改。
  'cranberry-juice-uti': {'category': 'body'},
 }
+EXTRA.update({k: {'scene': v} for k, v in EXTRA_SCENES.items()})
 SKIP = {'film-drowning-loud-splash',  # 与现有 drowning-silent 重复
         # 2026-12-18：研究扎实但本轮不合并，理由见 daily-2026-12-18.log.md，留稿等 Paul 定。
         'origin-rule-of-thumb-wife-beating',  # 词源考据本身可靠，但卡片正面要摆出「丈夫可以打老婆」的旧传闻，
@@ -233,10 +300,12 @@ SKIP = {'film-drowning-loud-splash',  # 与现有 drowning-silent 重复
         'word-shangxia-qishou',               # 2026-12-18 复核：教育部《國語辭典簡編本》第二义收了「對人做肢體上的碰觸、騷擾。」，
                                               # 《成語典》也收了「或形容帶有邪念，不禮貌地觸摸他人身體。」——
                                               # 也就是说辞书已经收了那个「误用」，和 万人空巷 同一种情形，留稿。
-        'word-wanren-kongxiang'}      # 2026-12-17：教育部修訂本收了宽式释义「形容擁擠、熱鬧的盛況」，
-                                      # 正文自己也承认「用到一般的拥挤场面，也有辞书依据」，
-                                      # 放进「这个词你用错了」站不住（同 登堂入室 的弃用理由）。留稿待 Paul 定。
-URL_FIX = {'http://www.diffordsguide.com/encyclopedia/2292/cocktails/origins-of-the-word-cocktail': 'https://www.diffordsguide.com/encyclopedia/2292/cocktails/origins-of-the-word-cocktail'}
+        'word-wanren-kongxiang',        # 2026-12-17：教育部修訂本收了宽式释义，放进「这个词你用错了」站不住。
+        'quote-me-tarzan-you-jane'}      # 2026-12-19：两个出处都是二手转述（ERBzine 转载的 1973 年 Gallery 杂志文章、
+                                      # This Day in Quotes 转述的 1932 年 6 月《Photoplay》采访），《Photoplay》原文没见到，
+                                      # 也没有更权威的页面。研究员自己也建议整条弃用。留稿待 Paul 定。
+URL_FIX = {'https://www.hsph.harvard.edu/nutritionsource/salt-and-sodium/': 'https://nutritionsource.hsph.harvard.edu/salt-and-sodium/',
+           'http://www.diffordsguide.com/encyclopedia/2292/cocktails/origins-of-the-word-cocktail': 'https://www.diffordsguide.com/encyclopedia/2292/cocktails/origins-of-the-word-cocktail'}
 DROP_SOURCES = {'luxun-coffee-genius': 'http://taozhi.cn/a/96.htm', 'word-qiyue-liuhuo': 'https://dict.revised.moe.edu.tw/search.jsp?md=1&word=%E4%B8%83%E6%9C%88%E6%B5%81%E7%81%AB',
                 # 2026-12-18：pub4 已被 2020 年的 pub5 取代，换成最新一版（见 PATCHES 里的说明）。
                 'omega3-fish-oil-heart': 'https://pubmed.ncbi.nlm.nih.gov/30521670/'}

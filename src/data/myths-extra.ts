@@ -569,6 +569,9 @@ export const MYTHS_EXTRA: Myth[] = [
         "label": "Gao et al., Poult Sci 2026;105(12):107777 —— 饲料中万寿菊叶黄素对蛋黄着色与沉积的影响",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42767188/"
       }
+    ],
+    "related": [
+      "brown-eggs-more-nutritious"
     ]
   },
   {
@@ -1085,6 +1088,275 @@ export const MYTHS_EXTRA: Myth[] = [
         "label": "Better Health Channel（澳大利亚维多利亚州政府）—— 有机食品",
         "url": "https://www.betterhealth.vic.gov.au/health/healthyliving/organic-food"
       }
+    ],
+    "related": [
+      "brown-eggs-more-nutritious"
+    ]
+  },
+  {
+    "id": "film-knight-armour-cannot-get-up",
+    "category": "film",
+    "belief": "穿全副盔甲的骑士几乎动弹不得，一摔倒就爬不起来",
+    "truth": "战场用的全副盔甲通常只有 20–25 千克，由活动的小甲片连成，博物馆专家说「摔倒就起不来」这一说法没有根据；穿着它确实很费力，只是人能动、能起身、能自己上马。",
+    "detail": "纽约大都会艺术博物馆武器与盔甲部的 Dirk Breiding 在 2004 年的专文里，把「穿盔甲的人几乎动不了，摔倒后无法再站起来」直接列为没有根据的说法。他给出的数字是：战场用的全副盔甲通常重 20–25 千克，其中头盔 2–4 千克，比消防员带氧气装备的负重还轻，也比 19 世纪以来多数现代士兵上战场的负重轻；而且合身盔甲的重量分散在全身，不像现代装备主要挂在肩和腰上。板甲每段肢体各由一组甲片和小板构成，用活动铆钉和皮带相连，几乎不妨碍任何动作。\n\nBreiding 还写到：15 世纪法国骑士布西科（Boucicaut）据史料记载能穿着全甲只靠双手爬梯子的底面；中世纪和文艺复兴的图画里有穿全甲的人不靠梯子和吊车自己上马；用真品和精确复制品做的现代试验表明，没受过训练的人穿上合身盔甲，也能上下马、坐下或躺下再起来、奔跑，四肢活动自如。2016 年发表在《Historical Methods》上的一项研究（据《史密森尼杂志》报道，由 Daniel Jaquet 主持）让一名志愿者穿 15 世纪式样的复制盔甲，在跑步机上做三维步态分析，结果他保留了大部分关节活动范围；配套视频里他还爬梯子、跳上鞍马模拟上马。那篇报道没有提到「从地上起身」这一项。\n\n但穿盔甲并不轻松。2012 年《英国皇家学会会刊 B》的一项研究请皇家军械库（Royal Armouries）的 4 位展演人员穿平均约 35 千克的 15 世纪式复制盔甲走和跑：同样速度下，走路的代谢消耗是不穿时的 2.1–2.3 倍，跑步是 1.9 倍，作者认为这对中世纪士兵的战场表现有明显限制。这项研究只测能耗、步幅和呼吸，没有测起身。Breiding 也承认有例外：某些比武专用盔甲极重，几乎把人锁在一个姿势里，只在特定场合短时间穿戴，穿的人要靠侍从或小踏台才能上马。所以更准确的画面是：能动、能起身，但很累。",
+    "origin": "Breiding 认为这类传说大多来自对真品和历史背景缺乏了解。展厅里的盔甲孤零零摆着，让人觉得又笨又硬，影视里再把骑士拍成要被人扶起来的样子，观感就固定下来。和它同源的还有「骑士得用起重机吊上马」这一说：皇家军械博物馆的伍斯南-萨维奇查到，最早的记录是 1843 年 11 月 23 日《Punch》杂志对伦敦市长就职日游行的讽刺报道（「给骑士们吊上马鞍的起重机费用」），1898 年莫兰德的漫画《历史的幽默》把画面定了型，1931 年的电影《康州美国佬》第一次把它拍出来，当笑料用；大都会那篇文章则说，1944 年奥利弗版《亨利五世》让这个画面深入人心。顺带一提，伍斯南-萨维奇在 1900 到 2006 年间九百多部「中世纪电影」里只找到六部有这类场景，他因此认为这个说法其实没有人们说的那么流行。",
+    "instead": "看到电影里的盔甲骑士像乌龟翻身一样，可以当成戏剧效果。想估计穿盔甲的实际难度，记住两个数：全副战场盔甲大约相当于一个大号登山包的重量，但分散在全身；动作本身不受阻，累是真的累。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Dirk H. Breiding（大都会艺术博物馆武器与盔甲部），Heilbrunn Timeline of Art History 2004 —— Arms and Armor: Common Misconceptions and Frequently Asked Questions",
+        "url": "https://www.metmuseum.org/essays/arms-and-armor-common-misconceptions-and-frequently-asked-questions"
+      },
+      {
+        "label": "Askew GN, Formenti F, Minetti AE, Proc R Soc B 2012;279:640–644 —— Limitations imposed by wearing armour on Medieval soldiers' locomotor performance（PMC 全文）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3248716"
+      },
+      {
+        "label": "Smithsonian Magazine 2016 —— Study Shows Knights Were Pretty Spry in Their Suits of Armor（报道 Jaquet 等人的复制盔甲实验）",
+        "url": "https://www.smithsonianmag.com/smart-news/study-shows-knights-were-pretty-spry-their-suits-armor-180959699/"
+      }
+    ],
+    "related": [
+      "film-medieval-sword-heavy-iron-bar"
+    ]
+  },
+  {
+    "id": "film-medieval-sword-heavy-iron-bar",
+    "category": "film",
+    "belief": "中世纪的剑又粗又笨、重得像铁棒，要用蛮力才抡得动",
+    "truth": "存世的中世纪和文艺复兴单手剑平均大约 0.9–1.8 千克；即便是战争用的大剑，各家资料给的上限也只在 3–4.5 千克左右，而且剑身靠剑首配重，拿在手里很灵巧。",
+    "detail": "大都会艺术博物馆的 Dirk Breiding 在 2004 年的专文里专门有一条「剑又重又粗糙」，并判定这是错的。他的数字是：单手剑平均约 2–4 磅（约 0.9–1.8 千克），14 到 16 世纪那种两手握的「战争大剑」也很少超过 10 磅（约 4.5 千克）；剑身靠剑首（配重）平衡，轻巧而精致，有的还有精美装饰。他还解释了这个印象的来源：真品传世很少，普通人几乎没拿过；而且几乎所有存世的剑都是出土品，锈蚀后看上去粗糙，就像烧毁的汽车，早已失去当年的精细。\n\n另一份汇编来自历史剑术爱好者团体 ARMA 的 J. Clements（约 2000 年代初的文章），它转引了多位研究者和博物馆的称重：华莱士收藏馆（Wallace Collection，伦敦）的图录里难得找到超过 4 磅的剑；剑史学者 Ewart Oakeshott 给出的常规尺寸剑平均 2.5–3.5 磅；Timothy Dawson 查三个博物馆藏品（含佛罗伦萨斯蒂贝特博物馆）的结论是单手剑没有超过 3.5 磅的、大剑没有超过 6 磅的；并转述皇家军械库的 Keith Ducklin 的私人通信：战斗用剑单手大约 2 磅、双手约 4.5 磅。这些是二手转述，出自爱好者团体，博物馆自己的出版物里没有直接核对；该文还点名批评过电视上「40 磅」那种说法，以及「10 磅、15 磅甚至更重」的讲法。\n\n需要留意：各来源对「大剑」上限说法不一（大都会写「很少超过 10 磅」，ARMA 汇编里更低），所以最稳妥的说法是：战斗用的剑绝大多数在 2 千克以内，大剑也远没到铁棒那种程度。表演用、仪仗用的剑和后来的重型处决剑另当别论，这里讲的是战斗用剑。",
+    "origin": "Breiding 的解释是：真品稀少，大多数人没有机会上手，而出土的锈剑看着粗糙，影视和道具里又常拍成靠蛮力挥砍的样子，于是「剑很重」的印象代代相传。具体哪一部影视作品让这个画面流行，没有查到可靠记载。",
+    "instead": "想象中世纪单手剑，可以对照一瓶 1.5 升的矿泉水——大多数单手剑就在这个重量上下；剑手靠的是技巧和平衡，臂力只是其中一项。对「某某剑重达几十磅」这类说法，可以先问一句：有没有称重记录和馆藏编号。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Dirk H. Breiding（大都会艺术博物馆武器与盔甲部），Heilbrunn Timeline of Art History 2004 —— Arms and Armor: Common Misconceptions and Frequently Asked Questions（第 16 条「剑又重又粗糙」）",
+        "url": "https://www.metmuseum.org/essays/arms-and-armor-common-misconceptions-and-frequently-asked-questions"
+      },
+      {
+        "label": "J. Clements（ARMA，历史剑术爱好者团体）—— What did Historical Swords Weigh?（汇编多个博物馆与研究者的称重数据，二手转述）",
+        "url": "https://thearma.org/essays/weights.htm"
+      }
+    ],
+    "related": [
+      "film-knight-armour-cannot-get-up",
+      "why-sword-blood-groove-fuller"
+    ]
+  },
+  {
+    "id": "why-sword-blood-groove-fuller",
+    "category": "why",
+    "belief": "剑身中间那道凹槽叫「血槽」，是为了放血、好让剑从身体里拔出来",
+    "truth": "那道槽的作用是减轻剑身重量而不削弱它的强度，博物馆的说法是它与放血或拔刀都无关；正式叫法是「剑槽」（fuller）。",
+    "detail": "大都会艺术博物馆的 Dirk Breiding 在 2004 年的专文里谈到这个说法。他写道，欧洲、伊斯兰和亚洲的剑与部分匕首常有一道或几道沿剑身的凹槽，被误称为「血槽」；常见的说法是它能加速流血，或能破除吸附、让拔刀更容易。他的结论很直接：这类带点猎奇色彩的理论再有趣，凹槽的真正功能只是减轻剑身质量，同时不削弱剑身强度，也不降低它的弹性，所以更恰当的叫法是 groove 或 fuller。\n\n英国 Tastes of History（一个普及中世纪历史的网站）的一篇文章也给出同样看法：凹槽是一种巧妙的锻造工艺，用来减轻剑身，剑越长越能起到加强刚度的作用；文章说没有证据显示传说里的吸附真的会发生，并直接写道：刀刃既然能切进去，也就能同样切出来，有没有凹槽都一样。这是一篇科普文章，没有点名具体的实验者，所以只作为旁证。\n\n还有一个细节：有些剑的凹槽里还有镂空的小孔，也被说成是装毒药用的。Breiding 的解释同样朴素：这些孔也是为了减重，而且常排成装饰图案，多数位于靠近护手的位置，如果真要装毒，不会放在那里。",
+    "origin": "「血槽」这个名字是它流传的主要原因：名字本身就像一个现成的解释。词典式的英文名 fuller 对多数人很陌生，「blood groove」更容易记；Breiding 认为这类误解的源头大多是对真品和历史背景缺乏了解。具体哪个年代、哪本书把「血槽」说法固定下来，没有查到可靠记载。",
+    "instead": "下次看到刀剑上的长凹槽，可以把它想成工字钢：用更少的钢材换同样的刚度。叫它「剑槽」或 fuller，信息量比「血槽」更准确。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Dirk H. Breiding（大都会艺术博物馆武器与盔甲部），Heilbrunn Timeline of Art History 2004 —— Arms and Armor: Common Misconceptions and Frequently Asked Questions（第 17 条「血槽与毒刃」）",
+        "url": "https://www.metmuseum.org/essays/arms-and-armor-common-misconceptions-and-frequently-asked-questions"
+      },
+      {
+        "label": "Tastes of History —— Dispelling Some Myths: Blood Grooves（科普文章，作旁证）",
+        "url": "https://www.tastesofhistory.co.uk/post/dispelling-some-myths-blood-grooves"
+      }
+    ],
+    "related": [
+      "film-medieval-sword-heavy-iron-bar"
+    ]
+  },
+  {
+    "id": "why-space-no-gravity-float",
+    "category": "why",
+    "belief": "宇航员在空间站里飘起来，是因为太空里没有重力",
+    "truth": "空间站所在高度的重力仍有地面的九成左右；宇航员飘起来，是因为他们和空间站一起一直在绕着地球自由下落。",
+    "detail": "NASA 的科普页面专门提到：很多人误以为太空里没有重力。该页给的数字是，在大约 250 英里（约 400 千米）高度，地球引力场是地面强度的 88.8%；NASA 的学生材料则写，国际空间站轨道高度在 200 到 250 英里之间，那里的重力大约是地面的 90%。重力仍然强到足以把空间站牢牢拴在轨道上。\n\n宇航员飘起来，是因为自由落体。NASA 说，只要物体处于自由落体或轨道运动，就会出现微重力，物体也就「失重」；空间站、宇航员和舱里的所有东西都在朝着地球下落，同时又以很快的水平速度绕着地球转，所以一直落、一直落不到地面。因为所有东西以同样的加速度下落，彼此之间没有相互挤压，也就没有「重量」的感觉。欧洲航天局（ESA）的宇航员 Tim Peake 在常见问题里也写得很直白：「我们不是在漂浮，其实是在下落」，并把「太空没有重力」称为非常常见的误解，用月球被重力拴着绕地球转来说明。\n\n术语上，NASA 的页面写道：舱内的东西看上去飘着，这种状态被叫作「零重力」（0g），而更准确的说法是「微重力」。所以描述这件事时用「失重」或「微重力」更稳妥：它们说的是人感觉不到重量，而引力本身依旧在那里。",
+    "origin": "这个误解很自然：画面里的人飘着，字面上又叫「零重力」「失重」，就容易被理解成「重力为零」。NASA 自己的页面也承认「零重力」是通行的叫法，并说更准确的是微重力。具体哪一年、哪一部影片把这个说法推广开，没有查到可靠记载。",
+    "instead": "说起太空时，可以用「失重」或「微重力」，意思是人感觉不到重量，引力其实还在；飘浮的感觉，就是和空间站一起下落的感觉。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "NASA —— What Is Microgravity?（说明微重力来自自由落体，以及约 250 英里高度的引力为地面的 88.8%）",
+        "url": "https://www.nasa.gov/general/what-is-microgravity/"
+      },
+      {
+        "label": "NASA 学生材料 —— What Is Microgravity?（5–8 年级版：空间站高度 200–250 英里，重力约为地面 90%，宇航员因自由落体而飘浮）",
+        "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/"
+      },
+      {
+        "label": "ESA, Tim Peake 博客 2016 —— Frequently Asked Questions（称「太空没有重力」是常见误解，宇航员其实在下落）",
+        "url": "https://blogs.esa.int/tim-peake/2016/03/27/frequently-asked-questions/"
+      }
+    ]
+  },
+  {
+    "id": "quote-luke-i-am-your-father",
+    "category": "quote",
+    "belief": "「Luke, I am your father.」——达斯·维德，《星球大战5：帝国反击战》",
+    "truth": "影片里维德没有喊过卢克的名字，也没说过这整句。他说的是「No. I am your father.」，开头那个 No 是在回答卢克刚刚说出口的指控。",
+    "detail": "卢卡斯影业官网的「Defining Moments」专题直接写明：流行版本「Luke, I am your father」是错的，片中的台词是 “No, I am your father”（维基语录的排版把 I 标成斜体，表示重读）。上下文是这样的：维德说欧比旺从没告诉过卢克他父亲出了什么事；卢克回答说，他告诉我够多了，他说是你杀了他；维德接着说：No. I am your father。维基语录（Wikiquote）的「常被误引的话」一栏把这段对话完整列了出来，并标明流行版本不是原台词。\n\n这句台词当年保密到什么程度，卢卡斯影业那篇文章也提到了：导演柯什纳直到前期筹备进行了几个月才知道这个反转，穿维德战服的演员大卫·普劳斯被告知的只是一段占位台词，马克·哈米尔在拍这场戏前一刻才得知真相，配音的詹姆斯·厄尔·琼斯则把它留在录音棚里。\n\n这里说的是英文原片。各语言字幕和译本对这句话的处理各有不同，本条只对照英文原版台词。",
+    "origin": "Film Threat 在 2020 年 4 月刊出一篇随笔，作者凭自己 9 岁时的电视记忆说，这个误引的“流行文化诞生地”是 1981 年除夕 HBO 特辑《第六届年度青年喜剧演员》里里克·奥弗顿（Rick Overton）的星战模仿段子。这是一个人的回忆，没有第二个独立来源佐证，只能当一条线索。后来的喜剧、广告和网络模仿不断重复这个简化版，它也就取代了原台词。",
+    "instead": "引用时写原句：「No. I am your father.」。想表达“维德揭露身世”，可以直接这样说，不必加引号。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Lucasfilm, Defining Moments: “I Am Your Father” —— 官方页面写明正确台词与误引",
+        "url": "https://www.lucasfilm.com/news/defining-moments-i-am-your-father/"
+      },
+      {
+        "label": "Wikiquote, Misquotations —— “Luke, I am Your Father” 条目，列出完整对话",
+        "url": "https://en.wikiquote.org/wiki/Misquotations"
+      },
+      {
+        "label": "Film Threat, The Secret Origin of “Luke, I am your father.” (2020) —— 作者个人回忆中的一种来历说法",
+        "url": "https://filmthreat.com/features/the-secret-origin-of-luke-i-am-your-father/"
+      }
+    ],
+    "related": [
+      "quote-beam-me-up-scotty"
+    ]
+  },
+  {
+    "id": "quote-beam-me-up-scotty",
+    "category": "quote",
+    "belief": "「Beam me up, Scotty!」——柯克船长，《星际迷航》",
+    "truth": "在《星际迷航》原版电视剧里，柯克从没说过这整句。最接近的是剧集里的「Scotty, beam us up」、动画版里的「Beam us up, Scotty」，以及电影四里的「Scotty, beam me up」。",
+    "detail": "维基百科的条目写得很明确：「Beam me up, Scotty」这句话从未在任何一集《星际迷航》电视剧或任何一部电影里原样出现过。它列出了最接近的几处：原版剧集《特里斯凯隆的赌徒》和《野蛮的帷幕》（The Savage Curtain）里柯克说「Scotty, beam us up」；《天堂的这一边》里是「Beam me up」；《云端居民》里是「Mr. Scott, beam us up」；动画版《海妖信号》和《无限的瓦肯人》里则是「Beam us up, Scotty」；电影《星际迷航4》里是「Scotty, beam me up」。\n\n维基语录（Wikiquote）的说法与此一致：原版剧集里有「Energize」「Beam me aboard」「Two to beam up」等多种说法，但完整的「Beam me up, Scotty」从未出现。威廉·夏特纳曾在其非正史小说《Ashes of Eden》的有声版里说过完整的一句，但那不属于剧集或电影。扮演斯科特的詹姆斯·杜汉（James Doohan）后来用这句话做了自己 1996 年自传的书名。\n\n需要说明：这个结论依赖对全部剧集和电影台词的整理，两个来源口径一致，我们没有找到相反的记录；但“从来没说过”这类结论在原则上只能说目前没人找到。",
+    "origin": "这句话是几句相近台词压缩成的顺口版本，后来又被扩写成保险杠贴纸和T恤上的「Beam me up, Scotty, there's no intelligent life down here!」，这些都不是剧中台词。维基百科引用的较早印刷用例出现在 1970 年代中期英国皇家航空学会的期刊上，距剧集首播约十年，但没有人能确定它是最早的出处。",
+    "instead": "想引用就用剧里真有的版本，比如「Scotty, beam us up」。如果只是借这句话开玩笑，可以放心用，只要不把它说成是柯克的原台词。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Wikipedia, Beam me up, Scotty —— 从未原样出现；列出最接近的各集与电影",
+        "url": "https://en.wikipedia.org/wiki/Beam_me_up,_Scotty"
+      },
+      {
+        "label": "Wikiquote, Misquotations —— “Beam me up, Scotty” 条目",
+        "url": "https://en.wikiquote.org/wiki/Misquotations"
+      }
+    ],
+    "related": [
+      "quote-luke-i-am-your-father"
+    ]
+  },
+  {
+    "id": "origin-pizza-margherita-queen",
+    "category": "origin",
+    "belief": "玛格丽特比萨是 1889 年那不勒斯的比萨师傅为玛格丽特王后发明的，红白绿三色象征意大利国旗，名字也是献给她的",
+    "truth": "这个故事缺少同时代的记录，那封据说来自王室的感谢信也有疑点；番茄加马苏里拉的比萨在 19 世纪中叶的文献里就有了，“Margherita”这个名字被大力推广要到 20 世纪 30 至 40 年代。",
+    "detail": "《国家地理》历史频道的文章先把传说讲了一遍：1889 年，翁贝托国王和玛格丽特王后在那不勒斯，主厨拉斐尔·埃斯波西托（Raffaele Esposito）进宫做了三种比萨，其中番茄、马苏里拉和罗勒的红白绿那一款最受王后喜爱，他便以她命名；他店里至今陈列着据说是宫廷总管卡米洛·加利（Camillo Galli）写的感谢信。\n\n同一篇文章列出了质疑：19 世纪中叶，艾马努埃莱·罗科（Emanuele Rocco）在文字里已经写到加了罗勒、马苏里拉和番茄的比萨（《国家地理》写作 1853 年，维基百科写作 1849 年，两处年份不一，这里只说 19 世纪中叶）。官方的《意大利王国公报》（Gazette of the Kingdom of Italy）报道王室动态，却没有这次拜访和这封信；也没有找到任何同时代的当地记录。加利留下的笔迹样本与信上的签名不符，收信人写成“Raffaele Esposito Brandi”，而埃斯波西托妻子娘家姓布兰迪，她的两个侄子 1932 年接手这家店，有一种推测认为信是后来为招揽生意伪造的。另外，1880 年《Il Bersagliere》报上已有一个类似的“王后夸赞比萨师傅”的故事。\n\n不过也有可以确认的部分：1889 年王室确实在那不勒斯，埃斯波西托在 1889 年的六年前就把店名改成了“意大利王后比萨店”。维基百科提到，后来的研究认为故事和 Margherita 这个名字是在 1930 至 1940 年代才被推广开的，但没有给出更具体的年份。所以结论只能是：故事很可能是后来的营销传说，但王后到底有没有吃过这款比萨，没有人能证明。",
+    "origin": "最早把这个故事写成文字的时间，我们没有查到。能确认的线索有三条：1880 年《Il Bersagliere》报上已有类似的“王后夸赞比萨师傅”故事；埃斯波西托在 1889 年之前六年就把店名改成“意大利王后比萨店”；后来的研究认为故事和 Margherita 这个名字在 20 世纪 30 至 40 年代才被推广开。",
+    "instead": "可以说“据传是为玛格丽特王后做的”，别把它说成已证实的历史。这款比萨的红白绿配色、番茄加马苏里拉的组合，本身倒是在那之前就存在了。",
+    "stakes": "harmless",
+    "confidence": "debated",
+    "sources": [
+      {
+        "label": "National Geographic, Pizza Margherita may be fit for a queen, but was it really named after one? —— 传说与质疑：公报、笔迹、信的收件人、早期文献",
+        "url": "https://www.nationalgeographic.com/history/history-magazine/article/pizza-margherita-may-be-fit-for-a-queen-but-was-it-named-after-one"
+      },
+      {
+        "label": "Wikipedia, Pizza Margherita —— 传说、更早的番茄与马苏里拉比萨、故事与名字的推广年代",
+        "url": "https://en.wikipedia.org/wiki/Pizza_Margherita"
+      }
+    ]
+  },
+  {
+    "id": "sea-salt-healthier-than-table-salt",
+    "category": "eat",
+    "belief": "海盐、岩盐、喜马拉雅粉盐含矿物质，比普通食盐更健康",
+    "truth": "它们的主要成分都是氯化钠，微量矿物质的量太小，改变不了钠摄入过多这件事。",
+    "detail": "维多利亚州政府的 Better Health Channel 在盐的专页里专门提到：有人认为海盐比普通食盐更健康，但两者都由氯化钠构成。澳大利亚的 Healthdirect 也写道，有些品牌的盐宣称含额外矿物质，但这些矿物质可能只有极少量，日常饮食里的其他食物就足以提供。哈佛公共卫生学院的营养专页同样说，海盐主要成分是氯化钠，视产地不同，偶尔含少量钾、锌、铁。\n\n一项意大利研究用质谱仪分析了 10 种市售特色盐（含大西洋灰盐、盖朗德盐、喜马拉雅粉盐等），发现各种盐的微量元素含量随品种和产地差别很大；摘要同时提到，这 10 个样品的铅含量都超过了该研究采用的最高限值，作者建议对特色盐的矿物成分做更多监测。摘要没有给出按一餐用量折算的摄入量，所以这一点只能说明「未精制」不等于「更干净」，至于日常用量下有无风险，无从判断。\n\n还有一个容易被忽略的细节：哈佛的表格显示，每茶匙的钠含量会因颗粒粗细而不同（细海盐约 2,120 毫克，粗海盐约 1,560 毫克，细碘盐约 2,300 毫克）。这是颗粒大小造成的体积差异，同样重量的氯化钠含钠量一样。需要提醒的是：目前没有对比不同种类盐的健康结局试验，以上结论来自成分分析和卫生机构的综合意见。",
+    "origin": "海盐和岩盐常被描述为「天然、未精制、含几十种矿物质」，与「精制、化学」的普通食盐对照，很符合人们对加工食品的警惕。包装上的矿物质清单和粉红色的外观，又加强了这种印象。澳大利亚和维多利亚州的卫生机构专门在网页里回应这个说法，说明它相当普遍。",
+    "instead": "买哪种盐看口味和口感：粗盐撒在成品上颗粒感明显，细盐更适合烹调。减少的重点是总的钠摄入量，包括加工食品里的隐形盐。有高血压等情况的人，请听医生和营养师的建议。",
+    "stakes": "wasteful",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Better Health Channel (Victoria, Australia) —— Salt",
+        "url": "https://www.betterhealth.vic.gov.au/health/healthyliving/salt"
+      },
+      {
+        "label": "Healthdirect Australia —— Salt (last reviewed October 2025)",
+        "url": "https://www.healthdirect.gov.au/salt"
+      },
+      {
+        "label": "Harvard T.H. Chan School of Public Health, The Nutrition Source —— Salt and Sodium",
+        "url": "https://nutritionsource.hsph.harvard.edu/salt-and-sodium/"
+      },
+      {
+        "label": "Di Salvo et al., Toxics 2023 —— Gourmet Table Salts: The Mineral Composition Showdown",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37624210/"
+      }
+    ]
+  },
+  {
+    "id": "coconut-oil-superfood",
+    "category": "eat",
+    "belief": "椰子油是「超级食物」，比其他食用油都更健康",
+    "truth": "和橄榄油、菜籽油等非热带植物油相比，试验里椰子油会让 LDL 胆固醇更高；「超级食物」的说法目前没有可靠的试验支持。",
+    "detail": "哈佛营养专页引用的一项调查显示，72% 的美国人认为椰子油「健康」，只有 37% 的营养专家同意。椰子油约 80–90% 是饱和脂肪，澳大利亚心脏基金会（Heart Foundation）2025 年 5 月的专文写道：椰子油含约 90% 饱和脂肪，虽然其中某些饱和脂肪的表现不同，它仍然会升高 LDL 胆固醇，因此建议改用富含不饱和脂肪的油。\n\n试验层面的证据要分开看。Neelakantan 等人 2020 年发表在《Circulation》的系统综述纳入 16 项临床试验（检索到 2019 年 6 月），与非热带植物油相比，椰子油使 LDL 胆固醇升高 10.47 mg/dL（95% CI 3.01–17.94，I² = 84%），HDL 胆固醇升高 4.00 mg/dL（2.26–5.73），对血糖、炎症和体脂指标没有显著影响。\n\n结论并非完全一边倒。Duarte 等人 2022 年的综述（7 项随机试验，515 人，检索到 2022 年 4 月，对照物种类不一）发现椰子油对 LDL 没有显著改变（−1.67 mg/dL，95% CI −6.93 至 3.59），体重也没有明显变化（−0.24 kg，95% CI −0.83 至 0.34），只有 HDL 小幅上升（3.28 mg/dL），但作者评估这批证据偏倚风险高、确定性极低。2025 年底一篇针对初榨椰子油的综述（14 项随机试验，1,049 人）发现甘油三酯下降 12.12 mg/dL（95% CI −23.14 至 −1.09），HDL 上升 7.91 mg/dL（4.41–11.40），其他血脂指标没有显著变化，作者称需要更大、更长的试验。这些综述汇总的是血脂、体重等风险指标，没有涉及心脏病发作或中风等结局。至于把饱和脂肪换成不饱和脂肪这件事本身，美国心脏协会 2017 年的主席声明给出的结论是：随机试验里用多不饱和植物油替换饱和脂肪，心血管疾病下降约 30%。所以更稳妥的说法是：证据有分歧，但没有哪项研究支持「超级食物」。",
+    "origin": "许多关于椰子油的好处，源自一种专门制成的中链甘油三酯（MCT）油的研究；哈佛指出，普通椰子油的主要成分月桂酸并不属于 MCT，代谢方式更接近其他长链脂肪酸，所以那些结果不能直接套用。此外，一些传统饮食以整颗椰子（果肉、椰浆）为主，同时还有大量鱼、蔬果，心血管疾病率低可能有许多别的原因。名人推荐和生酮、原始人饮食的流行把这个说法放大了。",
+    "instead": "椰子油的风味独特，做咖喱、甜点时用一点没有问题。如果想把它当作日常主力用油，现有的综述和澳大利亚心脏基金会的建议都指向橄榄油、菜籽油等富含不饱和脂肪的油。有血脂问题的人请遵医嘱。",
+    "stakes": "wasteful",
+    "confidence": "debated",
+    "sources": [
+      {
+        "label": "Neelakantan, Seah & van Dam, Circulation 2020 —— The Effect of Coconut Oil Consumption on Cardiovascular Risk Factors: A Systematic Review and Meta-Analysis of Clinical Trials",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31928080/"
+      },
+      {
+        "label": "Duarte et al., Lipids in Health and Disease 2022 —— The effects of coconut oil on the cardiometabolic profile: a systematic review and meta-analysis of randomized clinical trials",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36045407/"
+      },
+      {
+        "label": "Zhang et al., Diabetology & Metabolic Syndrome 2025 —— The effect of virgin coconut oil on cardiovascular disease risk factors: a systematic review and meta-analysis",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41444640/"
+      },
+      {
+        "label": "Heart Foundation (Australia), 2025 —— Sorting fact from fiction: seed oils and coconut oil",
+        "url": "https://www.heartfoundation.org.au/blog/seed-oils-coconut-oil"
+      },
+      {
+        "label": "Harvard T.H. Chan School of Public Health, The Nutrition Source —— Coconut Oil",
+        "url": "https://nutritionsource.hsph.harvard.edu/food-features/coconut-oil"
+      },
+      {
+        "label": "Sacks et al., Circulation 2017 —— Dietary Fats and Cardiovascular Disease: A Presidential Advisory From the American Heart Association",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28620111/"
+      }
+    ]
+  },
+  {
+    "id": "brown-eggs-more-nutritious",
+    "category": "eat",
+    "belief": "红皮（棕壳）鸡蛋比白皮鸡蛋更有营养",
+    "truth": "蛋壳颜色由母鸡的品种决定，营养上的差别很小，方向也不一致，没有哪一种更胜一筹。",
+    "detail": "英国 RSPCA Assured（一个农场动物福利认证机构）的科普文章把「棕壳蛋更健康吗」称为最常见的鸡蛋误区之一，并写道：蛋壳颜色对营养价值没有影响，所有鸡蛋的蛋白质、维生素、矿物质、脂肪和热量都相近；决定蛋色的主要是母鸡品种的遗传。\n\n美国北卡罗来纳州立大学的 Anderson 2013 年在《Poultry Science》发表的对照研究，比较了 4 个商业品系（两个棕壳、两个白壳）的笼养鸡蛋，每个样本由 12 个蛋混合后测定。结果有差别，但很小，方向也不一：白壳蛋的总脂肪高 0.70%，维生素 A 更高；棕壳蛋的维生素 E 更高；同样是棕壳或白壳，不同品系之间也有差别。作者的结论是，品系和换羽等因素会影响鸡蛋的营养成分。这提示差别与品种有关，壳色本身并不能预测营养。\n\n需要留余地的是：这只是单项研究加上机构的科普意见，没有找到针对「壳色与营养」的系统综述；也不能由此推论所有品种的鸡蛋营养都一样。",
+    "origin": "棕壳蛋颜色更深，看起来更「天然」、更「土」，容易被联想成更有营养。RSPCA Assured 指出，壳色只是反映母鸡的品种；近年一些生产者还因为白壳品种更高效、耗料更少而改养白壳鸡，所以超市里两种颜色并存。把颜色当成品质的信号，是这个误解延续的常见路径。",
+    "instead": "挑鸡蛋时看新鲜程度、保存条件和产地信息，比看壳色可靠。想买贵一点的蛋，也可以先查查标签上的饲养方式。壳色选哪一种，按个人喜好和价格即可。",
+    "stakes": "wasteful",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "RSPCA Assured —— Why are eggs different colours?",
+        "url": "https://www.rspcaassured.org.uk/blog/eggs-different-colours"
+      },
+      {
+        "label": "Anderson, Poultry Science 2013 —— Comparison of fatty acid, cholesterol, vitamin A and E composition, and trans fats in eggs from brown and white egg strains that were molted or nonmolted",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24235237/"
+      }
+    ],
+    "related": [
+      "free-range-egg-more-nutritious",
+      "organic-more-nutritious"
     ]
   },
   {

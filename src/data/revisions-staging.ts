@@ -168,6 +168,46 @@ export const STAGING_REVISIONS: Record<string, { added: string; updated: string 
     "added": "2026-12-18",
     "updated": "2026-12-18"
   },
+  "film-knight-armour-cannot-get-up": {
+    "added": "2026-12-19",
+    "updated": "2026-12-19"
+  },
+  "film-medieval-sword-heavy-iron-bar": {
+    "added": "2026-12-19",
+    "updated": "2026-12-19"
+  },
+  "why-sword-blood-groove-fuller": {
+    "added": "2026-12-19",
+    "updated": "2026-12-19"
+  },
+  "why-space-no-gravity-float": {
+    "added": "2026-12-19",
+    "updated": "2026-12-19"
+  },
+  "quote-luke-i-am-your-father": {
+    "added": "2026-12-19",
+    "updated": "2026-12-19"
+  },
+  "quote-beam-me-up-scotty": {
+    "added": "2026-12-19",
+    "updated": "2026-12-19"
+  },
+  "origin-pizza-margherita-queen": {
+    "added": "2026-12-19",
+    "updated": "2026-12-19"
+  },
+  "sea-salt-healthier-than-table-salt": {
+    "added": "2026-12-19",
+    "updated": "2026-12-19"
+  },
+  "coconut-oil-superfood": {
+    "added": "2026-12-19",
+    "updated": "2026-12-19"
+  },
+  "brown-eggs-more-nutritious": {
+    "added": "2026-12-19",
+    "updated": "2026-12-19"
+  },
   "origin-kongming-lantern": {
     "added": "2026-10-11",
     "updated": "2026-10-11"

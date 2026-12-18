@@ -1,0 +1,170 @@
+[
+  {
+    "id": "quote-luke-i-am-your-father",
+    "category": "quote",
+    "belief": "「Luke, I am your father.」——达斯·维德，《星球大战5：帝国反击战》",
+    "truth": "影片里维德没有喊过卢克的名字，也没说过这整句。他说的是「No. I am your father.」，开头那个 No 是在回答卢克刚刚说出口的指控。",
+    "detail": "卢卡斯影业官网的「Defining Moments」专题直接写明：流行版本「Luke, I am your father」是错的，片中的台词是 “No, I am your father”，（维基语录的排版把 I 标为重读）。上下文是这样的：维德说欧比旺从没告诉过卢克他父亲出了什么事；卢克回答说，他告诉我够多了，他说是你杀了他；维德接着说：No. I am your father。维基语录（Wikiquote）的「常被误引的话」一栏把这段对话完整列了出来，并标明流行版本不是原台词。\n\n这句台词当年保密到什么程度，卢卡斯影业那篇文章也提到了：导演柯什纳直到前期筹备进行了几个月才知道这个反转，穿维德战服的演员大卫·普劳斯被告知的只是一段占位台词，马克·哈米尔在开拍前不久才得知真相，配音的詹姆斯·厄尔·琼斯则把它留在录音棚里。所以这句话在拍摄时就是整部片子里最少人听过的一句。\n\n这里说的是英文原片。各语言字幕和译本对这句话的处理各有不同，本条只对照英文原版台词。",
+    "origin": "Film Threat 在 2020 年 4 月刊出一篇随笔，作者凭自己 9 岁时的电视记忆说，这个误引的“流行文化诞生地”是 1981 年除夕 HBO 特辑《第六届年度青年喜剧演员》里里克·奥弗顿（Rick Overton）的星战模仿段子。这是一个人的回忆，没有第二个独立来源佐证，只能当一条线索。后来的喜剧、广告和网络模仿不断重复这个简化版，它也就取代了原台词。",
+    "instead": "引用时写原句：「No. I am your father.」。想表达“维德揭露身世”，可以直接这样说，不必加引号。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Lucasfilm, Defining Moments: “I Am Your Father” —— 官方页面写明正确台词与误引",
+        "url": "https://www.lucasfilm.com/news/defining-moments-i-am-your-father/"
+      },
+      {
+        "label": "Wikiquote, Misquotations —— “Luke, I am Your Father” 条目，列出完整对话",
+        "url": "https://en.wikiquote.org/wiki/Misquotations"
+      },
+      {
+        "label": "Film Threat, The Secret Origin of “Luke, I am your father.” (2020) —— 作者个人回忆中的一种来历说法",
+        "url": "https://filmthreat.com/features/the-secret-origin-of-luke-i-am-your-father/"
+      }
+    ],
+    "en": {
+      "belief": "“Luke, I am your father.” — Darth Vader, The Empire Strikes Back",
+      "truth": "Vader never says Luke's name in that line, and never says the whole sentence. He says “No. I am your father.” The opening No answers the accusation Luke has just made.",
+      "detail": "Lucasfilm's own “Defining Moments” feature states that the popular version, “Luke, I am your father”, is wrong. The line in the film is “No, I am your father”, (Wikiquote's layout italicises the I). The context runs like this: Vader says Obi-Wan never told Luke what happened to his father; Luke replies that Obi-Wan told him enough, that he said Vader killed him; and Vader answers, No. I am your father. Wikiquote's list of commonly misquoted lines sets out the exchange in full and marks the popular version as not the original.\n\nLucasfilm's piece also describes how tightly the twist was guarded. Director Irvin Kershner was not told until months into pre-production, David Prowse, inside the Vader costume, spoke placeholder dialogue, Mark Hamill learned the truth shortly before shooting, and James Earl Jones kept it inside his recording booth. In effect it was the least-heard line in the whole production.\n\nThis entry compares the English original only. Subtitles and translations in other languages treat the line in their own ways.",
+      "origin": "An April 2020 essay on Film Threat, written from the author's own memory of watching TV aged nine, places the birth of the misquote in Rick Overton's Star Wars routine on HBO's The 6th Annual Young Comedians special on New Year's Eve 1981. It is one person's recollection with no second independent source, so it counts as a lead only. Later comedy, advertising and online parodies kept repeating the shortened version until it replaced the real line.",
+      "instead": "Quote the real line: “No. I am your father.” To describe the scene, simply say Vader reveals he is Luke's father; no quotation marks needed.",
+      "sources": [
+        {
+          "label": "Lucasfilm, Defining Moments: “I Am Your Father”, official page giving the correct line and the misquote",
+          "url": "https://www.lucasfilm.com/news/defining-moments-i-am-your-father/"
+        },
+        {
+          "label": "Wikiquote, Misquotations: the “Luke, I am Your Father” entry, with the full exchange",
+          "url": "https://en.wikiquote.org/wiki/Misquotations"
+        },
+        {
+          "label": "Film Threat, The Secret Origin of “Luke, I am your father.” (2020): the author's own recollection of where the misquote began",
+          "url": "https://filmthreat.com/features/the-secret-origin-of-luke-i-am-your-father/"
+        }
+      ]
+    },
+    "scene": "a cinema ticket stub and a loose film reel on a red velvet seat",
+    "verification": "Opened: lucasfilm.com/news/defining-moments-i-am-your-father/ (WebFetch) -> states popular version wrong, line is \"No,\" the villain says, \"I am your father\"; Vader answers Luke's claim he killed his father; secrecy: Kershner told months into pre-production, Prowse placeholder dialogue, Hamill told shortly before shoot, Jones kept in booth. Wikiquote Misquotations via MediaWiki action=raw (curl) lines 491-498: full exchange with 'No. I am your father.' filmthreat.com/... (re-opened in browser, text read) -> byline Michael Talbot-Haynes, April 7, 2020; a personal-memory essay (author aged 9 watching HBO 6th Annual Young Comedians hosted by Smothers Brothers, New Year's Eve 1981; 'it hasn't been written down on page or web. Until now'); names Rick Overton. Single-source personal recollection; text now says so. Lucasfilm page re-opened in browser: 'No,' the villain says, 'I am your father'; Kershner told months into pre-production; Prowse placeholder dialogue; Hamill moments before shooting; Jones kept secret in booth. The 'stress on I' is from Wikiquote's italics, not Lucasfilm. en.wikipedia 'Luke, I am your father' redirect (Empire page) opened: decoy-line/dubbing details only, not used for the quote. Snopes returned HTTP 402, not used. Not opened: 1983 radio drama variant (omitted). Belief direction: Lucasfilm itself calls it 'often misquoted'; the misquote is widely known (NBC/Today/Mental Floss lists appeared in search but were not opened)."
+  },
+  {
+    "id": "quote-beam-me-up-scotty",
+    "category": "quote",
+    "belief": "「Beam me up, Scotty!」——柯克船长，《星际迷航》",
+    "truth": "在《星际迷航》原版电视剧里，柯克从没说过这整句。最接近的是「Scotty, beam us up」「Beam us up, Scotty」，以及电影四里的「Scotty, beam me up」。",
+    "detail": "维基百科的条目写得很明确：「Beam me up, Scotty」这句话从未在任何一集《星际迷航》电视剧或任何一部电影里原样出现过。它列出了最接近的几处：原版剧集《特里斯凯隆的赌徒》和《最后的战场》（The Savage Curtain）里柯克说「Scotty, beam us up」；《天堂的这一边》里是「Beam me up」；《云端居民》里是「Mr. Scott, beam us up」；动画版《海妖信号》和《无限的瓦肯人》里则是「Beam us up, Scotty」；电影《星际迷航4》里是「Scotty, beam me up」。\n\n维基语录（Wikiquote）的说法与此一致：原版剧集里有「Energize」「Beam me aboard」「Two to beam up」等多种说法，但完整的「Beam me up, Scotty」从未出现。威廉·夏特纳曾在其非正史小说《Ashes of Eden》的有声版里说过完整的一句，但那不属于剧集或电影。扮演斯科特的詹姆斯·杜汉（James Doohan）后来用这句话做了自己 1996 年自传的书名。\n\n需要说明：这个结论依赖对全部剧集和电影台词的整理，两个来源口径一致，我们没有找到相反的记录；但“从来没说过”这类结论在原则上只能说目前没人找到。",
+    "origin": "这句话是几句相近台词压缩成的顺口版本，后来又被扩写成保险杠贴纸和T恤上的「Beam me up, Scotty, there's no intelligent life down here!」，这些都不是剧中台词。维基百科引用的较早印刷用例出现在 1970 年代中期英国皇家航空学会的期刊上，距剧集首播约十年，但没有人能确定它是最早的出处。",
+    "instead": "想引用就用剧里真有的版本，比如「Scotty, beam us up」。如果只是借这句话开玩笑，可以放心用，只要不把它说成是柯克的原台词。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Wikipedia, Beam me up, Scotty —— 从未原样出现；列出最接近的各集与电影",
+        "url": "https://en.wikipedia.org/wiki/Beam_me_up,_Scotty"
+      },
+      {
+        "label": "Wikiquote, Misquotations —— “Beam me up, Scotty” 条目",
+        "url": "https://en.wikiquote.org/wiki/Misquotations"
+      }
+    ],
+    "en": {
+      "belief": "“Beam me up, Scotty!” — Captain Kirk, Star Trek",
+      "truth": "Kirk never says that exact sentence in the original Star Trek series. The nearest lines are “Scotty, beam us up” and “Beam us up, Scotty” (animated series), and “Scotty, beam me up” in Star Trek IV.",
+      "detail": "Wikipedia's article is explicit: “Beam me up, Scotty” was never spoken word for word in any Star Trek episode or film. It lists the closest cases: in the original series' “The Gamesters of Triskelion” and “The Savage Curtain”, Kirk says “Scotty, beam us up”; in “This Side of Paradise” he says “Beam me up”; in “The Cloud Minders” it is “Mr. Scott, beam us up”; the animated series has “Beam us up, Scotty” in “The Lorelei Signal” and “The Infinite Vulcan”; and the film Star Trek IV has “Scotty, beam me up”.\n\nWikiquote agrees. The original series uses several wordings, such as “Energize”, “Beam me aboard” and “Two to beam up”, but never the full phrase. William Shatner did say the full phrase in the audio adaptation of his non-canon novel Star Trek: The Ashes of Eden, but that is neither a TV episode nor a film. James Doohan, who played Scotty, later used it as the title of his 1996 autobiography.\n\nOne caution: the conclusion rests on compilations of every episode and film, and the two sources agree with each other, but a claim of “never said” can only mean that nobody has found it.",
+      "origin": "The phrase looks like a smoothed-over blend of several similar lines. It was later stretched into the bumper-sticker and T-shirt version, “Beam me up, Scotty, there's no intelligent life down here!”, which was never a line on the show either. An early printed use cited by Wikipedia appears in a British aeronautical society journal in the mid-1970s, about ten years after the series first aired, but nobody can say it is the earliest.",
+      "instead": "Quote a line the show really has, such as “Scotty, beam us up”. Using the famous version as a joke is fine; just do not present it as Kirk's actual line.",
+      "sources": [
+        {
+          "label": "Wikipedia, Beam me up, Scotty: never spoken verbatim; lists the closest episodes and films",
+          "url": "https://en.wikipedia.org/wiki/Beam_me_up,_Scotty"
+        },
+        {
+          "label": "Wikiquote, Misquotations: the “Beam me up, Scotty” entry",
+          "url": "https://en.wikiquote.org/wiki/Misquotations"
+        }
+      ]
+    },
+    "scene": "a toy silver spaceship hovering above a glowing round pad on a desk",
+    "verification": "Opened: en.wikipedia.org/wiki/Beam_me_up,_Scotty (WebFetch) -> never spoken verbatim; variants: Gamesters of Triskelion & Savage Curtain 'Scotty, beam us up'; This Side of Paradise 'Beam me up'; Cloud Minders 'Mr. Scott, beam us up'; animated Lorelei Signal & Infinite Vulcan 'Beam us up, Scotty'; ST IV 'Scotty, beam me up'; bumper-sticker extension; earliest cited print use Aeronautical Journal ~1975 (page said 'not first use'; dated loosely as mid-1970s in text; a search snippet mentioned April 1975 via Yale Books page, unopened). Wikiquote Misquotations action=raw (curl) line 252-253: never said in original series; Energize/Beam me aboard/Two to beam up variants; Doohan 1996 autobiography. Not opened: Quote Investigator (search found no QI page); Mental Floss, TVLine. (The 1986 year of ST IV was removed from the text because it was not on an opened page.) Confidence strong but negative claim; text carries the caveat. Re-opened en.wikipedia Beam_me_up,_Scotty in browser: all episode names/variants confirmed; Shatner audio adaptation of Ashes of Eden (non-canon); Royal Aeronautical Journal about ten years after 1966 airing."
+  },
+  {
+    "id": "quote-me-tarzan-you-jane",
+    "category": "quote",
+    "belief": "「Me Tarzan, you Jane.」——泰山，电影《人猿泰山》",
+    "truth": "1932 年米高梅版《人猿泰山》里没有这句。片中泰山只是指着自己说「Tarzan」，再戳着简反复说「Jane」。目前能查到的较早线索，是主演约翰尼·韦斯穆勒 1932 年接受杂志采访时的一句玩笑。",
+    "detail": "ERBzine（埃德加·赖斯·巴勒斯主题网站）转载了大卫·津曼（David Zinman）1973 年 4 月《Gallery》杂志上的文章节选，原话大意是：这句台词在影片里实际上从没说过，说过的是一句没有代词的类似台词。按该文描述，片中泰山指着自己说「Tarzan」，然后越来越快地重复「Jane——Tarzan」，一边戳着简；简回答说：「I'm Jane Parker——understand? Jane Jane」，后来还央求他别再戳了。\n\n「Me Tarzan, you Jane」这个说法的来历，另一个网站 This Day in Quotes 给出了线索：它引用 1932 年 6 月《Photoplay》杂志的一篇采访，称韦斯穆勒自己开玩笑说，拍《人猿泰山》根本不用演技，只要说一句「Me Tarzan, you Jane」就行。该文还说，这句话在韦斯穆勒主演的其他泰山电影和巴勒斯的原著小说里也找不到；原著里的泰山说的是语法正确的英语。\n\n这里的局限：我们没有直接看到《Photoplay》原文，上面的引述来自 This Day in Quotes 的转述；“片中确实没有”这一点依赖 ERBzine 转载的文章，以及 This Day in Quotes 的说法，两处一致。因此可信度标为“有限”。",
+    "origin": "电影里泰山教简认字、互相指认名字的那段，被观众和媒体压缩成一句顺口溜，再加上韦斯穆勒本人的玩笑，就成了人人会学的“野人英语”。没有查到更早的记录能说明这句顺口溜是谁最先编出来的。",
+    "instead": "想引用就说“泰山指着自己说『Tarzan』，指着简说『Jane』”。如果是学那句顺口溜，当作一个流行的玩笑说法就好，别说成是电影台词。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "ERBzine, Tarzan Swings Again (David Zinman, Gallery Magazine, April 1973) —— 该句从未在片中说过；片中泰山与简的实际对白",
+        "url": "https://www.erbzine.com/mag3/0329.html"
+      },
+      {
+        "label": "This Day in Quotes, The story behind the famous movie misquote “Me Tarzan, you Jane” —— 转述 1932 年 6 月 Photoplay 采访中的玩笑",
+        "url": "https://www.thisdayinquotes.com/?p=73"
+      }
+    ],
+    "en": {
+      "belief": "“Me Tarzan, you Jane.” — Tarzan, the film Tarzan the Ape Man",
+      "truth": "The 1932 MGM film Tarzan the Ape Man does not contain that line. Tarzan only points at himself and says “Tarzan”, then jabs at Jane saying “Jane” over and over. The earliest lead we can find is a joke star Johnny Weissmuller made to a magazine that year.",
+      "detail": "ERBzine, a site devoted to Edgar Rice Burroughs, reprints an excerpt from David Zinman's article in Gallery Magazine, April 1973. In essence it says that line was never actually spoken in the film, although a similar line without the pronouns was. According to that account, Tarzan points to himself and says “Tarzan”, then repeats “Jane — Tarzan” faster and faster, poking Jane each time; Jane answers “I'm Jane Parker — understand? Jane Jane”, and later begs him to stop.\n\nFor where the phrase comes from, This Day in Quotes offers a lead. It cites an interview in the June 1932 issue of Photoplay in which Weissmuller joked that he did not have to act in Tarzan the Ape Man, he just said, “Me Tarzan, you Jane”. The same site says the line is also missing from Weissmuller's other Tarzan films and from Burroughs's novels, where Tarzan speaks grammatical English.\n\nLimits: the Photoplay text itself was not seen, so the quotation here is as relayed by This Day in Quotes, and “not in the film” rests on the ERBzine reprint with a second page agreeing. Confidence is marked limited for that reason.",
+      "origin": "The scene where Tarzan and Jane learn each other's names was squeezed by audiences and the press into a catchy line, helped along by Weissmuller's own joke, and it became the everyday shorthand for caveman English.",
+      "instead": "To quote the film, say that Tarzan points at himself and says “Tarzan”, then at Jane and says “Jane”. Using the catchphrase as a gag is fine, as long as it is not passed off as film dialogue.",
+      "sources": [
+        {
+          "label": "ERBzine, Tarzan Swings Again (David Zinman, Gallery Magazine, April 1973): the line was never said in the film; the actual dialogue",
+          "url": "https://www.erbzine.com/mag3/0329.html"
+        },
+        {
+          "label": "This Day in Quotes, the story behind the misquote “Me Tarzan, you Jane”: relays the June 1932 Photoplay joke",
+          "url": "https://www.thisdayinquotes.com/?p=73"
+        }
+      ]
+    },
+    "scene": "a leopard-print cloth draped over a jungle vine beside a small potted palm",
+    "verification": "Opened: erbzine.com/mag3/0329.html (WebFetch) -> 'That line actually never was said in the film although a similar line, without the pronouns, was spoken'; scene dialogue Tarzan / 'Jane -- Tarzan' / Jane 'I'm Jane Parker -- understand? Jane Jane' / 'Oh, please stop it'; source Zinman, Gallery Magazine April 1973 excerpt of Saturday Afternoon at the Bijou. thisdayinquotes.com/?p=73 (WebFetch) -> Photoplay June 1932 Weissmuller joke; not in Weissmuller's films or Burroughs's books. Did NOT open Photoplay. Wikipedia 1932 film page: no mention of the line; TCM article: no mention (only Burroughs unhappy with 'monosyllabic ape man'); NPR page timed out. WEAK POINTS: (1) both are secondary; (2) an unsourced AFI sentence was removed; (3) the 'second page agrees' now refers to This Day in Quotes (opened). This entry is optional; drop if confidence too low."
+  },
+  {
+    "id": "origin-pizza-margherita-queen",
+    "category": "origin",
+    "belief": "玛格丽特比萨是 1889 年那不勒斯的比萨师傅为玛格丽特王后发明的，红白绿三色象征意大利国旗，名字也是献给她的",
+    "truth": "这个故事缺少同时代的记录，那封据说来自王室的感谢信也有疑点；番茄加马苏里拉的比萨在 19 世纪中叶的文献里就有了，“Margherita”这个名字被大力推广要到 20 世纪 30 至 40 年代。",
+    "detail": "《国家地理》历史频道的文章先把传说讲了一遍：1889 年，翁贝托国王和玛格丽特王后在那不勒斯，主厨拉斐尔·埃斯波西托（Raffaele Esposito）进宫做了三种比萨，其中番茄、马苏里拉和罗勒的红白绿那一款最受王后喜爱，他便以她命名；他店里至今陈列着据说是宫廷总管卡米洛·加利（Camillo Galli）写的感谢信。\n\n同一篇文章列出了质疑：19 世纪中叶，艾马努埃莱·罗科（Emanuele Rocco）在文字里已经写到加了罗勒、马苏里拉和番茄的比萨（《国家地理》写作 1853 年，维基百科写作 1849 年，两处年份不一，这里只说 19 世纪中叶）。官方的《意大利王国公报》（Gazette of the Kingdom of Italy）报道王室动态，却没有这次拜访和这封信；也没有找到任何同时代的当地记录。加利留下的笔迹样本与信上的签名不符，收信人写成“Raffaele Esposito Brandi”，而埃斯波西托妻子娘家姓布兰迪，她的两个侄子 1932 年接手这家店，有一种推测认为信是后来为招揽生意伪造的。另外，1880 年《Il Bersagliere》报上已有一个类似的“王后夸赞比萨师傅”的故事。\n\n不过也有可以确认的部分：1889 年王室确实在那不勒斯，埃斯波西托在 1889 年的六年前就把店名改成了“意大利王后比萨店”。维基百科提到，后来的研究认为故事和 Margherita 这个名字是在 1930 至 1940 年代才被推广开的，但没有给出更具体的年份。所以结论只能是：故事很可能是后来的营销传说，但王后到底有没有吃过这款比萨，没有人能证明。",
+    "origin": "最早把这个故事写成文字的时间，我们没有查到。能确认的线索有三条：1880 年《Il Bersagliere》报上已有类似的“王后夸赞比萨师傅”故事；埃斯波西托在 1889 年之前六年就把店名改成“意大利王后比萨店”；后来的研究认为故事和 Margherita 这个名字在 20 世纪 30 至 40 年代才被推广开。",
+    "instead": "可以说“据传是为玛格丽特王后做的”，别把它说成已证实的历史。这款比萨的红白绿配色、番茄加马苏里拉的组合，本身倒是在那之前就存在了。",
+    "stakes": "harmless",
+    "confidence": "debated",
+    "sources": [
+      {
+        "label": "National Geographic, Pizza Margherita may be fit for a queen, but was it really named after one? —— 传说与质疑：公报、笔迹、信的收件人、早期文献",
+        "url": "https://www.nationalgeographic.com/history/history-magazine/article/pizza-margherita-may-be-fit-for-a-queen-but-was-it-named-after-one"
+      },
+      {
+        "label": "Wikipedia, Pizza Margherita —— 传说、更早的番茄与马苏里拉比萨、故事与名字的推广年代",
+        "url": "https://en.wikipedia.org/wiki/Pizza_Margherita"
+      }
+    ],
+    "en": {
+      "belief": "Pizza Margherita was invented in Naples in 1889 for Queen Margherita, its red, white and green copying the Italian flag, and it was named in her honour",
+      "truth": "The story has no contemporary record behind it, and the royal thank-you letter that supports it raises doubts. Pizzas with tomato and mozzarella are described in writing in the mid-19th century, and the name Margherita was only widely promoted in the 1930s and 1940s.",
+      "detail": "National Geographic's history magazine first tells the legend: in 1889 King Umberto and Queen Margherita were in Naples, and the chef Raffaele Esposito was called to the palace to make three pizzas. The red, white and green one, with tomato, mozzarella and basil, was the queen's favourite, so he named it after her. A letter said to be from the royal household's Camillo Galli praising the pizzas is still displayed in the shop.\n\nThe same article lists the doubts. In the mid-19th century Emanuele Rocco was already writing about a pizza with basil, mozzarella and tomato (National Geographic gives 1853 and Wikipedia gives 1849; the entry only claims the mid-19th century). The Gazette of the Kingdom of Italy, which reported royal news, never mentions the visit or the letter, and no contemporary local record has been found. Samples of Galli's handwriting do not match the signature, and the letter is addressed to “Raffaele Esposito Brandi”, though Esposito's wife's maiden name was Brandi and two of her nephews took the pizzeria over in 1932. One theory is that the letter was forged later to drum up business. A similar tale of a queen praising a pizza maker had also appeared in the newspaper Il Bersagliere in 1880.\n\nSome parts do check out: the royals were in Naples in 1889, and Esposito had renamed his shop the Queen of Italy Pizzeria six years earlier. Wikipedia adds that later research puts the promotion of the story and of the name Margherita in the 1930s and 1940s, without a more precise date. The fair summary is that the tale is probably a later marketing legend, though nobody can prove whether the queen ever tasted the pizza.",
+      "origin": "We could not find when the story was first written down. Three leads stand: a similar tale about a queen praising a pizza maker ran in Il Bersagliere in 1880; Esposito renamed his shop for the Queen of Italy six years before 1889; and later research places the promotion of the story and of the name Margherita in the 1930s and 1940s.",
+      "instead": "Say “it is said to have been made for Queen Margherita”, and leave it as a story. The tomato-and-mozzarella combination and the flag colours were already around before 1889.",
+      "sources": [
+        {
+          "label": "National Geographic, Pizza Margherita may be fit for a queen, but was it really named after one?: the legend and the doubts (Gazette, handwriting, recipient, earlier writing)",
+          "url": "https://www.nationalgeographic.com/history/history-magazine/article/pizza-margherita-may-be-fit-for-a-queen-but-was-it-named-after-one"
+        },
+        {
+          "label": "Wikipedia, Pizza Margherita: the legend, earlier tomato-and-mozzarella pizzas, when the story and name were promoted",
+          "url": "https://en.wikipedia.org/wiki/Pizza_Margherita"
+        }
+      ]
+    },
+    "scene": "a margherita pizza with basil leaves on a wooden board beside a small paper crown",
+    "verification": "Opened: nationalgeographic.com .../pizza-margherita-may-be-fit-for-a-queen-but-was-it-named-after-one (WebFetch) -> legend; Rocco 1853; Gazette silent; no contemporary local record; handwriting mismatch; 'Raffaele Esposito Brandi'; nephews took over 1932; forgery theory; Il Bersagliere 1880 similar tale; royals in Naples 1889; pizzeria renamed 'Queen of Italy Pizzeria' (page says 'six years before' 1889; the year 1883 is arithmetic and no longer printed). RE-OPENED in browser: NatGeo page text confirmed 1853 Rocco, 1880 Il Bersagliere, 1932 nephews, 'Raffaele Esposito Brandi', Gazette, handwriting, forgery theory; Wikipedia page text confirmed 1849 Rocco and 'both the story and name Margherita were first promoted in the 1930s-1940s'. en.wikipedia.org/wiki/Pizza_Margherita (WebFetch) -> Rocco 1849 (year conflict noted), De Bourcard 1866, earlier toppings 1796-1810, 'story and name Margherita first promoted in the 1930s-1940s', refs Nowak 2014. Both opened via WebFetch only (summaries, not full text). Search summary mentioned Mattozzi 'half-truth' quote, unopened -> NOT used. WEAK POINTS: The 'origin' field says we did not find first publication; it lists three leads. Said 'Margherita name promoted 1930s-40s' rests on Wikipedia's one sentence. Debated confidence appropriate. Belief direction: story is told widely (NatGeo calls it 'popular'); evidence is against it."
+  }
+]

@@ -1,0 +1,170 @@
+[
+  {
+    "id": "sea-salt-healthier-than-table-salt",
+    "category": "eat",
+    "belief": "海盐、岩盐、喜马拉雅粉盐含矿物质，比普通食盐更健康",
+    "truth": "它们的主要成分都是氯化钠，微量矿物质的量太小，改变不了钠摄入过多这件事。",
+    "detail": "维多利亚州政府的 Better Health Channel 在盐的专页里专门提到：有人认为海盐比普通食盐更健康，但两者都由氯化钠构成。澳大利亚的 Healthdirect 也写道，有些品牌的盐宣称含额外矿物质，但这些矿物质可能只有极少量，日常饮食里的其他食物就足以提供。哈佛公共卫生学院的营养专页同样说，海盐主要成分是氯化钠，视产地不同，偶尔含少量钾、锌、铁。\n\n一项意大利研究用质谱仪分析了 10 种市售特色盐（含大西洋灰盐、盖朗德盐、喜马拉雅粉盐等），发现各种盐的微量元素含量随品种和产地差别很大；摘要同时提到，这 10 个样品的铅含量都超过了该研究采用的最高限值，作者建议对特色盐的矿物成分做更多监测。摘要没有给出按一餐用量折算的摄入量，所以这一点只能说明「未精制」不等于「更干净」，至于日常用量下有无风险，无从判断。\n\n还有一个容易被忽略的细节：哈佛的表格显示，每茶匙的钠含量会因颗粒粗细而不同（细海盐约 2,120 毫克，粗海盐约 1,560 毫克，细碘盐约 2,300 毫克）。这是颗粒大小造成的体积差异，同样重量的氯化钠含钠量一样。需要提醒的是：目前没有对比不同种类盐的健康结局试验，以上结论来自成分分析和卫生机构的综合意见。",
+    "origin": "海盐和岩盐常被描述为「天然、未精制、含几十种矿物质」，与「精制、化学」的普通食盐对照，很符合人们对加工食品的警惕。包装上的矿物质清单和粉红色的外观，又加强了这种印象。澳大利亚和维多利亚州的卫生机构专门在网页里回应这个说法，说明它相当普遍。",
+    "instead": "买哪种盐看口味和口感：粗盐撒在成品上颗粒感明显，细盐更适合烹调。减少的重点是总的钠摄入量，包括加工食品里的隐形盐。有高血压等情况的人，请听医生和营养师的建议。",
+    "stakes": "wasteful",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Better Health Channel (Victoria, Australia) —— Salt",
+        "url": "https://www.betterhealth.vic.gov.au/health/healthyliving/salt"
+      },
+      {
+        "label": "Healthdirect Australia —— Salt (last reviewed October 2025)",
+        "url": "https://www.healthdirect.gov.au/salt"
+      },
+      {
+        "label": "Harvard T.H. Chan School of Public Health, The Nutrition Source —— Salt and Sodium",
+        "url": "https://www.hsph.harvard.edu/nutritionsource/salt-and-sodium/"
+      },
+      {
+        "label": "Di Salvo et al., Toxics 2023 —— Gourmet Table Salts: The Mineral Composition Showdown",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37624210/"
+      }
+    ],
+    "en": {
+      "belief": "Sea salt, rock salt and Himalayan pink salt contain minerals, so they are healthier than ordinary table salt",
+      "truth": "They are all mostly sodium chloride, and the trace minerals are too small to change the fact that too much sodium is the issue.",
+      "detail": "Victoria's Better Health Channel addresses this directly on its salt page: some people believe sea salt is a healthier alternative to table salt, but both are composed of sodium chloride. Australia's Healthdirect says some brands claim to be healthier because of added minerals, but those minerals may only be present in very small amounts, and other foods in your diet usually supply enough. The Harvard Nutrition Source likewise describes sea salt as mostly sodium chloride, sometimes with small amounts of minerals such as potassium, zinc and iron depending on where it was harvested.\n\nAn Italian study used mass spectrometry on 10 specialty salts sold in shops (including Atlantic grey, Guérande and Himalayan pink) and found that trace element levels varied widely by type and origin. The abstract also reports that lead exceeded the study's maximum level in all of the samples, and the authors call for more monitoring of specialty salts. The abstract gives no figures converted to a normal serving, so the fair reading is limited to this: 'unrefined' does not mean 'cleaner'. Nothing can be said about risk at normal serving sizes.\n\nOne detail is easy to miss. Harvard's table shows sodium per teaspoon varies with grain size (about 2,120 mg for fine sea salt, 1,560 mg for coarse sea salt, 2,300 mg for fine iodised table salt). That is a volume effect from grain size: the same weight of sodium chloride carries the same amount of sodium. One caution: no trials compare the health outcomes of different salt types, so these conclusions rest on composition data and the combined view of health agencies.",
+      "origin": "Sea salt and rock salt are often described as natural, unrefined and rich in dozens of minerals, set against 'chemical' refined table salt. That fits a common wariness of processed food, and mineral lists and pink colouring on the packaging strengthen the impression. Health agencies in Victoria and across Australia have written pages responding to the claim, which suggests how widespread it is.",
+      "instead": "Choose a salt for flavour and texture: coarse flakes give a crunch on finished dishes, fine salt suits cooking. What matters is total sodium, including the hidden salt in processed foods. People with high blood pressure or similar conditions should follow their doctor's or dietitian's advice.",
+      "sources": [
+        {
+          "label": "Better Health Channel (Victoria, Australia) — Salt",
+          "url": "https://www.betterhealth.vic.gov.au/health/healthyliving/salt"
+        },
+        {
+          "label": "Healthdirect Australia — Salt (last reviewed October 2025)",
+          "url": "https://www.healthdirect.gov.au/salt"
+        },
+        {
+          "label": "Harvard T.H. Chan School of Public Health, The Nutrition Source — Salt and Sodium",
+          "url": "https://www.hsph.harvard.edu/nutritionsource/salt-and-sodium/"
+        },
+        {
+          "label": "Di Salvo et al., Toxics 2023 — Gourmet Table Salts: The Mineral Composition Showdown",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37624210/"
+        }
+      ]
+    },
+    "scene": "three small bowls of coarse and fine white salt crystals with a wooden spoon on a stone bench",
+    "verification": "Opened (curl, text extracted): https://www.betterhealth.vic.gov.au/health/healthyliving/salt - 200; contains sentence 'Some people believe sea salt is a healthier alternative to normal table salt, but both are composed of sodium chloride so are best avoided.' https://www.healthdirect.gov.au/salt - 200; section 'Are some types of salt healthier than others?' lists table/sea/pink/Himalayan/black salt; 'Some brands of salt claim to be healthier because they contain additional minerals. However, additional minerals may only be present in very small amounts. You will usually get enough additional minerals in your diet from other sources.' Last reviewed October 2025. https://www.hsph.harvard.edu/nutritionsource/salt-and-sodium/ - 200; Sea salt paragraph ('composed mostly of sodium chloride, but sometimes contains small amounts of minerals like potassium, zinc, and iron'; 'some of these impurities can contain metals ... like lead'); table: iodized table salt fine 2,300 mg, sea salt fine 2,120 mg, sea salt coarse 1,560 mg sodium per teaspoon; 'Finely ground salts are dense, so they tend to contain more sodium than coarser salts'; page date not confirmed. PubMed PMID 37624210 (efetch abstract): 10 specialty salts, ICP-MS/TDA-AAS, 12 elements; 'Pb exceeded the maximum level in all samples'; no 'Update in' line. Not read: Cochrane/Mayo etc (not used). No RCT comparing salt types was found; entry says so. Iodine content of sea salt deliberately not claimed (no source read)."
+  },
+  {
+    "id": "coconut-oil-superfood",
+    "category": "eat",
+    "belief": "椰子油是「超级食物」，比其他食用油都更健康",
+    "truth": "和橄榄油、菜籽油等非热带植物油相比，试验里椰子油会让 LDL 胆固醇更高；「超级食物」的说法目前没有可靠的试验支持。",
+    "detail": "哈佛营养专页引用的一项调查显示，72% 的美国人认为椰子油「健康」，只有 37% 的营养专家同意。椰子油约 80–90% 是饱和脂肪，澳大利亚心脏基金会（Heart Foundation）2025 年 5 月的专文写道：椰子油含约 90% 饱和脂肪，虽然其中某些饱和脂肪的表现不同，它仍然会升高 LDL 胆固醇，因此建议改用富含不饱和脂肪的油。\n\n试验层面的证据要分开看。Neelakantan 等人 2020 年发表在《Circulation》的系统综述纳入 16 项临床试验（检索到 2019 年 6 月），与非热带植物油相比，椰子油使 LDL 胆固醇升高 10.47 mg/dL（95% CI 3.01–17.94，I² = 84%），HDL 胆固醇升高 4.00 mg/dL（2.26–5.73），对血糖、炎症和体脂指标没有显著影响。\n\n结论并非完全一边倒。Duarte 等人 2022 年的综述（7 项随机试验，515 人，检索到 2022 年 4 月，对照物种类不一）发现椰子油对 LDL 没有显著改变（−1.67 mg/dL，95% CI −6.93 至 3.59），体重也没有明显变化（−0.24 kg，95% CI −0.83 至 0.34），只有 HDL 小幅上升（3.28 mg/dL），但作者评估这批证据偏倚风险高、确定性极低。2025 年底一篇针对初榨椰子油的综述（14 项随机试验，1,049 人）发现甘油三酯下降 12.12 mg/dL（95% CI −23.14 至 −1.09），HDL 上升 7.91 mg/dL（4.41–11.40），其他血脂指标没有显著变化，作者称需要更大、更长的试验。这些综述汇总的是血脂、体重等风险指标，没有涉及心脏病发作或中风等结局。所以更稳妥的说法是：证据有分歧，但没有哪项研究支持「超级食物」。",
+    "origin": "许多关于椰子油的好处，源自一种专门制成的中链甘油三酯（MCT）油的研究；哈佛指出，普通椰子油的主要成分月桂酸并不属于 MCT，代谢方式更接近其他长链脂肪酸，所以那些结果不能直接套用。此外，一些传统饮食以整颗椰子（果肉、椰浆）为主，同时还有大量鱼、蔬果，心血管疾病率低可能有许多别的原因。名人推荐和生酮、原始人饮食的流行把这个说法放大了。",
+    "instead": "椰子油的风味独特，做咖喱、甜点时用一点没有问题。如果想把它当作日常主力用油，现有的综述和澳大利亚心脏基金会的建议都指向橄榄油、菜籽油等富含不饱和脂肪的油。有血脂问题的人请遵医嘱。",
+    "stakes": "wasteful",
+    "confidence": "debated",
+    "sources": [
+      {
+        "label": "Neelakantan, Seah & van Dam, Circulation 2020 —— The Effect of Coconut Oil Consumption on Cardiovascular Risk Factors: A Systematic Review and Meta-Analysis of Clinical Trials",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31928080/"
+      },
+      {
+        "label": "Duarte et al., Lipids in Health and Disease 2022 —— The effects of coconut oil on the cardiometabolic profile: a systematic review and meta-analysis of randomized clinical trials",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36045407/"
+      },
+      {
+        "label": "Zhang et al., Diabetology & Metabolic Syndrome 2025 —— The effect of virgin coconut oil on cardiovascular disease risk factors: a systematic review and meta-analysis",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41444640/"
+      },
+      {
+        "label": "Heart Foundation (Australia), 2025 —— Sorting fact from fiction: seed oils and coconut oil",
+        "url": "https://www.heartfoundation.org.au/blog/seed-oils-coconut-oil"
+      },
+      {
+        "label": "Harvard T.H. Chan School of Public Health, The Nutrition Source —— Coconut Oil",
+        "url": "https://nutritionsource.hsph.harvard.edu/food-features/coconut-oil"
+      },
+      {
+        "label": "Sacks et al., Circulation 2017 —— Dietary Fats and Cardiovascular Disease: A Presidential Advisory From the American Heart Association",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28620111/"
+      }
+    ],
+    "en": {
+      "belief": "Coconut oil is a 'superfood' and healthier than other cooking oils",
+      "truth": "In trials, coconut oil raises LDL cholesterol more than non-tropical vegetable oils such as olive or canola oil, and no reliable trial supports the 'superfood' label.",
+      "detail": "The Harvard Nutrition Source cites a survey in which 72% of Americans rated coconut oil as healthy but only 37% of nutrition experts agreed. Coconut oil is roughly 80–90% saturated fat. In May 2025 the Heart Foundation (Australia) wrote that it contains around 90% saturated fat and that, although some of its saturated fats behave differently in the body, it still raises LDL cholesterol; it recommends oils high in unsaturated fats instead.\n\nThe trial evidence needs to be read in layers. A 2020 systematic review in Circulation (Neelakantan et al.) pooled 16 clinical trials (searched to June 2019). Compared with non-tropical vegetable oils, coconut oil raised LDL cholesterol by 10.47 mg/dL (95% CI 3.01 to 17.94, I² = 84%) and HDL cholesterol by 4.00 mg/dL (2.26 to 5.73), with no significant effect on glycaemia, inflammation or body fat measures.\n\nThe picture is not one-sided. A 2022 review by Duarte and colleagues (7 randomised trials, 515 people, searched to April 2022, with mixed comparison fats) found no significant change in LDL (−1.67 mg/dL, 95% CI −6.93 to 3.59) or body weight (−0.24 kg, 95% CI −0.83 to 0.34), and a small HDL rise (3.28 mg/dL), but the authors rated the risk of bias as high and the certainty of evidence as very low. A late-2025 review of virgin coconut oil (14 randomised trials, 1,049 people) found triglycerides fell by 12.12 mg/dL (95% CI −23.14 to −1.09) and HDL rose by 7.91 mg/dL (4.41 to 11.40), with no significant change in the other lipid markers, and the authors called for larger, longer trials. These reviews pooled risk markers such as blood lipids and body measures, and did not look at heart attacks or strokes. The safest summary is that the evidence is divided, and none of it supports 'superfood'.",
+      "origin": "Many of the touted benefits come from research on a specially made medium-chain triglyceride (MCT) oil. Harvard points out that ordinary coconut oil is mostly lauric acid, which is not an MCT and is metabolised more like other long-chain fats, so those results do not transfer. Traditional diets built around whole coconut also include plenty of fish, fruit and vegetables, so low heart disease rates in those populations could have many other explanations. Celebrity endorsements and the keto and paleo trends amplified the claim.",
+      "instead": "Coconut oil has a distinctive flavour, and a spoonful in a curry or dessert is fine. As an everyday cooking oil, the reviews and the Heart Foundation's advice point towards oils rich in unsaturated fat, such as olive or canola. People with cholesterol problems should follow their doctor's advice.",
+      "sources": [
+        {
+          "label": "Neelakantan, Seah & van Dam, Circulation 2020 — The Effect of Coconut Oil Consumption on Cardiovascular Risk Factors: A Systematic Review and Meta-Analysis of Clinical Trials",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31928080/"
+        },
+        {
+          "label": "Duarte et al., Lipids in Health and Disease 2022 — The effects of coconut oil on the cardiometabolic profile: a systematic review and meta-analysis of randomized clinical trials",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36045407/"
+        },
+        {
+          "label": "Zhang et al., Diabetology & Metabolic Syndrome 2025 — The effect of virgin coconut oil on cardiovascular disease risk factors: a systematic review and meta-analysis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41444640/"
+        },
+        {
+          "label": "Heart Foundation (Australia), 2025 — Sorting fact from fiction: seed oils and coconut oil",
+          "url": "https://www.heartfoundation.org.au/blog/seed-oils-coconut-oil"
+        },
+        {
+          "label": "Harvard T.H. Chan School of Public Health, The Nutrition Source — Coconut Oil",
+          "url": "https://nutritionsource.hsph.harvard.edu/food-features/coconut-oil"
+        },
+        {
+          "label": "Sacks et al., Circulation 2017 — Dietary Fats and Cardiovascular Disease: A Presidential Advisory From the American Heart Association",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28620111/"
+        }
+      ]
+    },
+    "scene": "a jar of solid white oil beside a halved coconut and a bottle of olive oil on a kitchen bench",
+    "verification": "PubMed efetch abstracts read, each checked for 'Update in': PMID 31928080 (Neelakantan 2020, Circulation; only 'Comment in' Circulation 2020;141:815, no update; 16 articles; LDL +10.47 mg/dL 95% CI 3.01-17.94 I2 84%; HDL +4.00 2.26-5.73; search through June 2019; conclusion 'significantly higher LDL-cholesterol than nontropical vegetable oils'). PMID 36045407 (Duarte 2022, Lipids Health Dis; 7 RCTs n=515; LDL MD -1.67 CI -6.93..3.59; weight -0.24 kg CI -0.83..0.34; HDL +3.28 CI 0.66..5.90; high risk of bias, very-low certainty; searched before April 2022; no update/erratum line). PMID 41444640 (Zhang 2025 Diabetol Metab Syndr, virgin coconut oil; 14 RCTs n=1049; TG WMD -12.12 CI -23.14..-1.09; HDL +7.91 CI 4.41..11.40; search to Aug 2025; abstract text partly truncated in my fetch so only the visible figures are used; no update line). PMID 28620111 (AHA 2017 advisory; only an erratum Circulation 2017;136:e195; used as background, no coconut-specific number taken from it). https://www.heartfoundation.org.au/blog/seed-oils-coconut-oil - 200, dated 23 May 2025: 'Coconut oil contains around 90% saturated fat. Although some types of saturated fat in coconut oil behave differently in the body, it still raises LDL cholesterol. The Heart Foundation recommends using oils high in unsaturated fats instead.' https://nutritionsource.hsph.harvard.edu/food-features/coconut-oil - 200: 72% of Americans rated coconut oil healthy vs 37% of nutrition experts; 80-90% saturated; lauric acid 47% not an MCT; MCT-based claims do not transfer; 21-study review: coconut oil raised LDL more than unsaturated oils but not more than butter; page date not found. Not opened: Cochrane etc (not used). The AHA advisory is cited only for the saturated-to-unsaturated replacement background, not read for coconut oil."
+  },
+  {
+    "id": "brown-eggs-more-nutritious",
+    "category": "eat",
+    "belief": "红皮（棕壳）鸡蛋比白皮鸡蛋更有营养",
+    "truth": "蛋壳颜色由母鸡的品种决定，营养上的差别很小，方向也不一致，没有哪一种更胜一筹。",
+    "detail": "英国 RSPCA Assured（一个农场动物福利认证机构）的科普文章把「棕壳蛋更健康吗」称为最常见的鸡蛋误区之一，并写道：蛋壳颜色对营养价值没有影响，所有鸡蛋的蛋白质、维生素、矿物质、脂肪和热量都相近；决定蛋色的主要是母鸡品种的遗传。\n\n美国北卡罗来纳州立大学的 Anderson 2013 年在《Poultry Science》发表的对照研究，比较了 4 个商业品系（两个棕壳、两个白壳）的笼养鸡蛋，每个样本由 12 个蛋混合后测定。结果有差别，但很小，方向也不一：白壳蛋的总脂肪高 0.70%，维生素 A 更高；棕壳蛋的维生素 E 更高；同样是棕壳或白壳，不同品系之间也有差别。作者的结论是，品系和换羽等因素会影响鸡蛋的营养成分。这提示差别与品种有关，壳色本身并不能预测营养。\n\n需要留余地的是：这只是单项研究加上机构的科普意见，没有找到针对「壳色与营养」的系统综述；也不能由此推论所有品种的鸡蛋营养都一样。",
+    "origin": "棕壳蛋颜色更深，看起来更「天然」、更「土」，容易被联想成更有营养。RSPCA Assured 指出，壳色只是反映母鸡的品种；近年一些生产者还因为白壳品种更高效、耗料更少而改养白壳鸡，所以超市里两种颜色并存。把颜色当成品质的信号，是这个误解延续的常见路径。",
+    "instead": "挑鸡蛋时看新鲜程度、保存条件和产地信息，比看壳色可靠。想买贵一点的蛋，也可以先查查标签上的饲养方式。壳色选哪一种，按个人喜好和价格即可。",
+    "stakes": "wasteful",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "RSPCA Assured —— Why are eggs different colours?",
+        "url": "https://www.rspcaassured.org.uk/blog/eggs-different-colours"
+      },
+      {
+        "label": "Anderson, Poultry Science 2013 —— Comparison of fatty acid, cholesterol, vitamin A and E composition, and trans fats in eggs from brown and white egg strains that were molted or nonmolted",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24235237/"
+      }
+    ],
+    "en": {
+      "belief": "Brown-shelled eggs are more nutritious than white ones",
+      "truth": "Shell colour is set by the hen's breed, and any nutritional differences are small and point in different directions, so neither colour comes out ahead.",
+      "detail": "RSPCA Assured, a UK farm animal welfare assurance scheme, calls 'are brown eggs healthier?' one of the most common egg myths. Its article says shell colour has no influence on nutritional value, that all eggs contain similar amounts of protein, vitamins and minerals, fat and calories, and that the colour is mainly set by the hen's genetics.\n\nA controlled study by Anderson (North Carolina State University, Poultry Science 2013) compared cage-produced eggs from four commercial strains, two brown and two white, with each sample made from a pool of 12 eggs. It did find differences, but they were small and went both ways: white eggs had 0.70% more total fat and more vitamin A, while brown eggs had more vitamin E, and strains of the same colour also differed from one another. The author concluded that strain and moulting influence nutrient composition, which suggests the differences track the breed, and shell colour alone does not predict nutrition.\n\nA note of caution: this rests on one study plus an organisation's plain-language advice. No systematic review on shell colour and nutrition was found, and the result should not be stretched to say every breed's eggs are identical.",
+      "origin": "Brown eggs look darker and more 'natural', which invites the idea that they must be more nutritious. RSPCA Assured says shell colour simply reflects the breed of hen, and that some producers are now moving to white-egg breeds because they can be more efficient and need less feed, which is why both colours sit on supermarket shelves. Treating colour as a sign of quality is a common way the misunderstanding persists.",
+      "instead": "Freshness, storage and the farm information on the label tell you more than shell colour does. If you want to pay extra, check the label for how the hens were kept. Between brown and white, choose by preference and price.",
+      "sources": [
+        {
+          "label": "RSPCA Assured — Why are eggs different colours?",
+          "url": "https://www.rspcaassured.org.uk/blog/eggs-different-colours"
+        },
+        {
+          "label": "Anderson, Poultry Science 2013 — Comparison of fatty acid, cholesterol, vitamin A and E composition, and trans fats in eggs from brown and white egg strains that were molted or nonmolted",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24235237/"
+        }
+      ]
+    },
+    "scene": "a brown egg and a white egg side by side on a wooden board with a small bowl",
+    "verification": "https://www.rspcaassured.org.uk/blog/eggs-different-colours - 200 (curl+text): 'Are brown eggs healthier than white eggs? This is one of the most common myths about eggs, but shell colour has no influence on nutritional value. All eggs contain similar amounts of: Protein, Vitamins and minerals, Fat, Calories'; 'Egg colour is determined by the breed of hen'; page also says differences come down to breed and diet. RSPCA page also says (origin): white-egg breeds can be more efficient, requiring less feed; shell colour simply reflects the breed. PubMed PMID 24235237 (Anderson, Poult Sci 2013;92:3259-65; efetch abstract; no 'Update in'): 4 strains HB, BB (brown), HW, BovW (white), cage-produced, 101 wk, 12-egg pools; total fat higher in white eggs by 0.70% (P<0.05); vitamin A higher in white (P<0.0001), vitamin E higher in brown (P<0.0001). Other attempts failed: eggs.ca 403, australianeggs.org.au / healthdirect / betterhealth egg pages 404, USDA FSIS 403, so USDA and egg-board claims were NOT used. No systematic review located (PubMed query on eggshell colour nutrient composition returned 3 records, only Anderson relevant)."
+  }
+]

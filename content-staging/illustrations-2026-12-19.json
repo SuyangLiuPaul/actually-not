@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-19",
+  "source": "ChatGPT 网页版（Chrome profile paul95，GPT-6.2 Sol 图像生成）。接着 12-15／12-16／12-17／12-18 那同一个对话（标题 Toy Car Illustration）往下生成，每张都用「Same house style exactly. New scene: …」，保证与前四批同一套风格。每张点 Share image → Image only → 下载按钮存到 ~/Downloads，再用 scripts/illu-import.mjs 裁成 960×400 webp。当天配额够用，没有用到 SVG 兜底。",
+  "original_size": "1536×1024 png",
+  "style_prompt": "Flat minimalist editorial illustration; plain warm cream paper background filling the whole frame; no table, no desk, no ground, no floor, no horizon line, no surface band, no border, no scenery; objects float on the empty cream background with only a faint soft shadow directly beneath them; muted earthy palette of sand, clay, slate, olive and warm wood brown with exactly ONE small red accent; soft rounded shapes, subtle paper grain, hand-drawn editorial feel, flat vector look, not a 3D render, no gloss, no photo realism; no text, no letters, no numbers, no people, no faces, no hands, no logos, no watermark; objects centred in the middle horizontal third with generous empty cream space above and below; landscape 3:2. Scene: …",
+  "note": "研究员原稿的 scene 几乎每条都带桌面、工作台、木板、稻草、钢尺等道具，违反 12-18 定下的禁令，本次会话在 approve.py 的 EXTRA_SCENES 里全部重写过（记录在下面 scenes 里）。本批另加的禁令：盔甲与剑不得出现任何铭文或商标；飞碟不得带机徽或任何标记；椰子油与橄榄油瓶身必须完全空白；蛋与盐不得出现包装、标签或刻度；「名言没说过」两条一律不画任何影视造型（用击剑面罩＋胶片、素面飞碟代替，避免肖像与版权问题）。10 张已用 illu-sheet 拼图目视检查：无文字、无人物、无水印，主体居中、横幅裁切完整，与前四批风格一致。盐那张第一次出图右碗几乎是空的，已按同一风格重出一张（两碗都堆满）。",
+  "chatgpt_account": "该 Chrome profile（paul95）里的 ChatGPT 登录的是 Paul 的 Monash EDU workspace（monash-university-prod），12-15 起五批插画都是在这个账号的同一个对话里生成的。本次中途 Chrome 的标签分组被外部关掉过一次，重开标签并重新 select_browser 回 paul95 之后继续，没有换账号。",
+  "scenes": {
+    "film-knight-armour-cannot-get-up": "a plain steel medieval helmet and a pair of articulated steel gauntlets floating side by side, no markings",
+    "film-medieval-sword-heavy-iron-bar": "a plain cruciform steel sword floating beside a thick dark iron bar of similar length",
+    "why-sword-blood-groove-fuller": "a polished steel sword blade lying flat and level, a long shallow groove running down the middle",
+    "why-space-no-gravity-float": "a small blue and green globe of the Earth with a red apple and a wooden pencil floating above it",
+    "quote-luke-i-am-your-father": "a plain matte black fencing mask and a coiled strip of film reel floating side by side",
+    "quote-beam-me-up-scotty": "a plain unmarked silver saucer-shaped toy craft floating above a soft glowing ring of pale light",
+    "origin-pizza-margherita-queen": "a single basil sprig, a ball of white mozzarella and one small red tomato with a small gold paper crown",
+    "sea-salt-healthier-than-table-salt": "two plain pale bowls heaped with salt, chunky coarse crystals on the left and fine powdery salt on the right",
+    "coconut-oil-superfood": "a halved coconut, a plain unlabelled glass jar of solid white oil and a plain unlabelled bottle of olive oil",
+    "brown-eggs-more-nutritious": "one brown egg and one white egg floating side by side with a small plain pale bowl"
+  }
+}

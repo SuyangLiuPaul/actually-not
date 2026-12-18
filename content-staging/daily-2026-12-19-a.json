@@ -1,0 +1,178 @@
+[
+  {
+    "id": "film-knight-armour-cannot-get-up",
+    "category": "film",
+    "belief": "穿全副盔甲的骑士几乎动弹不得，一摔倒就爬不起来",
+    "truth": "战场用的全副盔甲通常只有 20–25 千克，由活动的小甲片连成，博物馆专家说「摔倒就起不来」这一说法没有根据；穿着它确实很费力，只是人能动、能起身、能自己上马。",
+    "detail": "纽约大都会艺术博物馆武器与盔甲部的 Dirk Breiding 在 2004 年的专文里，把「穿盔甲的人几乎动不了，摔倒后无法再站起来」直接列为没有根据的说法。他给出的数字是：战场用的全副盔甲通常重 20–25 千克，其中头盔 2–4 千克，比消防员带氧气装备的负重还轻，也比 19 世纪以来多数现代士兵上战场的负重轻；而且合身盔甲的重量分散在全身，不像现代装备主要挂在肩和腰上。板甲每段肢体各由一组甲片和小板构成，用活动铆钉和皮带相连，几乎不妨碍任何动作。\n\nBreiding 还写到：15 世纪法国骑士布西科（Boucicaut）据史料记载能穿着全甲只靠双手爬梯子的底面；中世纪和文艺复兴的图画里有穿全甲的人不靠梯子和吊车自己上马；用真品和精确复制品做的现代试验表明，没受过训练的人穿上合身盔甲，也能上下马、坐下或躺下再起来、奔跑，四肢活动自如。2016 年发表在《Historical Methods》上的一项研究（据《史密森尼杂志》报道，由 Daniel Jaquet 主持）让一名志愿者穿 15 世纪式样的复制盔甲，在跑步机上做三维步态分析，结果他保留了大部分关节活动范围；配套视频里他还爬梯子、跳上鞍马模拟上马。那篇报道没有提到「从地上起身」这一项。\n\n但穿盔甲并不轻松。2012 年《英国皇家学会会刊 B》的一项研究请皇家军械库（Royal Armouries）的 4 位展演人员穿平均约 35 千克的 15 世纪式复制盔甲走和跑：同样速度下，走路的代谢消耗是不穿时的 2.1–2.3 倍，跑步是 1.9 倍，作者认为这对中世纪士兵的战场表现有明显限制。这项研究只测能耗、步幅和呼吸，没有测起身。Breiding 也承认有例外：某些比武专用盔甲极重，几乎把人锁在一个姿势里，只在特定场合短时间穿戴，穿的人要靠侍从或小踏台才能上马。所以更准确的画面是：能动、能起身，但很累；而且各来源给的盔甲重量范围略有出入（研究论文引的是 30–50 千克）。",
+    "origin": "Breiding 认为这类传说大多来自对真品和历史背景缺乏了解。展厅里的盔甲孤零零摆着，让人觉得又笨又硬，影视里再把骑士拍成要被人扶起来的样子，观感就固定下来。具体是哪一部影视作品让这个画面流行，目前没有查到可靠的记载。",
+    "instead": "看到电影里的盔甲骑士像乌龟翻身一样，可以当成戏剧效果。想估计穿盔甲的实际难度，记住两个数：全副战场盔甲大约相当于一个大号登山包的重量，但分散在全身；动作本身不受阻，累是真的累。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Dirk H. Breiding（大都会艺术博物馆武器与盔甲部）, Heilbrunn Timeline of Art History 2004 —— Arms and Armor: Common Misconceptions and Frequently Asked Questions",
+        "url": "https://www.metmuseum.org/essays/arms-and-armor-common-misconceptions-and-frequently-asked-questions"
+      },
+      {
+        "label": "Askew GN, Formenti F, Minetti AE, Proc R Soc B 2012;279:640–644 —— Limitations imposed by wearing armour on Medieval soldiers' locomotor performance（PMC 全文）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3248716"
+      },
+      {
+        "label": "Smithsonian Magazine 2016 —— Study Shows Knights Were Pretty Spry in Their Suits of Armor（报道 Jaquet 等人的复制盔甲实验）",
+        "url": "https://www.smithsonianmag.com/smart-news/study-shows-knights-were-pretty-spry-their-suits-armor-180959699/"
+      }
+    ],
+    "en": {
+      "belief": "A knight in full armour can barely move, and once he falls over he can never get up again.",
+      "truth": "Field armour usually weighed 20–25 kg and was built from articulated plates. A Met Museum arms-and-armour curator calls the 'can't get up' idea groundless. Armour is tiring to wear, but a man in it can move, rise and mount a horse unaided.",
+      "detail": "Dirk Breiding of the Metropolitan Museum of Art's Department of Arms and Armor, in a 2004 essay, lists the idea that a man in armour could hardly move and, once fallen, could not rise as being without foundation. His figures: a full suit of field armour usually weighed 20–25 kg (45–55 lb), the helmet 2–4 kg, which is less than a firefighter's gear with oxygen or what most modern soldiers have carried into battle since the nineteenth century. A well-fitted suit spreads its weight over the whole body, whereas modern kit hangs mostly from the shoulders and waist. Plate armour is built from separate elements for each limb, made of lames and plates joined by movable rivets and leather straps, so it allows practically all of the body's movements.\n\nBreiding adds that the French knight Boucicaut is recorded as climbing up the underside of a ladder in full armour using only his hands; that medieval and Renaissance pictures show men in full armour mounting horses with no ladder or crane; and that modern experiments with genuine and accurate copies show even an untrained man in well-fitted armour can mount and dismount, sit or lie on the ground, get up again and run, moving his limbs freely. A 2016 study in Historical Methods (reported by Smithsonian Magazine, led by Daniel Jaquet) put a volunteer in replica 15th-century-style armour on a treadmill with 3-D gait analysis, and he kept most of his range of motion. In the accompanying video he climbed a ladder and vaulted onto a pommel horse to mimic mounting. The report does not mention getting up from the ground.\n\nThat said, armour is not easy to wear. A 2012 study in Proceedings of the Royal Society B had four Royal Armouries fight-interpreters walk and run in replica 15th-century armour averaging about 35 kg. At the same speed the metabolic cost of walking was 2.1–2.3 times, and of running 1.9 times, the unarmoured cost, and the authors judged this a significant limit on a soldier's performance. That study measured energy, stride and breathing, not getting up. Breiding also notes exceptions: some tournament armour was extremely heavy and nearly locked the wearer into one posture, worn only for short periods with a squire's or a step's help to mount. So the fair picture is mobile and able to rise, but tiring. Sources also differ a little on weight (the journal paper quotes 30–50 kg for medieval field armour).",
+      "origin": "Breiding traces such legends to a lack of knowledge of genuine objects and their background. A suit standing alone in a gallery looks stiff and clumsy, and films that show a toppled knight needing help reinforce that look. No reliable record of which film made this image popular has been found.",
+      "instead": "Treat the upended knight on screen as a dramatic device. A fair mental picture of a field suit is a large hiking pack's worth of weight spread over the whole body: movement stays free, and it is hard work.",
+      "sources": [
+        {
+          "label": "Dirk H. Breiding (Metropolitan Museum of Art, Arms and Armor), Heilbrunn Timeline of Art History, 2004: Arms and Armor: Common Misconceptions and Frequently Asked Questions",
+          "url": "https://www.metmuseum.org/essays/arms-and-armor-common-misconceptions-and-frequently-asked-questions"
+        },
+        {
+          "label": "Askew GN, Formenti F, Minetti AE, Proc R Soc B 2012;279:640–644: Limitations imposed by wearing armour on Medieval soldiers' locomotor performance (PMC full text)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3248716"
+        },
+        {
+          "label": "Smithsonian Magazine, 2016: Study Shows Knights Were Pretty Spry in Their Suits of Armor (reports Jaquet et al.'s replica-armour experiment)",
+          "url": "https://www.smithsonianmag.com/smart-news/study-shows-knights-were-pretty-spry-their-suits-armor-180959699/"
+        }
+      ]
+    },
+    "scene": "a steel helmet and gauntlets resting on straw beside a wooden mounting block in a stable",
+    "verification": "Opened https://www.metmuseum.org/essays/arms-and-armor-common-misconceptions-and-frequently-asked-questions (Breiding, Oct 2004) via browser pane after WebFetch got 429. Item 4 'Armor is extremely heavy and renders its wearer immobile.—Wrong.' gives 45-55 lb (20-25 kg), helmet 4-8 lb (2-4 kg), weight distributed, 'once he had fallen to the ground, was unable to rise again, is also without foundation', Boucicault ladder, illustrations of mounting unaided, modern experiments (not specified in detail by the Met page), and the exception of tournament armour mounted with squire or small step. Opened https://pmc.ncbi.nlm.nih.gov/articles/PMC3248716 (WebFetch): 4 fight-interpreters, replica armour 35±5 kg, Cmet 2.1-2.3x walking, 1.9x running; intro says 'typically 30-50 kg'; paper does NOT assess getting up (I state this). Opened the Smithsonian article via WebFetch: Jaquet, Historical Methods, volunteer on treadmill, kept most range of motion, ladder/pommel-horse tasks; article does not mention getting up from ground. Belief evidence: the Met essay itself documents the widely held view. Concluded the belief is unsupported by evidence; the energy-cost study is given as the honest counterweight. Weakness: no source I opened tested rising from the ground directly; the claim rests on Breiding's statement about modern experiments. Film link is inference only (stated as untraced). PubMed not used (PMC full text); check for 'Update in' not applicable (primary research article, no newer version found in the PMC page)."
+  },
+  {
+    "id": "film-medieval-sword-heavy-iron-bar",
+    "category": "film",
+    "belief": "中世纪的剑又粗又笨、重得像铁棒，要用蛮力才抡得动",
+    "truth": "存世的中世纪和文艺复兴单手剑平均大约 0.9–1.8 千克；即便是战争用的大剑，各家资料给的上限也只在 3–4.5 千克左右，而且剑身靠剑首配重，拿在手里很灵巧。",
+    "detail": "大都会艺术博物馆的 Dirk Breiding 在 2004 年的专文里专门有一条「剑又重又粗糙」，并判定这是错的。他的数字是：单手剑平均约 2–4 磅（约 0.9–1.8 千克），14 到 16 世纪那种两手握的「战争大剑」也很少超过 10 磅（约 4.5 千克）；剑身靠剑首（配重）平衡，轻巧而精致，有的还有精美装饰。他还解释了这个印象的来源：真品传世很少，普通人几乎没拿过；而且几乎所有存世的剑都是出土品，锈蚀后看上去粗糙，就像烧毁的汽车，早已失去当年的精细。\n\n另一份汇编来自历史剑术爱好者团体 ARMA 的 J. Clements（约 2000 年代初的文章），它转引了多位研究者和博物馆的称重：温莱斯（Wallace Collection，伦敦）的图录里难得找到超过 4 磅的剑；剑史学者 Ewart Oakeshott 给出的常规尺寸剑平均 2.5–3.5 磅；Timothy Dawson 查三个博物馆藏品（含佛罗伦萨斯蒂贝特博物馆）的结论是单手剑没有超过 3.5 磅的、大剑没有超过 6 磅的；并转述皇家军械库的 Keith Ducklin 的私人通信：战斗用剑单手大约 2 磅、双手约 4.5 磅。这些是二手转述，出自爱好者团体，博物馆自己的出版物里没有直接核对；该文还点名批评过「40 磅」「20–30 磅」这类说法。\n\n需要留意：各来源对「大剑」上限说法不一（大都会写「很少超过 10 磅」，ARMA 汇编里更低），所以最稳妥的说法是：战斗用的剑绝大多数在 2 千克以内，大剑也远没到铁棒那种程度。表演用、仪仗用的剑和后来的重型处决剑另当别论，这里讲的是战斗用剑。",
+    "origin": "Breiding 的解释是：真品稀少，大多数人没有机会上手，而出土的锈剑看着粗糙，影视和道具里又常拍成靠蛮力挥砍的样子，于是「剑很重」的印象代代相传。具体哪一部影视作品让这个画面流行，没有查到可靠记载。",
+    "instead": "想象中世纪单手剑，可以对照一把装满水的大电水壶（约 1.5 千克）；剑手靠的是技巧和平衡，臂力只是其中一项。对「某某剑重达几十磅」这类说法，可以先问一句：有没有称重记录和馆藏编号。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Dirk H. Breiding（大都会艺术博物馆武器与盔甲部）, Heilbrunn Timeline of Art History 2004 —— Arms and Armor: Common Misconceptions and Frequently Asked Questions（第 16 条「剑又重又粗糙」）",
+        "url": "https://www.metmuseum.org/essays/arms-and-armor-common-misconceptions-and-frequently-asked-questions"
+      },
+      {
+        "label": "J. Clements（ARMA，历史剑术爱好者团体）—— What did Historical Swords Weigh?（汇编多个博物馆与研究者的称重数据，二手转述）",
+        "url": "https://thearma.org/essays/weights.htm"
+      }
+    ],
+    "en": {
+      "belief": "Medieval swords were crude, heavy iron bars that took brute strength to swing.",
+      "truth": "Surviving medieval and Renaissance one-handed swords average roughly 0.9–1.8 kg. Even large war swords top out at roughly 3–4.5 kg by the sources' own figures, and a weighted pommel balances the blade so it handles lightly.",
+      "detail": "Dirk Breiding of the Metropolitan Museum of Art devotes an item of his 2004 essay to the idea that swords were heavy and crude, and calls it wrong. His figures: a single-handed sword weighed on average 2–4 lb (about 0.9–1.8 kg), and even the large two-handed 'swords of war' of the fourteenth to sixteenth centuries rarely weighed more than 10 lb (about 4.5 kg). With the blade counterbalanced by the pommel, he says, these swords were light and sophisticated. He also explains where the impression comes from: genuine swords are rare, so few people have handled one, and nearly all survivors are excavated and corroded, which looks crude, like a burnt-out car that has lost its former glory.\n\nA compilation by J. Clements for ARMA, an enthusiasts' group (early 2000s), collects museum weighings and expert figures at second hand. It reports that in the Wallace Collection catalogue (London) it is hard to find a sword over 4 lb; that Ewart Oakeshott put normal-sized medieval swords at 2.5–3.5 lb; that Timothy Dawson's survey of three museum collections, including the Stibbert Museum in Florence, found no single-hand sword over 3.5 lb and no greatsword over 6 lb; and it quotes a private letter from Keith Ducklin of the Royal Armouries giving about 2 lb for a single-handed fighting sword and 4.5 lb for a two-handed one. The essay also names and disputes claims of 20–40 lb swords. These are secondhand figures from an enthusiasts' site, not the museums' own publications.\n\nOne caution: the sources disagree on the ceiling for big two-handed swords (the Met says they rarely exceeded 10 lb; the ARMA compilation gives lower figures), so the safe statement is that nearly all fighting swords fall under about 2 kg and even the biggest are nowhere near an iron bar. Parade and ceremonial swords and later heavy executioner's swords are a separate matter; this entry is about fighting swords.",
+      "origin": "Breiding's explanation is rarity of genuine pieces and the crude look of excavated, corroded survivors. Screen swordplay that shows heavy, brute-force swings keeps the picture alive. No reliable record of a particular film that started it has been found.",
+      "instead": "A medieval one-handed sword is closer to a full kettle in the hand than to an iron bar, and the skill lay in timing and balance. When someone claims a sword weighed dozens of pounds, ask for a recorded weighing and a collection number.",
+      "sources": [
+        {
+          "label": "Dirk H. Breiding (Metropolitan Museum of Art, Arms and Armor), Heilbrunn Timeline of Art History, 2004: Arms and Armor: Common Misconceptions and Frequently Asked Questions (item 16, swords are heavy and crude)",
+          "url": "https://www.metmuseum.org/essays/arms-and-armor-common-misconceptions-and-frequently-asked-questions"
+        },
+        {
+          "label": "J. Clements (ARMA, an enthusiasts' group): What did Historical Swords Weigh? (a secondhand compilation of museum weighings and expert figures)",
+          "url": "https://thearma.org/essays/weights.htm"
+        }
+      ]
+    },
+    "scene": "a plain steel arming sword lying across a kitchen scale on a wooden table",
+    "verification": "Opened Met essay (browser pane, full text): item 16 'Swords are heavy and crude weapons.—Wrong.' single-handed avg 2-4 lbs, two-handed 'swords of war' 'rarely weighed in excess of 10 lbs', pommel counterbalance, rarity of genuine specimens, excavated/corroded 'burnt-out car'. Opened https://thearma.org/essays/weights.htm (WebFetch): J. Clements; Wallace Collection 'difficult to find any weighing in excess of 4 pounds'; Oakeshott 2.5-3.5 lb; Dawson three museum collections incl. Stibbert: no single-hand >3.5 lb, no greatsword >6 lb; Ducklin (Royal Armouries, personal correspondence 2004) 2 lb single, 4.5 lb two-handed; disputes 40 lb History Channel claim and 20-30 lb broadsword claim. ARMA is an enthusiast group; its figures are secondhand, flagged in text. Metric conversions are mine (1 lb = 0.454 kg): 2-4 lb = 0.9-1.8 kg; 10 lb = 4.5 kg; 6 lb = 2.7 kg. Headline range 0.9-1.8 kg is Met's 2-4 lb average converted; Oakeshott 2.5-3.5 lb (1.1-1.6 kg) sits inside it. The 'full kettle' comparison in 'instead' is an illustration, not a sourced figure. Belief evidence: Met item 16 says 'It is a common notion that the sword ... is an unsophisticated instrument of brute force, excessively heavy'. Weakness: the two-handed ceiling differs between sources (flagged). Film link is untraced inference (stated)."
+  },
+  {
+    "id": "why-sword-blood-groove-fuller",
+    "category": "why",
+    "belief": "剑身中间那道凹槽叫「血槽」，是为了放血、好让剑从身体里拔出来",
+    "truth": "那道槽的作用是减轻剑身重量而不削弱它的强度，博物馆的说法是它与放血或拔刀都无关；正式叫法是「剑槽」（fuller）。",
+    "detail": "大都会艺术博物馆的 Dirk Breiding 在 2004 年的专文里谈到这个说法。他写道，欧洲、伊斯兰和亚洲的剑与部分匕首常有一道或几道沿剑身的凹槽，被误称为「血槽」；常见的说法是它能加速流血，或能破除吸附、让拔刀更容易。他的结论很直接：这类带点猎奇色彩的理论再有趣，凹槽的真正功能只是减轻剑身质量，同时不削弱剑身强度，也不降低它的弹性，所以更恰当的叫法是 groove 或 fuller。\n\n英国 Tastes of History（一个普及中世纪历史的网站）的一篇文章也给出同样看法：凹槽是一种巧妙的锻造工艺，用来减轻剑身，剑越长越能起到加强刚度的作用；文章说没有证据显示它起放血作用，也没有证据显示传说里的吸附真的会发生，检验过这个说法的人反复报告，有没有凹槽，拔出剑的难易没有区别。这是一篇科普文章，没有点名具体的实验者，所以只作为旁证。\n\n还有一个细节：有些剑的凹槽里还有镂空的小孔，也被说成是装毒药用的。Breiding 的解释同样朴素：这些孔也是为了减重，而且常排成装饰图案，多数位于靠近护手的位置，如果真要装毒，不会放在那里。",
+    "origin": "「血槽」这个名字是它流传的主要原因：名字本身就像一个现成的解释。词典式的英文名 fuller 对多数人很陌生，「blood groove」更容易记；Breiding 认为这类误解的源头大多是对真品和历史背景缺乏了解。具体哪个年代、哪本书把「血槽」说法固定下来，没有查到可靠记载。",
+    "instead": "下次看到刀剑上的长凹槽，可以把它想成工字钢：用更少的钢材换同样的刚度。叫它「剑槽」或 fuller，信息量比「血槽」更准确。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Dirk H. Breiding（大都会艺术博物馆武器与盔甲部）, Heilbrunn Timeline of Art History 2004 —— Arms and Armor: Common Misconceptions and Frequently Asked Questions（第 17 条「血槽与毒刃」）",
+        "url": "https://www.metmuseum.org/essays/arms-and-armor-common-misconceptions-and-frequently-asked-questions"
+      },
+      {
+        "label": "Tastes of History —— Dispelling Some Myths: Blood Grooves（科普文章，作旁证）",
+        "url": "https://www.tastesofhistory.co.uk/post/dispelling-some-myths-blood-grooves"
+      }
+    ],
+    "en": {
+      "belief": "The long groove down a sword blade is a 'blood groove', there to let blood out so the blade pulls free easily.",
+      "truth": "The groove lightens the blade without weakening it or reducing its flexibility. A Met Museum arms-and-armour curator says it has nothing to do with blood flow or withdrawing the blade, and its proper name is a fuller.",
+      "detail": "Dirk Breiding of the Metropolitan Museum of Art addresses this in his 2004 essay. Swords, and some daggers, European, Islamic or Asian, often carry one or more grooves down the faces of the blade. These have been wrongly called 'blood grooves' or 'blood channels', and the folk explanations are that they speed up bleeding or break suction so the blade comes out more easily. His verdict is blunt: however entertaining those theories are, the actual function of the groove is simply to lighten the blade, reducing its mass without weakening it or diminishing its flexibility. So 'groove' or 'fuller' is the correct term.\n\nA popular-history article from the UK site Tastes of History reaches the same view. It describes the groove as a sophisticated forging technique that lightens the blade and, on longer blades, stiffens it, and says there is no evidence that the suction in the story ever really happens. According to the article, people who have tested the idea repeatedly report no difference in how hard it is to withdraw a blade. It names no specific testers, so it is only supporting evidence.\n\nOne more detail: some blades have perforations in the groove that are said to hold poison. Breiding's explanation is equally plain: the perforations also lose material, so they lighten the blade, and they are often arranged in decorative patterns. Most sit close to the hilt, which is not where you would put poison.",
+      "origin": "The name does most of the work: 'blood groove' arrives with its own explanation built in, while 'fuller' means nothing to most people. Breiding traces misconceptions of this kind to a lack of knowledge of genuine objects and their background. Which book or period fixed the nickname in popular use has not been traced.",
+      "instead": "Think of the groove as the same trick as an I-beam: less steel for the same stiffness. Calling it a fuller is more informative than calling it a blood groove.",
+      "sources": [
+        {
+          "label": "Dirk H. Breiding (Metropolitan Museum of Art, Arms and Armor), Heilbrunn Timeline of Art History, 2004: Arms and Armor: Common Misconceptions and Frequently Asked Questions (item 17, blood grooves and poisoned blades)",
+          "url": "https://www.metmuseum.org/essays/arms-and-armor-common-misconceptions-and-frequently-asked-questions"
+        },
+        {
+          "label": "Tastes of History: Dispelling Some Myths: Blood Grooves (popular-history article, supporting evidence)",
+          "url": "https://www.tastesofhistory.co.uk/post/dispelling-some-myths-blood-grooves"
+        }
+      ]
+    },
+    "scene": "a polished steel blade lying flat with a long central groove, beside a small steel ruler",
+    "verification": "Opened Met essay (browser pane, full text) item 17 ''Blood grooves' and poisoned blades?': explains common belief (speed flow of blood / break suction), then 'the actual function of such a groove or grooves is simply to lighten the blade, decreasing its mass, without weakening the blade or diminishing its flexibility'; 'fuller' preferred; perforations lighten and decorate, mostly near hilt. Opened https://www.tastesofhistory.co.uk/post/dispelling-some-myths-blood-grooves (WebFetch): lighten, stiffen on long blades, 'no evidence that this suction ever really happens', unnamed testers. Also opened en.wikipedia Fuller_(weapon) (not cited because it carries citation-needed and vague tags): says 'Channelling blood is not the purpose of a fuller'. The 'I-beam' analogy in instead is a standard engineering image; the Tastes of History/other search snippets used it; I did not open a page stating it verbatim, so it is kept as an analogy, not a sourced claim. The blood subject is handled in one clinical clause (readers may be eating). Belief evidence: Met item states the belief and the folk names. Concluded the belief is rejected by a museum curator; confidence strong because of the Met source, Tastes of History is only supporting."
+  },
+  {
+    "id": "why-space-no-gravity-float",
+    "category": "why",
+    "belief": "宇航员在空间站里飘起来，是因为太空里没有重力",
+    "truth": "空间站所在高度的重力仍有地面的九成左右；宇航员飘起来，是因为他们和空间站一起一直在绕着地球自由下落。",
+    "detail": "NASA 的科普页面专门提到：很多人误以为太空里没有重力。该页给的数字是，在大约 250 英里（约 400 千米）高度，地球引力场是地面强度的 88.8%；NASA 的学生材料则写，国际空间站轨道高度在 200 到 250 英里之间，那里的重力大约是地面的 90%。重力仍然强到足以把空间站牢牢拴在轨道上。\n\n宇航员飘起来，是因为自由落体。NASA 说，只要物体处于自由落体或轨道运动，就会出现微重力，物体也就「失重」；空间站、宇航员和舱里的所有东西都在朝着地球下落，同时又以很快的水平速度绕着地球转，所以一直落、一直落不到地面。因为所有东西以同样的加速度下落，彼此之间没有相互挤压，也就没有「重量」的感觉。欧洲航天局（ESA）的宇航员 Tim Peake 在常见问题里也写得很直白：「我们不是在漂浮，其实是在下落」，并把「太空没有重力」称为非常常见的误解，用月球被重力拴着绕地球转来说明。\n\n术语上，NASA 把这种状态叫作「零重力」（0g）或者更准确的「微重力」，同时说「零重力」这个叫法容易引起误会。所以更准确的说法是「失重」或「微重力」；失重说的是人感觉不到重量，并不是那里没有引力。",
+    "origin": "这个误解很自然：画面里的人飘着，字面上又叫「零重力」「失重」，就容易被理解成「重力为零」。NASA 自己的页面也承认「零重力」是通行的叫法，并说更准确的是微重力。具体哪一年、哪一部影片把这个说法推广开，没有查到可靠记载。",
+    "instead": "说起太空时，可以用「失重」或「微重力」，意思是人感觉不到重量，引力其实还在；飘浮的感觉，就是和空间站一起下落的感觉。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "NASA —— What Is Microgravity?（说明微重力来自自由落体，以及约 250 英里高度的引力为地面的 88.8%）",
+        "url": "https://www.nasa.gov/general/what-is-microgravity/"
+      },
+      {
+        "label": "NASA 学生材料 —— What Is Microgravity?（5–8 年级版：空间站高度 200–250 英里，重力约为地面 90%，宇航员因自由落体而飘浮）",
+        "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/"
+      },
+      {
+        "label": "ESA, Tim Peake 博客 2016 —— Frequently Asked Questions（称「太空没有重力」是常见误解，宇航员其实在下落）",
+        "url": "https://blogs.esa.int/tim-peake/2016/03/27/frequently-asked-questions/"
+      }
+    ],
+    "en": {
+      "belief": "Astronauts float inside the space station because there is no gravity in space.",
+      "truth": "At the station's height, gravity is still about 90% of its strength on the ground. Astronauts float because they and the station are in continuous free fall around the Earth.",
+      "detail": "NASA's microgravity page says outright that many people mistakenly think gravity does not exist in space. It gives the figure that, at about 250 miles (roughly 400 km) up, Earth's gravitational field is 88.8 percent of its strength at the surface; NASA's student material says the International Space Station orbits at 200 to 250 miles, where Earth's gravity is about 90 percent of its surface value. That is more than enough to hold the station in orbit.\n\nThe floating comes from free fall. NASA says microgravity occurs whenever an object is in free fall, and that objects in free fall or orbit are weightless. The station, its crew and everything aboard are falling toward the Earth while moving sideways so fast that the ground keeps curving away beneath them. Because everything accelerates together, nothing presses against anything else, which is why no weight is felt. ESA astronaut Tim Peake's FAQ makes the same point: 'We are not floating, we are actually falling.' It calls 'no gravity in space' a very common misconception and points to gravity holding the Moon in orbit as proof.\n\nAs for wording, NASA's page says objects aboard appear to float in a state called 'zero gravity' (0g), or more accurately microgravity. 'Weightless' or 'microgravity' describe what the crew feels. Neither phrase means the pull has gone.",
+      "origin": "The mistake is easy to make: the pictures show people drifting, and the common names are 'zero gravity' and 'weightlessness'. NASA's own page admits the 0g label is in everyday use while noting microgravity is more accurate. No reliable record of when or through which film the idea took hold has been found.",
+      "instead": "Say 'weightless' or 'in microgravity' to mean that the crew feel no weight. Gravity is still there, and the floating is the feeling of falling together with the station.",
+      "sources": [
+        {
+          "label": "NASA: What Is Microgravity? (microgravity arises from free fall; gravity at about 250 miles is 88.8 percent of surface strength)",
+          "url": "https://www.nasa.gov/general/what-is-microgravity/"
+        },
+        {
+          "label": "NASA student material: What Is Microgravity? Grades 5-8 (station at 200-250 miles, gravity about 90 percent of surface, crew float because of free fall)",
+          "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/"
+        },
+        {
+          "label": "ESA, Tim Peake blog, 2016: Frequently Asked Questions (calls 'no gravity in space' a common misconception; astronauts are falling)",
+          "url": "https://blogs.esa.int/tim-peake/2016/03/27/frequently-asked-questions/"
+        }
+      ]
+    },
+    "scene": "a small blue globe with an apple and a pencil hovering in mid-air above it",
+    "verification": "Opened https://www.nasa.gov/general/what-is-microgravity/ (WebFetch): 'Many people mistakenly think that gravity does not exist in space'; 'appear to float in a state we call zero gravity (0g), or more accurately microgravity'; 'microgravity comes about whenever an object is in free fall'; 'Earth's gravitational field at about 250 miles above the surface is 88.8 percent of its strength at the surface'. Opened https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/ : ISS altitude 200-250 miles, gravity about 90 percent, 'because they are in free fall', 'Some people think that there is no gravity in space'. Opened https://blogs.esa.int/tim-peake/2016/03/27/frequently-asked-questions/ : 'very common misconception that there is no gravity in space', 'We are not floating, we are actually falling', Moon orbit. NASA 'zero gravity is misleading' wording seen only in a search snippet, so I did NOT write it as a quote; the Chinese text says only that NASA calls it 0g or more accurately microgravity (which the opened page shows). 250 miles = about 400 km (my conversion). Concluded: belief is real (NASA and ESA both address it), evidence runs against it."
+  }
+]

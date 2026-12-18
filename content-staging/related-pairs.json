@@ -311,6 +311,32 @@
   "world-newton-shoulders-of-giants",
   "origin-newton-apple-head"
  ],
-  ["origin-kongming-lantern", "origin-kite-inventor"],
-  ["origin-kongming-lantern", "origin-empty-fort"]
+ [
+  "origin-kongming-lantern",
+  "origin-kite-inventor"
+ ],
+ [
+  "origin-kongming-lantern",
+  "origin-empty-fort"
+ ],
+ [
+  "film-knight-armour-cannot-get-up",
+  "film-medieval-sword-heavy-iron-bar"
+ ],
+ [
+  "film-medieval-sword-heavy-iron-bar",
+  "why-sword-blood-groove-fuller"
+ ],
+ [
+  "quote-luke-i-am-your-father",
+  "quote-beam-me-up-scotty"
+ ],
+ [
+  "brown-eggs-more-nutritious",
+  "free-range-egg-more-nutritious"
+ ],
+ [
+  "brown-eggs-more-nutritious",
+  "organic-more-nutritious"
+ ]
 ]
