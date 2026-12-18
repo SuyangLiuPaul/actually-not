@@ -7,7 +7,7 @@
 <description>每天一点点，世界不遥远。周一到周五，每天早上一期：几分钟聊聊科技、生活和身边的好消息，查一个正在流传的说法，最后送你一个冷知识。周五晚上再加一期「先别急着信」：挑一个流行说法，对着证据从头查一遍。信不信，查过再说。</description>
 <language>zh-cn</language>
 <copyright>© 2026 先别急着信</copyright>
-<lastBuildDate>Fri, 18 Dec 2026 08:52:00 +1100</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 10:46:00 +1100</lastBuildDate>
 <itunes:author>先别急着信</itunes:author>
 <itunes:summary>每天一点点，世界不遥远。周一到周五，每天早上一期：几分钟聊聊科技、生活和身边的好消息，查一个正在流传的说法，最后送你一个冷知识。周五晚上再加一期「先别急着信」：挑一个流行说法，对着证据从头查一遍。信不信，查过再说。</itunes:summary>
 <itunes:subtitle>每天一点点，世界不遥远。</itunes:subtitle>
@@ -23,6 +23,33 @@
 <itunes:type>episodic</itunes:type>
 <podcast:guid>bb04d56e-8ce1-52ad-a864-b9699ceff3b6</podcast:guid>
 <podcast:locked>no</podcast:locked>
+<item>
+  <title>先别急着信｜睡觉开门窗还是关着好？</title>
+  <description>睡觉把卧室门开着，空气就新鲜了？先别急着信。丹麦的研究里，开窗的晚上二氧化碳降了、睡得更久；开门的晚上二氧化碳也降了，睡眠却没看出变化。这期把几件事查了一遍：关窗睡，空气到底会差多少；开窗睡，会不会着凉、面瘫；门，到底该开还是该关。
+
+资料截至 2026年11月。一般性信息，不是医疗建议；家里有哮喘、过敏、心肺疾病，或者有小宝宝、老人，具体怎么做请问医生。
+
+出处：Strøm-Tejsen 等, Indoor Air 2016（开窗/关窗一周，2585 vs 660 ppm）；Fan 等, Sci Total Environ 2023；Kang 等, Building and Environment 2024；Akimoto 等 2025；Fan 等, Building and Environment 2022（开窗 vs 开门，40 间卧室）；Chen 等 2023 与 Aljarallah 等, Front Neurol 2025（贝尔氏麻痹）；Johnson &amp; Eccles, Family Practice 2005；WHO 欧洲噪音页；CDC 分贝表；Lin 等, Sci Rep 2026（PM2.5 与深睡）；US EPA PM 基础；TUM 2017 花粉新闻稿；Li 等, Nat Commun 2025；Okamoto-Mizuno &amp; Mizuno, J Physiol Anthropol 2012；UL FSRI Close Before You Doze（2017）。
+有新的研究或证据，欢迎指出，我们会核实更新。
+
+音乐：《Jesus Taught Us To Pray》（器乐）· Christian Disciples Church。</description>
+  <itunes:summary>睡觉把卧室门开着，空气就新鲜了？先别急着信。丹麦的研究里，开窗的晚上二氧化碳降了、睡得更久；开门的晚上二氧化碳也降了，睡眠却没看出变化。这期把几件事查了一遍：关窗睡，空气到底会差多少；开窗睡，会不会着凉、面瘫；门，到底该开还是该关。
+
+资料截至 2026年11月。一般性信息，不是医疗建议；家里有哮喘、过敏、心肺疾病，或者有小宝宝、老人，具体怎么做请问医生。
+
+出处：Strøm-Tejsen 等, Indoor Air 2016（开窗/关窗一周，2585 vs 660 ppm）；Fan 等, Sci Total Environ 2023；Kang 等, Building and Environment 2024；Akimoto 等 2025；Fan 等, Building and Environment 2022（开窗 vs 开门，40 间卧室）；Chen 等 2023 与 Aljarallah 等, Front Neurol 2025（贝尔氏麻痹）；Johnson &amp; Eccles, Family Practice 2005；WHO 欧洲噪音页；CDC 分贝表；Lin 等, Sci Rep 2026（PM2.5 与深睡）；US EPA PM 基础；TUM 2017 花粉新闻稿；Li 等, Nat Commun 2025；Okamoto-Mizuno &amp; Mizuno, J Physiol Anthropol 2012；UL FSRI Close Before You Doze（2017）。
+有新的研究或证据，欢迎指出，我们会核实更新。
+
+音乐：《Jesus Taught Us To Pray》（器乐）· Christian Disciples Church。</itunes:summary>
+  <guid isPermaLink="false">meitianyidiandian-2026-12-19-a</guid>
+  <pubDate>Sat, 19 Dec 2026 10:46:00 +1100</pubDate>
+  <enclosure url="https://actually-not.com/podcast/meitianyidiandian/episodes/2026-12-19-a.mp3" length="8845835" type="audio/mpeg"/>
+  <itunes:duration>09:13</itunes:duration>
+  <itunes:episode>16</itunes:episode>
+  <itunes:episodeType>full</itunes:episodeType>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:image href="https://actually-not.com/podcast/meitianyidiandian/cover.jpg"/>
+</item>
 <item>
   <title>零下三度开始超导，前提是两百万个大气压｜每天一点点</title>
   <description>&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-18/01.jpg&quot; alt=&quot;图1&quot;/&gt;&lt;/p&gt;
