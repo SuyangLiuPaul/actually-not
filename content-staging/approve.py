@@ -321,6 +321,7 @@ PATCHES.update({
  'film-eagle-scream-red-tailed-hawk': {
   # Buteo jamaicensis 的中文名是「红尾鵟」；「鹭」是鹭科（白鹭、苍鹭），两者不是一类鸟。
   ('zh','truth'): [('红尾鹭', '红尾鵟')],
+  ('en','detail'): [('Neither source says which film first used the swap, and this entry does not guess.', 'Neither source says which film first used the swap, and no reliable record of that has been found.')],
   ('zh','detail'): [('红尾鹭', '红尾鵟'),
    # PLAN 10-06 第 5 条：「本条…」仍属研究员口吻。
    ('两家机构都没有给出是哪一部影片最先这样配音的，本条也不做这方面的判断。', '两家机构都没有给出是哪一部影片最先这样配音的。')],
@@ -332,6 +333,7 @@ PATCHES.update({
   ('zh','truth'): [('NASA 把这套「等时间到达」说法列为流传最广的错误解释：', 'NASA 把这套「等时间到达」说法列为流传最广的错误解释之一：')],
 
   ('zh','origin'): [('这一说法为何如此流行，页面没有交代，本条也查不到它最早出现在哪本书。', '这一说法为何如此流行，页面没有交代；它最早出现在哪本书，目前也没有可靠记载。')],
+  ('en','origin'): [('It does not say why it spread so well, and no first appearance in print has been found for this entry.', 'It does not say why it spread so well, and its first appearance in print is not on record.')],
  },
  'origin-tomato-courthouse-johnson': {
   # 翻旧报纸的是史密斯一个人，不是「历史学家」这个群体。
@@ -344,10 +346,13 @@ PATCHES.update({
  },
  'frozen-vegetables-less-nutritious': {
   # PubMed 摘要把菠菜同时列进「β-胡萝卜素偏低」和「无显著差异」两边，是摘要本身的笔误，不引菠菜。
-  ('zh','detail'): [('豌豆、胡萝卜、菠菜冷冻后偏低，有的降幅很大', '豌豆和胡萝卜冷冻后偏低，有的降幅很大'),
+  # 补了资助方之后变成三点，标题那句要跟着改。
+  ('zh','detail'): [('要留余地的有两点。', '要留余地的有三点。'),
+   ('豌豆、胡萝卜、菠菜冷冻后偏低，有的降幅很大', '豌豆和胡萝卜冷冻后偏低，有的降幅很大'),
    # 资助方必须写明（NPR 2018 年那篇报道里巴雷特本人确认）。
    ('第二，这是一项实验室研究，只看了这 8 种蔬果和部分营养素', '第二，这项研究由美国冷冻食品基金会（Frozen Food Foundation，美国冷冻食品协会下属）资助；主持人巴雷特对 NPR 说，基金会没有干预研究设计，试验方案、分析方法和结果解读都由她决定。读者可以自行掂量这一层。第三，这是一项实验室研究，只看了这 8 种蔬果和部分营养素')],
-  ('en','detail'): [('peas, carrots and spinach were lower after freezing', 'peas and carrots were lower after freezing'),
+  ('en','detail'): [('Two caveats matter.', 'Three caveats matter.'),
+   ('peas, carrots and spinach were lower after freezing', 'peas and carrots were lower after freezing'),
    ('And this is a laboratory study of eight crops and a set of nutrients', 'The work was funded by the Frozen Food Foundation, part of the American Frozen Food Institute; Barrett, who led it, told NPR that the foundation did not dictate the study, and that she designed it, chose the analytical methods and interpreted the results. Readers can weigh that for themselves. And this is a laboratory study of eight crops and a set of nutrients')],
  },
  'origin-nobel-no-math-prize-affair': {
@@ -356,13 +361,15 @@ PATCHES.update({
   ('zh','belief'): [('他的妻子（或未婚妻）和数学家有了私情', '他的妻子和数学家有了私情')],
   ('en','belief'): [('his wife (or fiancée) had an affair', 'his wife had an affair')],
   ('zh','origin'): [('到底是谁最先编出来的，本站没有查到可靠记录。', '到底是谁最先编出来的，目前没有可靠记录。')],
+  ('en','origin'): [("Who first made it up is not recorded in any reliable source this site found.", 'Who first made it up is not on record in any reliable source.')],
  },
  'post-exercise-stretch-soreness': {
   # 站内 lactic-acid 写着「按摩和拉伸能缓解主观不适」。两边讲的其实是两件事：
   # 当场舒服，和之后一两天量出来的酸痛分数。写清楚，免得站内自相矛盾。
   ('zh','detail'): [('拉伸本身还有改善关节活动度等别的用处，这里只讨论「防酸痛」这一件事。',
                     '要说清的是，这些试验量的是运动之后半天到三天里的酸痛评分，不是拉伸当下的感觉——拉的时候觉得舒服、放松，和第二天酸不酸是两件事。拉伸本身还有改善关节活动度等别的用处，这里只讨论「防酸痛」这一件事。')],
-  ('en','detail'): [('Stretching has other uses, such as joint range of motion', 'One thing worth separating: these trials measured soreness ratings over the half day to three days after exercise, not how a stretch feels at the time. Feeling loose and comfortable during a stretch is a different thing from how sore the next day is. Stretching has other uses, such as improving range of motion')],
+  ('en','detail'): [('Stretching has other uses, such as joint range of motion', 'One thing worth separating: these trials measured soreness ratings over the half day to three days after exercise, not how a stretch feels at the time. Feeling loose and comfortable during a stretch is a different thing from how sore the next day is. Stretching has other uses, such as improving range of motion'),
+   ('improving range of motion; this entry covers only the claim that it prevents soreness.', 'improving range of motion; only the soreness claim is at issue here.')],
  },
 })
 EXTRA_SCENES.update({
