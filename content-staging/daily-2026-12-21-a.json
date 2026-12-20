@@ -1,0 +1,170 @@
+[
+  {
+    "id": "film-asteroid-belt-dodging",
+    "category": "film",
+    "belief": "科幻电影里的小行星带密密麻麻全是石块，飞船只能左躲右闪才能穿过去",
+    "truth": "NASA 的说法是小行星带大部分是空的：直径 1 英里以上的小行星，平均间距约 190 万英里（约 306 万公里）；已有多艘探测器穿过它，没有一艘撞上过小行星。",
+    "detail": "NASA 黎明号（Dawn）任务的常见问答里，有一条专门回答「小行星之间平均相距多远」。答案是：直径 1 英里或更大的小行星，平均间距约 190 万英里，小行星带大部分是空的，小行星基本上各自孤立地绕太阳运行，彼此相遇很少见。同一页还提到，科幻作品里的小行星带常被画成大小不一的巨石，但实际间距要大得多。\n\nNASA 太阳系基础教材的第一章列出了穿越主小行星带的探测器：先驱者 10 号和 11 号、旅行者 1 号和 2 号、尤利西斯、伽利略（穿过两次）、卡西尼、新视野号和朱诺。页面还写道，这些探测器没有一艘因为撞上小行星而「发现」了小行星。\n\n190 万英里是针对 1 英里以上天体的平均间距估算，实际分布并不均匀。这里要纠正的是电影里那种「每秒钟都有石头擦着舷窗飞过」的画面。小行星带里确实有大量天体，只是空间太大了。",
+    "origin": "NASA 黎明号问答指出，小行星带在科幻作品里常被描绘成一片大小不等的巨石。银幕上要有惊险的飞行追逐，就得把石头挤到眼前；这类画面看多了，人们自然以为真实的小行星带就是那样。",
+    "instead": "看到电影里的飞船在小行星阵里穿梭，可以当成为了戏剧效果而压缩的空间。想想真实尺度：相邻两块 1 英里以上的石头平均隔着约 190 万英里，探测器穿过小行星带，更像在空旷的太空里赶路。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "NASA Science, Dawn FAQ —— What is the average distance between individual asteroids?（2010 年问答，页面 2024 年更新）",
+        "url": "https://science.nasa.gov/mission/dawn/faq/"
+      },
+      {
+        "label": "NASA Science, Basics of Space Flight, Chapter 1: The Solar System —— 穿越主小行星带的探测器名单",
+        "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter1-3/"
+      }
+    ],
+    "en": {
+      "belief": "In sci-fi films the asteroid belt is a dense field of rocks, and a spaceship has to weave and dodge to get through.",
+      "truth": "NASA says the asteroid belt is mostly empty space: asteroids a mile wide or more are on average about 1.9 million miles (roughly 3 million km) apart, and many spacecraft have crossed it without hitting one.",
+      "detail": "NASA's Dawn mission FAQ has an entry on the average distance between individual asteroids. Its answer: for asteroids 1 mile in diameter or larger it is about 1.9 million miles, the belt is mostly empty space, the asteroids orbit the Sun largely in isolation, and encounters among them are rare. The same page notes that science fiction often shows asteroid belts as boulders of many sizes, while the real distances are much larger.\n\nThe first chapter of NASA's Basics of Space Flight lists spacecraft that have crossed the main belt: Pioneer 10 and 11, Voyagers 1 and 2, Ulysses, Galileo (twice), Cassini, New Horizons and Juno. It adds that none of them ever 'discovered' an asteroid by colliding with it.\n\nThe 1.9 million miles is an average for bodies of 1 mile or more, and the real distribution is uneven. What this corrects is the film picture of rocks whizzing past the window every second. The belt does hold a huge number of bodies; the space around them is simply enormous.",
+      "origin": "The Dawn FAQ points out that science fiction often depicts asteroid belts as boulders of many sizes. A chase scene needs rocks close to the camera, and after enough of those scenes people assume the real belt looks the same.",
+      "instead": "When a film ship threads through a rock field, treat it as space squeezed for drama. For scale, two neighbouring 1-mile-plus asteroids are on average about 1.9 million miles apart, so a probe crossing the belt is mostly travelling through empty space.",
+      "sources": [
+        {
+          "label": "NASA Science, Dawn FAQ: What is the average distance between individual asteroids? (Q&A from 2010, page updated 2024)",
+          "url": "https://science.nasa.gov/mission/dawn/faq/"
+        },
+        {
+          "label": "NASA Science, Basics of Space Flight, Chapter 1: The Solar System: spacecraft that have crossed the main belt",
+          "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter1-3/"
+        }
+      ]
+    },
+    "scene": "three small grey rocks drifting far apart with one tiny red pebble",
+    "verification": "Opened 2026-12-21. (1) https://science.nasa.gov/mission/dawn/faq/ (Q&A dated 6/13/10, page updated Nov 02 2024): 'the average distance between individual asteroids 1 mile in diameter or larger would be about 1.9 million miles'; 'the asteroid belt is mostly empty space, and the asteroids orbit the Sun largely in isolation'; 'Encounters among them are rare'; 'Asteroid belts are often depicted in science fiction as boulders ranging in size up to many miles'. (2) https://science.nasa.gov/learn/basics-of-space-flight/chapter1-3/ (updated Jan 16 2025): 'Various spacecraft have crossed the main asteroid belt en route to their destinations, including: Pioneer 10 and Pioneer 11, Voyagers 1 and 2, Ulysses, Galileo (crossed twice), Cassini, New Horizons and Juno.' 'none of them ever discovered any asteroids by colliding with them.' Conversion 1.9 M mi = 3.06 M km. Lucy/SwRI page failed (certificate error) and is not cited. Belief is an everyday film trope; the Dawn FAQ itself addresses the sci-fi depiction, but no page was found documenting how many viewers literally believe it."
+  },
+  {
+    "id": "film-eagle-scream-red-tailed-hawk",
+    "category": "film",
+    "belief": "白头海雕在空中会发出电影里那样高亢嘹亮的尖啸",
+    "truth": "影视里配给白头海雕的那声尖啸，通常是红尾鹭的叫声。白头海雕自己的声音更高、更轻，听起来像一串短促的轻笑。",
+    "detail": "美国国家奥杜邦学会（Audubon）的专栏作者 Nicholas Lund 在 2016 年写道：几乎每次银幕上出现白头海雕，配的都是红尾鹭那声令人心头一紧的尖叫，而白头海雕自己的叫声有点像憨憨的轻笑。\n\n美国密苏里州自然保护厅（MDC）2022 年的一篇科普也说：白头海雕的声音更轻、更高，所以好莱坞的剪辑师倾向于选红尾鹭更有力的叫声。结果是很多人对白头海雕到底怎么叫形成了错误印象。\n\n这并不意味着影视音效有什么恶意：它是一种常见的创作处理，只是观众容易当真。两家机构都没有给出是哪一部影片最先这样配音的，本条也不做这方面的判断。",
+    "origin": "据 MDC 的说法，是剪辑师觉得红尾鹭的叫声比真正的海雕更有气势，于是在画面里用它顶替；Audubon 则说这几乎成了银幕上的惯例。至于最早是哪一部作品开始这样配，目前没有查到可靠记载。",
+    "instead": "下次看到雄鹰盘旋配尖啸，可以想到那多半是红尾鹭的声音。想听白头海雕的真声，可以看保护机构公布的野外录音，比如 MDC 那篇文章里附的录音。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Nicholas Lund, Audubon, 2016-12-29 —— Birdist Rule #50: Learn to Live with Bird Errors in TV and Movies",
+        "url": "https://audubon.org/news/birdist-rule-50-learn-live-bird-errors-tv-and-movies"
+      },
+      {
+        "label": "Peg Craft, Missouri Department of Conservation, 2022-02-07 —— Hollywood's Voice of Choice",
+        "url": "https://mdc.mo.gov/blogs/discover-nature-notes/hollywoods-voice-choice-0"
+      }
+    ],
+    "en": {
+      "belief": "A bald eagle in flight lets out the loud, piercing scream you hear in films.",
+      "truth": "The scream dubbed over bald eagles on screen is usually a red-tailed hawk. A real bald eagle's voice is higher and softer, closer to a short, chuckling chatter.",
+      "detail": "Nicholas Lund wrote in Audubon in 2016 that nearly every time a bald eagle appears on screen, it is accompanied by the scream of a red-tailed hawk, and that bald eagles themselves have something like a dopey chuckle for a call.\n\nA 2022 note from the Missouri Department of Conservation says much the same: eagles have a softer, higher sound, so Hollywood editors tend to choose the stronger call of the red-tailed hawk, and as a result many people have the wrong impression of what bald eagles sound like.\n\nNothing sinister is going on; it is a common sound-design choice that viewers tend to take literally. Neither source says which film first used the swap, and this entry does not guess.",
+      "origin": "According to the Missouri Department of Conservation, editors prefer the hawk's stronger call to the eagle's real one. Audubon calls the swap close to a screen convention. No reliable record of the first film to do it has turned up.",
+      "instead": "When a soaring eagle comes with a scream, think of it as a red-tailed hawk's voice. To hear the real thing, listen to a wildlife agency's field recording, such as the one linked from the Missouri Department of Conservation article.",
+      "sources": [
+        {
+          "label": "Nicholas Lund, Audubon, 2016-12-29: Birdist Rule #50: Learn to Live with Bird Errors in TV and Movies",
+          "url": "https://audubon.org/news/birdist-rule-50-learn-live-bird-errors-tv-and-movies"
+        },
+        {
+          "label": "Peg Craft, Missouri Department of Conservation, 2022-02-07: Hollywood's Voice of Choice",
+          "url": "https://mdc.mo.gov/blogs/discover-nature-notes/hollywoods-voice-choice-0"
+        }
+      ]
+    },
+    "scene": "a furry-windscreen microphone floating beside one brown feather and a tiny red button",
+    "verification": "Opened 2026-12-21. (1) Audubon page, 'Birdist Rule #50: Learn to Live with Bird Errors in TV and Movies', author Nicholas Lund, published Dec 29 2016: 'Nearly every single time a Bald Eagle is shown on screen, it's accompanied by the iconic scream of a Red-tailed Hawk.' 'Bald Eagles have sort of a dopey chuckle for a call, and Red-tails have that heart-stopping scream.' (2) Missouri Dept of Conservation, 'Hollywood's Voice of Choice', Peg Craft, Feb 07 2022: 'Eagles have a softer, higher sound, so Hollywood editors tend to choose the stronger call of the Red-tailed hawk.' 'As a result of this creative license, many people have the wrong impression of exactly what bald eagles sound like.' It links an audio clip of a wild eagle. Cornell All About Birds returned 403 and is not cited. 'Chuckle' is Audubon's wording; 'short chatter' in my text is a paraphrase of that and 'softer, higher'. Both sources are conservation organisations rather than peer-reviewed work; I did not find a first-use film."
+  },
+  {
+    "id": "why-airplane-wing-curved-top-equal-transit",
+    "category": "why",
+    "belief": "机翼上面鼓、下面平，空气要和下面的气流同时到达后缘，所以上面走得更远、跑得更快，飞机就被托起来了",
+    "truth": "NASA 把这套「等时间到达」说法列为流传最广的错误解释：上下表面一样长的机翼同样产生大量升力，倒着飞也能飞；升力来自机翼把空气向下偏转。",
+    "detail": "这个说法常被写进教科书和科普文：机翼上表面比下表面长，两股气流必须在后缘同时会合，所以上面的空气更快，压强更低。NASA 格伦研究中心的《航空入门指南》逐条指出它的问题：莱特兄弟用的翼型是薄的弯曲板，上下表面的距离完全相同，却能产生大量升力，所以「等时间」理论必然是错的；对称翼型同样产生大量升力，上表面与下表面一样长；这个理论也解释不了飞机为什么能倒飞；它预测的升力远小于实际观测到的升力。NASA 还写明，这是最广为流传的错误解释之一。\n\nNASA 给出的正面说法是牛顿第三定律：流过机翼的空气被机翼的形状和运动向下偏转，这是牛顿第三定律里的作用与反作用：机翼把空气往下推，空气把机翼往上托。\n\n需要说清楚的是，被否定的只是「上下必须同时到达」这一条推理。机翼的形状和运动当然起作用，NASA 的页面本身就说空气是被机翼的形状和运动偏转的。",
+    "origin": "NASA 格伦的页面把它称为「较长路径」理论或「等时间」理论，并说它是流传最广的错误解释之一。这一说法为何如此流行，页面没有交代，本条也查不到它最早出现在哪本书。",
+    "instead": "想解释机翼为什么能托起飞机，可以说：机翼把迎面而来的空气向下推开，空气给机翼一个向上的反作用力。遇到「上面更长所以更快」的说法，可以想想莱特兄弟的薄弯板翼，上下一样长，一样能飞。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "NASA Glenn, Beginner's Guide to Aeronautics —— Lift（含莱特兄弟翼型与「equal transit 必然错误」）",
+        "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-3"
+      },
+      {
+        "label": "NASA Beginner's Guide to Aeronautics —— Equal Transit Theory Interactive",
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/equal-transit-theory-interactive/"
+      },
+      {
+        "label": "NASA Beginner's Guide to Aeronautics —— Application of Newton's Third Law: Action and Reaction",
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/application-of-newtons-third-law/"
+      }
+    ],
+    "en": {
+      "belief": "A wing is curved on top and flat underneath, so the air over the top must travel farther to meet the air below, which makes it faster, and that lifts the plane.",
+      "truth": "NASA lists this 'equal transit' story among the most widely circulated incorrect explanations of lift: a wing with equal top and bottom surfaces still lifts, planes fly upside down, and lift comes from the wing turning air downward.",
+      "detail": "The story appears in many textbooks and explainers: the wing's upper surface is longer than its lower surface, the air has to rejoin at the trailing edge at the same time, so the air on top is faster and at lower pressure. NASA Glenn's Beginner's Guide to Aeronautics takes it apart: the Wright brothers' wings were thin curved plates whose upper and lower surface distances are exactly the same, yet they create plenty of lift, so the equal-transit theory must be incorrect. A symmetric airfoil also generates plenty of lift with an upper surface the same length as the lower. The theory does not explain how airplanes can fly upside down, and the lift it predicts is much less than the observed lift. NASA calls it one of the most widely circulated, incorrect explanations.\n\nNASA's own account runs through Newton's third law: the air moving past the wing is deflected downward by the shape and motion of the wing, an action and reaction pair: the wing pushes the air down and the air pushes the wing up.\n\nTo be precise, only the claim that the two flows must arrive together is rejected. The wing's shape and motion matter; NASA's page itself says the air is deflected by them.",
+      "origin": "NASA Glenn's page labels it the 'Longer Path' or 'Equal Transit Time' theory and says it is one of the most widely circulated incorrect explanations. It does not say why it spread so well, and no first appearance in print has been found for this entry.",
+      "instead": "A fair short answer is that the wing pushes the oncoming air downward and the air pushes the wing up in return. If someone says the top is longer so the air is faster, point to the Wright brothers' thin curved wings: top and bottom distances equal, and they flew.",
+      "sources": [
+        {
+          "label": "NASA Glenn, Beginner's Guide to Aeronautics: Lift (Wright brothers' airfoils, 'equal transit' must be incorrect)",
+          "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-3"
+        },
+        {
+          "label": "NASA Beginner's Guide to Aeronautics: Equal Transit Theory Interactive",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/equal-transit-theory-interactive/"
+        },
+        {
+          "label": "NASA Beginner's Guide to Aeronautics: Application of Newton's Third Law: Action and Reaction",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/application-of-newtons-third-law/"
+        }
+      ]
+    },
+    "scene": "a pale wooden wing cross-section beside a folded paper plane with a red wingtip",
+    "verification": "Opened 2026-12-21. (1) https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-3 (NASA Glenn 'Lift', updated July 11 2024): 'if we look at the airfoil shapes used by the Wright brothers, we see that they are thin curved plates.' 'The distance on the upper and lower surface is exactly the same, yet these airfoils create plenty of lift.' 'So the \"equal transit\" theory must be incorrect.' (same sentences also on nasa.gov/.../wright-flyer-lift, updated Dec 15 2026). (2) https://www.nasa.gov/aeronautics/aeronautics-stem/bga/equal-transit-theory-interactive/ : theory 'can be labeled the Longer Path theory, or the Equal Transit Time theory'; symmetric airfoil 'generates plenty of lift' with upper surface 'the same length as the lower surface'; 'does not explain how airplanes can fly upside-down'; 'The lift predicted by the Equal Transit theory is much less than the observed lift.' (3) https://www.grc.nasa.gov/WWW/K-12/VirtualAero/BottleRocket/airplane/wrong1.html ('Incorrect Lift Theory'): 'one of the most widely circulated, incorrect explanations' (this URL is not listed as a source because it is the old mirror). (4) https://www.nasa.gov/aeronautics/aeronautics-stem/bga/application-of-newtons-third-law/ (updated Feb 27 2026): 'the air moving past the wing is deflected downward by the shape and the motion of the wing.' The page title is 'Application of Newton's Third Law - Action and Reaction'; the 'wing pushes air down, air pushes wing up' wording is the plain reading of that title plus the deflection sentence (the explicit 'reaction pushes wing upward' sentence was seen only in a search summary of another NASA page). The 'non-physical meeting assumption' claim on the wrong1 page was not used. Some of the NASA Glenn pages are dated 2026 in the page metadata."
+  },
+  {
+    "id": "why-shuttle-tank-orange-foam-not-paint",
+    "category": "why",
+    "belief": "航天飞机那个巨大的橙色外储箱，是工程师刷上去的橙色涂料",
+    "truth": "那个橙色是外层喷涂隔热泡沫自己的颜色。头两次发射的储箱反而刷过白漆，后来取消了涂漆，泡沫在阳光下由浅黄褐色变成深橙色。",
+    "detail": "NASA 在 2023 年的历史文章里写道：头两次发射，工人把外储箱刷成白色，用来挡住太阳的紫外线；后来管理层认为，随着处理速度加快，储箱不再需要白色涂层。从 STS-3 起，工人不再刷白漆，储箱露出的是喷涂隔热泡沫本来的橙色。NASA 说这一改动让储箱减重 600 磅（约 272 公斤）。\n\nNASA 喷气推进实验室（JPL）的一份教学材料补充了颜色的来历：当时工程师担心太阳的紫外线可能损伤隔热泡沫，所以起初涂了白漆；后来发现阳光只是让泡沫从原来的浅黄褐色变成人们熟悉的深橙色，于是停止使用白漆。\n\n所以「刷橙漆」的说法正好搞反了：真正刷过的是白漆，而且只刷了最初两次。本条不涉及泡沫为什么会脱落之类的后续问题。",
+    "origin": "迄今查不到「橙色是涂料」这个误解最早出自何处。可以确认的是，头两次发射的储箱确实刷过白漆，之后才露出泡沫本色，这段先刷漆、后取消的历史，很容易被记成「后来换了橙漆」。",
+    "instead": "看到航天飞机照片里的橙色储箱，可以把它理解成泡沫本色：保温层直接暴露在外，晒了太阳变深。如果有人问为什么头两次是白的，答案是为了防紫外线，后来发现没必要，还省下了约 600 磅。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "NASA History, 2023-08-16 —— 50 Years Ago: NASA Selects Contractor for Space Shuttle External Tank",
+        "url": "https://www.nasa.gov/history/50-years-ago-nasa-selects-contractor-for-space-shuttle-external-tank/"
+      },
+      {
+        "label": "NASA JPL Education, 2025 更新 —— Street Math, Space Shuttle Style",
+        "url": "https://www.jpl.nasa.gov/edu/resources/lesson-plan/street-math-space-shuttle-style/"
+      }
+    ],
+    "en": {
+      "belief": "The giant orange tank on the Space Shuttle is orange paint that engineers applied.",
+      "truth": "The orange is the colour of the spray-on insulating foam itself. The first two tanks were actually painted white, then the paint was dropped, and sunlight turned the foam from tan to a deep orange.",
+      "detail": "A 2023 NASA history article says that for the first two launches workers painted the external tank white to protect it from the Sun's ultraviolet rays. Managers later decided that, with faster processing, the tank no longer needed the white coating. From STS-3 on, workers stopped applying the paint, leaving the tank the orange colour of its spray-on insulation. NASA says the change cut the tank's weight by 600 pounds (about 272 kg).\n\nA NASA JPL lesson plan adds where the colour came from: engineers had feared that ultraviolet radiation might damage the foam, hence the white paint, but sunlight merely caused the foam to change colour from its original tan to the familiar dark orange, so the white paint was discontinued.\n\nSo the 'orange paint' idea has it backwards: the paint that was applied was white, and only on the first two flights. This entry does not cover later foam-shedding issues.",
+      "origin": "No source for where the 'orange paint' idea began has turned up. What is documented is that the first two tanks were painted white and the paint was then dropped, a sequence that is easy to remember as 'later they painted it orange'.",
+      "instead": "Think of the orange as bare insulation that darkened in the sun. If someone asks why the first two were white, the answer is protection from ultraviolet light, which turned out to be unnecessary, and dropping it saved about 600 pounds.",
+      "sources": [
+        {
+          "label": "NASA History, 2023-08-16: 50 Years Ago: NASA Selects Contractor for Space Shuttle External Tank",
+          "url": "https://www.nasa.gov/history/50-years-ago-nasa-selects-contractor-for-space-shuttle-external-tank/"
+        },
+        {
+          "label": "NASA JPL Education, updated 2025: Street Math, Space Shuttle Style",
+          "url": "https://www.jpl.nasa.gov/edu/resources/lesson-plan/street-math-space-shuttle-style/"
+        }
+      ]
+    },
+    "scene": "a smooth rust-orange tank with a pointed nose cone and one small red bolt",
+    "verification": "Opened 2026-12-21. (1) https://www.nasa.gov/history/50-years-ago-nasa-selects-contractor-for-space-shuttle-external-tank/ (Aug 16 2023): 'For the first two launches, workers painted the ET white to protect it from the Sun's ultraviolet rays'; 'Managers decided that with faster processing, the ET no longer required the white coating'; 'workers no longer applied the white paint, leaving the tank the orange color of its spray-on insulation'; 'The change reduced the tank's weight by 600 pounds'. (2) https://www.jpl.nasa.gov/edu/resources/lesson-plan/street-math-space-shuttle-style/ (updated June 18 2025): engineers feared UV 'might damage the insulating foam' so tanks were initially painted white; sunlight 'caused the insulating foam to change color from its original tan to the familiar dark orange'; 'the use of white paint was discontinued'. 600 lb = 272 kg. Other sources (a NASA HAER document, an NTRS STS-3 report) seen only in search summaries give slightly different weight figures and tank numbers (ET-3/ET-4); not used. WEAKEST POINT: I found no opened page documenting that people actually believe the tank is orange paint (Snopes returned 402 earlier in the project; not opened). Treat belief as plausible-but-unproven; reviewer should decide if it is a held belief."
+  }
+]

@@ -208,6 +208,38 @@ export const STAGING_REVISIONS: Record<string, { added: string; updated: string 
     "added": "2026-12-19",
     "updated": "2026-12-19"
   },
+  "film-asteroid-belt-dodging": {
+    "added": "2026-12-21",
+    "updated": "2026-12-21"
+  },
+  "film-eagle-scream-red-tailed-hawk": {
+    "added": "2026-12-21",
+    "updated": "2026-12-21"
+  },
+  "why-airplane-wing-curved-top-equal-transit": {
+    "added": "2026-12-21",
+    "updated": "2026-12-21"
+  },
+  "origin-nobel-no-math-prize-affair": {
+    "added": "2026-12-21",
+    "updated": "2026-12-21"
+  },
+  "origin-tomato-courthouse-johnson": {
+    "added": "2026-12-21",
+    "updated": "2026-12-21"
+  },
+  "quote-wilde-be-yourself-everyone-else-taken": {
+    "added": "2026-12-21",
+    "updated": "2026-12-21"
+  },
+  "post-exercise-stretch-soreness": {
+    "added": "2026-12-21",
+    "updated": "2026-12-21"
+  },
+  "frozen-vegetables-less-nutritious": {
+    "added": "2026-12-21",
+    "updated": "2026-12-21"
+  },
   "origin-kongming-lantern": {
     "added": "2026-10-11",
     "updated": "2026-10-11"

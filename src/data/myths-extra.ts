@@ -705,6 +705,9 @@ export const MYTHS_EXTRA: Myth[] = [
         "label": "University of Arizona Lunar and Planetary Laboratory —— Meteorite Physical Characteristics（熔壳的形成）",
         "url": "https://lpl.arizona.edu/outreach/meteorites/meteorite-physical-characteristics"
       }
+    ],
+    "related": [
+      "film-asteroid-belt-dodging"
     ]
   },
   {
@@ -1090,7 +1093,8 @@ export const MYTHS_EXTRA: Myth[] = [
       }
     ],
     "related": [
-      "brown-eggs-more-nutritious"
+      "brown-eggs-more-nutritious",
+      "frozen-vegetables-less-nutritious"
     ]
   },
   {
@@ -1197,6 +1201,9 @@ export const MYTHS_EXTRA: Myth[] = [
         "label": "ESA, Tim Peake 博客 2016 —— Frequently Asked Questions（称「太空没有重力」是常见误解，宇航员其实在下落）",
         "url": "https://blogs.esa.int/tim-peake/2016/03/27/frequently-asked-questions/"
       }
+    ],
+    "related": [
+      "film-asteroid-belt-dodging"
     ]
   },
   {
@@ -1270,6 +1277,9 @@ export const MYTHS_EXTRA: Myth[] = [
         "label": "Wikipedia, Pizza Margherita —— 传说、更早的番茄与马苏里拉比萨、故事与名字的推广年代",
         "url": "https://en.wikipedia.org/wiki/Pizza_Margherita"
       }
+    ],
+    "related": [
+      "origin-tomato-courthouse-johnson"
     ]
   },
   {
@@ -1360,7 +1370,224 @@ export const MYTHS_EXTRA: Myth[] = [
     ],
     "related": [
       "free-range-egg-more-nutritious",
-      "organic-more-nutritious"
+      "organic-more-nutritious",
+      "frozen-vegetables-less-nutritious"
+    ]
+  },
+  {
+    "id": "film-asteroid-belt-dodging",
+    "category": "film",
+    "belief": "科幻电影里的小行星带密密麻麻全是石块，飞船只能左躲右闪才能穿过去",
+    "truth": "NASA 的说法是小行星带大部分是空的：直径 1 英里以上的小行星，平均间距约 190 万英里（约 306 万公里）；已有多艘探测器穿过它，没有一艘撞上过小行星。",
+    "detail": "NASA 黎明号（Dawn）任务的常见问答里，有一条专门回答「小行星之间平均相距多远」。答案是：直径 1 英里或更大的小行星，平均间距约 190 万英里，小行星带大部分是空的，小行星基本上各自孤立地绕太阳运行，彼此相遇很少见。同一页还提到，科幻作品里的小行星带常被画成大小不一的巨石，但实际间距要大得多。\n\nNASA 太阳系基础教材的第一章列出了穿越主小行星带的探测器：先驱者 10 号和 11 号、旅行者 1 号和 2 号、尤利西斯、伽利略（穿过两次）、卡西尼、新视野号和朱诺。页面还写道，这些探测器没有一艘因为撞上小行星而「发现」了小行星。\n\n190 万英里是针对 1 英里以上天体的平均间距估算，实际分布并不均匀。这里要纠正的是电影里那种「每秒钟都有石头擦着舷窗飞过」的画面。小行星带里确实有大量天体，只是空间太大了。",
+    "origin": "NASA 黎明号问答指出，小行星带在科幻作品里常被描绘成一片大小不等的巨石。银幕上要有惊险的飞行追逐，就得把石头挤到眼前；这类画面看多了，人们自然以为真实的小行星带就是那样。",
+    "instead": "看到电影里的飞船在小行星阵里穿梭，可以当成为了戏剧效果而压缩的空间。想想真实尺度：相邻两块 1 英里以上的石头平均隔着约 190 万英里，探测器穿过小行星带，更像在空旷的太空里赶路。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "NASA Science, Dawn FAQ —— What is the average distance between individual asteroids?（2010 年问答，页面 2024 年更新）",
+        "url": "https://science.nasa.gov/mission/dawn/faq/"
+      },
+      {
+        "label": "NASA Science, Basics of Space Flight, Chapter 1: The Solar System —— 穿越主小行星带的探测器名单",
+        "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter1-3/"
+      }
+    ],
+    "related": [
+      "why-space-no-gravity-float",
+      "film-space-sound",
+      "film-meteorite-lands-red-hot"
+    ]
+  },
+  {
+    "id": "film-eagle-scream-red-tailed-hawk",
+    "category": "film",
+    "belief": "白头海雕在空中会发出电影里那样高亢嘹亮的尖啸",
+    "truth": "影视里配给白头海雕的那声尖啸，通常是红尾鵟的叫声。白头海雕自己的声音更高、更轻，听起来像一串短促的轻笑。",
+    "detail": "美国国家奥杜邦学会（Audubon）的专栏作者 Nicholas Lund 在 2016 年写道：几乎每次银幕上出现白头海雕，配的都是红尾鵟那声令人心头一紧的尖叫，而白头海雕自己的叫声有点像憨憨的轻笑。\n\n美国密苏里州自然保护厅（MDC）2022 年的一篇科普也说：白头海雕的声音更轻、更高，所以好莱坞的剪辑师倾向于选红尾鵟更有力的叫声。结果是很多人对白头海雕到底怎么叫形成了错误印象。\n\n这并不意味着影视音效有什么恶意：它是一种常见的创作处理，只是观众容易当真。两家机构都没有给出是哪一部影片最先这样配音的。",
+    "origin": "据 MDC 的说法，是剪辑师觉得红尾鵟的叫声比真正的海雕更有气势，于是在画面里用它顶替；Audubon 则说这几乎成了银幕上的惯例。至于最早是哪一部作品开始这样配，目前没有查到可靠记载。",
+    "instead": "下次看到雄鹰盘旋配尖啸，可以想到那多半是红尾鵟的声音。想听白头海雕的真声，可以看保护机构公布的野外录音，比如 MDC 那篇文章里附的录音。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Nicholas Lund, Audubon, 2016-12-29 —— Birdist Rule #50: Learn to Live with Bird Errors in TV and Movies",
+        "url": "https://audubon.org/news/birdist-rule-50-learn-live-bird-errors-tv-and-movies"
+      },
+      {
+        "label": "Peg Craft, Missouri Department of Conservation, 2022-02-07 —— Hollywood's Voice of Choice",
+        "url": "https://mdc.mo.gov/blogs/discover-nature-notes/hollywoods-voice-choice-0"
+      }
+    ]
+  },
+  {
+    "id": "why-airplane-wing-curved-top-equal-transit",
+    "category": "why",
+    "belief": "机翼上面鼓、下面平，空气要和下面的气流同时到达后缘，所以上面走得更远、跑得更快，飞机就被托起来了",
+    "truth": "NASA 把这套「等时间到达」说法列为流传最广的错误解释之一：上下表面一样长的机翼同样产生大量升力，倒着飞也能飞；升力来自机翼把空气向下偏转。",
+    "detail": "这个说法常被写进教科书和科普文：机翼上表面比下表面长，两股气流必须在后缘同时会合，所以上面的空气更快，压强更低。NASA 格伦研究中心的《航空入门指南》逐条指出它的问题：莱特兄弟用的翼型是薄的弯曲板，上下表面的距离完全相同，却能产生大量升力，所以「等时间」理论必然是错的；对称翼型同样产生大量升力，上表面与下表面一样长；这个理论也解释不了飞机为什么能倒飞；它预测的升力远小于实际观测到的升力。NASA 还写明，这是最广为流传的错误解释之一。\n\nNASA 给出的正面说法是牛顿第三定律：流过机翼的空气被机翼的形状和运动向下偏转，这是牛顿第三定律里的作用与反作用：机翼把空气往下推，空气把机翼往上托。\n\n需要说清楚的是，被否定的只是「上下必须同时到达」这一条推理。机翼的形状和运动当然起作用，NASA 的页面本身就说空气是被机翼的形状和运动偏转的。",
+    "origin": "NASA 格伦的页面把它称为「较长路径」理论或「等时间」理论，并说它是流传最广的错误解释之一。这一说法为何如此流行，页面没有交代；它最早出现在哪本书，目前也没有可靠记载。",
+    "instead": "想解释机翼为什么能托起飞机，可以说：机翼把迎面而来的空气向下推开，空气给机翼一个向上的反作用力。遇到「上面更长所以更快」的说法，可以想想莱特兄弟的薄弯板翼，上下一样长，一样能飞。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "NASA Glenn, Beginner's Guide to Aeronautics —— Lift（含莱特兄弟翼型与「equal transit 必然错误」）",
+        "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-3"
+      },
+      {
+        "label": "NASA Beginner's Guide to Aeronautics —— Equal Transit Theory Interactive",
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/equal-transit-theory-interactive/"
+      },
+      {
+        "label": "NASA Beginner's Guide to Aeronautics —— Application of Newton's Third Law: Action and Reaction",
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/application-of-newtons-third-law/"
+      }
+    ],
+    "related": [
+      "why-comet-round-windows"
+    ]
+  },
+  {
+    "id": "origin-nobel-no-math-prize-affair",
+    "category": "origin",
+    "belief": "诺贝尔没设数学奖，是因为他的妻子和数学家有了私情",
+    "truth": "这个桃色故事找不到任何证据，诺贝尔一生未婚；遗嘱没有解释为什么没设数学奖，较可信的推测是他不看重数学的实用价值。",
+    "detail": "故事有好几个版本：诺贝尔的妻子、情人或被拒绝的求婚对象，和瑞典数学家米塔-列夫勒（Gösta Mittag-Leffler）有了私情，诺贝尔一怒之下不给数学设奖；有的版本把女主角换成女数学家柯瓦列夫斯卡娅（Sofia Kovalevskaya）。滑铁卢大学的数学常见问题集把这类说法称为「最常见而且没有根据的理由」，并写明：没有历史证据支持这个故事，因为诺贝尔从未结婚；他确实有过一位维也纳的情人，名叫索菲·赫斯（Sophie Hess）。英文维基的「诺贝尔奖争议」条目同样写道，配偶出轨的说法已被驳斥，「诺贝尔从未结婚」。\n\n那为什么没有数学奖？遗嘱没有说明理由，能找到的只是推测。滑铁卢大学的常见问题集提出两点：诺贝尔不太在意数学，而且当时数学被看作不能直接造福人类的学问（遗嘱要求奖励「对人类贡献最大」的成就）；另外，瑞典国王奥斯卡二世此前已设立过面向数学家的奖，维基的条目也把这一点列为原因之一。德国的 Spektrum 科学博客还提到，诺贝尔和米塔-列夫勒彼此并不投缘，在柯瓦列夫斯卡娅教授职位的争执中有过不愉快，所以个人恩怨也是被人讨论的因素之一，但这仍属推测。\n\n数学界后来有了自己的最高荣誉：菲尔兹奖和 2003 年起颁发的阿贝尔奖。",
+    "origin": "这个故事流传出妻子、情人、求婚被拒、女数学家等多个版本，Spektrum 的博客说法国版把矛头指向「诺贝尔的妻子」。到底是谁最先编出来的，目前没有可靠记录。",
+    "instead": "可以说：「诺贝尔遗嘱没有解释为什么没设数学奖，流行的桃色传闻找不到证据，他本人也从未结婚；常见的推测是他不看重数学的实用价值，而且瑞典已有国王设的数学奖。」",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "University of Waterloo (A. López-Ortiz), Math FAQ —— Why is there no Nobel in mathematics?（诺贝尔从未结婚；情人 Sophie Hess；奥斯卡二世的数学奖）",
+        "url": "https://cs.uwaterloo.ca/~alopez-o/math-faq/mathtext/node21.html"
+      },
+      {
+        "label": "Wikipedia —— Nobel Prize controversies（配偶出轨说已被驳斥；较可能的原因）",
+        "url": "https://en.wikipedia.org/wiki/Nobel_Prize_controversies"
+      },
+      {
+        "label": "Spektrum SciLogs（Heidelberg Laureate Forum）—— No Nobel Prize for Mathematics? Is it Kovalevskaya’s Fault?",
+        "url": "https://scilogs.spektrum.de/hlf/?p=2912"
+      }
+    ]
+  },
+  {
+    "id": "origin-tomato-courthouse-johnson",
+    "category": "origin",
+    "belief": "1820 年，约翰逊上校在新泽西塞勒姆的法院台阶上当众吃下番茄，证明它无毒，美国人这才敢吃",
+    "truth": "这场当众吃番茄的壮举找不到同时代的记录；一位食物史学者翻遍塞勒姆的旧报纸和文献，没有发现这件事，故事最早见于 20 世纪三四十年代的文字。",
+    "detail": "食物史学者安德鲁·史密斯（Andrew F. Smith）1982 年读到这个故事时，发现它出现在百科全书、书籍、学术期刊乃至《科学美国人》里，细节各有不同，却没有一个给出一手资料。他随后去塞勒姆查了旧报纸、19 世纪的本地著作、数百篇杂志和农业期刊文章、回忆录和书信。他写道：罗伯特·吉本·约翰逊确实是当地名人，留下了大量文字，但「没有发现任何这类番茄事件的证据」。\n\n故事的传播链也能看出痕迹。《国家地理》的文章说它在 1937 年由当地邮政局长西克勒（Joseph Sickler）写进一本塞勒姆郡历史书；英文维基接着写出后面的链条：西克勒把这段轶事讲给作家怀尔兹（Harry Emerson Wildes），后者 1940 年写进《The Delaware》；1946 年霍尔布鲁克（Stewart Holbrook）的《Lost Men of American History》又加上了对白；1949 年 CBS 广播节目《You Are There》在西克勒担任顾问下再现了这一幕。\n\n需要留余地的地方：约翰逊确实种番茄，史密斯也承认他的种植可能影响过邻居。番茄在欧洲和中南美洲早就被当作食物，也有许多别处的类似「吃给大家看」的故事。这里的结论是「没有证据」，比「证明那天什么都没发生」弱；塞勒姆郡历史学会的负责人也只说故事「可能有不少半真半假的成分」。",
+    "origin": "故事在 20 世纪中叶经地方史书、作家的书和 1949 年的广播剧重演而广为人知，此后的百科和报刊不断转抄，史密斯把这种现象称为「fakelore」（伪民俗）经反复转述变成全国性传说。",
+    "instead": "可以说：「有个流传很广的故事，说约翰逊 1820 年在法院台阶上吃番茄，但没有同时代的记录，最早的文字出现在一个多世纪之后。」讲番茄被误以为有毒的历史，可以另找有出处的记载。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Andrew F. Smith, University of Illinois Press 博客 —— Following a Hunch about Tomatoes（亲述查证经过：没有发现任何这类事件的证据）",
+        "url": "https://www.press.uillinois.edu/wordpress/following-a-hunch-about-tomatoes-by-andrew-f-smith/"
+      },
+      {
+        "label": "National Geographic —— Sinful. Poisonous. Stinky? How tomatoes overcame their wicked reputation（无记录；1937 年首见；1949 广播）",
+        "url": "https://www.nationalgeographic.com/history/article/tomato-history-salem-new-jersey"
+      },
+      {
+        "label": "Wikipedia —— Robert Gibbon Johnson（西克勒、怀尔兹 1940、霍尔布鲁克 1946、CBS 1949）",
+        "url": "https://en.wikipedia.org/wiki/Robert_Gibbon_Johnson"
+      }
+    ],
+    "related": [
+      "origin-pizza-margherita-queen",
+      "origin-marco-polo-pasta"
+    ]
+  },
+  {
+    "id": "quote-wilde-be-yourself-everyone-else-taken",
+    "category": "quote",
+    "belief": "「做你自己，因为别人都已经有人做了。」——奥斯卡·王尔德",
+    "truth": "找不到王尔德说过这句话的证据；Quote Investigator 查到的最早逐字吻合的记录，是 1999 年 12 月网络新闻组里一条没有署名的帖子。",
+    "detail": "这句话（英文：Be yourself; everyone else is already taken）在海报、贺卡和社交网络上几乎都署着王尔德的名字。Quote Investigator 的结论是：没有实质证据表明王尔德说过；它也不在拉尔夫·凯斯（Ralph Keyes）编的王尔德语录集《The Wit & Wisdom of Oscar Wilde》里。\n\n能查到的时间线要晚得多：1999 年 12 月 27 日，一个新闻组帖子的末尾附着这句话，加了引号，没有署名，这是目前找到的最早逐字吻合；2000 年 9 月，美国一家连锁五金店 Menards 的广告插页在多家报纸上印出了这句话（措辞略有不同），同样没有署名；2000 年 9 月的一个网页和 2001 年 4 月的另一条新闻组帖子，把它归给一位名叫 Gilbert Perreira 的人，网页的日期不易核实；后来又有版本被安在别的名人名下。维基语录（Wikiquote）也把它放在王尔德的「误引」栏。\n\n王尔德自己写过的相关想法，方向几乎相反。《道林·格雷的画像》（1890）里亨利勋爵说：「Being natural is simply a pose, and the most irritating pose I know」（做自然的自己不过是一种姿态，而且是我所知最令人恼火的姿态）。他在狱中写的《狱中记》（1905 年出版）里有一句：「Most people are other people」。这里的结论是「查无出处」，不排除有人在更早的资料里找到，所以证据强度只能标为有限。",
+    "origin": "目前能找到的最早逐字记录出现在 1999—2001 年的网络帖子和广告插页里，都没有提到王尔德；后来才被署上他的名字。署名王尔德究竟始于何时，上述资料没有给出确切年份。",
+    "instead": "引用时可以写「网上流传的一句话」，不署名。想引王尔德本人的话，可以用《狱中记》里那句「Most people are other people」，并注明出处。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Quote Investigator —— Quote Origin: Be Yourself. Everyone Else Is Already Taken",
+        "url": "https://quoteinvestigator.com/2014/01/20/be-yourself/"
+      },
+      {
+        "label": "Wikiquote —— Oscar Wilde（「Misattributed」栏）",
+        "url": "https://en.wikiquote.org/wiki/Oscar_Wilde"
+      }
+    ],
+    "related": [
+      "world-einstein-insanity-definition",
+      "world-twain-death-exaggerated"
+    ]
+  },
+  {
+    "id": "post-exercise-stretch-soreness",
+    "category": "move",
+    "belief": "运动完一定要拉伸、放松一下，不然第二天肯定更酸",
+    "truth": "随机试验的汇总结果显示，运动前后拉伸都没有带来有临床意义的酸痛减轻；整理活动对酸痛的帮助同样有限。",
+    "detail": "运动后一两天出现的肌肉酸痛，学名叫延迟性肌肉酸痛（DOMS）。Cochrane 系统综述汇总了 12 项随机或半随机研究：运动后拉伸在运动后一天平均只把酸痛减轻约 1 分（满分 100 分，95% 置信区间 -6.88 到 4.79，跨过了零，也就是看不出差别）。唯一一项 2377 人的大型现场试验里，运动前后都拉伸，一周内最高酸痛平均低 4 分，统计上显著，但作者认为这个幅度非常小。作者的结论是，不论在运动前、后还是前后都做，拉伸都没有带来有临床意义的酸痛减轻。\n\n2021 年的另一篇系统综述与荟萃分析只收运动后拉伸的随机对照试验：10 项研究、229 名参与者，与静坐休息相比，24、48、72 小时的酸痛都没有可检出的差异。作者同时提醒，研究样本小、约七成存在较高偏倚风险，证据可信度很低，所以结论只能说「没有证据支持」，还不能说「已经证明无效」。\n\n关于「慢走、慢骑」之类的整理活动，2018 年一篇叙述性综述的结论是：大多数证据显示它不会明显减轻肌肉酸痛，也没有显示能预防损伤，但对心率、呼吸恢复可能有些好处。要说清的是，这些试验量的是运动之后半天到三天里的酸痛评分，不是拉伸当下的感觉——拉的时候觉得舒服、放松，和第二天酸不酸是两件事。拉伸本身还有改善关节活动度等别的用处，这里只讨论「防酸痛」这一件事。",
+    "origin": "体育课和健身房几十年的收操习惯，加上一个顺口的直觉：肌肉用狠了，就该把它「拉开、揉松」，乳酸别堆着。这些做法让人运动后感觉舒服，于是人们把「感觉舒服」当成了「真的在预防酸痛」。",
+    "instead": "想拉伸、想慢走几分钟，可以照常做，它们让人放松，也有别的用处；只是别指望它能决定第二天酸不酸。酸痛多来自不习惯的动作或强度，循序渐进地加量更靠谱。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Herbert RD, de Noronha M, Kamper SJ, Cochrane Database Syst Rev 2011 —— Stretching to prevent or reduce muscle soreness after exercise",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21735398/"
+      },
+      {
+        "label": "Afonso J et al., Front Physiol 2021 —— 运动后拉伸对力量、活动度与延迟性肌肉酸痛恢复的系统综述与荟萃分析",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34025459/"
+      },
+      {
+        "label": "Van Hooren B, Peake JM, Sports Med 2018 —— Do We Need a Cool-Down After Exercise?（叙述性综述）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29663142/"
+      }
+    ]
+  },
+  {
+    "id": "frozen-vegetables-less-nutritious",
+    "category": "eat",
+    "belief": "冷冻蔬菜早就没营养了，只有新鲜的才算数",
+    "truth": "在对比实验里，冷冻蔬果的维生素和矿物质与新鲜的大体相当，有些指标冷冻的还更高。",
+    "detail": "美国加州大学戴维斯分校的研究者挑了玉米、胡萝卜、西兰花、菠菜、青豌豆、四季豆、草莓和蓝莓 8 种蔬果，同一批收获后一半冷冻、一半冷藏保鲜，各在三个储存时间点测定。维生素方面：维生素 C 在 8 种里有 5 种没有显著差异，其余 3 种冷冻的更高；核黄素多数没有差异；α-生育酚 3 种冷冻的更高，其余没有差异。作者的总结是冷冻品的维生素含量与新鲜品相当，偶尔更高。矿物质、膳食纤维和总酚方面，多数品种冷冻与新鲜没有显著差异。\n\n要留余地的有两点。第一，β-胡萝卜素并非全部保住，豌豆和胡萝卜冷冻后偏低，有的降幅很大。第二，这项研究由美国冷冻食品基金会（Frozen Food Foundation，美国冷冻食品协会下属）资助；主持人巴雷特对 NPR 说，基金会没有干预研究设计，试验方案、分析方法和结果解读都由她决定。读者可以自行掂量这一层。第三，这是一项实验室研究，只看了这 8 种蔬果和部分营养素，不等于所有冷冻食品都一样；另外，加了酱料、盐或糖的冷冻混合品，要另当别论。\n\n英国心脏基金会的营养师也表示，冷冻蔬果与新鲜的差别很小，有时冷冻的甚至更有营养，原因是采收后很快就冷冻保存；英国 NHS 也把冷冻蔬果算进「每天 5 份」。",
+    "origin": "「新鲜的才是好的」是一条很自然的直觉：冷冻听起来像是加工、保存、放了很久。再加上超市里「新鲜」摆在最显眼的位置，人们便默认冷冻是退而求其次的选择。",
+    "instead": "冷冻蔬果可以放心当日常选择，买时挑没有额外加盐、加糖、加酱料的。烹调方式（比如煮得太久）对营养的影响，对新鲜和冷冻的蔬菜都一样。",
+    "stakes": "wasteful",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Allison Aubrey, NPR The Salt, 2018-05-17 —— 冷冻蔬果与新鲜同样有营养（文中写明该研究由冷冻食品基金会资助，以及巴雷特对此的回应）",
+        "url": "https://www.npr.org/sections/thesalt/2018/05/17/611693137/frozen-food-fan-as-sales-rise-studies-show-frozen-produce-is-as-healthy-as-fresh"
+      },
+      {
+        "label": "Bouzari A, Holstege D, Barrett DM, J Agric Food Chem 2015 —— Vitamin retention in eight fruits and vegetables: a comparison of refrigerated and frozen storage",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25526594/"
+      },
+      {
+        "label": "Bouzari A, Holstege D, Barrett DM, J Agric Food Chem 2015 —— Mineral, fiber, and total phenolic retention in eight fruits and vegetables",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25525668/"
+      },
+      {
+        "label": "British Heart Foundation（营养师 Tracy Parker）—— Frozen fruit and veg",
+        "url": "https://www.bhf.org.uk/informationsupport/heart-matters-magazine/nutrition/ask-the-expert/frozen-fruit-and-veg"
+      },
+      {
+        "label": "NHS —— 5 A Day: what counts",
+        "url": "https://www.nhs.uk/live-well/eat-well/5-a-day/5-a-day-what-counts/"
+      }
+    ],
+    "related": [
+      "organic-more-nutritious",
+      "brown-eggs-more-nutritious"
     ]
   },
   {
@@ -1620,7 +1847,8 @@ export const MYTHS_EXTRA: Myth[] = [
       }
     ],
     "related": [
-      "film-vacuum-explode"
+      "film-vacuum-explode",
+      "film-asteroid-belt-dodging"
     ]
   },
   {
@@ -2186,7 +2414,8 @@ export const MYTHS_EXTRA: Myth[] = [
       }
     ],
     "related": [
-      "origin-gunpowder-fireworks-only"
+      "origin-gunpowder-fireworks-only",
+      "origin-tomato-courthouse-johnson"
     ]
   },
   {
@@ -2723,7 +2952,8 @@ export const MYTHS_EXTRA: Myth[] = [
     ],
     "related": [
       "world-einstein-compound-interest",
-      "world-einstein-simple-as-possible"
+      "world-einstein-simple-as-possible",
+      "quote-wilde-be-yourself-everyone-else-taken"
     ]
   },
   {
@@ -3654,7 +3884,8 @@ export const MYTHS_EXTRA: Myth[] = [
       }
     ],
     "related": [
-      "world-twain-lie-halfway"
+      "world-twain-lie-halfway",
+      "quote-wilde-be-yourself-everyone-else-taken"
     ]
   },
   {
@@ -3807,7 +4038,8 @@ export const MYTHS_EXTRA: Myth[] = [
       }
     ],
     "related": [
-      "why-black-box-orange"
+      "why-black-box-orange",
+      "why-airplane-wing-curved-top-equal-transit"
     ]
   },
   {

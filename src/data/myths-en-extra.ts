@@ -1128,6 +1128,170 @@ export const MYTHS_EN_EXTRA: Record<string, MythText> = {
       }
     ]
   },
+  "film-asteroid-belt-dodging": {
+    "belief": "In sci-fi films the asteroid belt is a dense field of rocks, and a spaceship has to weave and dodge to get through.",
+    "truth": "NASA says the asteroid belt is mostly empty space: asteroids a mile wide or more are on average about 1.9 million miles (roughly 3 million km) apart, and many spacecraft have crossed it without hitting one.",
+    "detail": "NASA's Dawn mission FAQ has an entry on the average distance between individual asteroids. Its answer: for asteroids 1 mile in diameter or larger it is about 1.9 million miles, the belt is mostly empty space, the asteroids orbit the Sun largely in isolation, and encounters among them are rare. The same page notes that science fiction often shows asteroid belts as boulders of many sizes, while the real distances are much larger.\n\nThe first chapter of NASA's Basics of Space Flight lists spacecraft that have crossed the main belt: Pioneer 10 and 11, Voyagers 1 and 2, Ulysses, Galileo (twice), Cassini, New Horizons and Juno. It adds that none of them ever 'discovered' an asteroid by colliding with it.\n\nThe 1.9 million miles is an average for bodies of 1 mile or more, and the real distribution is uneven. What this corrects is the film picture of rocks whizzing past the window every second. The belt does hold a huge number of bodies; the space around them is simply enormous.",
+    "origin": "The Dawn FAQ points out that science fiction often depicts asteroid belts as boulders of many sizes. A chase scene needs rocks close to the camera, and after enough of those scenes people assume the real belt looks the same.",
+    "instead": "When a film ship threads through a rock field, treat it as space squeezed for drama. For scale, two neighbouring 1-mile-plus asteroids are on average about 1.9 million miles apart, so a probe crossing the belt is mostly travelling through empty space.",
+    "sources": [
+      {
+        "label": "NASA Science, Dawn FAQ: What is the average distance between individual asteroids? (Q&A from 2010, page updated 2024)",
+        "url": "https://science.nasa.gov/mission/dawn/faq/"
+      },
+      {
+        "label": "NASA Science, Basics of Space Flight, Chapter 1: The Solar System: spacecraft that have crossed the main belt",
+        "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter1-3/"
+      }
+    ]
+  },
+  "film-eagle-scream-red-tailed-hawk": {
+    "belief": "A bald eagle in flight lets out the loud, piercing scream you hear in films.",
+    "truth": "The scream dubbed over bald eagles on screen is usually a red-tailed hawk. A real bald eagle's voice is higher and softer, closer to a short, chuckling chatter.",
+    "detail": "Nicholas Lund wrote in Audubon in 2016 that nearly every time a bald eagle appears on screen, it is accompanied by the scream of a red-tailed hawk, and that bald eagles themselves have something like a dopey chuckle for a call.\n\nA 2022 note from the Missouri Department of Conservation says much the same: eagles have a softer, higher sound, so Hollywood editors tend to choose the stronger call of the red-tailed hawk, and as a result many people have the wrong impression of what bald eagles sound like.\n\nNothing sinister is going on; it is a common sound-design choice that viewers tend to take literally. Neither source says which film first used the swap, and this entry does not guess.",
+    "origin": "According to the Missouri Department of Conservation, editors prefer the hawk's stronger call to the eagle's real one. Audubon calls the swap close to a screen convention. No reliable record of the first film to do it has turned up.",
+    "instead": "When a soaring eagle comes with a scream, think of it as a red-tailed hawk's voice. To hear the real thing, listen to a wildlife agency's field recording, such as the one linked from the Missouri Department of Conservation article.",
+    "sources": [
+      {
+        "label": "Nicholas Lund, Audubon, 2016-12-29: Birdist Rule #50: Learn to Live with Bird Errors in TV and Movies",
+        "url": "https://audubon.org/news/birdist-rule-50-learn-live-bird-errors-tv-and-movies"
+      },
+      {
+        "label": "Peg Craft, Missouri Department of Conservation, 2022-02-07: Hollywood's Voice of Choice",
+        "url": "https://mdc.mo.gov/blogs/discover-nature-notes/hollywoods-voice-choice-0"
+      }
+    ]
+  },
+  "why-airplane-wing-curved-top-equal-transit": {
+    "belief": "A wing is curved on top and flat underneath, so the air over the top must travel farther to meet the air below, which makes it faster, and that lifts the plane.",
+    "truth": "NASA lists this 'equal transit' story among the most widely circulated incorrect explanations of lift: a wing with equal top and bottom surfaces still lifts, planes fly upside down, and lift comes from the wing turning air downward.",
+    "detail": "The story appears in many textbooks and explainers: the wing's upper surface is longer than its lower surface, the air has to rejoin at the trailing edge at the same time, so the air on top is faster and at lower pressure. NASA Glenn's Beginner's Guide to Aeronautics takes it apart: the Wright brothers' wings were thin curved plates whose upper and lower surface distances are exactly the same, yet they create plenty of lift, so the equal-transit theory must be incorrect. A symmetric airfoil also generates plenty of lift with an upper surface the same length as the lower. The theory does not explain how airplanes can fly upside down, and the lift it predicts is much less than the observed lift. NASA calls it one of the most widely circulated, incorrect explanations.\n\nNASA's own account runs through Newton's third law: the air moving past the wing is deflected downward by the shape and motion of the wing, an action and reaction pair: the wing pushes the air down and the air pushes the wing up.\n\nTo be precise, only the claim that the two flows must arrive together is rejected. The wing's shape and motion matter; NASA's page itself says the air is deflected by them.",
+    "origin": "NASA Glenn's page labels it the 'Longer Path' or 'Equal Transit Time' theory and says it is one of the most widely circulated incorrect explanations. It does not say why it spread so well, and no first appearance in print has been found for this entry.",
+    "instead": "A fair short answer is that the wing pushes the oncoming air downward and the air pushes the wing up in return. If someone says the top is longer so the air is faster, point to the Wright brothers' thin curved wings: top and bottom distances equal, and they flew.",
+    "sources": [
+      {
+        "label": "NASA Glenn, Beginner's Guide to Aeronautics: Lift (Wright brothers' airfoils, 'equal transit' must be incorrect)",
+        "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-3"
+      },
+      {
+        "label": "NASA Beginner's Guide to Aeronautics: Equal Transit Theory Interactive",
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/equal-transit-theory-interactive/"
+      },
+      {
+        "label": "NASA Beginner's Guide to Aeronautics: Application of Newton's Third Law: Action and Reaction",
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/application-of-newtons-third-law/"
+      }
+    ]
+  },
+  "origin-nobel-no-math-prize-affair": {
+    "belief": "Alfred Nobel left out mathematics because his wife had an affair with a mathematician.",
+    "truth": "No evidence supports the love-triangle story, and Nobel never married. His will does not explain why there is no maths prize; the likelier guess is that he did not value mathematics for its practical benefit.",
+    "detail": "The story comes in several versions: Nobel's wife, mistress or rejected proposal went to the Swedish mathematician Gösta Mittag-Leffler, and an angry Nobel then refused to fund a maths prize. Some versions swap in the mathematician Sofia Kovalevskaya. The University of Waterloo's maths FAQ calls this one of the most common and unfounded reasons given, and says there is no historical evidence for it: Nobel was never married. He did have a Viennese mistress named Sophie Hess. The English Wikipedia article on Nobel Prize controversies likewise says the spouse-affair story has been debunked because Nobel never married.\n\nSo why is there no maths prize? The will gives no reason, and what exists is conjecture. The Waterloo FAQ offers two points: Nobel did not care much for mathematics, and the subject was not regarded as a practical science from which humanity could benefit; and a well-known prize for mathematicians, funded by King Oscar II, already existed. Wikipedia lists the same two points. A Spektrum science blog adds that Nobel and Mittag-Leffler did not get along and had testy exchanges during the dispute over Kovalevskaya's professorship, so personal friction is discussed as a factor too, but that remains speculation.\n\nMathematics later got its own top honours: the Fields Medal and, since 2003, the Abel Prize.",
+    "origin": "The tale circulates as wife, mistress, rejected proposal or a female mathematician; the Spektrum blog says the French version blames Nobel's wife. Who first made it up is not recorded in any reliable source this site found.",
+    "instead": "You can say: Nobel's will gives no reason for omitting mathematics, the popular love-triangle story has no evidence and he never married; the usual guesses are that he saw little practical value in mathematics and that Sweden already had a king-sponsored maths prize.",
+    "sources": [
+      {
+        "label": "University of Waterloo (A. López-Ortiz), Math FAQ — Why is there no Nobel in mathematics? (Nobel never married; mistress Sophie Hess; Oscar II's maths prize)",
+        "url": "https://cs.uwaterloo.ca/~alopez-o/math-faq/mathtext/node21.html"
+      },
+      {
+        "label": "Wikipedia — Nobel Prize controversies (spouse-affair story debunked; likelier reasons)",
+        "url": "https://en.wikipedia.org/wiki/Nobel_Prize_controversies"
+      },
+      {
+        "label": "Spektrum SciLogs (Heidelberg Laureate Forum) — No Nobel Prize for Mathematics? Is it Kovalevskaya’s Fault?",
+        "url": "https://scilogs.spektrum.de/hlf/?p=2912"
+      }
+    ]
+  },
+  "origin-tomato-courthouse-johnson": {
+    "belief": "In 1820 Colonel Johnson ate a tomato on the courthouse steps in Salem, New Jersey, proving it was not poisonous and persuading Americans to eat them.",
+    "truth": "No record from the time shows this stunt. A historian combed Salem's old newspapers and documents and found nothing, and the story first appears in print in the 1930s and 1940s.",
+    "detail": "When the food historian Andrew F. Smith came across the story in 1982, he found it in encyclopedias, books, academic journals and even Scientific American. Details varied, but none offered primary-source evidence. He then went to Salem and examined old newspapers, nineteenth-century local books, hundreds of magazine and agricultural-journal articles, memoirs and letters. Robert Gibbon Johnson was a prominent local figure about whom much had been written, Smith says, yet he found no evidence that any such tomato incident ever occurred.\n\nThe story's trail can be followed. National Geographic says it first appeared in 1937, when Salem's postmaster Joseph Sickler put it in a book on Salem County history. English Wikipedia carries the chain on from there: Sickler told it to the writer Harry Emerson Wildes, who published it in The Delaware in 1940; Stewart Holbrook added dialogue in Lost Men of American History in 1946, and CBS radio's You Are There re-enacted it in 1949 with Sickler as consultant.\n\nSome room is left. Johnson did grow tomatoes, and Smith allows that his growing may have encouraged neighbours. Tomatoes were already eaten in Europe and Central and South America, and many other places tell similar eat-it-in-public tales. The conclusion is 'no evidence', which is weaker than proof that nothing happened; the Salem County Historical Society's director says only that the story may have a lot of half-truths.",
+    "origin": "The story spread in the mid-twentieth century through a local history book, a popular writer's book and a 1949 radio re-enactment, then was copied by encyclopedias and newspapers. Smith calls this fakelore turned national lore through repetition.",
+    "instead": "You can say: a popular story has Johnson eating a tomato on the courthouse steps in 1820, but there is no contemporary record and the earliest written version appears more than a century later. For the real history of tomato fears, look for sourced accounts.",
+    "sources": [
+      {
+        "label": "Andrew F. Smith, University of Illinois Press blog — Following a Hunch about Tomatoes (first-hand account: no evidence of any such incident)",
+        "url": "https://www.press.uillinois.edu/wordpress/following-a-hunch-about-tomatoes-by-andrew-f-smith/"
+      },
+      {
+        "label": "National Geographic — Sinful. Poisonous. Stinky? How tomatoes overcame their wicked reputation (no record; first appears 1937; 1949 radio)",
+        "url": "https://www.nationalgeographic.com/history/article/tomato-history-salem-new-jersey"
+      },
+      {
+        "label": "Wikipedia — Robert Gibbon Johnson (Sickler, Wildes 1940, Holbrook 1946, CBS 1949)",
+        "url": "https://en.wikipedia.org/wiki/Robert_Gibbon_Johnson"
+      }
+    ]
+  },
+  "quote-wilde-be-yourself-everyone-else-taken": {
+    "belief": "\"Be yourself; everyone else is already taken.\" — Oscar Wilde",
+    "truth": "No evidence shows Wilde said it. The earliest verbatim match Quote Investigator found is an unattributed newsgroup post from December 1999.",
+    "detail": "The line appears on posters, cards and social media almost always under Wilde's name. Quote Investigator concludes there is no substantive evidence that Wilde said it, and it is absent from Ralph Keyes's collection The Wit & Wisdom of Oscar Wilde.\n\nThe documented timeline is much later. On 27 December 1999 a newsgroup post carried the line in quotation marks with no attribution, the earliest exact match found. In September 2000 an insert for the US hardware chain Menards printed it in several newspapers (with slightly different wording), again without a name. A web page dated September 2000 and a newsgroup post of April 2001 credit it to a person named Gilbert Perreira, though the web page's date is hard to verify. Later versions were pinned on other celebrities. Wikiquote also lists it among Wilde's misattributed sayings.\n\nWilde's own related thoughts point nearly the opposite way. In The Picture of Dorian Gray (1890) Lord Henry says: \"Being natural is simply a pose, and the most irritating pose I know.\" In De Profundis, written in prison and published in 1905, he writes: \"Most people are other people.\" The finding here is 'no source found', so confidence is limited: an earlier source could still turn up.",
+    "origin": "The earliest verbatim records appear in 1999 to 2001 in online posts and an advertising insert, none naming Wilde; his name was attached later. The sources give no firm year for when the Wilde attribution began.",
+    "instead": "Quote it as 'a line that circulates online' without a name. To quote Wilde himself, use the line from De Profundis, 'Most people are other people', and cite it.",
+    "sources": [
+      {
+        "label": "Quote Investigator — Quote Origin: Be Yourself. Everyone Else Is Already Taken",
+        "url": "https://quoteinvestigator.com/2014/01/20/be-yourself/"
+      },
+      {
+        "label": "Wikiquote — Oscar Wilde (Misattributed section)",
+        "url": "https://en.wikiquote.org/wiki/Oscar_Wilde"
+      }
+    ]
+  },
+  "post-exercise-stretch-soreness": {
+    "belief": "After a workout you must stretch and cool down, or you will be much sorer tomorrow",
+    "truth": "Pooled randomised trials find no clinically important drop in soreness from stretching before or after exercise, and cool-downs show little benefit for soreness either.",
+    "detail": "The achy feeling that peaks a day or two after unaccustomed exercise is called delayed-onset muscle soreness (DOMS). A Cochrane systematic review pooled 12 randomised or quasi-randomised studies. One day after exercise, post-exercise stretching lowered soreness by about 1 point on a 100-point scale on average (95% CI -6.88 to 4.79, which spans zero, so no detectable difference). The one large field trial, with 2,377 participants, stretched people both before and after exercise and found peak soreness over a week about 4 points lower. That was statistically significant, but the authors called it very small. Their conclusion: stretching before, after, or both does not produce clinically important reductions in DOMS in healthy adults.\n\nA 2021 systematic review and meta-analysis looked only at post-exercise stretching in randomised trials: 10 studies, 229 participants. Compared with resting passively, there was no detectable difference in soreness at 24, 48 or 72 hours. The authors also warn that the studies were small, about 70% had a high risk of bias and confidence in the evidence was very low, so the fair reading is 'no evidence it helps', which is weaker than 'proven useless'.\n\nFor active cool-downs such as easy walking or cycling, a 2018 narrative review concluded that most evidence shows no meaningful reduction in muscle soreness and no clear injury prevention, though they may help heart rate and breathing settle. One thing worth separating: these trials measured soreness ratings over the half day to three days after exercise, not how a stretch feels at the time. Feeling loose and comfortable during a stretch is a different thing from how sore the next day is. Stretching has other uses, such as improving range of motion; this entry covers only the claim that it prevents soreness.",
+    "origin": "Gym classes and fitness routines have long ended with a cool-down, backed by an easy intuition: muscles worked hard should be 'stretched out' and 'loosened'. The routine feels good afterwards, and that good feeling got mistaken for proof that it prevents soreness.",
+    "instead": "If you like to stretch or walk for a few minutes afterwards, keep doing it, because it feels pleasant and has other uses. Just do not expect it to decide how sore you are tomorrow. Soreness mostly follows unfamiliar movements or sudden jumps in intensity, so building up gradually is the more reliable lever.",
+    "sources": [
+      {
+        "label": "Herbert RD, de Noronha M, Kamper SJ, Cochrane Database Syst Rev 2011 —— Stretching to prevent or reduce muscle soreness after exercise",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21735398/"
+      },
+      {
+        "label": "Afonso J et al., Front Physiol 2021 —— Post-exercise stretching and recovery of strength, range of motion and DOMS: systematic review and meta-analysis",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34025459/"
+      },
+      {
+        "label": "Van Hooren B, Peake JM, Sports Med 2018 —— Do We Need a Cool-Down After Exercise? (narrative review)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29663142/"
+      }
+    ]
+  },
+  "frozen-vegetables-less-nutritious": {
+    "belief": "Frozen vegetables have lost their nutrition, only fresh ones count",
+    "truth": "In a head-to-head experiment, frozen produce had vitamin and mineral levels broadly similar to fresh, and some measures were higher in the frozen samples.",
+    "detail": "Food scientists at the University of California, Davis took eight crops (corn, carrots, broccoli, spinach, peas, green beans, strawberries and blueberries), split each harvest into a refrigerated batch and a frozen batch, and measured nutrients at three storage times. For vitamins, vitamin C showed no significant difference in five of the eight, and was higher in frozen samples for the other three. Riboflavin mostly did not differ, and alpha-tocopherol was higher in frozen samples for three crops and similar for the rest. The authors concluded that vitamin content of the frozen produce was comparable to, and occasionally higher than, the fresh. For minerals, fibre and total phenolics, most crops showed no significant difference.\n\nTwo caveats matter. Beta-carotene was not always preserved: peas and carrots were lower after freezing, and in some the drop was large. The work was funded by the Frozen Food Foundation, part of the American Frozen Food Institute; Barrett, who led it, told NPR that the foundation did not dictate the study, and that she designed it, chose the analytical methods and interpreted the results. Readers can weigh that for themselves. And this is a laboratory study of eight crops and a set of nutrients, so it cannot speak for every frozen product. Frozen mixes with added sauce, salt or sugar are a different matter.\n\nA dietitian at the British Heart Foundation likewise says there is very little difference, and sometimes frozen can be more nutritious because it is preserved shortly after harvest. The NHS counts frozen fruit and vegetables towards 5 A Day.",
+    "origin": "'Fresh is best' is a natural instinct. Freezing sounds like processing and long storage, and supermarkets put 'fresh' front and centre, so frozen gets treated as the second-best option.",
+    "instead": "Frozen vegetables and fruit are a sound everyday choice. Pick plain bags without added salt, sugar or sauce. Overcooking trims nutrients from fresh and frozen vegetables alike.",
+    "sources": [
+      {
+        "label": "Allison Aubrey, NPR The Salt, 2018-05-17 — frozen produce is as healthy as fresh (states that the study was funded by the Frozen Food Foundation, with Barrett’s response)",
+        "url": "https://www.npr.org/sections/thesalt/2018/05/17/611693137/frozen-food-fan-as-sales-rise-studies-show-frozen-produce-is-as-healthy-as-fresh"
+      },
+      {
+        "label": "Bouzari A, Holstege D, Barrett DM, J Agric Food Chem 2015 —— Vitamin retention in eight fruits and vegetables: a comparison of refrigerated and frozen storage",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25526594/"
+      },
+      {
+        "label": "Bouzari A, Holstege D, Barrett DM, J Agric Food Chem 2015 —— Mineral, fiber, and total phenolic retention in eight fruits and vegetables",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25525668/"
+      },
+      {
+        "label": "British Heart Foundation (dietitian Tracy Parker) —— Frozen fruit and veg",
+        "url": "https://www.bhf.org.uk/informationsupport/heart-matters-magazine/nutrition/ask-the-expert/frozen-fruit-and-veg"
+      },
+      {
+        "label": "NHS —— 5 A Day: what counts",
+        "url": "https://www.nhs.uk/live-well/eat-well/5-a-day/5-a-day-what-counts/"
+      }
+    ]
+  },
   "film-silencer": {
     "belief": "Put a silencer on a gun and all you hear is a soft 'pfft' — nobody nearby can hear a thing",
     "truth": "A suppressor makes a gunshot quieter, not quiet; the shooter's ears are still in a range that can damage hearing.",

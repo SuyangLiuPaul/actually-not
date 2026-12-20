@@ -1,0 +1,370 @@
+[
+  {
+    "id": "film-asteroid-belt-dodging",
+    "category": "film",
+    "belief": "科幻电影里的小行星带密密麻麻全是石块，飞船只能左躲右闪才能穿过去",
+    "truth": "NASA 的说法是小行星带大部分是空的：直径 1 英里以上的小行星，平均间距约 190 万英里（约 306 万公里）；已有多艘探测器穿过它，没有一艘撞上过小行星。",
+    "detail": "NASA 黎明号（Dawn）任务的常见问答里，有一条专门回答「小行星之间平均相距多远」。答案是：直径 1 英里或更大的小行星，平均间距约 190 万英里，小行星带大部分是空的，小行星基本上各自孤立地绕太阳运行，彼此相遇很少见。同一页还提到，科幻作品里的小行星带常被画成大小不一的巨石，但实际间距要大得多。\n\nNASA 太阳系基础教材的第一章列出了穿越主小行星带的探测器：先驱者 10 号和 11 号、旅行者 1 号和 2 号、尤利西斯、伽利略（穿过两次）、卡西尼、新视野号和朱诺。页面还写道，这些探测器没有一艘因为撞上小行星而「发现」了小行星。\n\n190 万英里是针对 1 英里以上天体的平均间距估算，实际分布并不均匀。这里要纠正的是电影里那种「每秒钟都有石头擦着舷窗飞过」的画面。小行星带里确实有大量天体，只是空间太大了。",
+    "origin": "NASA 黎明号问答指出，小行星带在科幻作品里常被描绘成一片大小不等的巨石。银幕上要有惊险的飞行追逐，就得把石头挤到眼前；这类画面看多了，人们自然以为真实的小行星带就是那样。",
+    "instead": "看到电影里的飞船在小行星阵里穿梭，可以当成为了戏剧效果而压缩的空间。想想真实尺度：相邻两块 1 英里以上的石头平均隔着约 190 万英里，探测器穿过小行星带，更像在空旷的太空里赶路。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "NASA Science, Dawn FAQ —— What is the average distance between individual asteroids?（2010 年问答，页面 2024 年更新）",
+        "url": "https://science.nasa.gov/mission/dawn/faq/"
+      },
+      {
+        "label": "NASA Science, Basics of Space Flight, Chapter 1: The Solar System —— 穿越主小行星带的探测器名单",
+        "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter1-3/"
+      }
+    ],
+    "en": {
+      "belief": "In sci-fi films the asteroid belt is a dense field of rocks, and a spaceship has to weave and dodge to get through.",
+      "truth": "NASA says the asteroid belt is mostly empty space: asteroids a mile wide or more are on average about 1.9 million miles (roughly 3 million km) apart, and many spacecraft have crossed it without hitting one.",
+      "detail": "NASA's Dawn mission FAQ has an entry on the average distance between individual asteroids. Its answer: for asteroids 1 mile in diameter or larger it is about 1.9 million miles, the belt is mostly empty space, the asteroids orbit the Sun largely in isolation, and encounters among them are rare. The same page notes that science fiction often shows asteroid belts as boulders of many sizes, while the real distances are much larger.\n\nThe first chapter of NASA's Basics of Space Flight lists spacecraft that have crossed the main belt: Pioneer 10 and 11, Voyagers 1 and 2, Ulysses, Galileo (twice), Cassini, New Horizons and Juno. It adds that none of them ever 'discovered' an asteroid by colliding with it.\n\nThe 1.9 million miles is an average for bodies of 1 mile or more, and the real distribution is uneven. What this corrects is the film picture of rocks whizzing past the window every second. The belt does hold a huge number of bodies; the space around them is simply enormous.",
+      "origin": "The Dawn FAQ points out that science fiction often depicts asteroid belts as boulders of many sizes. A chase scene needs rocks close to the camera, and after enough of those scenes people assume the real belt looks the same.",
+      "instead": "When a film ship threads through a rock field, treat it as space squeezed for drama. For scale, two neighbouring 1-mile-plus asteroids are on average about 1.9 million miles apart, so a probe crossing the belt is mostly travelling through empty space.",
+      "sources": [
+        {
+          "label": "NASA Science, Dawn FAQ: What is the average distance between individual asteroids? (Q&A from 2010, page updated 2024)",
+          "url": "https://science.nasa.gov/mission/dawn/faq/"
+        },
+        {
+          "label": "NASA Science, Basics of Space Flight, Chapter 1: The Solar System: spacecraft that have crossed the main belt",
+          "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter1-3/"
+        }
+      ]
+    },
+    "scene": "three small grey rocks drifting far apart with one tiny red pebble"
+  },
+  {
+    "id": "film-eagle-scream-red-tailed-hawk",
+    "category": "film",
+    "belief": "白头海雕在空中会发出电影里那样高亢嘹亮的尖啸",
+    "truth": "影视里配给白头海雕的那声尖啸，通常是红尾鵟的叫声。白头海雕自己的声音更高、更轻，听起来像一串短促的轻笑。",
+    "detail": "美国国家奥杜邦学会（Audubon）的专栏作者 Nicholas Lund 在 2016 年写道：几乎每次银幕上出现白头海雕，配的都是红尾鵟那声令人心头一紧的尖叫，而白头海雕自己的叫声有点像憨憨的轻笑。\n\n美国密苏里州自然保护厅（MDC）2022 年的一篇科普也说：白头海雕的声音更轻、更高，所以好莱坞的剪辑师倾向于选红尾鵟更有力的叫声。结果是很多人对白头海雕到底怎么叫形成了错误印象。\n\n这并不意味着影视音效有什么恶意：它是一种常见的创作处理，只是观众容易当真。两家机构都没有给出是哪一部影片最先这样配音的。",
+    "origin": "据 MDC 的说法，是剪辑师觉得红尾鵟的叫声比真正的海雕更有气势，于是在画面里用它顶替；Audubon 则说这几乎成了银幕上的惯例。至于最早是哪一部作品开始这样配，目前没有查到可靠记载。",
+    "instead": "下次看到雄鹰盘旋配尖啸，可以想到那多半是红尾鵟的声音。想听白头海雕的真声，可以看保护机构公布的野外录音，比如 MDC 那篇文章里附的录音。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Nicholas Lund, Audubon, 2016-12-29 —— Birdist Rule #50: Learn to Live with Bird Errors in TV and Movies",
+        "url": "https://audubon.org/news/birdist-rule-50-learn-live-bird-errors-tv-and-movies"
+      },
+      {
+        "label": "Peg Craft, Missouri Department of Conservation, 2022-02-07 —— Hollywood's Voice of Choice",
+        "url": "https://mdc.mo.gov/blogs/discover-nature-notes/hollywoods-voice-choice-0"
+      }
+    ],
+    "en": {
+      "belief": "A bald eagle in flight lets out the loud, piercing scream you hear in films.",
+      "truth": "The scream dubbed over bald eagles on screen is usually a red-tailed hawk. A real bald eagle's voice is higher and softer, closer to a short, chuckling chatter.",
+      "detail": "Nicholas Lund wrote in Audubon in 2016 that nearly every time a bald eagle appears on screen, it is accompanied by the scream of a red-tailed hawk, and that bald eagles themselves have something like a dopey chuckle for a call.\n\nA 2022 note from the Missouri Department of Conservation says much the same: eagles have a softer, higher sound, so Hollywood editors tend to choose the stronger call of the red-tailed hawk, and as a result many people have the wrong impression of what bald eagles sound like.\n\nNothing sinister is going on; it is a common sound-design choice that viewers tend to take literally. Neither source says which film first used the swap, and this entry does not guess.",
+      "origin": "According to the Missouri Department of Conservation, editors prefer the hawk's stronger call to the eagle's real one. Audubon calls the swap close to a screen convention. No reliable record of the first film to do it has turned up.",
+      "instead": "When a soaring eagle comes with a scream, think of it as a red-tailed hawk's voice. To hear the real thing, listen to a wildlife agency's field recording, such as the one linked from the Missouri Department of Conservation article.",
+      "sources": [
+        {
+          "label": "Nicholas Lund, Audubon, 2016-12-29: Birdist Rule #50: Learn to Live with Bird Errors in TV and Movies",
+          "url": "https://audubon.org/news/birdist-rule-50-learn-live-bird-errors-tv-and-movies"
+        },
+        {
+          "label": "Peg Craft, Missouri Department of Conservation, 2022-02-07: Hollywood's Voice of Choice",
+          "url": "https://mdc.mo.gov/blogs/discover-nature-notes/hollywoods-voice-choice-0"
+        }
+      ]
+    },
+    "scene": "a furry-windscreen microphone floating beside one brown feather and a tiny red button"
+  },
+  {
+    "id": "why-airplane-wing-curved-top-equal-transit",
+    "category": "why",
+    "belief": "机翼上面鼓、下面平，空气要和下面的气流同时到达后缘，所以上面走得更远、跑得更快，飞机就被托起来了",
+    "truth": "NASA 把这套「等时间到达」说法列为流传最广的错误解释之一：上下表面一样长的机翼同样产生大量升力，倒着飞也能飞；升力来自机翼把空气向下偏转。",
+    "detail": "这个说法常被写进教科书和科普文：机翼上表面比下表面长，两股气流必须在后缘同时会合，所以上面的空气更快，压强更低。NASA 格伦研究中心的《航空入门指南》逐条指出它的问题：莱特兄弟用的翼型是薄的弯曲板，上下表面的距离完全相同，却能产生大量升力，所以「等时间」理论必然是错的；对称翼型同样产生大量升力，上表面与下表面一样长；这个理论也解释不了飞机为什么能倒飞；它预测的升力远小于实际观测到的升力。NASA 还写明，这是最广为流传的错误解释之一。\n\nNASA 给出的正面说法是牛顿第三定律：流过机翼的空气被机翼的形状和运动向下偏转，这是牛顿第三定律里的作用与反作用：机翼把空气往下推，空气把机翼往上托。\n\n需要说清楚的是，被否定的只是「上下必须同时到达」这一条推理。机翼的形状和运动当然起作用，NASA 的页面本身就说空气是被机翼的形状和运动偏转的。",
+    "origin": "NASA 格伦的页面把它称为「较长路径」理论或「等时间」理论，并说它是流传最广的错误解释之一。这一说法为何如此流行，页面没有交代；它最早出现在哪本书，目前也没有可靠记载。",
+    "instead": "想解释机翼为什么能托起飞机，可以说：机翼把迎面而来的空气向下推开，空气给机翼一个向上的反作用力。遇到「上面更长所以更快」的说法，可以想想莱特兄弟的薄弯板翼，上下一样长，一样能飞。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "NASA Glenn, Beginner's Guide to Aeronautics —— Lift（含莱特兄弟翼型与「equal transit 必然错误」）",
+        "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-3"
+      },
+      {
+        "label": "NASA Beginner's Guide to Aeronautics —— Equal Transit Theory Interactive",
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/equal-transit-theory-interactive/"
+      },
+      {
+        "label": "NASA Beginner's Guide to Aeronautics —— Application of Newton's Third Law: Action and Reaction",
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/application-of-newtons-third-law/"
+      }
+    ],
+    "en": {
+      "belief": "A wing is curved on top and flat underneath, so the air over the top must travel farther to meet the air below, which makes it faster, and that lifts the plane.",
+      "truth": "NASA lists this 'equal transit' story among the most widely circulated incorrect explanations of lift: a wing with equal top and bottom surfaces still lifts, planes fly upside down, and lift comes from the wing turning air downward.",
+      "detail": "The story appears in many textbooks and explainers: the wing's upper surface is longer than its lower surface, the air has to rejoin at the trailing edge at the same time, so the air on top is faster and at lower pressure. NASA Glenn's Beginner's Guide to Aeronautics takes it apart: the Wright brothers' wings were thin curved plates whose upper and lower surface distances are exactly the same, yet they create plenty of lift, so the equal-transit theory must be incorrect. A symmetric airfoil also generates plenty of lift with an upper surface the same length as the lower. The theory does not explain how airplanes can fly upside down, and the lift it predicts is much less than the observed lift. NASA calls it one of the most widely circulated, incorrect explanations.\n\nNASA's own account runs through Newton's third law: the air moving past the wing is deflected downward by the shape and motion of the wing, an action and reaction pair: the wing pushes the air down and the air pushes the wing up.\n\nTo be precise, only the claim that the two flows must arrive together is rejected. The wing's shape and motion matter; NASA's page itself says the air is deflected by them.",
+      "origin": "NASA Glenn's page labels it the 'Longer Path' or 'Equal Transit Time' theory and says it is one of the most widely circulated incorrect explanations. It does not say why it spread so well, and no first appearance in print has been found for this entry.",
+      "instead": "A fair short answer is that the wing pushes the oncoming air downward and the air pushes the wing up in return. If someone says the top is longer so the air is faster, point to the Wright brothers' thin curved wings: top and bottom distances equal, and they flew.",
+      "sources": [
+        {
+          "label": "NASA Glenn, Beginner's Guide to Aeronautics: Lift (Wright brothers' airfoils, 'equal transit' must be incorrect)",
+          "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-3"
+        },
+        {
+          "label": "NASA Beginner's Guide to Aeronautics: Equal Transit Theory Interactive",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/equal-transit-theory-interactive/"
+        },
+        {
+          "label": "NASA Beginner's Guide to Aeronautics: Application of Newton's Third Law: Action and Reaction",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/application-of-newtons-third-law/"
+        }
+      ]
+    },
+    "scene": "a pale wooden wing cross-section beside a folded paper plane with a red wingtip"
+  },
+  {
+    "id": "origin-nobel-no-math-prize-affair",
+    "category": "origin",
+    "belief": "诺贝尔没设数学奖，是因为他的妻子和数学家有了私情",
+    "truth": "这个桃色故事找不到任何证据，诺贝尔一生未婚；遗嘱没有解释为什么没设数学奖，较可信的推测是他不看重数学的实用价值。",
+    "detail": "故事有好几个版本：诺贝尔的妻子、情人或被拒绝的求婚对象，和瑞典数学家米塔-列夫勒（Gösta Mittag-Leffler）有了私情，诺贝尔一怒之下不给数学设奖；有的版本把女主角换成女数学家柯瓦列夫斯卡娅（Sofia Kovalevskaya）。滑铁卢大学的数学常见问题集把这类说法称为「最常见而且没有根据的理由」，并写明：没有历史证据支持这个故事，因为诺贝尔从未结婚；他确实有过一位维也纳的情人，名叫索菲·赫斯（Sophie Hess）。英文维基的「诺贝尔奖争议」条目同样写道，配偶出轨的说法已被驳斥，「诺贝尔从未结婚」。\n\n那为什么没有数学奖？遗嘱没有说明理由，能找到的只是推测。滑铁卢大学的常见问题集提出两点：诺贝尔不太在意数学，而且当时数学被看作不能直接造福人类的学问（遗嘱要求奖励「对人类贡献最大」的成就）；另外，瑞典国王奥斯卡二世此前已设立过面向数学家的奖，维基的条目也把这一点列为原因之一。德国的 Spektrum 科学博客还提到，诺贝尔和米塔-列夫勒彼此并不投缘，在柯瓦列夫斯卡娅教授职位的争执中有过不愉快，所以个人恩怨也是被人讨论的因素之一，但这仍属推测。\n\n数学界后来有了自己的最高荣誉：菲尔兹奖和 2003 年起颁发的阿贝尔奖。",
+    "origin": "这个故事流传出妻子、情人、求婚被拒、女数学家等多个版本，Spektrum 的博客说法国版把矛头指向「诺贝尔的妻子」。到底是谁最先编出来的，目前没有可靠记录。",
+    "instead": "可以说：「诺贝尔遗嘱没有解释为什么没设数学奖，流行的桃色传闻找不到证据，他本人也从未结婚；常见的推测是他不看重数学的实用价值，而且瑞典已有国王设的数学奖。」",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "University of Waterloo (A. López-Ortiz), Math FAQ —— Why is there no Nobel in mathematics?（诺贝尔从未结婚；情人 Sophie Hess；奥斯卡二世的数学奖）",
+        "url": "https://cs.uwaterloo.ca/~alopez-o/math-faq/mathtext/node21.html"
+      },
+      {
+        "label": "Wikipedia —— Nobel Prize controversies（配偶出轨说已被驳斥；较可能的原因）",
+        "url": "https://en.wikipedia.org/wiki/Nobel_Prize_controversies"
+      },
+      {
+        "label": "Spektrum SciLogs（Heidelberg Laureate Forum）—— No Nobel Prize for Mathematics? Is it Kovalevskaya’s Fault?",
+        "url": "https://scilogs.spektrum.de/hlf/?p=2912"
+      }
+    ],
+    "en": {
+      "belief": "Alfred Nobel left out mathematics because his wife had an affair with a mathematician.",
+      "truth": "No evidence supports the love-triangle story, and Nobel never married. His will does not explain why there is no maths prize; the likelier guess is that he did not value mathematics for its practical benefit.",
+      "detail": "The story comes in several versions: Nobel's wife, mistress or rejected proposal went to the Swedish mathematician Gösta Mittag-Leffler, and an angry Nobel then refused to fund a maths prize. Some versions swap in the mathematician Sofia Kovalevskaya. The University of Waterloo's maths FAQ calls this one of the most common and unfounded reasons given, and says there is no historical evidence for it: Nobel was never married. He did have a Viennese mistress named Sophie Hess. The English Wikipedia article on Nobel Prize controversies likewise says the spouse-affair story has been debunked because Nobel never married.\n\nSo why is there no maths prize? The will gives no reason, and what exists is conjecture. The Waterloo FAQ offers two points: Nobel did not care much for mathematics, and the subject was not regarded as a practical science from which humanity could benefit; and a well-known prize for mathematicians, funded by King Oscar II, already existed. Wikipedia lists the same two points. A Spektrum science blog adds that Nobel and Mittag-Leffler did not get along and had testy exchanges during the dispute over Kovalevskaya's professorship, so personal friction is discussed as a factor too, but that remains speculation.\n\nMathematics later got its own top honours: the Fields Medal and, since 2003, the Abel Prize.",
+      "origin": "The tale circulates as wife, mistress, rejected proposal or a female mathematician; the Spektrum blog says the French version blames Nobel's wife. Who first made it up is not recorded in any reliable source this site found.",
+      "instead": "You can say: Nobel's will gives no reason for omitting mathematics, the popular love-triangle story has no evidence and he never married; the usual guesses are that he saw little practical value in mathematics and that Sweden already had a king-sponsored maths prize.",
+      "sources": [
+        {
+          "label": "University of Waterloo (A. López-Ortiz), Math FAQ — Why is there no Nobel in mathematics? (Nobel never married; mistress Sophie Hess; Oscar II's maths prize)",
+          "url": "https://cs.uwaterloo.ca/~alopez-o/math-faq/mathtext/node21.html"
+        },
+        {
+          "label": "Wikipedia — Nobel Prize controversies (spouse-affair story debunked; likelier reasons)",
+          "url": "https://en.wikipedia.org/wiki/Nobel_Prize_controversies"
+        },
+        {
+          "label": "Spektrum SciLogs (Heidelberg Laureate Forum) — No Nobel Prize for Mathematics? Is it Kovalevskaya’s Fault?",
+          "url": "https://scilogs.spektrum.de/hlf/?p=2912"
+        }
+      ]
+    },
+    "scene": "a plain blank gold medallion with no portrait and no engraving, floating above five blank envelopes, one with a tiny red seal"
+  },
+  {
+    "id": "origin-tomato-courthouse-johnson",
+    "category": "origin",
+    "belief": "1820 年，约翰逊上校在新泽西塞勒姆的法院台阶上当众吃下番茄，证明它无毒，美国人这才敢吃",
+    "truth": "这场当众吃番茄的壮举找不到同时代的记录；一位食物史学者翻遍塞勒姆的旧报纸和文献，没有发现这件事，故事最早见于 20 世纪三四十年代的文字。",
+    "detail": "食物史学者安德鲁·史密斯（Andrew F. Smith）1982 年读到这个故事时，发现它出现在百科全书、书籍、学术期刊乃至《科学美国人》里，细节各有不同，却没有一个给出一手资料。他随后去塞勒姆查了旧报纸、19 世纪的本地著作、数百篇杂志和农业期刊文章、回忆录和书信。他写道：罗伯特·吉本·约翰逊确实是当地名人，留下了大量文字，但「没有发现任何这类番茄事件的证据」。\n\n故事的传播链也能看出痕迹。《国家地理》的文章说它在 1937 年由当地邮政局长西克勒（Joseph Sickler）写进一本塞勒姆郡历史书；英文维基接着写出后面的链条：西克勒把这段轶事讲给作家怀尔兹（Harry Emerson Wildes），后者 1940 年写进《The Delaware》；1946 年霍尔布鲁克（Stewart Holbrook）的《Lost Men of American History》又加上了对白；1949 年 CBS 广播节目《You Are There》在西克勒担任顾问下再现了这一幕。\n\n需要留余地的地方：约翰逊确实种番茄，史密斯也承认他的种植可能影响过邻居。番茄在欧洲和中南美洲早就被当作食物，也有许多别处的类似「吃给大家看」的故事。这里的结论是「没有证据」，比「证明那天什么都没发生」弱；塞勒姆郡历史学会的负责人也只说故事「可能有不少半真半假的成分」。",
+    "origin": "故事在 20 世纪中叶经地方史书、作家的书和 1949 年的广播剧重演而广为人知，此后的百科和报刊不断转抄，史密斯把这种现象称为「fakelore」（伪民俗）经反复转述变成全国性传说。",
+    "instead": "可以说：「有个流传很广的故事，说约翰逊 1820 年在法院台阶上吃番茄，但没有同时代的记录，最早的文字出现在一个多世纪之后。」讲番茄被误以为有毒的历史，可以另找有出处的记载。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Andrew F. Smith, University of Illinois Press 博客 —— Following a Hunch about Tomatoes（亲述查证经过：没有发现任何这类事件的证据）",
+        "url": "https://www.press.uillinois.edu/wordpress/following-a-hunch-about-tomatoes-by-andrew-f-smith/"
+      },
+      {
+        "label": "National Geographic —— Sinful. Poisonous. Stinky? How tomatoes overcame their wicked reputation（无记录；1937 年首见；1949 广播）",
+        "url": "https://www.nationalgeographic.com/history/article/tomato-history-salem-new-jersey"
+      },
+      {
+        "label": "Wikipedia —— Robert Gibbon Johnson（西克勒、怀尔兹 1940、霍尔布鲁克 1946、CBS 1949）",
+        "url": "https://en.wikipedia.org/wiki/Robert_Gibbon_Johnson"
+      }
+    ],
+    "en": {
+      "belief": "In 1820 Colonel Johnson ate a tomato on the courthouse steps in Salem, New Jersey, proving it was not poisonous and persuading Americans to eat them.",
+      "truth": "No record from the time shows this stunt. A historian combed Salem's old newspapers and documents and found nothing, and the story first appears in print in the 1930s and 1940s.",
+      "detail": "When the food historian Andrew F. Smith came across the story in 1982, he found it in encyclopedias, books, academic journals and even Scientific American. Details varied, but none offered primary-source evidence. He then went to Salem and examined old newspapers, nineteenth-century local books, hundreds of magazine and agricultural-journal articles, memoirs and letters. Robert Gibbon Johnson was a prominent local figure about whom much had been written, Smith says, yet he found no evidence that any such tomato incident ever occurred.\n\nThe story's trail can be followed. National Geographic says it first appeared in 1937, when Salem's postmaster Joseph Sickler put it in a book on Salem County history. English Wikipedia carries the chain on from there: Sickler told it to the writer Harry Emerson Wildes, who published it in The Delaware in 1940; Stewart Holbrook added dialogue in Lost Men of American History in 1946, and CBS radio's You Are There re-enacted it in 1949 with Sickler as consultant.\n\nSome room is left. Johnson did grow tomatoes, and Smith allows that his growing may have encouraged neighbours. Tomatoes were already eaten in Europe and Central and South America, and many other places tell similar eat-it-in-public tales. The conclusion is 'no evidence', which is weaker than proof that nothing happened; the Salem County Historical Society's director says only that the story may have a lot of half-truths.",
+      "origin": "The story spread in the mid-twentieth century through a local history book, a popular writer's book and a 1949 radio re-enactment, then was copied by encyclopedias and newspapers. Smith calls this fakelore turned national lore through repetition.",
+      "instead": "You can say: a popular story has Johnson eating a tomato on the courthouse steps in 1820, but there is no contemporary record and the earliest written version appears more than a century later. For the real history of tomato fears, look for sourced accounts.",
+      "sources": [
+        {
+          "label": "Andrew F. Smith, University of Illinois Press blog — Following a Hunch about Tomatoes (first-hand account: no evidence of any such incident)",
+          "url": "https://www.press.uillinois.edu/wordpress/following-a-hunch-about-tomatoes-by-andrew-f-smith/"
+        },
+        {
+          "label": "National Geographic — Sinful. Poisonous. Stinky? How tomatoes overcame their wicked reputation (no record; first appears 1937; 1949 radio)",
+          "url": "https://www.nationalgeographic.com/history/article/tomato-history-salem-new-jersey"
+        },
+        {
+          "label": "Wikipedia — Robert Gibbon Johnson (Sickler, Wildes 1940, Holbrook 1946, CBS 1949)",
+          "url": "https://en.wikipedia.org/wiki/Robert_Gibbon_Johnson"
+        }
+      ]
+    },
+    "scene": "single small red tomato floating beside a plain silver fork and green leaves"
+  },
+  {
+    "id": "quote-wilde-be-yourself-everyone-else-taken",
+    "category": "quote",
+    "belief": "「做你自己，因为别人都已经有人做了。」——奥斯卡·王尔德",
+    "truth": "找不到王尔德说过这句话的证据；Quote Investigator 查到的最早逐字吻合的记录，是 1999 年 12 月网络新闻组里一条没有署名的帖子。",
+    "detail": "这句话（英文：Be yourself; everyone else is already taken）在海报、贺卡和社交网络上几乎都署着王尔德的名字。Quote Investigator 的结论是：没有实质证据表明王尔德说过；它也不在拉尔夫·凯斯（Ralph Keyes）编的王尔德语录集《The Wit & Wisdom of Oscar Wilde》里。\n\n能查到的时间线要晚得多：1999 年 12 月 27 日，一个新闻组帖子的末尾附着这句话，加了引号，没有署名，这是目前找到的最早逐字吻合；2000 年 9 月，美国一家连锁五金店 Menards 的广告插页在多家报纸上印出了这句话（措辞略有不同），同样没有署名；2000 年 9 月的一个网页和 2001 年 4 月的另一条新闻组帖子，把它归给一位名叫 Gilbert Perreira 的人，网页的日期不易核实；后来又有版本被安在别的名人名下。维基语录（Wikiquote）也把它放在王尔德的「误引」栏。\n\n王尔德自己写过的相关想法，方向几乎相反。《道林·格雷的画像》（1890）里亨利勋爵说：「Being natural is simply a pose, and the most irritating pose I know」（做自然的自己不过是一种姿态，而且是我所知最令人恼火的姿态）。他在狱中写的《狱中记》（1905 年出版）里有一句：「Most people are other people」。这里的结论是「查无出处」，不排除有人在更早的资料里找到，所以证据强度只能标为有限。",
+    "origin": "目前能找到的最早逐字记录出现在 1999—2001 年的网络帖子和广告插页里，都没有提到王尔德；后来才被署上他的名字。署名王尔德究竟始于何时，上述资料没有给出确切年份。",
+    "instead": "引用时可以写「网上流传的一句话」，不署名。想引王尔德本人的话，可以用《狱中记》里那句「Most people are other people」，并注明出处。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Quote Investigator —— Quote Origin: Be Yourself. Everyone Else Is Already Taken",
+        "url": "https://quoteinvestigator.com/2014/01/20/be-yourself/"
+      },
+      {
+        "label": "Wikiquote —— Oscar Wilde（「Misattributed」栏）",
+        "url": "https://en.wikiquote.org/wiki/Oscar_Wilde"
+      }
+    ],
+    "en": {
+      "belief": "\"Be yourself; everyone else is already taken.\" — Oscar Wilde",
+      "truth": "No evidence shows Wilde said it. The earliest verbatim match Quote Investigator found is an unattributed newsgroup post from December 1999.",
+      "detail": "The line appears on posters, cards and social media almost always under Wilde's name. Quote Investigator concludes there is no substantive evidence that Wilde said it, and it is absent from Ralph Keyes's collection The Wit & Wisdom of Oscar Wilde.\n\nThe documented timeline is much later. On 27 December 1999 a newsgroup post carried the line in quotation marks with no attribution, the earliest exact match found. In September 2000 an insert for the US hardware chain Menards printed it in several newspapers (with slightly different wording), again without a name. A web page dated September 2000 and a newsgroup post of April 2001 credit it to a person named Gilbert Perreira, though the web page's date is hard to verify. Later versions were pinned on other celebrities. Wikiquote also lists it among Wilde's misattributed sayings.\n\nWilde's own related thoughts point nearly the opposite way. In The Picture of Dorian Gray (1890) Lord Henry says: \"Being natural is simply a pose, and the most irritating pose I know.\" In De Profundis, written in prison and published in 1905, he writes: \"Most people are other people.\" The finding here is 'no source found', so confidence is limited: an earlier source could still turn up.",
+      "origin": "The earliest verbatim records appear in 1999 to 2001 in online posts and an advertising insert, none naming Wilde; his name was attached later. The sources give no firm year for when the Wilde attribution began.",
+      "instead": "Quote it as 'a line that circulates online' without a name. To quote Wilde himself, use the line from De Profundis, 'Most people are other people', and cite it.",
+      "sources": [
+        {
+          "label": "Quote Investigator — Quote Origin: Be Yourself. Everyone Else Is Already Taken",
+          "url": "https://quoteinvestigator.com/2014/01/20/be-yourself/"
+        },
+        {
+          "label": "Wikiquote — Oscar Wilde (Misattributed section)",
+          "url": "https://en.wikiquote.org/wiki/Oscar_Wilde"
+        }
+      ]
+    },
+    "scene": "empty oval picture frame with a single tiny red ribbon bow, floating"
+  },
+  {
+    "id": "post-exercise-stretch-soreness",
+    "category": "move",
+    "belief": "运动完一定要拉伸、放松一下，不然第二天肯定更酸",
+    "truth": "随机试验的汇总结果显示，运动前后拉伸都没有带来有临床意义的酸痛减轻；整理活动对酸痛的帮助同样有限。",
+    "detail": "运动后一两天出现的肌肉酸痛，学名叫延迟性肌肉酸痛（DOMS）。Cochrane 系统综述汇总了 12 项随机或半随机研究：运动后拉伸在运动后一天平均只把酸痛减轻约 1 分（满分 100 分，95% 置信区间 -6.88 到 4.79，跨过了零，也就是看不出差别）。唯一一项 2377 人的大型现场试验里，运动前后都拉伸，一周内最高酸痛平均低 4 分，统计上显著，但作者认为这个幅度非常小。作者的结论是，不论在运动前、后还是前后都做，拉伸都没有带来有临床意义的酸痛减轻。\n\n2021 年的另一篇系统综述与荟萃分析只收运动后拉伸的随机对照试验：10 项研究、229 名参与者，与静坐休息相比，24、48、72 小时的酸痛都没有可检出的差异。作者同时提醒，研究样本小、约七成存在较高偏倚风险，证据可信度很低，所以结论只能说「没有证据支持」，还不能说「已经证明无效」。\n\n关于「慢走、慢骑」之类的整理活动，2018 年一篇叙述性综述的结论是：大多数证据显示它不会明显减轻肌肉酸痛，也没有显示能预防损伤，但对心率、呼吸恢复可能有些好处。要说清的是，这些试验量的是运动之后半天到三天里的酸痛评分，不是拉伸当下的感觉——拉的时候觉得舒服、放松，和第二天酸不酸是两件事。拉伸本身还有改善关节活动度等别的用处，这里只讨论「防酸痛」这一件事。",
+    "origin": "体育课和健身房几十年的收操习惯，加上一个顺口的直觉：肌肉用狠了，就该把它「拉开、揉松」，乳酸别堆着。这些做法让人运动后感觉舒服，于是人们把「感觉舒服」当成了「真的在预防酸痛」。",
+    "instead": "想拉伸、想慢走几分钟，可以照常做，它们让人放松，也有别的用处；只是别指望它能决定第二天酸不酸。酸痛多来自不习惯的动作或强度，循序渐进地加量更靠谱。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Herbert RD, de Noronha M, Kamper SJ, Cochrane Database Syst Rev 2011 —— Stretching to prevent or reduce muscle soreness after exercise",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21735398/"
+      },
+      {
+        "label": "Afonso J et al., Front Physiol 2021 —— 运动后拉伸对力量、活动度与延迟性肌肉酸痛恢复的系统综述与荟萃分析",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34025459/"
+      },
+      {
+        "label": "Van Hooren B, Peake JM, Sports Med 2018 —— Do We Need a Cool-Down After Exercise?（叙述性综述）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29663142/"
+      }
+    ],
+    "en": {
+      "belief": "After a workout you must stretch and cool down, or you will be much sorer tomorrow",
+      "truth": "Pooled randomised trials find no clinically important drop in soreness from stretching before or after exercise, and cool-downs show little benefit for soreness either.",
+      "detail": "The achy feeling that peaks a day or two after unaccustomed exercise is called delayed-onset muscle soreness (DOMS). A Cochrane systematic review pooled 12 randomised or quasi-randomised studies. One day after exercise, post-exercise stretching lowered soreness by about 1 point on a 100-point scale on average (95% CI -6.88 to 4.79, which spans zero, so no detectable difference). The one large field trial, with 2,377 participants, stretched people both before and after exercise and found peak soreness over a week about 4 points lower. That was statistically significant, but the authors called it very small. Their conclusion: stretching before, after, or both does not produce clinically important reductions in DOMS in healthy adults.\n\nA 2021 systematic review and meta-analysis looked only at post-exercise stretching in randomised trials: 10 studies, 229 participants. Compared with resting passively, there was no detectable difference in soreness at 24, 48 or 72 hours. The authors also warn that the studies were small, about 70% had a high risk of bias and confidence in the evidence was very low, so the fair reading is 'no evidence it helps', which is weaker than 'proven useless'.\n\nFor active cool-downs such as easy walking or cycling, a 2018 narrative review concluded that most evidence shows no meaningful reduction in muscle soreness and no clear injury prevention, though they may help heart rate and breathing settle. One thing worth separating: these trials measured soreness ratings over the half day to three days after exercise, not how a stretch feels at the time. Feeling loose and comfortable during a stretch is a different thing from how sore the next day is. Stretching has other uses, such as improving range of motion; this entry covers only the claim that it prevents soreness.",
+      "origin": "Gym classes and fitness routines have long ended with a cool-down, backed by an easy intuition: muscles worked hard should be 'stretched out' and 'loosened'. The routine feels good afterwards, and that good feeling got mistaken for proof that it prevents soreness.",
+      "instead": "If you like to stretch or walk for a few minutes afterwards, keep doing it, because it feels pleasant and has other uses. Just do not expect it to decide how sore you are tomorrow. Soreness mostly follows unfamiliar movements or sudden jumps in intensity, so building up gradually is the more reliable lever.",
+      "sources": [
+        {
+          "label": "Herbert RD, de Noronha M, Kamper SJ, Cochrane Database Syst Rev 2011 —— Stretching to prevent or reduce muscle soreness after exercise",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21735398/"
+        },
+        {
+          "label": "Afonso J et al., Front Physiol 2021 —— Post-exercise stretching and recovery of strength, range of motion and DOMS: systematic review and meta-analysis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34025459/"
+        },
+        {
+          "label": "Van Hooren B, Peake JM, Sports Med 2018 —— Do We Need a Cool-Down After Exercise? (narrative review)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29663142/"
+        }
+      ]
+    },
+    "scene": "plain unbranded running shoes with no logos and a rolled exercise mat beside a small red towel"
+  },
+  {
+    "id": "frozen-vegetables-less-nutritious",
+    "category": "eat",
+    "belief": "冷冻蔬菜早就没营养了，只有新鲜的才算数",
+    "truth": "在对比实验里，冷冻蔬果的维生素和矿物质与新鲜的大体相当，有些指标冷冻的还更高。",
+    "detail": "美国加州大学戴维斯分校的研究者挑了玉米、胡萝卜、西兰花、菠菜、青豌豆、四季豆、草莓和蓝莓 8 种蔬果，同一批收获后一半冷冻、一半冷藏保鲜，各在三个储存时间点测定。维生素方面：维生素 C 在 8 种里有 5 种没有显著差异，其余 3 种冷冻的更高；核黄素多数没有差异；α-生育酚 3 种冷冻的更高，其余没有差异。作者的总结是冷冻品的维生素含量与新鲜品相当，偶尔更高。矿物质、膳食纤维和总酚方面，多数品种冷冻与新鲜没有显著差异。\n\n要留余地的有两点。第一，β-胡萝卜素并非全部保住，豌豆和胡萝卜冷冻后偏低，有的降幅很大。第二，这项研究由美国冷冻食品基金会（Frozen Food Foundation，美国冷冻食品协会下属）资助；主持人巴雷特对 NPR 说，基金会没有干预研究设计，试验方案、分析方法和结果解读都由她决定。读者可以自行掂量这一层。第三，这是一项实验室研究，只看了这 8 种蔬果和部分营养素，不等于所有冷冻食品都一样；另外，加了酱料、盐或糖的冷冻混合品，要另当别论。\n\n英国心脏基金会的营养师也表示，冷冻蔬果与新鲜的差别很小，有时冷冻的甚至更有营养，原因是采收后很快就冷冻保存；英国 NHS 也把冷冻蔬果算进「每天 5 份」。",
+    "origin": "「新鲜的才是好的」是一条很自然的直觉：冷冻听起来像是加工、保存、放了很久。再加上超市里「新鲜」摆在最显眼的位置，人们便默认冷冻是退而求其次的选择。",
+    "instead": "冷冻蔬果可以放心当日常选择，买时挑没有额外加盐、加糖、加酱料的。烹调方式（比如煮得太久）对营养的影响，对新鲜和冷冻的蔬菜都一样。",
+    "stakes": "wasteful",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Allison Aubrey, NPR The Salt, 2018-05-17 —— 冷冻蔬果与新鲜同样有营养（文中写明该研究由冷冻食品基金会资助，以及巴雷特对此的回应）",
+        "url": "https://www.npr.org/sections/thesalt/2018/05/17/611693137/frozen-food-fan-as-sales-rise-studies-show-frozen-produce-is-as-healthy-as-fresh"
+      },
+      {
+        "label": "Bouzari A, Holstege D, Barrett DM, J Agric Food Chem 2015 —— Vitamin retention in eight fruits and vegetables: a comparison of refrigerated and frozen storage",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25526594/"
+      },
+      {
+        "label": "Bouzari A, Holstege D, Barrett DM, J Agric Food Chem 2015 —— Mineral, fiber, and total phenolic retention in eight fruits and vegetables",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25525668/"
+      },
+      {
+        "label": "British Heart Foundation（营养师 Tracy Parker）—— Frozen fruit and veg",
+        "url": "https://www.bhf.org.uk/informationsupport/heart-matters-magazine/nutrition/ask-the-expert/frozen-fruit-and-veg"
+      },
+      {
+        "label": "NHS —— 5 A Day: what counts",
+        "url": "https://www.nhs.uk/live-well/eat-well/5-a-day/5-a-day-what-counts/"
+      }
+    ],
+    "en": {
+      "belief": "Frozen vegetables have lost their nutrition, only fresh ones count",
+      "truth": "In a head-to-head experiment, frozen produce had vitamin and mineral levels broadly similar to fresh, and some measures were higher in the frozen samples.",
+      "detail": "Food scientists at the University of California, Davis took eight crops (corn, carrots, broccoli, spinach, peas, green beans, strawberries and blueberries), split each harvest into a refrigerated batch and a frozen batch, and measured nutrients at three storage times. For vitamins, vitamin C showed no significant difference in five of the eight, and was higher in frozen samples for the other three. Riboflavin mostly did not differ, and alpha-tocopherol was higher in frozen samples for three crops and similar for the rest. The authors concluded that vitamin content of the frozen produce was comparable to, and occasionally higher than, the fresh. For minerals, fibre and total phenolics, most crops showed no significant difference.\n\nTwo caveats matter. Beta-carotene was not always preserved: peas and carrots were lower after freezing, and in some the drop was large. The work was funded by the Frozen Food Foundation, part of the American Frozen Food Institute; Barrett, who led it, told NPR that the foundation did not dictate the study, and that she designed it, chose the analytical methods and interpreted the results. Readers can weigh that for themselves. And this is a laboratory study of eight crops and a set of nutrients, so it cannot speak for every frozen product. Frozen mixes with added sauce, salt or sugar are a different matter.\n\nA dietitian at the British Heart Foundation likewise says there is very little difference, and sometimes frozen can be more nutritious because it is preserved shortly after harvest. The NHS counts frozen fruit and vegetables towards 5 A Day.",
+      "origin": "'Fresh is best' is a natural instinct. Freezing sounds like processing and long storage, and supermarkets put 'fresh' front and centre, so frozen gets treated as the second-best option.",
+      "instead": "Frozen vegetables and fruit are a sound everyday choice. Pick plain bags without added salt, sugar or sauce. Overcooking trims nutrients from fresh and frozen vegetables alike.",
+      "sources": [
+        {
+          "label": "Allison Aubrey, NPR The Salt, 2018-05-17 — frozen produce is as healthy as fresh (states that the study was funded by the Frozen Food Foundation, with Barrett’s response)",
+          "url": "https://www.npr.org/sections/thesalt/2018/05/17/611693137/frozen-food-fan-as-sales-rise-studies-show-frozen-produce-is-as-healthy-as-fresh"
+        },
+        {
+          "label": "Bouzari A, Holstege D, Barrett DM, J Agric Food Chem 2015 —— Vitamin retention in eight fruits and vegetables: a comparison of refrigerated and frozen storage",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25526594/"
+        },
+        {
+          "label": "Bouzari A, Holstege D, Barrett DM, J Agric Food Chem 2015 —— Mineral, fiber, and total phenolic retention in eight fruits and vegetables",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25525668/"
+        },
+        {
+          "label": "British Heart Foundation (dietitian Tracy Parker) —— Frozen fruit and veg",
+          "url": "https://www.bhf.org.uk/informationsupport/heart-matters-magazine/nutrition/ask-the-expert/frozen-fruit-and-veg"
+        },
+        {
+          "label": "NHS —— 5 A Day: what counts",
+          "url": "https://www.nhs.uk/live-well/eat-well/5-a-day/5-a-day-what-counts/"
+        }
+      ]
+    },
+    "scene": "a frosty plain glass bowl of green peas with one small red cherry"
+  }
+]

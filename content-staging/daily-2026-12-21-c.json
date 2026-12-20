@@ -1,0 +1,146 @@
+[
+  {
+    "id": "post-exercise-stretch-soreness",
+    "category": "move",
+    "belief": "运动完一定要拉伸、放松一下，不然第二天肯定更酸",
+    "truth": "随机试验的汇总结果显示，运动前后拉伸都没有带来有临床意义的酸痛减轻；整理活动对酸痛的帮助同样有限。",
+    "detail": "运动后一两天出现的肌肉酸痛，学名叫延迟性肌肉酸痛（DOMS）。Cochrane 系统综述汇总了 12 项随机或半随机研究：运动后拉伸在运动后一天平均只把酸痛减轻约 1 分（满分 100 分，95% 置信区间 -6.88 到 4.79，跨过了零，也就是看不出差别）。唯一一项 2377 人的大型现场试验里，运动前后都拉伸，一周内最高酸痛平均低 4 分，统计上显著，但作者认为这个幅度非常小。作者的结论是，不论在运动前、后还是前后都做，拉伸都没有带来有临床意义的酸痛减轻。\n\n2021 年的另一篇系统综述与荟萃分析只收运动后拉伸的随机对照试验：10 项研究、229 名参与者，与静坐休息相比，24、48、72 小时的酸痛都没有可检出的差异。作者同时提醒，研究样本小、约七成存在较高偏倚风险，证据可信度很低，所以结论只能说「没有证据支持」，还不能说「已经证明无效」。\n\n关于「慢走、慢骑」之类的整理活动，2018 年一篇叙述性综述的结论是：大多数证据显示它不会明显减轻肌肉酸痛，也没有显示能预防损伤，但对心率、呼吸恢复可能有些好处。拉伸本身还有改善关节活动度等别的用处，这里只讨论「防酸痛」这一件事。",
+    "origin": "体育课和健身房几十年的收操习惯，加上一个顺口的直觉：肌肉用狠了，就该把它「拉开、揉松」，乳酸别堆着。这些做法让人运动后感觉舒服，于是人们把「感觉舒服」当成了「真的在预防酸痛」。",
+    "instead": "想拉伸、想慢走几分钟，可以照常做，它们让人放松，也有别的用处；只是别指望它能决定第二天酸不酸。酸痛多来自不习惯的动作或强度，循序渐进地加量更靠谱。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Herbert RD, de Noronha M, Kamper SJ, Cochrane Database Syst Rev 2011 —— Stretching to prevent or reduce muscle soreness after exercise",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21735398/"
+      },
+      {
+        "label": "Afonso J et al., Front Physiol 2021 —— 运动后拉伸对力量、活动度与延迟性肌肉酸痛恢复的系统综述与荟萃分析",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34025459/"
+      },
+      {
+        "label": "Van Hooren B, Peake JM, Sports Med 2018 —— Do We Need a Cool-Down After Exercise?（叙述性综述）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29663142/"
+      }
+    ],
+    "en": {
+      "belief": "After a workout you must stretch and cool down, or you will be much sorer tomorrow",
+      "truth": "Pooled randomised trials find no clinically important drop in soreness from stretching before or after exercise, and cool-downs show little benefit for soreness either.",
+      "detail": "The achy feeling that peaks a day or two after unaccustomed exercise is called delayed-onset muscle soreness (DOMS). A Cochrane systematic review pooled 12 randomised or quasi-randomised studies. One day after exercise, post-exercise stretching lowered soreness by about 1 point on a 100-point scale on average (95% CI -6.88 to 4.79, which spans zero, so no detectable difference). The one large field trial, with 2,377 participants, stretched people both before and after exercise and found peak soreness over a week about 4 points lower. That was statistically significant, but the authors called it very small. Their conclusion: stretching before, after, or both does not produce clinically important reductions in DOMS in healthy adults.\n\nA 2021 systematic review and meta-analysis looked only at post-exercise stretching in randomised trials: 10 studies, 229 participants. Compared with resting passively, there was no detectable difference in soreness at 24, 48 or 72 hours. The authors also warn that the studies were small, about 70% had a high risk of bias and confidence in the evidence was very low, so the fair reading is 'no evidence it helps', which is weaker than 'proven useless'.\n\nFor active cool-downs such as easy walking or cycling, a 2018 narrative review concluded that most evidence shows no meaningful reduction in muscle soreness and no clear injury prevention, though they may help heart rate and breathing settle. Stretching has other uses, such as joint range of motion; this entry covers only the claim that it prevents soreness.",
+      "origin": "Gym classes and fitness routines have long ended with a cool-down, backed by an easy intuition: muscles worked hard should be 'stretched out' and 'loosened'. The routine feels good afterwards, and that good feeling got mistaken for proof that it prevents soreness.",
+      "instead": "If you like to stretch or walk for a few minutes afterwards, keep doing it, because it feels pleasant and has other uses. Just do not expect it to decide how sore you are tomorrow. Soreness mostly follows unfamiliar movements or sudden jumps in intensity, so building up gradually is the more reliable lever.",
+      "sources": [
+        {
+          "label": "Herbert RD, de Noronha M, Kamper SJ, Cochrane Database Syst Rev 2011 —— Stretching to prevent or reduce muscle soreness after exercise",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21735398/"
+        },
+        {
+          "label": "Afonso J et al., Front Physiol 2021 —— Post-exercise stretching and recovery of strength, range of motion and DOMS: systematic review and meta-analysis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34025459/"
+        },
+        {
+          "label": "Van Hooren B, Peake JM, Sports Med 2018 —— Do We Need a Cool-Down After Exercise? (narrative review)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29663142/"
+        }
+      ]
+    },
+    "scene": "plain running shoes and a rolled exercise mat beside a small red towel",
+    "verification": "打开并核对：(1) PubMed efetch 21735398 = Cochrane CD004577.pub3（2011）。原文：12 studies；一项 2377 人（1220 拉伸）；pre-exercise MD -0.52 (-11.30 to 10.26)；post-exercise 一天 MD -1.04 (-6.88 to 4.79)，4 项研究；前后都拉伸一周峰值酸痛 MD -3.80 (-5.17 to -2.43)『statistically significant, but very small』；结论『does not produce clinically important reductions in DOMS in healthy adults』；质量 low to moderate，均为中高偏倚。XML 的 CommentsCorrections 只有 UpdateOf（2007 pub2）与 CommentIn（BJSM 评论），无 Update in；检索 Herbert RD 仅 2007/2011 两版，pub3 为最新。PubMed 网页被要求 cookie 无法渲染，以 efetch 为准；Cochrane 官网 403。(2) PubMed 34025459 Afonso 2021 Front Physiol：17050 条记录、11 项 RCT、10 项入荟萃、n=229；对 24/48/72h DOMS ES -0.09 至 -0.24，CI 跨零；高偏倚约 70%；『confidence in cumulative evidence is very low』；『evidence-based recommendations … should be avoided』。(3) PubMed 29663142 Van Hooren 2018，叙述性综述：『Most evidence indicates that active cool-downs do not significantly reduce muscle soreness』『do not appear to prevent injuries』『may nevertheless offer some benefits』。三篇均无 Update in。结论：对『防酸痛』这一具体说法证据为空/极小；因质量低标 limited，并在正文区分『无证据支持』与『已证明无效』。注意本条未涉及运动前热身。"
+  },
+  {
+    "id": "frozen-vegetables-less-nutritious",
+    "category": "eat",
+    "belief": "冷冻蔬菜早就没营养了，只有新鲜的才算数",
+    "truth": "在对比实验里，冷冻蔬果的维生素和矿物质与新鲜的大体相当，有些指标冷冻的还更高。",
+    "detail": "美国加州大学戴维斯分校的研究者挑了玉米、胡萝卜、西兰花、菠菜、青豌豆、四季豆、草莓和蓝莓 8 种蔬果，同一批收获后一半冷冻、一半冷藏保鲜，各在三个储存时间点测定。维生素方面：维生素 C 在 8 种里有 5 种没有显著差异，其余 3 种冷冻的更高；核黄素多数没有差异；α-生育酚 3 种冷冻的更高，其余没有差异。作者的总结是冷冻品的维生素含量与新鲜品相当，偶尔更高。矿物质、膳食纤维和总酚方面，多数品种冷冻与新鲜没有显著差异。\n\n要留余地的有两点。第一，β-胡萝卜素并非全部保住，豌豆、胡萝卜、菠菜冷冻后偏低，有的降幅很大。第二，这是一项实验室研究，只看了这 8 种蔬果和部分营养素，不等于所有冷冻食品都一样；另外，加了酱料、盐或糖的冷冻混合品，要另当别论。\n\n英国心脏基金会的营养师也表示，冷冻蔬果与新鲜的差别很小，有时冷冻的甚至更有营养，原因是采收后很快就冷冻保存；英国 NHS 也把冷冻蔬果算进「每天 5 份」。",
+    "origin": "「新鲜的才是好的」是一条很自然的直觉：冷冻听起来像是加工、保存、放了很久。再加上超市里「新鲜」摆在最显眼的位置，人们便默认冷冻是退而求其次的选择。",
+    "instead": "冷冻蔬果可以放心当日常选择，买时挑没有额外加盐、加糖、加酱料的。烹调方式（比如煮得太久）对营养的影响，对新鲜和冷冻的蔬菜都一样。",
+    "stakes": "wasteful",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Bouzari A, Holstege D, Barrett DM, J Agric Food Chem 2015 —— Vitamin retention in eight fruits and vegetables: a comparison of refrigerated and frozen storage",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25526594/"
+      },
+      {
+        "label": "Bouzari A, Holstege D, Barrett DM, J Agric Food Chem 2015 —— Mineral, fiber, and total phenolic retention in eight fruits and vegetables",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25525668/"
+      },
+      {
+        "label": "British Heart Foundation（营养师 Tracy Parker）—— Frozen fruit and veg",
+        "url": "https://www.bhf.org.uk/informationsupport/heart-matters-magazine/nutrition/ask-the-expert/frozen-fruit-and-veg"
+      },
+      {
+        "label": "NHS —— 5 A Day: what counts",
+        "url": "https://www.nhs.uk/live-well/eat-well/5-a-day/5-a-day-what-counts/"
+      }
+    ],
+    "en": {
+      "belief": "Frozen vegetables have lost their nutrition, only fresh ones count",
+      "truth": "In a head-to-head experiment, frozen produce had vitamin and mineral levels broadly similar to fresh, and some measures were higher in the frozen samples.",
+      "detail": "Food scientists at the University of California, Davis took eight crops (corn, carrots, broccoli, spinach, peas, green beans, strawberries and blueberries), split each harvest into a refrigerated batch and a frozen batch, and measured nutrients at three storage times. For vitamins, vitamin C showed no significant difference in five of the eight, and was higher in frozen samples for the other three. Riboflavin mostly did not differ, and alpha-tocopherol was higher in frozen samples for three crops and similar for the rest. The authors concluded that vitamin content of the frozen produce was comparable to, and occasionally higher than, the fresh. For minerals, fibre and total phenolics, most crops showed no significant difference.\n\nTwo caveats matter. Beta-carotene was not always preserved: peas, carrots and spinach were lower after freezing, and in some the drop was large. And this is a laboratory study of eight crops and a set of nutrients, so it cannot speak for every frozen product. Frozen mixes with added sauce, salt or sugar are a different matter.\n\nA dietitian at the British Heart Foundation likewise says there is very little difference, and sometimes frozen can be more nutritious because it is preserved shortly after harvest. The NHS counts frozen fruit and vegetables towards 5 A Day.",
+      "origin": "'Fresh is best' is a natural instinct. Freezing sounds like processing and long storage, and supermarkets put 'fresh' front and centre, so frozen gets treated as the second-best option.",
+      "instead": "Frozen vegetables and fruit are a sound everyday choice. Pick plain bags without added salt, sugar or sauce. Overcooking trims nutrients from fresh and frozen vegetables alike.",
+      "sources": [
+        {
+          "label": "Bouzari A, Holstege D, Barrett DM, J Agric Food Chem 2015 —— Vitamin retention in eight fruits and vegetables: a comparison of refrigerated and frozen storage",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25526594/"
+        },
+        {
+          "label": "Bouzari A, Holstege D, Barrett DM, J Agric Food Chem 2015 —— Mineral, fiber, and total phenolic retention in eight fruits and vegetables",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25525668/"
+        },
+        {
+          "label": "British Heart Foundation (dietitian Tracy Parker) —— Frozen fruit and veg",
+          "url": "https://www.bhf.org.uk/informationsupport/heart-matters-magazine/nutrition/ask-the-expert/frozen-fruit-and-veg"
+        },
+        {
+          "label": "NHS —— 5 A Day: what counts",
+          "url": "https://www.nhs.uk/live-well/eat-well/5-a-day/5-a-day-what-counts/"
+        }
+      ]
+    },
+    "scene": "a frosty glass bowl of green peas with one small red cherry",
+    "verification": "打开并核对：(1) PubMed efetch 25526594（Bouzari 2015 JAFC，维生素）：8 种蔬果；『Ascorbic acid showed no significant difference for five of the eight commodities and was higher in frozen samples than fresh for the remaining three』；α-生育酚 3 种冷冻更高其余无差异；核黄素除西兰花（冷冻高）和豌豆（冷冻低）外无差异；『Peas, carrots, and spinach were lower in β-carotene in the frozen samples』『β-Carotene, however, was found to decrease drastically in some commodities』；『vitamin content of the frozen commodities was comparable to and occasionally higher than that of their fresh counterparts』。(2) 25525668（矿物质、纤维、总酚）：『the majority of the commodities showed no significant difference between fresh and frozen for all analytes (p ≤ 0.05)』，『highly dependent on the commodity』。两篇 XML 均无 Update in/Comment in 之外的更新项。(3) BHF 页面（WebFetch，作者 Tracy Parker 营养师，页面显示 updated 8 December 2026）原话：『There is very little difference between them and sometimes frozen can be even more nutritious』『preserved shortly after harvesting』；提醒选无额外盐糖的、预拌混合品看标签。(4) NHS 5 A Day 页面原话『80g of fresh, canned or frozen fruit and vegetables counts as 1 portion of your 5 A Day』，该页不谈营养含量，仅用于「算入每日 5 份」。未找到系统综述，故标 limited（单一团队的对照实验 + 机构页）；NHS/BHF 不是 Better Health/Healthdirect，未能搜到澳洲机构页面。正文已写明 β-胡萝卜素降低与研究范围的限制。『新鲜组』在该研究里是冷藏储存，不等同于刚摘下的蔬菜，正文用「冷藏保鲜」措辞。"
+  },
+  {
+    "id": "snooze-button-harmful",
+    "category": "sleep",
+    "belief": "早上按贪睡键赖几次床，对睡眠和大脑有害，还不如一次起来",
+    "truth": "目前的小型实验没有证实贪睡有害：一项实验里认知测试持平或更好，另一项更小的实验里睡意消散更慢，结果并不一致。",
+    "detail": "瑞典斯德哥尔摩大学的研究团队先调查了 1732 人：爱按贪睡键的人更常觉得早上昏沉、睡得也更短，但这只是相关，分不清谁是原因。接着做了多导睡眠监测的实验室研究：31 位习惯贪睡的人，对比「30 分钟里反复贪睡」与「一次闹钟直接起床」，起床后的认知测试结果是持平或更好；贪睡大约损失 6 分钟睡眠，同时避免了在深睡期被叫醒；皮质醇、早晨困倦度、情绪和整晚睡眠结构没有明显变化。\n\n日本广岛大学的另一项实验得出了不同的结果：10 名大学生在实验室里，贪睡闹钟让最后 20 分钟里清醒和浅睡 N1 期变长，作者认为这延长了睡眠惯性（刚醒来时的昏沉状态）。\n\n两项研究都很小，主要是年轻人，测的都是醒来后短时间内的表现，也没有追踪长期健康。所以更准确的说法是：「贪睡明显有害」这条没有得到证实，「贪睡有益」同样证据不足。",
+    "origin": "睡眠科普里常说「碎片化的睡眠质量差」，于是人们顺势推出：贪睡键制造的每一小段回笼觉都是在浪费、甚至在伤身。这个推论听起来合理，但直到近几年才有人拿它做实验。",
+    "instead": "如果你习惯按一两次贪睡键，现有实验里没有看到明显的坏处，不必为此自责。倒是若每天都离不开它，更值得想想晚上有没有睡够，以及入睡和起床时间是否规律。",
+    "stakes": "harmless",
+    "confidence": "debated",
+    "sources": [
+      {
+        "label": "Sundelin T, Landry S, Axelsson J, J Sleep Res 2024 —— Is snoozing losing? Why intermittent morning alarms are used and how they affect sleep, cognition, cortisol, and mood",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37849039/"
+      },
+      {
+        "label": "Ogawa K, Kaizuma-Ueyama E, Hayashi M, J Physiol Anthropol 2022 —— Effects of using a snooze alarm on sleep inertia after morning awakening",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36587230/"
+      }
+    ],
+    "en": {
+      "belief": "Hitting the snooze button a few times hurts your sleep and your brain, so get up at the first alarm",
+      "truth": "Small experiments have not confirmed that snoozing is harmful: one found cognitive test results equal or better, another smaller one found grogginess lasted longer, so the results disagree.",
+      "detail": "A team at Stockholm University first surveyed 1,732 people: snoozers more often reported morning drowsiness and shorter sleep, but that is a correlation and cannot show which causes which. They then ran a laboratory study with polysomnography on 31 habitual snoozers, comparing 30 minutes of snoozing with a single abrupt awakening. On cognitive tests right after getting up, snoozing improved or did not affect performance. It cost about 6 minutes of sleep and avoided waking people from deep (slow-wave) sleep, with no clear effects on cortisol, morning sleepiness, mood or overnight sleep architecture.\n\nA separate laboratory study at Hiroshima University found something different: with 10 university students, a snooze alarm prolonged wakefulness and light stage N1 sleep in the last 20 minutes, and the authors concluded it prolonged sleep inertia, the groggy state just after waking.\n\nBoth studies are small, mostly young adults, and only measure performance shortly after waking, with no long-term health follow-up. The fair summary: harm from snoozing has not been demonstrated, and benefit is not well established either.",
+      "origin": "Sleep advice often says fragmented sleep is poor sleep, which makes it easy to infer that every extra nap the snooze button buys is wasted or even harmful. The inference sounds reasonable, but experiments on it only appeared in recent years.",
+      "instead": "If you press snooze once or twice, the experiments so far show no clear harm, so there is no need to feel guilty. If you cannot get up without it every day, the more useful question is whether nights are long enough and bed and wake times regular.",
+      "sources": [
+        {
+          "label": "Sundelin T, Landry S, Axelsson J, J Sleep Res 2024 —— Is snoozing losing? Why intermittent morning alarms are used and how they affect sleep, cognition, cortisol, and mood",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37849039/"
+        },
+        {
+          "label": "Ogawa K, Kaizuma-Ueyama E, Hayashi M, J Physiol Anthropol 2022 —— Effects of using a snooze alarm on sleep inertia after morning awakening",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36587230/"
+        }
+      ]
+    },
+    "scene": "a plain round alarm clock with blank face and one small red button",
+    "verification": "打开并核对：(1) PubMed efetch 37849039 Sundelin 2024 J Sleep Res：Study 1 n=1732『Morning drowsiness and shorter sleep were also more common for those who snooze』；Study 2 within-subjects PSG n=31 habitual snoozers『30 min of snoozing improved or did not affect performance on cognitive tests directly upon rising compared to an abrupt awakening. Bayes factors indicate varying strengths』『about 6 min of lost sleep, while preventing awakenings from slow-wave sleep (N3)』『no clear effects on … cortisol awakening response, morning sleepiness, mood, or overnight sleep architecture』。XML 仅有 CommentIn（德文评论），无 Update in。(2) PubMed efetch 36587230 Ogawa 2022 J Physiol Anthropol：study 2 n=10；『the snooze alarm prolonged waking and stage N1 sleep』『Using a snooze alarm prolongs sleep inertia compared to a single alarm』；无更新项。两篇网页端 Update in 检查均为 0（curl）。结论：两项小样本实验方向相反，故 debated；正文不说「已证明无害」，只说「未证实有害」。未找到系统综述。日志注：本条证据并未明确推翻『贪睡有害』，也未支持，属于『证据不足以支持』而非『已被推翻』，已在 truth 与 detail 里这样写；如审稿人认为边界太模糊可弃。"
+  }
+]

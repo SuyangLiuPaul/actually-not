@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-21",
+  "source": "ChatGPT 网页版（Chrome profile paul95，GPT-6.2 Sol 图像生成）。接着 12-15／12-16／12-17／12-18／12-19 那同一个对话（标题 Toy Car Illustration）往下生成，每张都用「Same house style exactly. New scene: …」，保证与前五批同一套风格。每张点 Share image → Image only → 下载按钮存到 ~/Downloads，再用 scripts/illu-import.mjs 裁成 960×400 webp。当天配额够用，没有用到 SVG 兜底。",
+  "original_size": "1536×1024 png",
+  "style_prompt": "Flat minimalist editorial illustration; plain warm cream paper background filling the whole frame; no table, no desk, no ground, no floor, no horizon line, no surface band, no border, no scenery; objects float on the empty cream background with only a faint soft shadow directly beneath them; muted earthy palette of sand, clay, slate, olive and warm wood brown with exactly ONE small red accent; soft rounded shapes, subtle paper grain, hand-drawn editorial feel, flat vector look, not a 3D render, no gloss, no photo realism; no text, no letters, no numbers, no people, no faces, no hands, no logos, no watermark; objects centred in the middle horizontal third with generous empty cream space above and below; landscape 3:2. Scene: …",
+  "note": "本批另加的禁令：诺贝尔奖章必须完全素面（「no portrait, no face, no engraving」）——真实奖章上有诺贝尔本人的侧面像，不能画真实人物；跑鞋必须「no logos, no stripes」，鞋侧完全空白；王尔德那条画空相框，不画任何人像；机翼剖面与纸飞机上不得出现任何标记。8 张已用 illu-sheet 拼图目视检查：无文字、无人物、无水印，主体居中、横幅裁切完整，与前五批风格一致。冷冻蔬菜那张第一次出图的豆子看着像葡萄、也看不出「冷冻」，已按同一风格重出一张（豆子裹白霜、周围有几粒冰晶）。",
+  "chatgpt_account": "该 Chrome profile（paul95）里的 ChatGPT 登录的是 Paul 的 Monash EDU workspace（monash-university-prod），12-15 起六批插画都是在这个账号的同一个对话里生成的。",
+  "scenes": {
+    "film-asteroid-belt-dodging": "three small grey rocks drifting far apart with one tiny red pebble",
+    "film-eagle-scream-red-tailed-hawk": "a furry-windscreen microphone floating beside one brown feather and a tiny red button",
+    "why-airplane-wing-curved-top-equal-transit": "a pale wooden wing cross-section beside a folded paper plane with a red wingtip",
+    "origin-nobel-no-math-prize-affair": "a plain blank gold medallion with no portrait and no engraving, floating above five blank envelopes, one with a tiny red seal",
+    "origin-tomato-courthouse-johnson": "single small red tomato floating beside a plain silver fork and green leaves",
+    "quote-wilde-be-yourself-everyone-else-taken": "empty oval picture frame with a single tiny red ribbon bow, floating",
+    "post-exercise-stretch-soreness": "plain unbranded running shoes with no logos and a rolled exercise mat beside a small red towel",
+    "frozen-vegetables-less-nutritious": "a frosty plain glass bowl of green peas with one small red cherry"
+  }
+}

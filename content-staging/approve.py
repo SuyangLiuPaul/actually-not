@@ -316,6 +316,83 @@ ADD_SOURCES = {
  'film-space-sound': ('史密森尼国家航空航天博物馆 —— How Things Fly：声音在太空里怎么传播', 'Smithsonian National Air and Space Museum — How Things Fly: how does sound travel in space?', 'https://howthingsfly.si.edu/ask-an-explainer/how-does-sound-travel-space'),
 }
 
+# ============ 2026-12-21 审稿改动 ============
+PATCHES.update({
+ 'film-eagle-scream-red-tailed-hawk': {
+  # Buteo jamaicensis 的中文名是「红尾鵟」；「鹭」是鹭科（白鹭、苍鹭），两者不是一类鸟。
+  ('zh','truth'): [('红尾鹭', '红尾鵟')],
+  ('zh','detail'): [('红尾鹭', '红尾鵟'),
+   # PLAN 10-06 第 5 条：「本条…」仍属研究员口吻。
+   ('两家机构都没有给出是哪一部影片最先这样配音的，本条也不做这方面的判断。', '两家机构都没有给出是哪一部影片最先这样配音的。')],
+  ('zh','origin'): [('红尾鹭', '红尾鵟')],
+  ('zh','instead'): [('红尾鹭', '红尾鵟')],
+ },
+ 'why-airplane-wing-curved-top-equal-transit': {
+  # NASA 原文是 one of the most widely circulated, incorrect explanations，truth 里漏了「之一」。
+  ('zh','truth'): [('NASA 把这套「等时间到达」说法列为流传最广的错误解释：', 'NASA 把这套「等时间到达」说法列为流传最广的错误解释之一：')],
+
+  ('zh','origin'): [('这一说法为何如此流行，页面没有交代，本条也查不到它最早出现在哪本书。', '这一说法为何如此流行，页面没有交代；它最早出现在哪本书，目前也没有可靠记载。')],
+ },
+ 'origin-tomato-courthouse-johnson': {
+  # 翻旧报纸的是史密斯一个人，不是「历史学家」这个群体。
+  ('zh','truth'): [('历史学家翻遍塞勒姆的旧报纸和文献，没有发现这件事', '一位食物史学者翻遍塞勒姆的旧报纸和文献，没有发现这件事')],
+  # 《国家地理》说最早见于西克勒 1937 年那本书；维基只说怀尔兹 1940 年把它写进《The Delaware》，
+  # 并没有说 1940 年是最早——原稿那句「两处对最早一篇的年份说法不一」是不存在的冲突。
+  ('zh','detail'): [('英文维基则说西克勒讲给作家怀尔兹（Harry Emerson Wildes），后者 1940 年写进《The Delaware》，1946 年霍尔布鲁克（Stewart Holbrook）的《Lost Men of American History》又加上了对白，1949 年 CBS 广播节目《You Are There》再现了这一幕。两处对最早一篇的年份说法不一，所以这里只说三四十年代。',
+                    '英文维基接着写出后面的链条：西克勒把这段轶事讲给作家怀尔兹（Harry Emerson Wildes），后者 1940 年写进《The Delaware》；1946 年霍尔布鲁克（Stewart Holbrook）的《Lost Men of American History》又加上了对白；1949 年 CBS 广播节目《You Are There》在西克勒担任顾问下再现了这一幕。')],
+  ('en','detail'): [("English Wikipedia says Sickler told it to the writer Harry Emerson Wildes, who published it in The Delaware in 1940; Stewart Holbrook added dialogue in Lost Men of American History in 1946, and CBS radio's You Are There re-enacted it in 1949. The two sources differ on the earliest year, so this card says only the 1930s and 1940s.", "English Wikipedia carries the chain on from there: Sickler told it to the writer Harry Emerson Wildes, who published it in The Delaware in 1940; Stewart Holbrook added dialogue in Lost Men of American History in 1946, and CBS radio's You Are There re-enacted it in 1949 with Sickler as consultant.")],
+ },
+ 'frozen-vegetables-less-nutritious': {
+  # PubMed 摘要把菠菜同时列进「β-胡萝卜素偏低」和「无显著差异」两边，是摘要本身的笔误，不引菠菜。
+  ('zh','detail'): [('豌豆、胡萝卜、菠菜冷冻后偏低，有的降幅很大', '豌豆和胡萝卜冷冻后偏低，有的降幅很大'),
+   # 资助方必须写明（NPR 2018 年那篇报道里巴雷特本人确认）。
+   ('第二，这是一项实验室研究，只看了这 8 种蔬果和部分营养素', '第二，这项研究由美国冷冻食品基金会（Frozen Food Foundation，美国冷冻食品协会下属）资助；主持人巴雷特对 NPR 说，基金会没有干预研究设计，试验方案、分析方法和结果解读都由她决定。读者可以自行掂量这一层。第三，这是一项实验室研究，只看了这 8 种蔬果和部分营养素')],
+  ('en','detail'): [('peas, carrots and spinach were lower after freezing', 'peas and carrots were lower after freezing'),
+   ('And this is a laboratory study of eight crops and a set of nutrients', 'The work was funded by the Frozen Food Foundation, part of the American Frozen Food Institute; Barrett, who led it, told NPR that the foundation did not dictate the study, and that she designed it, chose the analytical methods and interpreted the results. Readers can weigh that for themselves. And this is a laboratory study of eight crops and a set of nutrients')],
+ },
+ 'origin-nobel-no-math-prize-affair': {
+  # 「从未结婚」只能确切推翻「妻子」那个版本；「未婚妻／情人」版本只能说查无证据，
+  # 所以卡片正面收窄到流传最广的「妻子」版，detail 里照样写出其余版本。
+  ('zh','belief'): [('他的妻子（或未婚妻）和数学家有了私情', '他的妻子和数学家有了私情')],
+  ('en','belief'): [('his wife (or fiancée) had an affair', 'his wife had an affair')],
+  ('zh','origin'): [('到底是谁最先编出来的，本站没有查到可靠记录。', '到底是谁最先编出来的，目前没有可靠记录。')],
+ },
+ 'post-exercise-stretch-soreness': {
+  # 站内 lactic-acid 写着「按摩和拉伸能缓解主观不适」。两边讲的其实是两件事：
+  # 当场舒服，和之后一两天量出来的酸痛分数。写清楚，免得站内自相矛盾。
+  ('zh','detail'): [('拉伸本身还有改善关节活动度等别的用处，这里只讨论「防酸痛」这一件事。',
+                    '要说清的是，这些试验量的是运动之后半天到三天里的酸痛评分，不是拉伸当下的感觉——拉的时候觉得舒服、放松，和第二天酸不酸是两件事。拉伸本身还有改善关节活动度等别的用处，这里只讨论「防酸痛」这一件事。')],
+  ('en','detail'): [('Stretching has other uses, such as joint range of motion', 'One thing worth separating: these trials measured soreness ratings over the half day to three days after exercise, not how a stretch feels at the time. Feeling loose and comfortable during a stretch is a different thing from how sore the next day is. Stretching has other uses, such as improving range of motion')],
+ },
+})
+EXTRA_SCENES.update({
+ # 诺贝尔奖章上有诺贝尔本人的侧面像，必须明确要求素面，避免画出真实人物。
+ 'origin-nobel-no-math-prize-affair': 'a plain blank gold medallion with no portrait and no engraving, floating above five blank envelopes, one with a tiny red seal',
+ # 跑鞋容易被画上商标。
+ 'post-exercise-stretch-soreness': 'plain unbranded running shoes with no logos and a rolled exercise mat beside a small red towel',
+ 'film-asteroid-belt-dodging': 'three small grey rocks drifting far apart with one tiny red pebble',
+ 'film-eagle-scream-red-tailed-hawk': 'a furry-windscreen microphone floating beside one brown feather and a tiny red button',
+ 'why-airplane-wing-curved-top-equal-transit': 'a pale wooden wing cross-section beside a folded paper plane with a red wingtip',
+ 'origin-tomato-courthouse-johnson': 'single small red tomato floating beside a plain silver fork and green leaves',
+ 'quote-wilde-be-yourself-everyone-else-taken': 'empty oval picture frame with a single tiny red ribbon bow, floating',
+ 'frozen-vegetables-less-nutritious': 'a frosty plain glass bowl of green peas with one small red cherry',
+})
+EXTRA.update({k: {'scene': v} for k, v in EXTRA_SCENES.items()})
+SKIP |= {
+ # 2026-12-21：事实本身全部出自 NASA（头两次刷白漆、STS-3 起不刷、省 600 磅、泡沫晒后由浅黄褐变深橙），
+ # 但找不到任何能打开的页面证明「有人以为那橙色是涂料」。这和 12-19 弃掉「铁路为什么铺碎石」是同一种情形
+ # （只有正确原因，没有可查证的流行错误说法），按补充任务书①留稿待 Paul 定。
+ 'why-shuttle-tank-orange-foam-not-paint',
+ # 2026-12-21：证据没有指向「常见说法」的反面。Ogawa 2022 的结论是贪睡延长睡眠惯性，
+ # 犹他大学健康中心那一页也写着「Snoozing can prolong sleep inertia」——和 Sundelin 2024 方向相反。
+ # 两项试验都很小（n=31 / n=10），没有系统综述，研究员本人也建议可以弃掉。留稿待 Paul 定。
+ 'snooze-button-harmful',
+}
+ADD_SOURCES.update({
+ # 冷冻蔬果那条的资助方只有这一页能打开并写明（巴雷特本人回应也在同一页）。
+ 'frozen-vegetables-less-nutritious': ('Allison Aubrey, NPR The Salt, 2018-05-17 —— 冷冻蔬果与新鲜同样有营养（文中写明该研究由冷冻食品基金会资助，以及巴雷特对此的回应）', 'Allison Aubrey, NPR The Salt, 2018-05-17 — frozen produce is as healthy as fresh (states that the study was funded by the Frozen Food Foundation, with Barrett’s response)', 'https://www.npr.org/sections/thesalt/2018/05/17/611693137/frozen-food-fan-as-sales-rise-studies-show-frozen-produce-is-as-healthy-as-fresh'),
+})
+
 import re
 VOICE_ZH = [
  (r'我把', '本站把'), (r'我在《', '本站在《'), (r'我没有', '本站没有'), (r'我没能', '本站没能'), (r'我没找到', '本站没找到'),

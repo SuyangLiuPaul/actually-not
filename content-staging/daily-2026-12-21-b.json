@@ -1,0 +1,138 @@
+[
+  {
+    "id": "origin-nobel-no-math-prize-affair",
+    "category": "origin",
+    "belief": "诺贝尔没设数学奖，是因为他的妻子（或未婚妻）和数学家有了私情",
+    "truth": "这个桃色故事找不到任何证据，诺贝尔一生未婚；遗嘱没有解释为什么没设数学奖，较可信的推测是他不看重数学的实用价值。",
+    "detail": "故事有好几个版本：诺贝尔的妻子、情人或被拒绝的求婚对象，和瑞典数学家米塔-列夫勒（Gösta Mittag-Leffler）有了私情，诺贝尔一怒之下不给数学设奖；有的版本把女主角换成女数学家柯瓦列夫斯卡娅（Sofia Kovalevskaya）。滑铁卢大学的数学常见问题集把这类说法称为「最常见而且没有根据的理由」，并写明：没有历史证据支持这个故事，因为诺贝尔从未结婚；他确实有过一位维也纳的情人，名叫索菲·赫斯（Sophie Hess）。英文维基的「诺贝尔奖争议」条目同样写道，配偶出轨的说法已被驳斥，「诺贝尔从未结婚」。\n\n那为什么没有数学奖？遗嘱没有说明理由，能找到的只是推测。滑铁卢大学的常见问题集提出两点：诺贝尔不太在意数学，而且当时数学被看作不能直接造福人类的学问（遗嘱要求奖励「对人类贡献最大」的成就）；另外，瑞典国王奥斯卡二世此前已设立过面向数学家的奖，维基的条目也把这一点列为原因之一。德国的 Spektrum 科学博客还提到，诺贝尔和米塔-列夫勒彼此并不投缘，在柯瓦列夫斯卡娅教授职位的争执中有过不愉快，所以个人恩怨也是被人讨论的因素之一，但这仍属推测。\n\n数学界后来有了自己的最高荣誉：菲尔兹奖和 2003 年起颁发的阿贝尔奖。",
+    "origin": "这个故事流传出妻子、情人、求婚被拒、女数学家等多个版本，Spektrum 的博客说法国版把矛头指向「诺贝尔的妻子」。到底是谁最先编出来的，本站没有查到可靠记录。",
+    "instead": "可以说：「诺贝尔遗嘱没有解释为什么没设数学奖，流行的桃色传闻找不到证据，他本人也从未结婚；常见的推测是他不看重数学的实用价值，而且瑞典已有国王设的数学奖。」",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "University of Waterloo (A. López-Ortiz), Math FAQ —— Why is there no Nobel in mathematics?（诺贝尔从未结婚；情人 Sophie Hess；奥斯卡二世的数学奖）",
+        "url": "https://cs.uwaterloo.ca/~alopez-o/math-faq/mathtext/node21.html"
+      },
+      {
+        "label": "Wikipedia —— Nobel Prize controversies（配偶出轨说已被驳斥；较可能的原因）",
+        "url": "https://en.wikipedia.org/wiki/Nobel_Prize_controversies"
+      },
+      {
+        "label": "Spektrum SciLogs（Heidelberg Laureate Forum）—— No Nobel Prize for Mathematics? Is it Kovalevskaya’s Fault?",
+        "url": "https://scilogs.spektrum.de/hlf/?p=2912"
+      }
+    ],
+    "en": {
+      "belief": "Alfred Nobel left out mathematics because his wife (or fiancée) had an affair with a mathematician.",
+      "truth": "No evidence supports the love-triangle story, and Nobel never married. His will does not explain why there is no maths prize; the likelier guess is that he did not value mathematics for its practical benefit.",
+      "detail": "The story comes in several versions: Nobel's wife, mistress or rejected proposal went to the Swedish mathematician Gösta Mittag-Leffler, and an angry Nobel then refused to fund a maths prize. Some versions swap in the mathematician Sofia Kovalevskaya. The University of Waterloo's maths FAQ calls this one of the most common and unfounded reasons given, and says there is no historical evidence for it: Nobel was never married. He did have a Viennese mistress named Sophie Hess. The English Wikipedia article on Nobel Prize controversies likewise says the spouse-affair story has been debunked because Nobel never married.\n\nSo why is there no maths prize? The will gives no reason, and what exists is conjecture. The Waterloo FAQ offers two points: Nobel did not care much for mathematics, and the subject was not regarded as a practical science from which humanity could benefit; and a well-known prize for mathematicians, funded by King Oscar II, already existed. Wikipedia lists the same two points. A Spektrum science blog adds that Nobel and Mittag-Leffler did not get along and had testy exchanges during the dispute over Kovalevskaya's professorship, so personal friction is discussed as a factor too, but that remains speculation.\n\nMathematics later got its own top honours: the Fields Medal and, since 2003, the Abel Prize.",
+      "origin": "The tale circulates as wife, mistress, rejected proposal or a female mathematician; the Spektrum blog says the French version blames Nobel's wife. Who first made it up is not recorded in any reliable source this site found.",
+      "instead": "You can say: Nobel's will gives no reason for omitting mathematics, the popular love-triangle story has no evidence and he never married; the usual guesses are that he saw little practical value in mathematics and that Sweden already had a king-sponsored maths prize.",
+      "sources": [
+        {
+          "label": "University of Waterloo (A. López-Ortiz), Math FAQ — Why is there no Nobel in mathematics? (Nobel never married; mistress Sophie Hess; Oscar II's maths prize)",
+          "url": "https://cs.uwaterloo.ca/~alopez-o/math-faq/mathtext/node21.html"
+        },
+        {
+          "label": "Wikipedia — Nobel Prize controversies (spouse-affair story debunked; likelier reasons)",
+          "url": "https://en.wikipedia.org/wiki/Nobel_Prize_controversies"
+        },
+        {
+          "label": "Spektrum SciLogs (Heidelberg Laureate Forum) — No Nobel Prize for Mathematics? Is it Kovalevskaya’s Fault?",
+          "url": "https://scilogs.spektrum.de/hlf/?p=2912"
+        }
+      ]
+    },
+    "scene": "plain gold medallion floating above five blank envelopes, one with a tiny red seal",
+    "verification": "打开并读到：(1) https://cs.uwaterloo.ca/~alopez-o/math-faq/mathtext/node21.html（curl 取全文）原话：'One of the most common --and unfounded-- reasons ... There is no historical evidence to support the story. For one, Mr. Nobel was never married.'；'He did have a mistress, a Viennese woman named Sophie Hess'；'he didn't care much for mathematics, and that it was not considered a practical science'；'at the time there existed already a well known Scandinavian prize for mathematicians'，并引 Cooke 1984 称 Mittag-Leffler 说服奥斯卡二世设奖。(2) https://en.wikipedia.org/wiki/Nobel_Prize_controversies（WebFetch）：'equally debunked: Nobel was never married'；'an award to mathematicians given by Oscar II already existed'；引用 López-Ortiz 1998、Snopes 2013、Gårding & Hörmander 1985（引用名单，原文未打开）。(3) https://scilogs.spektrum.de/hlf/?p=2912（WebFetch）：法国版指向 Nobel 的妻子；'Nobel was actually never married'；Nobel 与 Mittag-Leffler 不投缘、Kovalevskaya 教授职位之争；Abel Prize 2003 起、Fields Medal。未打开（403/402/墙）：nobelprize.org、Snopes(402)、Springer 的 Gårding-Hörmander、britannica(被拦)。Spektrum 说「probably no mistress」与 Waterloo 的 Sophie Hess 略有出入，正文已只写 Waterloo 的说法。MacTutor 页面未提及此事。结论依据：多个独立页面一致指出诺贝尔未婚、故事无证据；真实原因遗嘱未载，正文已标为推测。"
+  },
+  {
+    "id": "origin-tomato-courthouse-johnson",
+    "category": "origin",
+    "belief": "1820 年，约翰逊上校在新泽西塞勒姆的法院台阶上当众吃下番茄，证明它无毒，美国人这才敢吃",
+    "truth": "这场当众吃番茄的壮举找不到同时代的记录；历史学家翻遍塞勒姆的旧报纸和文献，没有发现这件事，故事最早见于 20 世纪三四十年代的文字。",
+    "detail": "食物史学者安德鲁·史密斯（Andrew F. Smith）1982 年读到这个故事时，发现它出现在百科全书、书籍、学术期刊乃至《科学美国人》里，细节各有不同，却没有一个给出一手资料。他随后去塞勒姆查了旧报纸、19 世纪的本地著作、数百篇杂志和农业期刊文章、回忆录和书信。他写道：罗伯特·吉本·约翰逊确实是当地名人，留下了大量文字，但「没有发现任何这类番茄事件的证据」。\n\n故事的传播链也能看出痕迹。《国家地理》的文章说它在 1937 年由当地邮政局长西克勒（Joseph Sickler）写进一本塞勒姆郡历史书；英文维基则说西克勒讲给作家怀尔兹（Harry Emerson Wildes），后者 1940 年写进《The Delaware》，1946 年霍尔布鲁克（Stewart Holbrook）的《Lost Men of American History》又加上了对白，1949 年 CBS 广播节目《You Are There》再现了这一幕。两处对最早一篇的年份说法不一，所以这里只说三四十年代。\n\n需要留余地的地方：约翰逊确实种番茄，史密斯也承认他的种植可能影响过邻居。番茄在欧洲和中南美洲早就被当作食物，也有许多别处的类似「吃给大家看」的故事。这里的结论是「没有证据」，比「证明那天什么都没发生」弱；塞勒姆郡历史学会的负责人也只说故事「可能有不少半真半假的成分」。",
+    "origin": "故事在 20 世纪中叶经地方史书、作家的书和 1949 年的广播剧重演而广为人知，此后的百科和报刊不断转抄，史密斯把这种现象称为「fakelore」（伪民俗）经反复转述变成全国性传说。",
+    "instead": "可以说：「有个流传很广的故事，说约翰逊 1820 年在法院台阶上吃番茄，但没有同时代的记录，最早的文字出现在一个多世纪之后。」讲番茄被误以为有毒的历史，可以另找有出处的记载。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Andrew F. Smith, University of Illinois Press 博客 —— Following a Hunch about Tomatoes（亲述查证经过：没有发现任何这类事件的证据）",
+        "url": "https://www.press.uillinois.edu/wordpress/following-a-hunch-about-tomatoes-by-andrew-f-smith/"
+      },
+      {
+        "label": "National Geographic —— Sinful. Poisonous. Stinky? How tomatoes overcame their wicked reputation（无记录；1937 年首见；1949 广播）",
+        "url": "https://www.nationalgeographic.com/history/article/tomato-history-salem-new-jersey"
+      },
+      {
+        "label": "Wikipedia —— Robert Gibbon Johnson（西克勒、怀尔兹 1940、霍尔布鲁克 1946、CBS 1949）",
+        "url": "https://en.wikipedia.org/wiki/Robert_Gibbon_Johnson"
+      }
+    ],
+    "en": {
+      "belief": "In 1820 Colonel Johnson ate a tomato on the courthouse steps in Salem, New Jersey, proving it was not poisonous and persuading Americans to eat them.",
+      "truth": "No record from the time shows this stunt. A historian combed Salem's old newspapers and documents and found nothing, and the story first appears in print in the 1930s and 1940s.",
+      "detail": "When the food historian Andrew F. Smith came across the story in 1982, he found it in encyclopedias, books, academic journals and even Scientific American. Details varied, but none offered primary-source evidence. He then went to Salem and examined old newspapers, nineteenth-century local books, hundreds of magazine and agricultural-journal articles, memoirs and letters. Robert Gibbon Johnson was a prominent local figure about whom much had been written, Smith says, yet he found no evidence that any such tomato incident ever occurred.\n\nThe story's trail can be followed. National Geographic says it first appeared in 1937, when Salem's postmaster Joseph Sickler put it in a book on Salem County history. English Wikipedia says Sickler told it to the writer Harry Emerson Wildes, who published it in The Delaware in 1940; Stewart Holbrook added dialogue in Lost Men of American History in 1946, and CBS radio's You Are There re-enacted it in 1949. The two sources differ on the earliest year, so this card says only the 1930s and 1940s.\n\nSome room is left. Johnson did grow tomatoes, and Smith allows that his growing may have encouraged neighbours. Tomatoes were already eaten in Europe and Central and South America, and many other places tell similar eat-it-in-public tales. The conclusion is 'no evidence', which is weaker than proof that nothing happened; the Salem County Historical Society's director says only that the story may have a lot of half-truths.",
+      "origin": "The story spread in the mid-twentieth century through a local history book, a popular writer's book and a 1949 radio re-enactment, then was copied by encyclopedias and newspapers. Smith calls this fakelore turned national lore through repetition.",
+      "instead": "You can say: a popular story has Johnson eating a tomato on the courthouse steps in 1820, but there is no contemporary record and the earliest written version appears more than a century later. For the real history of tomato fears, look for sourced accounts.",
+      "sources": [
+        {
+          "label": "Andrew F. Smith, University of Illinois Press blog — Following a Hunch about Tomatoes (first-hand account: no evidence of any such incident)",
+          "url": "https://www.press.uillinois.edu/wordpress/following-a-hunch-about-tomatoes-by-andrew-f-smith/"
+        },
+        {
+          "label": "National Geographic — Sinful. Poisonous. Stinky? How tomatoes overcame their wicked reputation (no record; first appears 1937; 1949 radio)",
+          "url": "https://www.nationalgeographic.com/history/article/tomato-history-salem-new-jersey"
+        },
+        {
+          "label": "Wikipedia — Robert Gibbon Johnson (Sickler, Wildes 1940, Holbrook 1946, CBS 1949)",
+          "url": "https://en.wikipedia.org/wiki/Robert_Gibbon_Johnson"
+        }
+      ]
+    },
+    "scene": "single small red tomato floating beside a plain silver fork and green leaves",
+    "verification": "打开并读到：(1) https://www.press.uillinois.edu/wordpress/following-a-hunch-about-tomatoes-by-andrew-f-smith/（curl 取原文，史密斯本人）：'In 1982 I ran across an intriguing story about how Robert Gibbon Johnson ate the first tomato in America on the courthouse steps of Salem, New Jersey, in 1820.' '...they all had one thing in common: none offered any primary source evidence.' '...I examined old newspapers, books written about Salem in the nineteenth century, hundreds of articles in magazines and agricultural journals, memoirs, letters... Robert Gibbon Johnson was, in fact, a prominent Salemite... I found no evidence that any such tomato incident ever occurred.' 'fakelore became national lore through repetition'。(2) National Geographic（WebFetch）：'no record of Johnson's actions has ever been found'；Smith 称 Johnson 确实种番茄；Guido：'may have a lot of half-truths'；1937 年 Sickler 首见、1949 CBS 广播。(3) en.wikipedia Robert_Gibbon_Johnson（WebFetch）：Sickler→Wildes 1940 The Delaware；Holbrook 1946；CBS 1949；番茄在欧洲、中南美洲早被认作可食。注意：NG 写 1937，维基写 1940，两者年份冲突，正文已只写「三四十年代」并说明。所有 NG/维基转述 Smith 的细节均以其页面为准；Smith 1990《New Jersey History》原文未打开。结论为 limited（查无证据，不能证明没发生）。"
+  },
+  {
+    "id": "quote-wilde-be-yourself-everyone-else-taken",
+    "category": "quote",
+    "belief": "「做你自己，因为别人都已经有人做了。」——奥斯卡·王尔德",
+    "truth": "找不到王尔德说过这句话的证据；Quote Investigator 查到的最早逐字吻合的记录，是 1999 年 12 月网络新闻组里一条没有署名的帖子。",
+    "detail": "这句话（英文：Be yourself; everyone else is already taken）在海报、贺卡和社交网络上几乎都署着王尔德的名字。Quote Investigator 的结论是：没有实质证据表明王尔德说过；它也不在拉尔夫·凯斯（Ralph Keyes）编的王尔德语录集《The Wit & Wisdom of Oscar Wilde》里。\n\n能查到的时间线要晚得多：1999 年 12 月 27 日，一个新闻组帖子的末尾附着这句话，加了引号，没有署名，这是目前找到的最早逐字吻合；2000 年 9 月，美国一家连锁五金店 Menards 的广告插页在多家报纸上印出了这句话（措辞略有不同），同样没有署名；2000 年 9 月的一个网页和 2001 年 4 月的另一条新闻组帖子，把它归给一位名叫 Gilbert Perreira 的人，网页的日期不易核实；后来又有版本被安在别的名人名下。维基语录（Wikiquote）也把它放在王尔德的「误引」栏。\n\n王尔德自己写过的相关想法，方向几乎相反。《道林·格雷的画像》（1890）里亨利勋爵说：「Being natural is simply a pose, and the most irritating pose I know」（做自然的自己不过是一种姿态，而且是我所知最令人恼火的姿态）。他在狱中写的《狱中记》（1905 年出版）里有一句：「Most people are other people」。这里的结论是「查无出处」，不排除有人在更早的资料里找到，所以证据强度只能标为有限。",
+    "origin": "目前能找到的最早逐字记录出现在 1999—2001 年的网络帖子和广告插页里，都没有提到王尔德；后来才被署上他的名字。署名王尔德究竟始于何时，上述资料没有给出确切年份。",
+    "instead": "引用时可以写「网上流传的一句话」，不署名。想引王尔德本人的话，可以用《狱中记》里那句「Most people are other people」，并注明出处。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Quote Investigator —— Quote Origin: Be Yourself. Everyone Else Is Already Taken",
+        "url": "https://quoteinvestigator.com/2014/01/20/be-yourself/"
+      },
+      {
+        "label": "Wikiquote —— Oscar Wilde（「Misattributed」栏）",
+        "url": "https://en.wikiquote.org/wiki/Oscar_Wilde"
+      }
+    ],
+    "en": {
+      "belief": "\"Be yourself; everyone else is already taken.\" — Oscar Wilde",
+      "truth": "No evidence shows Wilde said it. The earliest verbatim match Quote Investigator found is an unattributed newsgroup post from December 1999.",
+      "detail": "The line appears on posters, cards and social media almost always under Wilde's name. Quote Investigator concludes there is no substantive evidence that Wilde said it, and it is absent from Ralph Keyes's collection The Wit & Wisdom of Oscar Wilde.\n\nThe documented timeline is much later. On 27 December 1999 a newsgroup post carried the line in quotation marks with no attribution, the earliest exact match found. In September 2000 an insert for the US hardware chain Menards printed it in several newspapers (with slightly different wording), again without a name. A web page dated September 2000 and a newsgroup post of April 2001 credit it to a person named Gilbert Perreira, though the web page's date is hard to verify. Later versions were pinned on other celebrities. Wikiquote also lists it among Wilde's misattributed sayings.\n\nWilde's own related thoughts point nearly the opposite way. In The Picture of Dorian Gray (1890) Lord Henry says: \"Being natural is simply a pose, and the most irritating pose I know.\" In De Profundis, written in prison and published in 1905, he writes: \"Most people are other people.\" The finding here is 'no source found', so confidence is limited: an earlier source could still turn up.",
+      "origin": "The earliest verbatim records appear in 1999 to 2001 in online posts and an advertising insert, none naming Wilde; his name was attached later. The sources give no firm year for when the Wilde attribution began.",
+      "instead": "Quote it as 'a line that circulates online' without a name. To quote Wilde himself, use the line from De Profundis, 'Most people are other people', and cite it.",
+      "sources": [
+        {
+          "label": "Quote Investigator — Quote Origin: Be Yourself. Everyone Else Is Already Taken",
+          "url": "https://quoteinvestigator.com/2014/01/20/be-yourself/"
+        },
+        {
+          "label": "Wikiquote — Oscar Wilde (Misattributed section)",
+          "url": "https://en.wikiquote.org/wiki/Oscar_Wilde"
+        }
+      ]
+    },
+    "scene": "empty oval picture frame with a single tiny red ribbon bow, floating",
+    "verification": "打开并读到：(1) https://quoteinvestigator.com/2014/01/20/be-yourself/（WebFetch）：结论 no substantive evidence that Wilde said it；不在 Keyes《The Wit & Wisdom of Oscar Wilde》；最早逐字：1999-12-27 Usenet（Erick T. Barkhuis，无署名，引号内 'Be yourself. Everyone else is already taken.'）；2000-09 Menards 插页印在 Daily Globe(9/23)、Cedar Rapids Gazette(9/24)、Sunday American News(9/24)，措辞 'Be yourself. Everyone else is taken.' 无署名；Angelfire 网页 2000-09-08 归 Gilbert Perreira（日期难验证）；2001-04-16 Usenet 归 Perreira；Dorian Gray 1890 Lord Henry 'Being natural is simply a pose, and the most irritating pose I know'；De Profundis（1905 出版）'Most people are other people'。(2) https://en.wikiquote.org/wiki/Oscar_Wilde（WebFetch，只读到前 100000 字符）：列于 Misattributed，写 'Be Yourself. Everyone Else Is Already Taken.' 并注明 QI 所称 Menards 2000，'However, Oscar Wilde did say \"be yourself\" more than once.'。QI 是对原始资料的汇编，页面内逐条给出日期与出处，但本次没有逐一打开其引的 Usenet/报纸原文（Usenet 存档、报纸库为二手转述，限于工具未能打开）；故 confidence=limited。Dorian Gray、De Profundis 的原文只通过 QI 页面引用，未另开原书。checkyourfact 页面正文没取到，未采用。"
+  }
+]
