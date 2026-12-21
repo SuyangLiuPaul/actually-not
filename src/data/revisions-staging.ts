@@ -220,6 +220,10 @@ export const STAGING_REVISIONS: Record<string, { added: string; updated: string 
     "added": "2026-12-21",
     "updated": "2026-12-21"
   },
+  "why-shuttle-tank-not-always-orange": {
+    "added": "2026-12-21",
+    "updated": "2026-12-21"
+  },
   "origin-nobel-no-math-prize-affair": {
     "added": "2026-12-21",
     "updated": "2026-12-21"

@@ -1203,7 +1203,8 @@ export const MYTHS_EXTRA: Myth[] = [
       }
     ],
     "related": [
-      "film-asteroid-belt-dodging"
+      "film-asteroid-belt-dodging",
+      "why-shuttle-tank-not-always-orange"
     ]
   },
   {
@@ -1397,7 +1398,8 @@ export const MYTHS_EXTRA: Myth[] = [
     "related": [
       "why-space-no-gravity-float",
       "film-space-sound",
-      "film-meteorite-lands-red-hot"
+      "film-meteorite-lands-red-hot",
+      "why-shuttle-tank-not-always-orange"
     ]
   },
   {
@@ -1447,6 +1449,32 @@ export const MYTHS_EXTRA: Myth[] = [
     ],
     "related": [
       "why-comet-round-windows"
+    ]
+  },
+  {
+    "id": "why-shuttle-tank-not-always-orange",
+    "category": "why",
+    "belief": "航天飞机侧面那个巨大的橙色外储箱，从第一次发射起就一直是那个橙色",
+    "truth": "头两次发射它是白的。那两次储箱刷了白漆挡紫外线；从第三次起不再刷漆，露出喷涂隔热泡沫本来的颜色，还省下约 600 磅重量。",
+    "detail": "NASA 喷气推进实验室（JPL）的一份教学材料是这样开头的：大多数人认识的外储箱，就是航天飞机旁边那个巨大的橙色结构——「但储箱并不是一直都是橙色的」。最初几次任务，工程师担心太阳紫外线会损伤隔热泡沫，所以把储箱刷成白色；白色乳胶漆要盖住那么大一片面积，光是漆就给本已很重的储箱加了 600 磅。\n\nNASA 2023 年的历史文章把时间点写得很清楚：第一个外储箱随 1981 年 4 月 12 日的首飞升空，头两次发射工人都把它刷成白色，用来在航天飞机可能要在发射台上停好几个月的情况下挡住紫外线；后来管理层认为，随着处理速度加快，储箱不再需要白色涂层。从 STS-3（ET-4）起，工人不再刷白漆，储箱露出的是喷涂隔热泡沫的橙色——那是第一个橙色的储箱。JPL 那份材料补充说，工程师发现阳光只是让泡沫从原本的浅黄褐色变成人们熟悉的深橙色，并不会伤到结构，于是停用白漆，省下的 600 磅让后续任务可以多带同等重量的科学实验。\n\n所以「一直是橙的」这个印象并不奇怪：按 JPL 给出的数字，一共有 135 个外储箱真正飞上过天，白色的只占最前面两个。这里只讲颜色这一件事，后来泡沫脱落之类的问题不在其内。",
+    "origin": "航天飞机飞了三十年，留下的照片、模型和纪念品几乎清一色是橙色储箱那个造型——按 JPL 的数字，135 次飞行里只有最前面两次是白的，而且都在 1981 年。见得多的那一版自然就成了「本来的样子」，前两次的白色反倒成了冷知识。",
+    "instead": "下次看航天飞机的老照片，可以留意储箱的颜色：白色的只有 1981 年的 STS-1 和 STS-2 两次，之后全是橙的。那个橙色是隔热泡沫本身的颜色，晒过太阳之后变深；不刷漆既省了 600 磅，也让后面的任务多带了这么多实验上天。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "NASA History, 2023-08-16 —— 50 Years Ago: NASA Selects Contractor for Space Shuttle External Tank",
+        "url": "https://www.nasa.gov/history/50-years-ago-nasa-selects-contractor-for-space-shuttle-external-tank/"
+      },
+      {
+        "label": "NASA JPL Education, 2025 更新 —— Street Math, Space Shuttle Style",
+        "url": "https://www.jpl.nasa.gov/edu/resources/lesson-plan/street-math-space-shuttle-style/"
+      }
+    ],
+    "related": [
+      "why-space-no-gravity-float",
+      "film-asteroid-belt-dodging",
+      "why-black-box-orange"
     ]
   },
   {
@@ -4178,7 +4206,8 @@ export const MYTHS_EXTRA: Myth[] = [
     ],
     "related": [
       "why-comet-round-windows",
-      "why-runway-numbers"
+      "why-runway-numbers",
+      "why-shuttle-tank-not-always-orange"
     ]
   },
   {

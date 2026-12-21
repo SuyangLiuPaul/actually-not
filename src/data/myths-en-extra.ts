@@ -1183,6 +1183,23 @@ export const MYTHS_EN_EXTRA: Record<string, MythText> = {
       }
     ]
   },
+  "why-shuttle-tank-not-always-orange": {
+    "belief": "The huge orange external tank on the side of the Space Shuttle was that orange from the very first launch.",
+    "truth": "For the first two launches it was white. Those tanks were painted white against ultraviolet light; from the third flight on the paint was dropped, leaving the spray-on insulating foam its own colour and saving about 600 pounds.",
+    "detail": "A NASA JPL lesson plan opens this way: most people know the external tank as the giant orange structure beside the shuttle — “But the tanks weren’t always orange.” On the earliest missions engineers worried that the Sun’s ultraviolet radiation might damage the insulating foam, so the tanks were painted white; because the white latex paint had to cover such a large surface, the paint alone added 600 pounds to an already hefty tank.\n\nA 2023 NASA history article fixes the dates. The first external tank flew on 12 April 1981, and for the first two launches workers painted it white to protect it from ultraviolet rays while the shuttle sat on the pad for possibly months at a time. Managers then decided that, with faster processing, the tank no longer needed the white coating. From STS-3 (ET-4) on, workers stopped applying the white paint, leaving the tank the orange colour of its spray-on insulation — that was the first tank to sport an orange colour. The JPL material adds that engineers found sunlight merely turned the foam from its original tan to the familiar dark orange without posing a structural risk, so the white paint was discontinued, and the 600 pounds saved let later missions carry that much more in science experiments.\n\nThe ‘always orange’ impression is easy to come by: by JPL’s own figures, 135 external tanks actually flew, and the white ones were only the first two. Only the colour is at issue here; the later foam-shedding questions are a separate matter.",
+    "origin": "The shuttle flew for three decades, and almost every photograph, model and souvenir shows the orange-tank silhouette. By JPL’s figures only the first two of 135 flights carried a white tank, both in 1981. The version people saw constantly became ‘how it looked’, and the white pair turned into a piece of trivia.",
+    "instead": "Next time you look at old shuttle photographs, check the colour of the tank: white on just STS-1 and STS-2 in 1981, orange after that. The orange is the insulating foam’s own colour, darkened by the Sun; dropping the paint saved 600 pounds and let later missions carry that much more science.",
+    "sources": [
+      {
+        "label": "NASA History, 2023-08-16: 50 Years Ago: NASA Selects Contractor for Space Shuttle External Tank",
+        "url": "https://www.nasa.gov/history/50-years-ago-nasa-selects-contractor-for-space-shuttle-external-tank/"
+      },
+      {
+        "label": "NASA JPL Education, updated 2025: Street Math, Space Shuttle Style",
+        "url": "https://www.jpl.nasa.gov/edu/resources/lesson-plan/street-math-space-shuttle-style/"
+      }
+    ]
+  },
   "origin-nobel-no-math-prize-affair": {
     "belief": "Alfred Nobel left out mathematics because his wife had an affair with a mathematician.",
     "truth": "No evidence supports the love-triangle story, and Nobel never married. His will does not explain why there is no maths prize; the likelier guess is that he did not value mathematics for its practical benefit.",

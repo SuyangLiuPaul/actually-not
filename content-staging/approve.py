@@ -373,6 +373,7 @@ PATCHES.update({
  },
 })
 EXTRA_SCENES.update({
+ 'why-shuttle-tank-not-always-orange': 'two plain rocket tanks side by side, one white one orange, one red bolt',
  # 诺贝尔奖章上有诺贝尔本人的侧面像，必须明确要求素面，避免画出真实人物。
  'origin-nobel-no-math-prize-affair': 'a plain blank gold medallion with no portrait and no engraving, floating above five blank envelopes, one with a tiny red seal',
  # 跑鞋容易被画上商标。
@@ -386,10 +387,10 @@ EXTRA_SCENES.update({
 })
 EXTRA.update({k: {'scene': v} for k, v in EXTRA_SCENES.items()})
 SKIP |= {
- # 2026-12-21：事实本身全部出自 NASA（头两次刷白漆、STS-3 起不刷、省 600 磅、泡沫晒后由浅黄褐变深橙），
- # 但找不到任何能打开的页面证明「有人以为那橙色是涂料」。这和 12-19 弃掉「铁路为什么铺碎石」是同一种情形
- # （只有正确原因，没有可查证的流行错误说法），按补充任务书①留稿待 Paul 定。
- 'why-shuttle-tank-orange-foam-not-paint',
+ # 2026-12-21：原稿的卡片正面是「那橙色是刷上去的涂料」，找不到能打开的页面证明有人这样以为，先留稿；
+ # 当天 Paul 回复「改角度上线」，已按 JPL 教学页自己的框架（「Most people will recognize the external tank as the
+ # giant orange structure … But the tanks weren't always orange.」）改写成「一直都是橙的」这个角度，
+ # 换了新 id why-shuttle-tank-not-always-orange，所以这里不再 SKIP 旧 id（旧 id 已不存在于合并稿里）。
  # 2026-12-21：证据没有指向「常见说法」的反面。Ogawa 2022 的结论是贪睡延长睡眠惯性，
  # 犹他大学健康中心那一页也写着「Snoozing can prolong sleep inertia」——和 Sundelin 2024 方向相反。
  # 两项试验都很小（n=31 / n=10），没有系统综述，研究员本人也建议可以弃掉。留稿待 Paul 定。
