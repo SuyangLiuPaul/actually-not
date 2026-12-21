@@ -1309,6 +1309,27 @@ export const MYTHS_EN_EXTRA: Record<string, MythText> = {
       }
     ]
   },
+  "snooze-button-bad-for-everyone": {
+    "belief": "Hitting snooze is bad for everyone; you should get straight up when the alarm goes off.",
+    "truth": "It depends on the person. In the experiments, people who sleep enough and have no sleep problems showed no clear harm; snoozing does drag out the early-morning grogginess, and it suits some people less than others.",
+    "detail": "A 2024 explainer from University of Utah Health lays out both sides: sleep experts have typically advised against hitting the snooze button, as it was thought to be harmful to sleep health, but a recent study suggests that for healthy sleepers without a history of sleep disorders, snoozing a bit in the morning might not actually be so bad. That study came out of Stockholm University. A survey of 1,732 people found that habitual snoozers more often reported morning drowsiness and shorter sleep, which is an association that cannot say which way the causation runs. A laboratory arm with polysomnography then compared 30 minutes of repeated snoozing against one abrupt awakening in 31 habitual snoozers: cognitive test scores on rising were equal or better, about 6 minutes of sleep was lost, awakenings out of slow-wave sleep were avoided, and there were no clear effects on the cortisol awakening response, morning sleepiness, mood or overnight sleep architecture.\n\nThe other side has support too. In a smaller experiment at Hiroshima University, 10 university students using a snooze alarm spent longer awake and in light N1 sleep over the final 20 minutes, and the authors concluded that a snooze alarm prolongs sleep inertia, the foggy, slowed-down state just after waking. The Utah page says the same thing in its own words: snoozing can prolong sleep inertia. The complaint that snoozing leaves you groggier is not baseless.\n\nBoth experiments are small (31 and 10 people), mostly young, and measured only the period shortly after waking, with no long-term follow-up and no systematic review. What does not hold is the blanket claim that snoozing is bad for everyone; the evidence that it helps is thin as well. The Utah page also lists groups for whom snoozing may be a poor idea: people with sleep disorders such as sleep apnoea, shift workers and those on irregular hours, people who get up in the night to care for children or others, and people whose health conditions wake them during the night.",
+    "origin": "Sleep coverage makes an easy leap from ‘fragmented sleep is poor sleep’ to ‘every extra doze is wrecking your rest’. The Utah page notes that experts had long given this advice, and only in recent years has anyone run experiments on the snooze button itself.",
+    "instead": "As the Utah page puts it: tailor the snooze button to your own needs and circumstances, even if that means resisting it altogether; but if you are a generally good sleeper and simply are not ready to leave the bed, a press or two is nothing to feel guilty about. For heavy grogginess, the clinical psychologist quoted there suggests light, a shower and a little caffeine, allowing yourself some boot-up time. If you cannot start the day without it, the question worth asking is whether you are getting enough sleep and keeping regular hours.",
+    "sources": [
+      {
+        "label": "University of Utah Health, 2 Jan 2024 — The Snooze Button: Is It Really All That Bad? (experts’ long-standing advice, the new study on healthy sleepers, who it may not suit, and handling sleep inertia)",
+        "url": "https://healthcare.utah.edu/healthfeed/2024/01/snooze-button-it-really-all-bad"
+      },
+      {
+        "label": "Sundelin T, Landry S, Axelsson J, J Sleep Res 2024;33(3):e14054 — Is snoozing losing? (survey of 1,732 plus a 31-person polysomnography study)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37849039/"
+      },
+      {
+        "label": "Ogawa K, Kaizuma-Ueyama E, Hayashi M, J Physiol Anthropol 2022;41(1):43 — effects of a snooze alarm on sleep inertia (10-person laboratory study)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36587230/"
+      }
+    ]
+  },
   "film-silencer": {
     "belief": "Put a silencer on a gun and all you hear is a soft 'pfft' — nobody nearby can hear a thing",
     "truth": "A suppressor makes a gunshot quieter, not quiet; the shooter's ears are still in a range that can damage hearing.",

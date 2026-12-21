@@ -405,5 +405,52 @@
       ]
     },
     "scene": "a frosty plain glass bowl of green peas with one small red cherry"
+  },
+  {
+    "id": "snooze-button-bad-for-everyone",
+    "category": "sleep",
+    "belief": "按贪睡键对谁都不好，闹钟一响就该爬起来",
+    "truth": "这要看人。对睡够了、没有睡眠问题的人，实验里没看出明显坏处；但贪睡确实会拉长刚醒来那阵昏沉，缺觉、上夜班、夜里要起来照顾人的人另当别论。",
+    "detail": "犹他大学健康中心 2024 年初的一篇科普把两边都摆了出来：睡眠专家一向建议别按贪睡键，因为过去认为这样有害睡眠健康；但一项新研究显示，对睡眠健康、没有睡眠障碍病史的人来说，早上稍微赖一会儿也许并没有那么糟。那项研究出自斯德哥尔摩大学：先调查了 1732 人，爱按贪睡键的人更常觉得早上昏沉、睡得也更短——这只是相关，分不清谁是原因；接着在实验室做了带多导睡眠监测的对照，31 位习惯贪睡的人，对比「30 分钟里反复贪睡」和「一次闹钟直接起床」，起床后的认知测试结果持平或更好，贪睡大约损失 6 分钟睡眠，同时避免了在深睡期被叫醒，皮质醇、早晨困倦度、情绪和整晚睡眠结构都没有明显变化。\n\n另一边也有依据。日本广岛大学的一项更小的实验里，10 名大学生用贪睡闹钟时，最后 20 分钟的清醒和浅睡 N1 期都变长了，作者的结论是贪睡闹钟会**拉长睡眠惰性**——也就是刚醒来那阵脑袋发懵、反应变慢的状态。犹他大学那一页自己也写着同一句：贪睡会拉长睡眠惰性。所以「越赖越懵」这个抱怨，并不是没有道理。\n\n两项实验都很小（31 人和 10 人），主要是年轻人，测的都是醒来后短时间内的表现，没有追踪长期健康，也没有系统综述。站不住的是「对谁都不好」这个一刀切的说法；「贪睡有益」同样证据不足。犹他大学那一页还列了几类人不适合贪睡：有睡眠呼吸暂停等睡眠障碍的人、上夜班或作息不规律的人、夜里要起来照顾孩子或家人的人，以及因其他健康状况夜里会醒的人。",
+    "origin": "睡眠科普里「碎片化的睡眠质量差」这条讲得很顺，推到贪睡键上就成了「每一小段回笼觉都是在糟蹋睡眠」。犹他大学那一页也写明，专家一向是这样建议的——直到近几年才有人真拿贪睡键做实验。",
+    "instead": "按犹他大学那一页的说法：根据自己的情况和需要来决定用不用贪睡键，哪怕结论是干脆别用；但如果你本来就睡得不错，只是还不想离开被窝，按一两下不必有负罪感。如果醒来昏沉得厉害，该页引述的临床心理学家给的办法是让自己见见光、去冲个澡、喝一点咖啡因，给大脑一点「开机时间」。要是每天都离不开贪睡键，更值得想想的是晚上有没有睡够、起睡时间是否规律。",
+    "stakes": "harmless",
+    "confidence": "debated",
+    "sources": [
+      {
+        "label": "University of Utah Health, 2024-01-02 —— The Snooze Button: Is It Really All That Bad?（专家一向建议别按；新研究显示健康睡眠者未必有害；不适合贪睡的几类人；睡眠惰性的应对）",
+        "url": "https://healthcare.utah.edu/healthfeed/2024/01/snooze-button-it-really-all-bad"
+      },
+      {
+        "label": "Sundelin T, Landry S, Axelsson J, J Sleep Res 2024;33(3):e14054 —— Is snoozing losing?（1732 人问卷 ＋ 31 人多导睡眠监测对照）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37849039/"
+      },
+      {
+        "label": "Ogawa K, Kaizuma-Ueyama E, Hayashi M, J Physiol Anthropol 2022;41(1):43 —— 贪睡闹钟对睡眠惰性的影响（10 人实验室研究）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36587230/"
+      }
+    ],
+    "en": {
+      "belief": "Hitting snooze is bad for everyone; you should get straight up when the alarm goes off.",
+      "truth": "It depends on the person. In the experiments, people who sleep enough and have no sleep problems showed no clear harm; snoozing does drag out the early-morning grogginess, and it suits some people less than others.",
+      "detail": "A 2024 explainer from University of Utah Health lays out both sides: sleep experts have typically advised against hitting the snooze button, as it was thought to be harmful to sleep health, but a recent study suggests that for healthy sleepers without a history of sleep disorders, snoozing a bit in the morning might not actually be so bad. That study came out of Stockholm University. A survey of 1,732 people found that habitual snoozers more often reported morning drowsiness and shorter sleep, which is an association that cannot say which way the causation runs. A laboratory arm with polysomnography then compared 30 minutes of repeated snoozing against one abrupt awakening in 31 habitual snoozers: cognitive test scores on rising were equal or better, about 6 minutes of sleep was lost, awakenings out of slow-wave sleep were avoided, and there were no clear effects on the cortisol awakening response, morning sleepiness, mood or overnight sleep architecture.\n\nThe other side has support too. In a smaller experiment at Hiroshima University, 10 university students using a snooze alarm spent longer awake and in light N1 sleep over the final 20 minutes, and the authors concluded that a snooze alarm prolongs sleep inertia, the foggy, slowed-down state just after waking. The Utah page says the same thing in its own words: snoozing can prolong sleep inertia. The complaint that snoozing leaves you groggier is not baseless.\n\nBoth experiments are small (31 and 10 people), mostly young, and measured only the period shortly after waking, with no long-term follow-up and no systematic review. What does not hold is the blanket claim that snoozing is bad for everyone; the evidence that it helps is thin as well. The Utah page also lists groups for whom snoozing may be a poor idea: people with sleep disorders such as sleep apnoea, shift workers and those on irregular hours, people who get up in the night to care for children or others, and people whose health conditions wake them during the night.",
+      "origin": "Sleep coverage makes an easy leap from ‘fragmented sleep is poor sleep’ to ‘every extra doze is wrecking your rest’. The Utah page notes that experts had long given this advice, and only in recent years has anyone run experiments on the snooze button itself.",
+      "instead": "As the Utah page puts it: tailor the snooze button to your own needs and circumstances, even if that means resisting it altogether; but if you are a generally good sleeper and simply are not ready to leave the bed, a press or two is nothing to feel guilty about. For heavy grogginess, the clinical psychologist quoted there suggests light, a shower and a little caffeine, allowing yourself some boot-up time. If you cannot start the day without it, the question worth asking is whether you are getting enough sleep and keeping regular hours.",
+      "sources": [
+        {
+          "label": "University of Utah Health, 2 Jan 2024 — The Snooze Button: Is It Really All That Bad? (experts’ long-standing advice, the new study on healthy sleepers, who it may not suit, and handling sleep inertia)",
+          "url": "https://healthcare.utah.edu/healthfeed/2024/01/snooze-button-it-really-all-bad"
+        },
+        {
+          "label": "Sundelin T, Landry S, Axelsson J, J Sleep Res 2024;33(3):e14054 — Is snoozing losing? (survey of 1,732 plus a 31-person polysomnography study)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37849039/"
+        },
+        {
+          "label": "Ogawa K, Kaizuma-Ueyama E, Hayashi M, J Physiol Anthropol 2022;41(1):43 — effects of a snooze alarm on sleep inertia (10-person laboratory study)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36587230/"
+        }
+      ]
+    },
+    "scene": "a plain blank-faced alarm clock with one small red button beside a folded pillow"
   }
 ]

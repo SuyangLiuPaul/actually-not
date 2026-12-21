@@ -244,6 +244,10 @@ export const STAGING_REVISIONS: Record<string, { added: string; updated: string 
     "added": "2026-12-21",
     "updated": "2026-12-21"
   },
+  "snooze-button-bad-for-everyone": {
+    "added": "2026-12-21",
+    "updated": "2026-12-21"
+  },
   "origin-kongming-lantern": {
     "added": "2026-10-11",
     "updated": "2026-10-11"

@@ -373,6 +373,7 @@ PATCHES.update({
  },
 })
 EXTRA_SCENES.update({
+ 'snooze-button-bad-for-everyone': 'a plain blank-faced alarm clock with one small red button beside a folded pillow',
  'why-shuttle-tank-not-always-orange': 'two plain rocket tanks side by side, one white one orange, one red bolt',
  # 诺贝尔奖章上有诺贝尔本人的侧面像，必须明确要求素面，避免画出真实人物。
  'origin-nobel-no-math-prize-affair': 'a plain blank gold medallion with no portrait and no engraving, floating above five blank envelopes, one with a tiny red seal',
@@ -386,16 +387,14 @@ EXTRA_SCENES.update({
  'frozen-vegetables-less-nutritious': 'a frosty plain glass bowl of green peas with one small red cherry',
 })
 EXTRA.update({k: {'scene': v} for k, v in EXTRA_SCENES.items()})
-SKIP |= {
- # 2026-12-21：原稿的卡片正面是「那橙色是刷上去的涂料」，找不到能打开的页面证明有人这样以为，先留稿；
- # 当天 Paul 回复「改角度上线」，已按 JPL 教学页自己的框架（「Most people will recognize the external tank as the
- # giant orange structure … But the tanks weren't always orange.」）改写成「一直都是橙的」这个角度，
- # 换了新 id why-shuttle-tank-not-always-orange，所以这里不再 SKIP 旧 id（旧 id 已不存在于合并稿里）。
- # 2026-12-21：证据没有指向「常见说法」的反面。Ogawa 2022 的结论是贪睡延长睡眠惯性，
- # 犹他大学健康中心那一页也写着「Snoozing can prolong sleep inertia」——和 Sundelin 2024 方向相反。
- # 两项试验都很小（n=31 / n=10），没有系统综述，研究员本人也建议可以弃掉。留稿待 Paul 定。
- 'snooze-button-harmful',
-}
+# 2026-12-21：本轮两条留稿最后都按 Paul 的意思改角度上线了，所以 12-21 没有新增 SKIP：
+# 1) 原稿的卡片正面是「那橙色是刷上去的涂料」，找不到能打开的页面证明有人这样以为，先留稿；
+#    当天 Paul 回复「改角度上线」，已按 JPL 教学页自己的框架（「Most people will recognize the external tank as the
+#    giant orange structure … But the tanks weren't always orange.」）改写成「一直都是橙的」这个角度，
+#    换了新 id why-shuttle-tank-not-always-orange，所以这里不再 SKIP 旧 id（旧 id 已不存在于合并稿里）。
+# 2) 原稿把贪睡键当辟谣条做（正面「贪睡有害」、反面「没有证实有害」），证据没有指向常见说法的反面，
+#    先留了稿；当天 Paul 回复「改两面角度做」，已改写成「按贪睡键对谁都不好」这个一刀切说法的两面条目，
+#    新 id snooze-button-bad-for-everyone，所以这里不再 SKIP 旧 id（旧 id 已不存在于合并稿里）。
 ADD_SOURCES.update({
  # 冷冻蔬果那条的资助方只有这一页能打开并写明（巴雷特本人回应也在同一页）。
  'frozen-vegetables-less-nutritious': ('Allison Aubrey, NPR The Salt, 2018-05-17 —— 冷冻蔬果与新鲜同样有营养（文中写明该研究由冷冻食品基金会资助，以及巴雷特对此的回应）', 'Allison Aubrey, NPR The Salt, 2018-05-17 — frozen produce is as healthy as fresh (states that the study was funded by the Frozen Food Foundation, with Barrett’s response)', 'https://www.npr.org/sections/thesalt/2018/05/17/611693137/frozen-food-fan-as-sales-rise-studies-show-frozen-produce-is-as-healthy-as-fresh'),
