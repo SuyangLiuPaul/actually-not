@@ -1712,19 +1712,36 @@ export const MYTHS: Myth[] = [
     id: 'battery-charge',
     category: 'life',
     belief: '手机要用到没电再充满，充一整夜会把电池充坏',
-    truth: '那是几十年前镍镉电池的规矩。锂电池反而讨厌深度放电。',
+    truth:
+      '用到没电再充，是老式镍镉电池的规矩，锂电池反而讨厌深度放电。「充一整夜」这一半部分是对的：充一整夜不会一下子充坏，但长时间停在满电、又热，会老得快一些。',
     detail:
-      '「记忆效应」是镍镉电池的特性，锂离子电池没有这个问题。锂电池的损耗主要取决于充放电循环次数、以及在高电量和高温下停留的时间。深度放电到 0% 反而会加速老化。\n\n现代手机都有电池管理系统，充满后会自动断开充电回路，转为直接用电源供电，不存在「充一夜一直在充」。很多系统还有优化充电功能，会先充到 80% 停住，等到你平时起床前再补满。',
+      '「记忆效应」是镍镉电池的特性，锂离子电池没有这个问题。锂电池的损耗主要取决于充放电循环次数、以及在高电量和高温下停留的时间。深度放电到 0% 反而会加速老化。\n\n手机充满后会停，掉一点再补，不会整夜一直灌。不过这段时间电池都接近满电，所以很多手机有优化充电或充电上限。',
     origin:
       '镍镉电池时代的正确经验，在电池化学早已换代之后被完整继承了下来。',
     instead:
-      '随用随充，日常保持在 20–80% 之间对寿命最友好。真正伤电池的是高温——别在暴晒的车里充电，别盖着被子充。',
+      '不需要满电时，可以设个上限（多数从 80% 起）；要用就充满。高温也伤电池，别在暴晒的车里充。消防部门建议醒着的时候充，别压在枕头、被子下；鼓包、损坏就停用。',
     stakes: 'harmless',
-    confidence: 'strong',
+    confidence: 'limited',
     sources: [
       {
         label: 'Apple —— 电池与性能',
         url: 'https://support.apple.com/zh-cn/HT208387',
+      },
+      {
+        label: 'Apple —— About Charge Limit and Optimised Battery Charging on iPhone（英文）',
+        url: 'https://support.apple.com/en-au/108055',
+      },
+      {
+        label: 'Apple —— Batteries: Maximising Performance（英文）',
+        url: 'https://www.apple.com/au/batteries/maximizing-performance/',
+      },
+      {
+        label: 'Werner 等, Batteries 2021, 7(2):28 —— Calendar Aging of Li-Ion Cells—Experimental Investigation and Empirical Correlation（英文）',
+        url: 'https://www.mdpi.com/2313-0105/7/2/28',
+      },
+      {
+        label: 'NSW Fair Trading —— Lithium ion battery safety（英文）',
+        url: 'https://www.nsw.gov.au/housing-and-construction/safety-home/electrical-safety/lithium-ion-battery-safety',
       },
     ],
   },

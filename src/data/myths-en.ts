@@ -885,14 +885,30 @@ export const MYTHS_EN: Record<string, MythText> = {
 },
   "battery-charge": {
   "belief": "Run your phone down to empty before a full charge, and never charge it overnight — that ruins the battery.",
-  "truth": "That was the rule for nickel-cadmium batteries decades ago. Lithium batteries actually hate deep discharge.",
-  "detail": "The 'memory effect' is a trait of nickel-cadmium batteries; lithium-ion batteries don't have it. Lithium battery wear depends mostly on charge cycles and on time spent at high charge levels and high temperatures. Deep discharging to 0% actually accelerates aging.\n\nModern phones all have battery management systems. Once full, they cut off the charging circuit and run directly off the power supply — there's no 'trickle-charging all night.' Many systems also have optimized charging: they charge to 80%, pause, and top up just before your usual wake-up time.",
+  "truth": "Draining it flat was a rule for old nickel-cadmium batteries, and lithium batteries hate deep discharge. The overnight half is partly true. Charging overnight won't suddenly ruin it, but sitting full for a long time, especially when warm, does age it faster.",
+  "detail": "The 'memory effect' is a trait of nickel-cadmium batteries; lithium-ion batteries don't have it. Lithium battery wear depends mostly on charge cycles and on time spent at high charge levels and high temperatures. Deep discharging to 0% actually accelerates ageing.\n\nOnce full, charging stops and tops up again after a small drop. The battery still spends the night close to full, which is why many phones offer optimised charging or a charge limit.",
   "origin": "Correct advice from the nickel-cadmium era got inherited wholesale, long after battery chemistry moved on.",
-  "instead": "Charge whenever it's convenient; keeping it between 20–80% day to day is kindest to battery life. What really hurts batteries is heat — don't charge in a sun-baked car or under a blanket.",
+  "instead": "Set a charge limit if you don't need a full battery, and charge to full when you do. Heat hurts batteries too, so don't charge in a sun-baked car. Fire services advise charging while you're awake, never under a pillow or blanket, and to stop using a swollen or damaged battery.",
   "sources": [
     {
       "label": "Apple — Battery and Performance",
       "url": "https://support.apple.com/zh-cn/HT208387"
+    },
+    {
+      "label": "Apple — About Charge Limit and Optimised Battery Charging on iPhone",
+      "url": "https://support.apple.com/en-au/108055"
+    },
+    {
+      "label": "Apple — Batteries: Maximising Performance",
+      "url": "https://www.apple.com/au/batteries/maximizing-performance/"
+    },
+    {
+      "label": "Werner et al., Batteries 2021, 7(2):28 — Calendar Aging of Li-Ion Cells—Experimental Investigation and Empirical Correlation",
+      "url": "https://www.mdpi.com/2313-0105/7/2/28"
+    },
+    {
+      "label": "NSW Fair Trading — Lithium ion battery safety",
+      "url": "https://www.nsw.gov.au/housing-and-construction/safety-home/electrical-safety/lithium-ion-battery-safety"
     }
   ]
 },

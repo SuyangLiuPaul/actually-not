@@ -315,7 +315,7 @@ export const REVISIONS: Record<string, { added: string; updated: string }> =
   },
   "battery-charge": {
     "added": "2026-08-08",
-    "updated": "2026-08-08"
+    "updated": "2026-12-23"
   },
   "more-detergent": {
     "added": "2026-08-08",
