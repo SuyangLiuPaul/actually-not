@@ -555,6 +555,23 @@ PATCHES.update({
  },
 })
 
+# 3) film-missing-person-24-hours：
+#    (a) 中文 detail 点了公安部打拐办那位主任的名字。BRIEF 的红线写着「不涉及当代在世政治人物」，
+#        这位是在任的执法官员，边界不清；英文版本来就只写职务不写名字，所以中文改成同样只写职务，
+#        既合规也和英文一致，事实没有损失（出处链接照旧，页面上写的是「公安部刑侦局打拐办主任陈士渠」）。
+#    (b) 澎湃号那条出处的标签补准：文章结尾写「来源：中央广电总台中国之声」，但页面上挂的账号是多彩贵州网，
+#        点进去看到的是后者，标签把两边都写出来。
+PATCHES.setdefault('film-missing-person-24-hours', {})[('zh','detail')] = [
+  ('2014 年公安部打拐办主任陈士渠公开澄清过', '2014 年公安部刑侦局打拐办负责人公开澄清过'),
+]
+LABEL_FIX.update({
+ 'film-missing-person-24-hours': {
+   'https://m.thepaper.cn/newsDetail_forward_11434942': (
+     '中央广电总台中国之声 2021 —— 千万记住！这事不要等24小时！（多彩贵州网转发于澎湃号）',
+     'China National Radio, 2021 — Remember: don\'t wait 24 hours for this (reposted on The Paper by Duocai Guizhou, in Chinese)'),
+ },
+})
+
 for name in sys.argv[1:]:
     data = [apply(e) for e in json.load(open(f'{name}.json')) if e['id'] not in SKIP]
     drop = ('verification',)
