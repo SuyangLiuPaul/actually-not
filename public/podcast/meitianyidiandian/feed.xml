@@ -7,7 +7,7 @@
 <description>每天一点点，世界不遥远。周一到周五，每天早上一期：几分钟聊聊科技、生活和身边的好消息，查一个正在流传的说法，最后送你一个冷知识。周五晚上再加一期「先别急着信」：挑一个流行说法，对着证据从头查一遍。信不信，查过再说。</description>
 <language>zh-cn</language>
 <copyright>© 2026 先别急着信</copyright>
-<lastBuildDate>Tue, 22 Dec 2026 05:00:00 +1100</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 11:38:00 +1100</lastBuildDate>
 <itunes:author>先别急着信</itunes:author>
 <itunes:summary>每天一点点，世界不遥远。周一到周五，每天早上一期：几分钟聊聊科技、生活和身边的好消息，查一个正在流传的说法，最后送你一个冷知识。周五晚上再加一期「先别急着信」：挑一个流行说法，对着证据从头查一遍。信不信，查过再说。</itunes:summary>
 <itunes:subtitle>每天一点点，世界不遥远。</itunes:subtitle>
@@ -23,6 +23,115 @@
 <itunes:type>episodic</itunes:type>
 <podcast:guid>bb04d56e-8ce1-52ad-a864-b9699ceff3b6</podcast:guid>
 <podcast:locked>no</podcast:locked>
+<item>
+  <title>第两千亿件快递，寄的是算力服务器｜每天一点点</title>
+  <description>&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-23/01.jpg&quot; alt=&quot;图1&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;每天一点点，世界不遥远。这一期：今年的第两千亿件快递产生了，寄的是从杭州发往乌兰察布的算力服务器；一篇当天上线的论文问了个很具体的问题——秦岭这个地方，古人类为什么能住那么久；悉尼港种下八百株海草十个月后，水里出现了两只怀氏海马，怀孕的那只是公的；NASA 的罗曼望远镜把一颗恒星的光压低了超过一千万倍。再看一条标题很大的新闻，同一篇报道里当事人自己是怎么收口的；最后一条冷知识：「每况愈下」和《庄子》里的「每下愈况」，差的是第二个字和第四个字。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-23/02.jpg&quot; alt=&quot;图2&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;快递年业务量首次突破 2000 亿件（科技日报 12 月 22 日 19:54）：「12月21日，2026年第2000亿件快件产生，我国快递年业务量首次突破2000亿件。」「第2000亿件快件是一票由顺丰速运承运、从浙江杭州发往内蒙古乌兰察布的算力服务器。」「2026年1—11月，中部、西部地区快递业务量占全国比重分别为20.9%和10.5%，比2025年分别提高1.1个和1.0个百分点」。中新网（稿源央视网）12 月 22 日 23:36：「截至21日，今年我国快递业务量已突破2000亿件，超过2025年全年的业务量1989.5亿件，创历史新高。」1989.5 亿件另见国家邮政局 2025 年行业发展统计公报。&lt;/p&gt;
+&lt;p&gt;口径提醒：主语是「快递」年业务量。公报里「寄递业务量」2025 年已是 2165.2 亿件，两个口径不能混。中西部占比是 1—11 月的数、「比2025年」提高，不是同比。承运方只见于科技日报一家，节目口播里按惯例不点公司名。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-23/03.jpg&quot; alt=&quot;图3&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-23/04.jpg&quot; alt=&quot;图4&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;秦岭：古人类为什么住得下去（中新网 12 月 22 日 21:03；科技日报同日）：「相关论文北京时间12月22日在国际学术期刊《美国国家科学院院刊》上线发表。」由南京大学和中国科学院的两个研究所等单位合作完成（原文：「……王社江研究员等合作完成」）。「位于秦岭南麓汉中盆地的龙岗寺遗址第4地点出土了约150万年前的石器」；「他们汇编了秦岭及周边625处旧石器遗址资料，选取其中107处具备可靠测年、距今约160万年至1万年的遗址」；「遗址分布与温带-亚热带森林的匹配概率高达81.8%，其次为草地与干旱灌丛，占比17.9%。」结论：「秦岭地区森林与草地相间的格局却相对稳定，起伏的山地和相互连通的河谷，可能缓冲了气候变化的影响」。方法：「利用地球系统模式（CESM1.2）和植被模型（BIOME4）模拟过去300万年气候和植被变化」。&lt;/p&gt;
+&lt;p&gt;口径提醒：植被分布图是模型模拟出来的，不是实测。81.8% 是「匹配概率」，不是「81.8% 的遗址在森林里」。625 是汇编数，真正参与比对的是 107 处。结论里的「可能」两个字，原文就有。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-23/05.jpg&quot; alt=&quot;图5&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;悉尼港：怀孕的是公海马（ABC News 12 月 22 日 07:30 AEDT）：“Two endangered seahorses, including a pregnant male, have been found in Sydney Harbour less than a year after scientists began restoring seagrass meadows.” “In February, 800 endangered seagrass shoots were planted beneath environmentally-friendly boat moorings”；“just 10 months after the seagrass restoration”；项目由 Sydney Institute of Marine Science 牵头；“has declined in numbers by up to 95 per cent along some parts of the east coast.” 雄性育儿见澳大利亚博物馆怀氏海马页：“the male fertilises the eggs and cares for them for about three weeks … the male gives birth to 100-250 fully formed young seahorses”。&lt;/p&gt;
+&lt;p&gt;口径提醒：95% 是「最多」，且只限东海岸部分区域。100–250 是这个物种的一般情况，不是这一只怀了这么多。只看到两只，不等于种群恢复。报道没有写种下的是哪一种海草，所以本期没有配海草的照片。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-23/06.jpg&quot; alt=&quot;图6&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;罗曼望远镜的日冕仪达到遮光指标（NASA Roman 博客 12 月 22 日）：“The instrument … blocked the light from a star by a factor of more than 10 million.” “This surpasses the minimum level of achievement required by the agency for the instrument to be a success.” “the Roman Coronagraph has already achieved starlight suppression about 100 times better than the coronagraph on Hubble.” 12 月 7 日那次是另一颗更亮的星、“by a factor of several million”；达标还需要在那颗星上再压低十倍，并在另一颗更暗的星（11 Ursae Minoris，12 月 1—4 日观测）上做到同样水平。关于将来：“It’s possible the team will be able to directly image planets similar in size and brightness to Jupiter”。&lt;/p&gt;
+&lt;p&gt;口径提醒：这次公布的是遮光能力达标，页面没有说已经直接拍到系外行星。“about 100 times”里的 about 不能省。望远镜仍处于 commissioning（调试）阶段，正式科学观测尚未开始。恒星比行星亮「数亿倍」的说法出自 12 月 7 日那一页 NASA 光学工程师的话。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-23/07.jpg&quot; alt=&quot;图7&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-23/08.jpg&quot; alt=&quot;图8&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;先别急着信：同一篇报道里，当事人自己怎么收口（科技日报 12 月 22 日 07:44）。标题是「热点回应丨北京人形中试平台实现“机器人造机器人”」。现场：「12月19日，在2026北京人形全球生态伙伴大会现场……大会现场连线该中试平台产线，实时画面传回会场：机械臂依次自主完成了头部轴承压装、核心部件安装、航插头装配等7项核心精密作业。」数字：「目前，该中试平台已配备500台套试制与测试设备，规划年产能力达5000台套，平均一小时就能完成一台人形机器人整机装配」。在小标题「第三问：大规模商业化量产还有多远？」下面，该中心首席技术官唐剑的原话是：「人形机器人装配链条长、步骤复杂，对力触觉感知、连续任务稳定性要求很高。除此之外，零部件成本控制、装配容错能力、产线良率提升，都是后续扩产要持续攻坚的方向。现在的成果，更多是验证技术路线可行，距离大规模商业化量产还有很长的迭代之路。」&lt;/p&gt;
+&lt;p&gt;口径提醒：500 说的是设备台套数；5000 前面写着「规划」。演示里动手的是机械臂。节目没有对这篇报道或这家机构作任何评价，只把同一篇稿子里的两头都念出来。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-23/09.jpg&quot; alt=&quot;图9&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-23/10.jpg&quot; alt=&quot;图10&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;冷知识：「每况愈下」与「每下愈况」。《庄子·知北游》原句（维基文库）：「正獲之問於監市，履狶也，每下愈況。」《重编国语辞典修订本》「每下愈况」条：「估量豬隻肥瘦，由腳脛的肉愈多，知豬愈肥。」「比喻從低微之處去看道，道就越明顯。」「此義後世罕用，或混同『每況愈下』，比喻情況愈來愈壞。」「每况愈下」条：「情況愈來愈壞。與『每下愈況』原為不同用法，惟後世相混」，所举书证为宋代洪迈《容斋续笔·卷八·蓍龟卜筮》。&lt;/p&gt;
+&lt;p&gt;口径提醒：辞典没有说洪迈那一句就是「每况愈下」最早的出处，两条也都没有说字序是什么时候颠倒的，所以节目里都没有说。口播里把辞典本义那句文言引文换成了白话（「管集市的人用脚踩猪的小腿试肥瘦」），文言原句以这里为准。&lt;/p&gt;
+&lt;p&gt;今天：12 月 23 日（周三）。跟进第 8 期讲过的那次满月——新华网 12 月 22 日 12:29：「12月24日9时28分，2026年度最大满月压轴登场。」「本次月球抵达近地点的时间为24日16时32分，与满月时刻仅相隔约7小时，届时地月距离约35.6万公里」；中国科学院紫金山天文台科普主管王科超受访。报道并称「12月23日、24日两晚都适合观赏，观感差异不大。」&lt;/p&gt;
+&lt;p&gt;说明：本期新闻覆盖 12 月 22 日到 12 月 23 日上午。核过但没有采用的消息，或者发布日期落在窗口之外、或者只有单一来源、或者关键数字无法从原始页面核实。本期不含任何健康、理财建议。&lt;/p&gt;
+&lt;p&gt;本期为补发：原定 12 月 23 日清晨发布的流程因故未能启动，稿件与配音于当日上午完成后即发。&lt;/p&gt;
+&lt;p&gt;内容依据：科技日报；中国新闻网 / 中新社（稿源含央视网）；国家邮政局；NASA（Roman 任务博客）；ABC News；澳大利亚博物馆；维基文库《庄子》；《重编国语辞典修订本》；新华网。细节以原始来源为准。&lt;/p&gt;
+&lt;p&gt;资料截至 2026 年 12 月 23 日；有新的研究或证据，欢迎指出，我们会核实更新。&lt;/p&gt;
+&lt;p&gt;配图：标题卡自制；其余为新闻与辞书原页面截图，以及 Wikimedia Commons 上 CC 许可的照片和 NASA 公开发布的图像，均标明作者、许可与出处。未使用任何通讯社照片。&lt;/p&gt;
+&lt;p&gt;音乐：吉他「Calm Fireplace Guitar Song」ShggothSlave（CC0）；莫扎特 K.525 浪漫曲（Musopen，公有领域）；巴赫《哥德堡变奏曲》咏叹调（Musopen，CC0）；维瓦尔第《春》快板（Musopen，公有领域）&lt;/p&gt;
+&lt;p&gt;节目排期：周一到周五每天早上一期《每天一点点》；周五晚上再加一期《先别急着信》。&lt;/p&gt;</description>
+  <content:encoded>&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-23/01.jpg&quot; alt=&quot;图1&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;每天一点点，世界不遥远。这一期：今年的第两千亿件快递产生了，寄的是从杭州发往乌兰察布的算力服务器；一篇当天上线的论文问了个很具体的问题——秦岭这个地方，古人类为什么能住那么久；悉尼港种下八百株海草十个月后，水里出现了两只怀氏海马，怀孕的那只是公的；NASA 的罗曼望远镜把一颗恒星的光压低了超过一千万倍。再看一条标题很大的新闻，同一篇报道里当事人自己是怎么收口的；最后一条冷知识：「每况愈下」和《庄子》里的「每下愈况」，差的是第二个字和第四个字。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-23/02.jpg&quot; alt=&quot;图2&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;快递年业务量首次突破 2000 亿件（科技日报 12 月 22 日 19:54）：「12月21日，2026年第2000亿件快件产生，我国快递年业务量首次突破2000亿件。」「第2000亿件快件是一票由顺丰速运承运、从浙江杭州发往内蒙古乌兰察布的算力服务器。」「2026年1—11月，中部、西部地区快递业务量占全国比重分别为20.9%和10.5%，比2025年分别提高1.1个和1.0个百分点」。中新网（稿源央视网）12 月 22 日 23:36：「截至21日，今年我国快递业务量已突破2000亿件，超过2025年全年的业务量1989.5亿件，创历史新高。」1989.5 亿件另见国家邮政局 2025 年行业发展统计公报。&lt;/p&gt;
+&lt;p&gt;口径提醒：主语是「快递」年业务量。公报里「寄递业务量」2025 年已是 2165.2 亿件，两个口径不能混。中西部占比是 1—11 月的数、「比2025年」提高，不是同比。承运方只见于科技日报一家，节目口播里按惯例不点公司名。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-23/03.jpg&quot; alt=&quot;图3&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-23/04.jpg&quot; alt=&quot;图4&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;秦岭：古人类为什么住得下去（中新网 12 月 22 日 21:03；科技日报同日）：「相关论文北京时间12月22日在国际学术期刊《美国国家科学院院刊》上线发表。」由南京大学和中国科学院的两个研究所等单位合作完成（原文：「……王社江研究员等合作完成」）。「位于秦岭南麓汉中盆地的龙岗寺遗址第4地点出土了约150万年前的石器」；「他们汇编了秦岭及周边625处旧石器遗址资料，选取其中107处具备可靠测年、距今约160万年至1万年的遗址」；「遗址分布与温带-亚热带森林的匹配概率高达81.8%，其次为草地与干旱灌丛，占比17.9%。」结论：「秦岭地区森林与草地相间的格局却相对稳定，起伏的山地和相互连通的河谷，可能缓冲了气候变化的影响」。方法：「利用地球系统模式（CESM1.2）和植被模型（BIOME4）模拟过去300万年气候和植被变化」。&lt;/p&gt;
+&lt;p&gt;口径提醒：植被分布图是模型模拟出来的，不是实测。81.8% 是「匹配概率」，不是「81.8% 的遗址在森林里」。625 是汇编数，真正参与比对的是 107 处。结论里的「可能」两个字，原文就有。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-23/05.jpg&quot; alt=&quot;图5&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;悉尼港：怀孕的是公海马（ABC News 12 月 22 日 07:30 AEDT）：“Two endangered seahorses, including a pregnant male, have been found in Sydney Harbour less than a year after scientists began restoring seagrass meadows.” “In February, 800 endangered seagrass shoots were planted beneath environmentally-friendly boat moorings”；“just 10 months after the seagrass restoration”；项目由 Sydney Institute of Marine Science 牵头；“has declined in numbers by up to 95 per cent along some parts of the east coast.” 雄性育儿见澳大利亚博物馆怀氏海马页：“the male fertilises the eggs and cares for them for about three weeks … the male gives birth to 100-250 fully formed young seahorses”。&lt;/p&gt;
+&lt;p&gt;口径提醒：95% 是「最多」，且只限东海岸部分区域。100–250 是这个物种的一般情况，不是这一只怀了这么多。只看到两只，不等于种群恢复。报道没有写种下的是哪一种海草，所以本期没有配海草的照片。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-23/06.jpg&quot; alt=&quot;图6&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;罗曼望远镜的日冕仪达到遮光指标（NASA Roman 博客 12 月 22 日）：“The instrument … blocked the light from a star by a factor of more than 10 million.” “This surpasses the minimum level of achievement required by the agency for the instrument to be a success.” “the Roman Coronagraph has already achieved starlight suppression about 100 times better than the coronagraph on Hubble.” 12 月 7 日那次是另一颗更亮的星、“by a factor of several million”；达标还需要在那颗星上再压低十倍，并在另一颗更暗的星（11 Ursae Minoris，12 月 1—4 日观测）上做到同样水平。关于将来：“It’s possible the team will be able to directly image planets similar in size and brightness to Jupiter”。&lt;/p&gt;
+&lt;p&gt;口径提醒：这次公布的是遮光能力达标，页面没有说已经直接拍到系外行星。“about 100 times”里的 about 不能省。望远镜仍处于 commissioning（调试）阶段，正式科学观测尚未开始。恒星比行星亮「数亿倍」的说法出自 12 月 7 日那一页 NASA 光学工程师的话。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-23/07.jpg&quot; alt=&quot;图7&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-23/08.jpg&quot; alt=&quot;图8&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;先别急着信：同一篇报道里，当事人自己怎么收口（科技日报 12 月 22 日 07:44）。标题是「热点回应丨北京人形中试平台实现“机器人造机器人”」。现场：「12月19日，在2026北京人形全球生态伙伴大会现场……大会现场连线该中试平台产线，实时画面传回会场：机械臂依次自主完成了头部轴承压装、核心部件安装、航插头装配等7项核心精密作业。」数字：「目前，该中试平台已配备500台套试制与测试设备，规划年产能力达5000台套，平均一小时就能完成一台人形机器人整机装配」。在小标题「第三问：大规模商业化量产还有多远？」下面，该中心首席技术官唐剑的原话是：「人形机器人装配链条长、步骤复杂，对力触觉感知、连续任务稳定性要求很高。除此之外，零部件成本控制、装配容错能力、产线良率提升，都是后续扩产要持续攻坚的方向。现在的成果，更多是验证技术路线可行，距离大规模商业化量产还有很长的迭代之路。」&lt;/p&gt;
+&lt;p&gt;口径提醒：500 说的是设备台套数；5000 前面写着「规划」。演示里动手的是机械臂。节目没有对这篇报道或这家机构作任何评价，只把同一篇稿子里的两头都念出来。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-23/09.jpg&quot; alt=&quot;图9&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-23/10.jpg&quot; alt=&quot;图10&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;冷知识：「每况愈下」与「每下愈况」。《庄子·知北游》原句（维基文库）：「正獲之問於監市，履狶也，每下愈況。」《重编国语辞典修订本》「每下愈况」条：「估量豬隻肥瘦，由腳脛的肉愈多，知豬愈肥。」「比喻從低微之處去看道，道就越明顯。」「此義後世罕用，或混同『每況愈下』，比喻情況愈來愈壞。」「每况愈下」条：「情況愈來愈壞。與『每下愈況』原為不同用法，惟後世相混」，所举书证为宋代洪迈《容斋续笔·卷八·蓍龟卜筮》。&lt;/p&gt;
+&lt;p&gt;口径提醒：辞典没有说洪迈那一句就是「每况愈下」最早的出处，两条也都没有说字序是什么时候颠倒的，所以节目里都没有说。口播里把辞典本义那句文言引文换成了白话（「管集市的人用脚踩猪的小腿试肥瘦」），文言原句以这里为准。&lt;/p&gt;
+&lt;p&gt;今天：12 月 23 日（周三）。跟进第 8 期讲过的那次满月——新华网 12 月 22 日 12:29：「12月24日9时28分，2026年度最大满月压轴登场。」「本次月球抵达近地点的时间为24日16时32分，与满月时刻仅相隔约7小时，届时地月距离约35.6万公里」；中国科学院紫金山天文台科普主管王科超受访。报道并称「12月23日、24日两晚都适合观赏，观感差异不大。」&lt;/p&gt;
+&lt;p&gt;说明：本期新闻覆盖 12 月 22 日到 12 月 23 日上午。核过但没有采用的消息，或者发布日期落在窗口之外、或者只有单一来源、或者关键数字无法从原始页面核实。本期不含任何健康、理财建议。&lt;/p&gt;
+&lt;p&gt;本期为补发：原定 12 月 23 日清晨发布的流程因故未能启动，稿件与配音于当日上午完成后即发。&lt;/p&gt;
+&lt;p&gt;内容依据：科技日报；中国新闻网 / 中新社（稿源含央视网）；国家邮政局；NASA（Roman 任务博客）；ABC News；澳大利亚博物馆；维基文库《庄子》；《重编国语辞典修订本》；新华网。细节以原始来源为准。&lt;/p&gt;
+&lt;p&gt;资料截至 2026 年 12 月 23 日；有新的研究或证据，欢迎指出，我们会核实更新。&lt;/p&gt;
+&lt;p&gt;配图：标题卡自制；其余为新闻与辞书原页面截图，以及 Wikimedia Commons 上 CC 许可的照片和 NASA 公开发布的图像，均标明作者、许可与出处。未使用任何通讯社照片。&lt;/p&gt;
+&lt;p&gt;音乐：吉他「Calm Fireplace Guitar Song」ShggothSlave（CC0）；莫扎特 K.525 浪漫曲（Musopen，公有领域）；巴赫《哥德堡变奏曲》咏叹调（Musopen，CC0）；维瓦尔第《春》快板（Musopen，公有领域）&lt;/p&gt;
+&lt;p&gt;节目排期：周一到周五每天早上一期《每天一点点》；周五晚上再加一期《先别急着信》。&lt;/p&gt;</content:encoded>
+  <itunes:summary>每天一点点，世界不遥远。2026年12月23日（周三）这一期：
+
+00:00 开场
+00:17 今年第两千亿件快递，寄的是算力服务器
+01:02 秦岭：古人类为什么住得下去
+02:30 悉尼港：怀孕的是公海马
+03:45 把星光压到千万分之一以下
+05:19 先别急着信：标题之外，他们自己怎么收口
+06:50 冷知识：「每况愈下」原本是「每下愈况」
+08:19 今天：十二月二十三号
+
+要点：
+- 今年的第两千亿件快递，寄的是算力服务器：科技日报 12 月 22 日 19:54。「12月21日，2026年第2000亿件快件产生，我国快递年业务量首次突破2000亿件。」「第2000亿件快件是一票由顺丰速运承运、从浙江杭州发往内蒙古乌兰察布的算力服务器。」「2026年1—11月，中部、西部地区快递业务量占全国比重分别为20.9%和10.5%，比2025年分别提高1.1个和1.0个百分点」。中新网（稿源央视网）12 月 22 日 23:36：「截至21日，今年我国快递业务量已突破2000亿件，超过2025年全年的业务量1989.5亿件，创历史新高。」
+  口径提醒：主语是「快递」年业务量；国家邮政局公报里的「寄递业务量」2025 年已是 2165.2 亿件，两个口径不能混。中西部占比是 1—11 月的数、「比2025年」提高，不是同比。承运方只见于一家报道，口播里按惯例不点公司名。
+- 秦岭：古人类为什么住得下去：中新网 12 月 22 日 21:03、科技日报同日。「相关论文北京时间12月22日在国际学术期刊《美国国家科学院院刊》上线发表。」由南京大学和中国科学院的两个研究所等单位合作完成（原文：「……王社江研究员等合作完成」）。「位于秦岭南麓汉中盆地的龙岗寺遗址第4地点出土了约150万年前的石器」；「他们汇编了秦岭及周边625处旧石器遗址资料，选取其中107处具备可靠测年、距今约160万年至1万年的遗址」；「遗址分布与温带-亚热带森林的匹配概率高达81.8%，其次为草地与干旱灌丛，占比17.9%。」结论：「秦岭地区森林与草地相间的格局却相对稳定，起伏的山地和相互连通的河谷，可能缓冲了气候变化的影响」。
+  口径提醒：植被分布图由地球系统模式（CESM1.2）和植被模型（BIOME4）模拟得出，不是实测。81.8% 是「匹配概率」，不是「81.8% 的遗址在森林里」。625 是汇编数，参与比对的是 107 处。结论里的「可能」原文就有。
+- 悉尼港：怀孕的是公海马：ABC News 12 月 22 日 07:30 AEDT。“Two endangered seahorses, including a pregnant male, have been found in Sydney Harbour less than a year after scientists began restoring seagrass meadows.”「In February, 800 endangered seagrass shoots were planted beneath environmentally-friendly boat moorings」；“just 10 months after the seagrass restoration”；项目由 Sydney Institute of Marine Science 牵头。雄性育儿见澳大利亚博物馆怀氏海马页：“the male fertilises the eggs and cares for them for about three weeks … the male gives birth to 100-250 fully formed young seahorses”。
+  口径提醒：数量下降「最多 95%」且只限东海岸部分区域；100–250 是这个物种的一般情况，不是这一只怀了这么多；只看到两只，不等于种群恢复。报道没有写种下的是哪一种海草。
+- 把星光压到千万分之一以下：NASA Roman 任务博客 12 月 22 日。“The instrument … blocked the light from a star by a factor of more than 10 million.” “This surpasses the minimum level of achievement required by the agency for the instrument to be a success.” “the Roman Coronagraph has already achieved starlight suppression about 100 times better than the coronagraph on Hubble.” 12 月 7 日公布的那次是另一颗更亮的星、“by a factor of several million”；达标还需在那颗星上再压低十倍，并在另一颗更暗的星（11 Ursae Minoris，12 月 1—4 日观测）上做到同样水平。关于将来：“It’s possible the team will be able to directly image planets similar in size and brightness to Jupiter”。
+  口径提醒：公布的是遮光能力达标，页面没有说已经直接拍到系外行星；“about 100 times”里的 about 不能省；望远镜仍处于调试（commissioning）阶段。
+- 先别急着信：同一篇报道里，当事人自己怎么收口。科技日报 12 月 22 日 07:44，标题「热点回应丨北京人形中试平台实现“机器人造机器人”」。现场是 12 月 19 日大会上的产线连线：「机械臂依次自主完成了头部轴承压装、核心部件安装、航插头装配等7项核心精密作业。」数字：「已配备500台套试制与测试设备，规划年产能力达5000台套，平均一小时就能完成一台人形机器人整机装配」。在小标题「第三问：大规模商业化量产还有多远？」下面，该中心首席技术官唐剑的原话是：「零部件成本控制、装配容错能力、产线良率提升，都是后续扩产要持续攻坚的方向。现在的成果，更多是验证技术路线可行，距离大规模商业化量产还有很长的迭代之路。」
+  口径提醒：500 说的是设备台套数，5000 前面写着「规划」，演示里动手的是机械臂。节目没有对这篇报道或这家机构作任何评价，只把同一篇稿子里的两头都念出来。
+- 冷知识：「每况愈下」与「每下愈况」。《庄子·知北游》原句：「正獲之問於監市，履狶也，每下愈況。」《重编国语辞典修订本》「每下愈况」条：「估量豬隻肥瘦，由腳脛的肉愈多，知豬愈肥。」「比喻從低微之處去看道，道就越明顯。」「此義後世罕用，或混同『每況愈下』，比喻情況愈來愈壞。」「每况愈下」条：「與『每下愈況』原為不同用法，惟後世相混」，所举书证为宋代洪迈《容斋续笔·卷八·蓍龟卜筮》。
+  口径提醒：辞典没有说洪迈那一句就是最早的出处，也没有说字序是什么时候颠倒的，节目里都没有说。口播里把辞典本义那句文言引文换成了白话（「管集市的人用脚踩猪的小腿试肥瘦」），文言原句以这里为准。
+
+今天：12 月 23 日（周三）。跟进第 8 期讲过的那次满月——新华网 12 月 22 日 12:29：「12月24日9时28分，2026年度最大满月压轴登场。」「本次月球抵达近地点的时间为24日16时32分，与满月时刻仅相隔约7小时，届时地月距离约35.6万公里」；受访者为中国科学院紫金山天文台科普主管王科超。报道并称「12月23日、24日两晚都适合观赏，观感差异不大。」
+
+说明：本期新闻覆盖 12 月 22 日到 12 月 23 日上午。核过但没有采用的消息，或者发布日期落在窗口之外、或者只有单一来源、或者关键数字无法从原始页面核实。本期不含任何健康、理财建议。
+本期为补发：原定 12 月 23 日清晨发布的流程因故未能启动，稿件与配音于当日上午完成后即发。
+
+内容依据：科技日报；中国新闻网 / 中新社（稿源含央视网）；国家邮政局；NASA（Roman 任务博客）；ABC News；澳大利亚博物馆；维基文库《庄子》；《重编国语辞典修订本》；新华网。细节以原始来源为准。
+
+资料截至 2026 年 12 月 23 日；有新的研究或证据，欢迎指出，我们会核实更新。
+
+配图：标题卡自制；其余为新闻与辞书原页面截图，以及 Wikimedia Commons 上 CC 许可的照片和 NASA 公开发布的图像，均标明作者、许可与出处。未使用任何通讯社照片。
+音乐：吉他「Calm Fireplace Guitar Song」ShggothSlave（CC0）；莫扎特 K.525 浪漫曲（Musopen，公有领域）；巴赫《哥德堡变奏曲》咏叹调（Musopen，CC0）；维瓦尔第《春》快板（Musopen，公有领域）</itunes:summary>
+  <guid isPermaLink="false">meitianyidiandian-2026-12-23</guid>
+  <pubDate>Wed, 23 Dec 2026 11:38:00 +1100</pubDate>
+  <enclosure url="https://actually-not.com/podcast/meitianyidiandian/episodes/2026-12-23.mp3" length="8777604" type="audio/mpeg"/>
+  <itunes:duration>09:09</itunes:duration>
+  <itunes:episode>20</itunes:episode>
+  <itunes:episodeType>full</itunes:episodeType>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:image href="https://actually-not.com/podcast/meitianyidiandian/cover.jpg"/>
+</item>
 <item>
   <title>时速八百九十六，是两列车加起来的｜每天一点点</title>
   <description>&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-22/01.jpg&quot; alt=&quot;图1&quot;/&gt;&lt;/p&gt;
