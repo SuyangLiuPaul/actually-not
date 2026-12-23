@@ -1,0 +1,242 @@
+[
+  {
+    "id": "world-darwin-most-adaptable",
+    "category": "quote",
+    "belief": "「能活下来的不是最强的物种，也不是最聪明的，而是最能适应变化的。」——达尔文",
+    "truth": "达尔文从没写过这句话，它出自1963年一位美国管理学教授对达尔文思想的概括。",
+    "detail": "剑桥大学的达尔文书信项目整理过一份「达尔文没说过的话」，这句排在第一条。《物种起源》里也找不到它。\n\n目前能查到的最早源头，是路易斯安那州立大学管理学教授莱昂·麦金森（Leon C. Megginson）1963年的一篇演讲。他用自己的话转述：按照《物种起源》，存活下来的，是最能适应和应对环境变化的物种。他当时没有加引号。\n\n1964年他在一本石油管理刊物上又写了一遍，句末带了一句「达尔文在《物种起源》里这么说」。此后几十年，句子被越磨越短，引号也加上了，署名只剩达尔文。",
+    "origin": "这句话在管理学书籍和培训课里特别流行，常用来讲企业要拥抱变化。它还一度被刻在加州科学院大楼的石地板上，署名后来去掉了。",
+    "instead": "想用这个意思，可以说「管理学者麦金森这样概括达尔文」。要引达尔文本人，就从《物种起源》原书里摘句子。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "剑桥大学达尔文书信项目 —— 达尔文没说过的六句话",
+        "url": "https://www.darwinproject.ac.uk/people/about-darwin/six-things-darwin-never-said"
+      },
+      {
+        "label": "达尔文书信项目 —— 一句误引的演变",
+        "url": "https://www.darwinproject.ac.uk/people/about-darwin/six-things-darwin-never-said/evolution-misquotation"
+      },
+      {
+        "label": "Quote Investigator, 2014 —— 这句「适应变化」名言的来历",
+        "url": "https://quoteinvestigator.com/2014/05/04/adapt/"
+      }
+    ],
+    "en": {
+      "belief": "\"It is not the strongest of the species that survives, nor the most intelligent, but the one most adaptable to change.\" — Charles Darwin",
+      "truth": "Darwin never wrote it. It grew out of a 1963 summary of his ideas by an American management professor.",
+      "detail": "Cambridge's Darwin Correspondence Project keeps a list of things Darwin never said, and this one heads it. You won't find it in On the Origin of Species.\n\nThe earliest source found so far is a 1963 speech by Leon C. Megginson, a management professor at Louisiana State University. In his own words, he said that according to the Origin, the species that survives is the one best able to adapt and adjust to its changing environment. He used no quotation marks.\n\nIn 1964 he wrote it again in a petroleum management journal, adding \"so says Charles Darwin\". Over the following decades the sentence was trimmed, given quotation marks and signed with Darwin's name alone.",
+      "origin": "The line took off in business books and training courses as a lesson about embracing change. It was even set into the stone floor of the California Academy of Sciences, though the attribution has since been removed.",
+      "instead": "Say \"as the management scholar Leon Megginson summed up Darwin\". If you want Darwin himself, quote from the Origin.",
+      "sources": [
+        {
+          "label": "Darwin Correspondence Project, University of Cambridge — Six things Darwin never said",
+          "url": "https://www.darwinproject.ac.uk/people/about-darwin/six-things-darwin-never-said"
+        },
+        {
+          "label": "Darwin Correspondence Project — The evolution of a misquotation",
+          "url": "https://www.darwinproject.ac.uk/people/about-darwin/six-things-darwin-never-said/evolution-misquotation"
+        },
+        {
+          "label": "Quote Investigator, 2014 — origin of the \"adaptable to change\" line",
+          "url": "https://quoteinvestigator.com/2014/05/04/adapt/"
+        }
+      ]
+    },
+    "scene": "a finch perched on a pale fossil shell with one red feather",
+    "verification": "打开：(1) darwinproject 'six things' 页：把 “It is not the strongest of the species that survives, nor the most intelligent that survives. It is the one that is most adaptable to change.” 列为 'never flowed from his pen'。(2) evolution-misquotation 页：'the source is the writings of Leon C. Megginson … Megginson wrote in 1963: According to Darwin's Origin of Species, it is not the most intellectual of the species that survives…'，并写到加州科学院石地板 'though the original attribution to Darwin has since been removed'。(3) QI：'There is no substantive evidence that Charles Darwin said or wrote this statement'；'Megginson did not use quotation marks'；1964 Petroleum Management '…so says Charles Darwin in his “Origin of Species.”'。"
+  },
+  {
+    "id": "zh-tianxia-xingwang-gu-yanwu",
+    "category": "quote",
+    "belief": "「天下兴亡，匹夫有责。」——顾炎武原话",
+    "truth": "顾炎武写的是「保天下者，匹夫之贱与有责焉耳矣」，八个字是后人压缩成的。",
+    "detail": "这段话出自《日知录》。顾炎武先分清两件事：「有亡国，有亡天下。」改朝换代叫亡国；仁义被堵塞、人与人相残，叫亡天下。\n\n接着他说：「保国者，其君其臣，肉食者谋之。保天下者，匹夫之贱与有责焉耳矣。」在他这里，「国」指一家一姓的王朝，由君臣去操心；普通人都有份的，是守住「天下」，也就是做人的道义。\n\n清末章太炎讲到这段时认为，顾炎武说的「国」相当于一姓皇室，他说的「天下」，到了当时应当理解为国家。所以今天用这句话讲爱国，有它的来路；顾炎武落笔时，着眼点在道义风俗。",
+    "origin": "梁启超1897年为女学堂写的启事里就用过，1915年的《痛定罪言》更明确写作顾亭林（顾炎武）所说。后来大家便把这八个字当成了顾炎武的原文。",
+    "instead": "引原文可以说「保天下者，匹夫之贱与有责焉耳矣」。用八个字时，说「语本顾炎武《日知录》」就很稳妥。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "顾炎武《日知录》「正始」条（维基文库点校本）",
+        "url": "https://zh.wikisource.org/wiki/%E6%97%A5%E7%9F%A5%E9%8C%84_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B717"
+      },
+      {
+        "label": "梁启超《倡设女学堂启》，1897（维基文库）",
+        "url": "https://zh.wikisource.org/wiki/%E5%80%A1%E8%A8%AD%E5%A5%B3%E5%AD%B8%E5%A0%82%E5%95%9F"
+      },
+      {
+        "label": "梁启超《痛定罪言》，1915（维基文库）",
+        "url": "https://zh.wikisource.org/wiki/%E7%97%9B%E5%AE%9A%E7%BD%AA%E8%A8%80"
+      },
+      {
+        "label": "章太炎《革命道德说》（维基文库）",
+        "url": "https://zh.wikisource.org/wiki/%E5%A4%AA%E7%82%8E%E6%96%87%E9%8C%84%E5%88%9D%E7%B7%A8/%E9%9D%A9%E5%91%BD%E9%81%93%E5%BE%B7%E8%AA%AC"
+      }
+    ],
+    "en": {
+      "belief": "\"The rise and fall of All-under-Heaven is every commoner's duty.\" — Gu Yanwu's own words",
+      "truth": "Gu Yanwu wrote a longer sentence about protecting All-under-Heaven. The famous eight characters are a later condensation.",
+      "detail": "The passage is in Gu's Rizhilu (Record of Daily Knowledge). He first separates two things: a state can perish, and All-under-Heaven can perish. A change of ruling house is the fall of a state. When humaneness and rightness are blocked and people prey on one another, that is the fall of All-under-Heaven.\n\nHe goes on: protecting the state is for the ruler and ministers, who live on its salaries, to plan; protecting All-under-Heaven is something even the humblest person has a share in. His \"state\" means one family's dynasty. What everyone shares is the duty to keep basic morality alive.\n\nThe late Qing scholar Zhang Taiyan argued that Gu's \"state\" matched a single imperial house, and that his \"All-under-Heaven\" should, in Zhang's day, be read as the nation. So the patriotic reading has a history, while Gu's own focus was morals and social conduct.",
+      "origin": "The eight characters were already in print in the late Qing: Liang Qichao used them in an 1897 appeal for a girls' school, and in a 1915 essay he explicitly credited them to Gu. Readers came to take those eight characters as Gu's original text.",
+      "instead": "Quote the original sentence, or say the eight-character line is \"based on Gu Yanwu's Rizhilu\".",
+      "sources": [
+        {
+          "label": "Gu Yanwu, Rizhilu, entry on the Zhengshi era (Chinese Wikisource)",
+          "url": "https://zh.wikisource.org/wiki/%E6%97%A5%E7%9F%A5%E9%8C%84_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B717"
+        },
+        {
+          "label": "Liang Qichao, appeal for a girls' school, 1897 (Chinese Wikisource)",
+          "url": "https://zh.wikisource.org/wiki/%E5%80%A1%E8%A8%AD%E5%A5%B3%E5%AD%B8%E5%A0%82%E5%95%9F"
+        },
+        {
+          "label": "Liang Qichao, Tong ding zui yan, 1915 (Chinese Wikisource)",
+          "url": "https://zh.wikisource.org/wiki/%E7%97%9B%E5%AE%9A%E7%BD%AA%E8%A8%80"
+        },
+        {
+          "label": "Zhang Taiyan, On Revolutionary Morality (Chinese Wikisource)",
+          "url": "https://zh.wikisource.org/wiki/%E5%A4%AA%E7%82%8E%E6%96%87%E9%8C%84%E5%88%9D%E7%B7%A8/%E9%9D%A9%E5%91%BD%E9%81%93%E5%BE%B7%E8%AA%AC"
+        }
+      ]
+    },
+    "scene": "a plain blank thread-bound book beside an uncarved red seal stone",
+    "verification": "用 ?action=raw 打开：(1)《日知錄 (維基文庫點校本)/卷17》：'有亡國，有亡天下，亡國與亡天下奚辨？曰，易姓改號謂之亡國。仁義充塞，而至於率獸食人，人將相食，謂之亡天下。' 及 '保國者，其君其臣，肉食者謀之。保天下者，匹夫之賤與有責焉耳矣。'（《日知錄集釋/13》同文；通行本为卷十三）。(2)《倡設女學堂啟》（author=梁啟超，notes=原刊1897年《時務報》第45冊）：'天下興亡，匹夫有責。昌而明之'。(3)《痛定罪言》（梁啟超，1915-06-20）：'斯乃真顧亭林所謂“天下興亡，匹夫有責”也。' (4) 章太炎《革命道德説》：'案顧所謂保國者，今當言保一姓。其云保天下者，今當言保國。'"
+  },
+  {
+    "id": "world-edison-inspiration-second-half",
+    "category": "quote",
+    "belief": "爱迪生那句名言还有后半句：「但那1%的灵感是最重要的，甚至比99%的汗水都重要。」",
+    "truth": "爱迪生可查到的说法里没有这后半句，他留下的话一直把分量压在汗水上。",
+    "detail": "通行的前半句有可靠记录：1932年《哈泼》杂志上，曾在他实验室工作的罗萨诺夫记下他的话：「天才是百分之一的灵感，百分之九十九的汗水。」1929年他对记者讲自己的发明，说法也是一遍遍试验，归结起来是1%的灵感加99%的汗水。两处都没有接着说灵感更重要。\n\n他别的说法方向也一样。1898年一本美国杂志记他的话：「灵感就是汗水。」1910年出版的传记里，有人夸他是天才，他回答说天才就是苦干、坚持和常识。\n\n这后半句主要在中文网络流传。有网友追查过，找到的较早版本是2005年天涯论坛上的一篇转载帖，帖子指责教材删改了名言，原始出处没有给出。",
+    "origin": "「名言被课本砍掉了后半句」这种说法很有吸引力，读者会觉得自己发现了被藏起来的真相。爱迪生这句因此常和另外几句「后半句」一起打包转发。",
+    "instead": "引用时停在「百分之九十九的汗水」就好。想说灵感也重要，当作自己的看法讲出来就行。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Quote Investigator, 2012 ——「1%灵感、99%汗水」的来历",
+        "url": "https://quoteinvestigator.com/2012/12/14/genius-ratio/"
+      },
+      {
+        "label": "Wikiquote —— Thomas Edison（1929、1932年的记录）",
+        "url": "https://en.wikiquote.org/wiki/Thomas_Edison"
+      },
+      {
+        "label": "搜狐号 2017 —— 爱迪生什么时候说过1%的灵感更重要（记录流传的后半句）",
+        "url": "https://www.sohu.com/a/203020355_99933273"
+      },
+      {
+        "label": "新浪博客 —— 爱迪生名言是否有后半句的调查",
+        "url": "https://blog.sina.com.cn/s/blog_627f41230100oaot.html"
+      }
+    ],
+    "en": {
+      "belief": "Edison's line has a hidden second half: \"but that 1% inspiration matters most, more than the 99% perspiration.\"",
+      "truth": "No known record of Edison has that second half. What he did say kept putting the weight on perspiration.",
+      "detail": "The familiar half is well recorded. In Harper's in 1932, M. A. Rosanoff, who had worked in Edison's lab, quoted him: \"Genius is one per cent inspiration, ninety-nine per cent perspiration.\" In 1929 Edison described his inventing to the press the same way: trial after trial, boiling down to 1% and 99%. Neither goes on to rank inspiration higher.\n\nHis other remarks point the same way. An American magazine in 1898 quoted him: \"Inspiration is perspiration.\" In a biography published in 1910, when someone praised his genius, he replied that genius is hard work, sticking to it and common sense.\n\nThe second half circulates mainly on the Chinese internet. One person who traced it found an early version in a 2005 reposted forum thread accusing textbooks of cutting the quote, with no original source given.",
+      "origin": "The idea that schoolbooks chopped off the second half is very appealing, because it feels like uncovering something hidden. So this line often travels in bundles of \"the missing half\" of famous sayings.",
+      "instead": "Stop at \"ninety-nine per cent perspiration\". If you think inspiration matters too, say it as your own view.",
+      "sources": [
+        {
+          "label": "Quote Investigator, 2012 — the genius ratio",
+          "url": "https://quoteinvestigator.com/2012/12/14/genius-ratio/"
+        },
+        {
+          "label": "Wikiquote — Thomas Edison (1929 and 1932 records)",
+          "url": "https://en.wikiquote.org/wiki/Thomas_Edison"
+        },
+        {
+          "label": "Sohu article, 2017 (Chinese) — records the circulating second half",
+          "url": "https://www.sohu.com/a/203020355_99933273"
+        },
+        {
+          "label": "Sina blog (Chinese) — an attempt to trace the second half",
+          "url": "https://blog.sina.com.cn/s/blog_627f41230100oaot.html"
+        }
+      ]
+    },
+    "scene": "a bare light bulb with a red filament beside a clear droplet",
+    "verification": "打开：(1) QI genius-ratio：1932 Harper's Rosanoff 引 'Genius is one per cent inspiration, ninety-nine per cent perspiration.'；Ladies' Home Journal 1898 'Genius is not inspired. Inspiration is perspiration.'；1910 Dyer & Martin 'Stuff! I tell you genius is hard work, stick-to-it-iveness, and common sense.' (2) en.wikiquote raw：1929 记者会 'I make trial after trial until it comes. What it boils down to is one per cent inspiration and ninety-nine percent perspiration.'（转引自 1987 年 Newton 一书）。(3) 搜狐：'但那1%的灵感是最重要的，甚至比99%的汗水都重要。'，称其在中国疯传。(4) 新浪博客：'目前我找到的最早的来源是2005年5月15日一篇发在天涯上的文章《中国教材为什么要篡改爱迪生和爱因斯坦的名言》当然作者已经标明了是转载，但是原文地址无法找到'。结论只到'可查记录里没有'，故 limited。"
+  },
+  {
+    "id": "world-ford-faster-horses",
+    "category": "quote",
+    "belief": "「如果我当初问顾客想要什么，他们会说要一匹更快的马。」——亨利·福特",
+    "truth": "查不到福特说过这话的可靠记录，把它安到福特头上的文字要到他去世几十年后才出现。",
+    "detail": "福特1947年去世。研究名言出处的网站 Quote Investigator 查到，最早把这个意思和福特连在一起的，是1999年一本邮轮业刊物：一位邮轮设计师打比方说，假如福特去问大家要不要造汽车，人家大概会说想要更快的马。他是在推测，没有说福特讲过。\n\n直接署福特名字的最早例子，是2001年英国《Marketing Week》上的一封读者来信。2006年福特的曾孙比尔·福特也引用过，并当成曾祖父的话，依据是什么并不清楚。\n\n「靠改良马匹得不到新发明」这个比方本身出现得更早，1930年的一本生物学刊物就用过类似说法。",
+    "origin": "这句话太适合讲创新了：一位家喻户晓的汽车大王，一个生动的画面，于是在商业书、发布会和培训课里一传再传。",
+    "instead": "可以说「有句常被归给福特的话」。讨论要不要听用户意见时，拿具体案例来讲更有说服力。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Quote Investigator, 2011 ——「更快的马」的来历",
+        "url": "https://quoteinvestigator.com/2011/07/28/ford-faster-horse/"
+      },
+      {
+        "label": "Wikiquote —— Henry Ford（列在 Misattributed 栏）",
+        "url": "https://en.wikiquote.org/wiki/Henry_Ford"
+      }
+    ],
+    "en": {
+      "belief": "\"If I had asked people what they wanted, they would have said faster horses.\" — Henry Ford",
+      "truth": "There's no good evidence Ford said it. Writing that links him to the line appears decades after his death.",
+      "detail": "Ford died in 1947. According to Quote Investigator, the earliest link between the idea and Ford is from a cruise industry periodical in 1999: a ship designer supposed that if Ford had surveyed people about building a car, they would probably have asked for a faster horse. He was speculating, and did not say Ford had said it.\n\nThe first direct attribution found is a reader's letter in Britain's Marketing Week in 2001. Ford's great-grandson, Bill Ford, also used it in 2006 as his forebear's words, on what basis is unclear.\n\nThe comparison itself is older. A biology journal used a similar image about breeding faster horses in 1930.",
+      "origin": "It is a perfect innovation story: a famous carmaker and a vivid picture. So it passes from business books to product launches to training courses.",
+      "instead": "Call it \"a line often credited to Ford\". When arguing about whether to listen to users, a concrete case will persuade better.",
+      "sources": [
+        {
+          "label": "Quote Investigator, 2011 — the faster horse",
+          "url": "https://quoteinvestigator.com/2011/07/28/ford-faster-horse/"
+        },
+        {
+          "label": "Wikiquote — Henry Ford (listed under Misattributed)",
+          "url": "https://en.wikiquote.org/wiki/Henry_Ford"
+        }
+      ]
+    },
+    "scene": "a wooden toy horse beside a plain spoked wheel with red hub",
+    "verification": "打开 QI ford-faster-horse：'The earliest linkage known to QI … appeared in “The Cruise Industry News Quarterly” in 1999. John McNeece … speculated'；'The earliest ascription to Ford that QI has located appeared in a letter sent to … Marketing Week in 2001'；'Henry Ford died in 1947'；2006 William Clay Ford Jr.；1930 Quarterly Review of Biology 'nor did breeding faster horses bring us the steam locomotive'；结论 'QI has not yet located compelling evidence that Henry Ford is responsible'。en.wikiquote Henry_Ford（?action=raw）的 Misattributed 栏列有 'If I had asked people what they wanted, they would have said faster horses.'。属查无出处，故 limited。"
+  },
+  {
+    "id": "world-franklin-tell-me-involve-me",
+    "category": "quote",
+    "belief": "「告诉我，我会忘记；教给我，我会记住；让我参与，我才能学会。」——富兰克林",
+    "truth": "没有可靠证据说明富兰克林说过这话，意思相近的文字在两千多年前的《荀子》里就有。",
+    "detail": "这句英文常署富兰克林，也有人署孔子。Quote Investigator 的结论是：找不到富兰克林写过它的实据，到1980年代，它已经挂在富兰克林名下。\n\n目前查到的最早近似文字在《荀子·儒效》：「不闻不若闻之，闻之不若见之，见之不若知之，知之不若行之，学至于行之而止矣。」意思是听到胜过没听到，看见胜过听到，懂得胜过看见，做到胜过懂得，学到能实行才算到头。\n\n两者并不是逐字对应。荀子讲的是修身求道要落到行动上，现代这三句讲教学要让人动手参与。Quote Investigator 认为荀子这段很可能是后来各种版本的种子。",
+    "origin": "20世纪中叶起，英语世界里流传着几种「中国谚语」版本：听过就忘，看过记得，做过才懂。句子几经改写，后来换上了富兰克林的名字，又随教学和培训材料传回中文世界。",
+    "instead": "讲「做中学」时，直接引《荀子》原句最稳：「闻之不若见之，见之不若知之，知之不若行之。」要用三句版，就说「一句流行的教育格言」。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Quote Investigator, 2019 ——「告诉我，我会忘记」的来历",
+        "url": "https://quoteinvestigator.com/2019/02/27/tell/"
+      },
+      {
+        "label": "《荀子·儒效》（维基文库）",
+        "url": "https://zh.wikisource.org/wiki/%E8%8D%80%E5%AD%90/%E5%84%92%E6%95%88%E7%AF%87"
+      }
+    ],
+    "en": {
+      "belief": "\"Tell me and I forget, teach me and I remember, involve me and I learn.\" — Benjamin Franklin",
+      "truth": "There's no solid evidence Franklin said it. A related passage appears in the Chinese philosopher Xunzi over two thousand years ago.",
+      "detail": "The line is usually credited to Franklin, sometimes to Confucius. Quote Investigator found no substantive evidence that Franklin wrote it. The attribution to him shows up by the 1980s.\n\nThe earliest partial match known is in Xunzi, a Confucian text from the third century BCE: not hearing is not as good as hearing, hearing is not as good as seeing, seeing is not as good as knowing, knowing is not as good as doing; learning reaches its goal in doing.\n\nThe match isn't word for word. Xunzi was writing about putting the Confucian way into practice, while the modern three-liner is about hands-on teaching. Quote Investigator thinks the Chinese passage probably seeded the later variants.",
+      "origin": "From the mid-twentieth century, English writers passed around \"Chinese proverb\" versions: I hear and forget, I see and remember, I do and understand. After many rewrites it picked up Franklin's name and travelled on through teaching and training materials.",
+      "instead": "For learning by doing, quote Xunzi directly. For the three-line version, call it a popular teaching maxim.",
+      "sources": [
+        {
+          "label": "Quote Investigator, 2019 — Tell me and I forget",
+          "url": "https://quoteinvestigator.com/2019/02/27/tell/"
+        },
+        {
+          "label": "Xunzi, chapter 8, The Achievements of the Ru (Chinese Wikisource)",
+          "url": "https://zh.wikisource.org/wiki/%E8%8D%80%E5%AD%90/%E5%84%92%E6%95%88%E7%AF%87"
+        }
+      ]
+    },
+    "scene": "a bamboo scroll, a paper kite and a small red spool of string",
+    "verification": "打开：(1) QI tell：'There is no substantive evidence that Benjamin Franklin crafted this expression. The earliest partial match known to QI occurred in the writings of Xunzi'；'This passage from Xunzi clearly differed from the statement under examination, yet QI believes that the Chinese saying acted as the seed'；'By the 1980s … Benjamin Franklin was incorrectly receiving credit'。(2) 维基文库原文：'不聞不若聞之，聞之不若見之，見之不若知之，知之不若行之，學至於行之而止矣。' 另看 en.wikiquote Benjamin Franklin raw：'There is no evidence that Franklin said this.'"
+  }
+]

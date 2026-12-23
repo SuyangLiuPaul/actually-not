@@ -1,0 +1,202 @@
+[
+  {
+    "id": "origin-nero-fiddle",
+    "category": "origin",
+    "belief": "罗马大火时，暴君尼禄一边看着火海一边拉小提琴",
+    "truth": "小提琴要到大约一千五百年后的 16 世纪才在意大利出现。古代史家留下的说法是他「唱歌」，连这件事也有两种讲法。",
+    "detail": "罗马大火发生在公元 64 年。小提琴最早在 16 世纪初的意大利制作出来，尼禄手里不可能有这件乐器。\n\n史家塔西佗写道，起火时尼禄在海滨城市安提乌姆，直到火势逼近自己的宫宅才返回罗马。他回来后开放战神广场和自家园林安置灾民，运来粮食、压低粮价。可是城里仍流传一个谣言：大火正烧着的时候，皇帝登上自己的私人舞台，吟唱特洛伊的陷落。塔西佗是把它当作谣言记下的。\n\n另一位史家苏埃托尼乌斯说得很肯定：尼禄在梅塞纳斯塔上观火，穿着演出服唱完了整部《伊利昂的陷落》。所以「唱歌」一事，古书里有分歧；「拉小提琴」则完全对不上年代。",
+    "origin": "尼禄爱登台演唱，在古代记载里名声很差，「城在烧，皇帝在表演」的画面很早就有了。旧传说里他弹的是里拉琴一类的古乐器；英语成语 fiddle while Rome burns（大难当前却不理正事）让「拉琴」的画面深入人心。",
+    "instead": "成语照样可以用，当作比喻就好。讲历史时可以说：「传说尼禄在大火中吟唱特洛伊的陷落，塔西佗记为谣言，苏埃托尼乌斯则信以为真。」",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "塔西佗《编年史》第 15 卷（英译，维基文库）",
+        "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15"
+      },
+      {
+        "label": "苏埃托尼乌斯《罗马十二帝王传·尼禄传》第 38 章（英译，维基文库）",
+        "url": "https://en.wikisource.org/wiki/The_Lives_of_the_Twelve_Caesars/Nero"
+      },
+      {
+        "label": "Wikipedia —— History of the violin（小提琴的出现年代）",
+        "url": "https://en.wikipedia.org/wiki/History_of_the_violin"
+      },
+      {
+        "label": "Wikipedia —— Great Fire of Rome（大火年代）",
+        "url": "https://en.wikipedia.org/wiki/Great_Fire_of_Rome"
+      },
+      {
+        "label": "Wiktionary —— fiddle while Rome burns（成语来历）",
+        "url": "https://en.wiktionary.org/wiki/fiddle_while_Rome_burns"
+      }
+    ],
+    "en": {
+      "belief": "While Rome burned, the tyrant Nero watched the flames and played the violin.",
+      "truth": "The violin appeared in Italy in the 16th century, about 1,500 years later. The ancient writers talk about singing, and they disagree even on that.",
+      "detail": "The Great Fire of Rome broke out in AD 64. Violins were first built in Italy in the early 16th century, so Nero could not have owned one.\n\nThe historian Tacitus writes that Nero was at the seaside town of Antium when the fire started, and came back only as it neared his own house. He then opened the Campus Martius and his gardens to the homeless, brought in food and cut the price of grain. A rumour still went round that while the city burned, the emperor had stepped onto a private stage and sung of the destruction of Troy. Tacitus records it as a rumour.\n\nSuetonius, another historian, states it as fact: Nero watched from the tower of Maecenas and sang the whole of the 'Sack of Ilium' in his stage costume. So the singing is disputed in the ancient sources, while the violin is simply centuries too early.",
+      "origin": "Nero loved performing, and ancient writers held it against him, so the picture of an emperor putting on a show while his city burned is very old. In the old rumour the instrument was a lyre. The English phrase 'fiddle while Rome burns', meaning to ignore a crisis, fixed the picture of a violin in people's minds.",
+      "instead": "The idiom is fine as a figure of speech. For the history, say: 'Nero was rumoured to have sung about the fall of Troy during the fire. Tacitus calls it a rumour; Suetonius believed it.'",
+      "sources": [
+        {
+          "label": "Tacitus, Annals, Book 15 (English translation, Wikisource)",
+          "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15"
+        },
+        {
+          "label": "Suetonius, Life of Nero, ch. 38 (English translation, Wikisource)",
+          "url": "https://en.wikisource.org/wiki/The_Lives_of_the_Twelve_Caesars/Nero"
+        },
+        {
+          "label": "Wikipedia — History of the violin",
+          "url": "https://en.wikipedia.org/wiki/History_of_the_violin"
+        },
+        {
+          "label": "Wikipedia — Great Fire of Rome",
+          "url": "https://en.wikipedia.org/wiki/Great_Fire_of_Rome"
+        },
+        {
+          "label": "Wiktionary — fiddle while Rome burns",
+          "url": "https://en.wiktionary.org/wiki/fiddle_while_Rome_burns"
+        }
+      ]
+    },
+    "scene": "a plain violin floating beside a laurel wreath with one red berry",
+    "verification": "打开 (1) https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15：'Nero at this time was at Antium, and did not return to Rome until the fire approached his house'；'a rumour had gone forth everywhere that, at the very time when the city was in flames, the emperor appeared on a private stage and sang of the destruction of Troy'；同段记开放 Campus Martius 与园林、从 Ostia 运粮、粮价降到 three sesterces a peck。(2) https://en.wikisource.org/wiki/The_Lives_of_the_Twelve_Caesars/Nero：'Viewing the conflagration from the tower of Maecenas and exulting, as he said, in \"the beauty of the flames,\" he sang the whole of the \"Sack of Ilium,\"' …in his regular stage costume。(3) https://en.wikipedia.org/wiki/History_of_the_violin：'The violin, viola and cello were first built in the early 16th century, in Italy.' (4) https://en.wikipedia.org/wiki/Great_Fire_of_Rome：'began on the evening of 18–19 July 64 AD.' (5) https://en.wiktionary.org/wiki/fiddle_while_Rome_burns：'From the ancient rumour that the Roman emperor Nero played a lyre during the Great Fire of Rome (AD 64).' 64 年到 16 世纪初相隔约一千四百五十年，正文写「大约一千五百年」。"
+  },
+  {
+    "id": "origin-croissant-vienna-siege",
+    "category": "origin",
+    "belief": "可颂是 1683 年维也纳面包师为庆祝打退奥斯曼军队而发明的",
+    "truth": "可颂的前身是弯月形的奥地利面点 kipferl，13 世纪就有记载，比维也纳之围早四百多年。",
+    "detail": "可颂的造型来自奥地利的 kipferl。这种弯月形面点至少从 13 世纪起就出现在奥地利，记载可追到 1227 年，那时离 1683 年的维也纳之围还很远。\n\n流行的故事说，面包师天不亮干活时听见敌军挖地道，及时报了警，事后照着敌旗上的新月做出这款面包。有个版本连面包师的名字都有：彼得·文德勒（Peter Wendler）。奥地利农业部门的传统食品名录指出，这位师傅在 1680 年就去世了，没赶上三年后的围城。\n\n今天层层起酥的可颂出现得晚得多：19 世纪 30 年代末，奥地利军官奥古斯特·张（August Zang）在巴黎开了一家维也纳面包房；到 20 世纪初，法国面包师把 kipferl 的面团换成了加酵母的起酥面团。",
+    "origin": "弯月形状很容易让人联想到旗帜上的新月，再配上一个半夜救城的面包师，一口点心就有了英雄故事。这类传说从 19 世纪起流传。",
+    "instead": "可以说：「可颂的祖先是奥地利的 kipferl，在法国变成了今天的样子。」围城的故事当作传说来讲就好。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "奥地利农业主管部门传统食品名录 —— Kipfel（德文）",
+        "url": "https://www.bmluk.gv.at/themen/lebensmittel/trad-lebensmittel/backerzeugnisse/kipfel.html"
+      },
+      {
+        "label": "Wikipedia —— Croissant（起源与传说一节）",
+        "url": "https://en.wikipedia.org/wiki/Croissant"
+      },
+      {
+        "label": "Wikipedia —— Kipferl",
+        "url": "https://en.wikipedia.org/wiki/Kipferl"
+      }
+    ],
+    "en": {
+      "belief": "Viennese bakers invented the croissant in 1683 to celebrate beating back the Ottoman army.",
+      "truth": "The croissant's ancestor, a crescent-shaped Austrian pastry called the kipferl, was on record in the 13th century, more than four hundred years before the siege.",
+      "detail": "The croissant takes its shape from the Austrian kipferl. This crescent pastry goes back to at least the 13th century, with a record from 1227, long before the 1683 siege of Vienna.\n\nIn the popular tale, bakers working before dawn heard the enemy tunnelling, raised the alarm, and later shaped a bread after the crescent on the enemy's flags. One version even names the baker, Peter Wendler. Austria's register of traditional foods points out that he died in 1680, three years before the siege.\n\nThe flaky croissant we eat today came much later. In the late 1830s an Austrian officer, August Zang, opened a Viennese bakery in Paris, and by the early 20th century French bakers had swapped the kipferl's dough for a yeasted, layered one.",
+      "origin": "A crescent shape easily suggests the crescent on a flag. Add a baker who saves the city at night, and a breakfast pastry gets a hero story. Such tales have circulated since the 19th century.",
+      "instead": "Try: 'The croissant descends from the Austrian kipferl and took its present form in France.' Tell the siege story as a legend.",
+      "sources": [
+        {
+          "label": "Austrian agriculture ministry, register of traditional foods: Kipfel (in German)",
+          "url": "https://www.bmluk.gv.at/themen/lebensmittel/trad-lebensmittel/backerzeugnisse/kipfel.html"
+        },
+        {
+          "label": "Wikipedia — Croissant",
+          "url": "https://en.wikipedia.org/wiki/Croissant"
+        },
+        {
+          "label": "Wikipedia — Kipferl",
+          "url": "https://en.wikipedia.org/wiki/Kipferl"
+        }
+      ]
+    },
+    "scene": "a golden croissant and a crescent bread roll floating, one red berry",
+    "verification": "打开 (1) https://en.wikipedia.org/wiki/Croissant：'The kipferl, an Austrian crescent-shaped pastry, can be dated back to at least the 13th century in Austria'；'there are no contemporary sources for any of these stories'；传说一节记 1683 年维也纳版本含面包师听见挖地道、新月对应奥斯曼旗帜，另有布达版本；'In either 1838 or 1839, an Austrian artillery officer, August Zang, founded a Viennese bakery'（巴黎黎塞留街）；'The modern croissant was developed in the early 20th century, when French bakers replaced the brioche dough of the kipferl with a yeast-leavened laminated dough.' (2) https://en.wikipedia.org/wiki/Kipferl：'The Kipferl has been documented in Austria to at least 1227'；围城发明说列为 'A common culinary myth'，并称其 'may be in error'。europeana.eu 与 ice.edu 返回 403，未引用。 (3) https://www.bmluk.gv.at/themen/lebensmittel/trad-lebensmittel/backerzeugnisse/kipfel.html（WebFetch + curl 取原文）：'Im 13. Jahrhundert sind „Chipfen“ im babenbergischen Wien bezeugt.'；'Bereits 1227 überreichten Wiener Bäcker dem Babenberger Herzog Leopold dem Glorreichen … eine „Tracht Chipfen“'；'Der Legende nach hätte der Bäcker Peter Wendler 1683 erstmals ein sichelförmiges Gebäck kreiert'；'Dieser Legende widerspricht jedoch, dass Peter Wendler bereits am 6. Dezember 1680 verstorben ist.' 说明：Kipferl 的英文维基页面现重定向到 Kifli，原文引句已在 ?action=raw 的 Kifli 页复核。挖地道版本见 Croissant 页。"
+  },
+  {
+    "id": "zh-hegel-existence-is-reasonable",
+    "category": "quote",
+    "belief": "「存在即合理。」——黑格尔",
+    "truth": "黑格尔的原话讲的是「合乎理性」与「现实」。他还特意说明，偶然存在的东西配不上「现实」这个称呼。",
+    "detail": "这句话出自黑格尔《法哲学原理》序言，通行中译是：「凡是合乎理性的东西都是现实的，凡是现实的东西都是合乎理性的。」\n\n关键在「现实」二字。黑格尔后来在《小逻辑》导言里专门回应过批评：存在的东西有一部分只是现象，日常生活里人们随口把任何谬误、罪恶和转瞬即逝的事物都叫作现实，可偶然的存在担不起这个名称。\n\n这句话也确实有肯定现状的一面：恩格斯指出，每个历史阶段对它发生的时代和条件来说，都有它存在的理由。可条件一变，理由也会消失。按他的解释，现实性只属于那些同时具有必然性的东西；1789 年的法国君主制已经丧失必然性，革命就成了现实的一方。他由此推出一个反过来的命题：凡是现存的，都是应当灭亡的。",
+    "origin": "原句在当年就引起争议，听上去像在替现状背书。进入中文后，「现实」容易被读成「存在」，「合乎理性」缩成「合理」，几经简化就成了五个字，常被用来劝人接受眼前的一切。",
+    "instead": "引用时写全：「凡是合乎理性的东西都是现实的，凡是现实的东西都是合乎理性的。」想表达「事情发生总有原因」，直接这么说就好，不必请黑格尔作证。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "恩格斯《路德维希·费尔巴哈和德国古典哲学的终结》（中文马克思主义文库）",
+        "url": "https://www.marxists.org/chinese/marx-engels/21/020.htm"
+      },
+      {
+        "label": "黑格尔《小逻辑》导言 §6（英译，marxists.org）",
+        "url": "https://www.marxists.org/reference/archive/hegel/works/sl/slintro.htm"
+      },
+      {
+        "label": "赵妙法《「存在即合理」吗？》（爱思想）",
+        "url": "https://www.aisixiang.com/data/28905.html"
+      }
+    ],
+    "en": {
+      "belief": "'Whatever exists is reasonable.' — Hegel",
+      "truth": "Hegel wrote about what is rational and what is actual, and he explained that things which merely happen to exist do not deserve to be called actual.",
+      "detail": "The line comes from the preface to Hegel's Philosophy of Right: 'What is rational is real; and what is real is rational.' The popular Chinese version boils it down to five characters meaning 'to exist is to be reasonable'.\n\nThe key word is 'actual' (wirklich). Answering his critics in the introduction to the Encyclopaedia Logic, Hegel said existence is partly mere appearance. In everyday talk any error, evil or passing thing gets called actual, but a chance existence has not earned that name.\n\nThe sentence does have a side that affirms things as they are: Engels noted that every stage of history has its justification for its own time and conditions. When the conditions change, so does the verdict. In his reading, actuality belongs to what is also necessary. The French monarchy of 1789 had lost its necessity, so the revolution became the actual thing. He even drew the reverse conclusion: all that exists deserves to perish.",
+      "origin": "The sentence caused a stir from the start because it sounded like a blessing on things as they were. In Chinese, 'actual' is easily read as 'existing', and after several rounds of shortening it became a handy way to tell people to accept whatever is in front of them.",
+      "instead": "Quote both halves: 'What is rational is actual, and what is actual is rational.' If you mean that everything has a cause, just say that.",
+      "sources": [
+        {
+          "label": "Engels, Ludwig Feuerbach and the End of Classical German Philosophy (Chinese text, marxists.org)",
+          "url": "https://www.marxists.org/chinese/marx-engels/21/020.htm"
+        },
+        {
+          "label": "Hegel, Encyclopaedia Logic, Introduction §6 (English translation, marxists.org)",
+          "url": "https://www.marxists.org/reference/archive/hegel/works/sl/slintro.htm"
+        },
+        {
+          "label": "Zhao Miaofa, 'Is whatever exists reasonable?' (Aisixiang, in Chinese)",
+          "url": "https://www.aisixiang.com/data/28905.html"
+        }
+      ]
+    },
+    "scene": "a smooth grey stone floating beside a dry leaf, one red bud",
+    "verification": "打开 (1) https://www.marxists.org/chinese/marx-engels/21/020.htm：'“凡是现实的都是合理的，凡是合理的都是现实的。”'；'在黑格尔看来，凡是现存的决非无条件地也是现实的。在他看来，现实的属性仅仅属于那同时是必然的东西'；'法国的君主制在1789年已经变得如此不现实…革命是现实的'；'每一个阶段都是必然的，因此，对它所由发生的时代和条件说来，都有它存在的理由'；'凡是现存的，都是应当灭亡的'。(2) https://www.marxists.org/reference/archive/hegel/works/sl/slintro.htm：'What is reasonable is actual / and / What is actual is reasonable'；'existence is in part mere appearance, and only in part actuality'；'even our ordinary feelings are enough to forbid a casual (fortuitous) existence getting the emphatic name of an actual'。(3) https://www.aisixiang.com/data/28905.html：'现在，在我们中国，流行着这样一个说法：“存在即合理”…据说这是黑格尔说的'，并给出通行译文'凡是合乎理性的东西都是现实的，凡是现实的东西都是合乎理性的'（法哲学原理，商务 1961，序言第11页，转引自该文）。"
+  },
+  {
+    "id": "world-galileo-and-yet-it-moves",
+    "category": "quote",
+    "belief": "伽利略被迫认错后低声说：「可是地球还是在转动啊。」",
+    "truth": "迄今查不到可靠出处，最早能查到的是 1757 年巴雷蒂的《意大利书库》，距伽利略去世已一百多年。",
+    "detail": "科学史家安东尼奥·法瓦罗（Antonio Favaro）花了几十年研究伽利略，他考订出这句话最早见于意大利作家朱塞佩·巴雷蒂（Giuseppe Baretti）1757 年在伦敦出版的《意大利书库》。书里的场面很生动：伽利略一获自由，抬头望天、低头看地，跺着脚说出了这句话。\n\n天体物理学家马里奥·利维奥（Mario Livio）在《科学美国人》撰文指出，当着审判者的面说这种话会极其危险。后来比利时出现过一幅带有这句格言的画，据称作于 1640 年代，可它的年代一直无法证实，还有一幅几乎一样的画作于 1837 年。\n\n他的结论是：这句话很可能是后人附会的。私下里有没有说过，没人能断定。",
+    "origin": "巴雷蒂的故事短小有力，一个跺脚的动作就把不屈的科学家立了起来，此后被传记、课本和画作一再复述。",
+    "instead": "可以说：「相传伽利略说过『可是它仍在转动』，这个说法到 18 世纪中叶才见于记载。」",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Mario Livio, Scientific American 2020 —— Did Galileo Truly Say, 'And Yet It Moves'?",
+        "url": "https://www.scientificamerican.com/blog/observations/did-galileo-truly-say-and-yet-it-moves-a-modern-detective-story/"
+      },
+      {
+        "label": "Wikiquote —— Galileo Galilei（Misattributed 一节）",
+        "url": "https://en.wikiquote.org/wiki/Galileo_Galilei"
+      }
+    ],
+    "en": {
+      "belief": "Forced to recant, Galileo muttered, 'And yet it moves.'",
+      "truth": "No record from his lifetime has him saying it. The earliest known printed version is from 1757, more than a century after he died.",
+      "detail": "The historian of science Antonio Favaro, who spent decades on Galileo, traced the earliest printed mention to The Italian Library, published in London in 1757 by the Italian writer Giuseppe Baretti. The scene there is vivid: the moment Galileo was set free, he looked up at the sky and down at the ground, stamped his foot and said the words.\n\nThe astrophysicist Mario Livio, writing in Scientific American, notes that saying this in front of the inquisitors would have been insanely risky. A painting bearing the motto later surfaced in Belgium and was claimed to date from the 1640s, but that date has never been confirmed, and a nearly identical picture was painted in 1837.\n\nHis verdict is that the motto is likely apocryphal. Whether Galileo ever said it in private, nobody can tell.",
+      "origin": "Baretti's anecdote is short and dramatic: one stamp of the foot gives you the unbowed scientist. Biographies, textbooks and paintings have retold it ever since.",
+      "instead": "Try: 'Galileo is said to have muttered \"And yet it moves\", a story first recorded in the mid-18th century.'",
+      "sources": [
+        {
+          "label": "Mario Livio, Scientific American 2020 — Did Galileo truly say 'And yet it moves'?",
+          "url": "https://www.scientificamerican.com/blog/observations/did-galileo-truly-say-and-yet-it-moves-a-modern-detective-story/"
+        },
+        {
+          "label": "Wikiquote — Galileo Galilei (Misattributed section)",
+          "url": "https://en.wikiquote.org/wiki/Galileo_Galilei"
+        }
+      ]
+    },
+    "scene": "a plain brass telescope floating beside a blank sphere, one red dot",
+    "verification": "打开 (1) https://www.scientificamerican.com/blog/observations/did-galileo-truly-say-and-yet-it-moves-a-modern-detective-story/：'Favaro determined that the earliest mention of the phrase in print was in a book entitled The Italian Library, published in London in 1757 by Italian author Giuseppe Baretti.'；巴雷蒂原文 'The moment he was set at liberty, he looked up to the sky and down to the ground, and, stamping with his foot…'；'a book that appeared more than a century after Galileo’s death'；'Doing so would have been insanely risky.'；两幅画 'The Van Belle painting made its first documented public appearance in 1911… The other, by Van Maldeghem, was painted in 1837'；'This makes the motto much more likely to be apocryphal.' (2) https://en.wikiquote.org/wiki/Galileo_Galilei（?action=raw）：Misattributed 节 'Eppur si muove… Giuseppe Baretti was apparently the first person to record the story.'"
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "id": "coffee-sobers-you-up",
+    "category": "life",
+    "belief": "喝多了，灌杯浓咖啡、冲个澡就醒酒了",
+    "truth": "咖啡能赶走一点困意，判断力和协调性照样受酒精影响。醒酒靠时间。",
+    "detail": "美国国家酒精滥用与酒精中毒研究所（NIAAA）把「喝咖啡能醒酒」直接列为误区：咖啡因也许能让人没那么困，对酒精造成的决策和协调问题没有帮助。身体需要时间把酒精代谢掉。\n\n实验室里看到的情况也类似。2001 年一项小型双盲试验让 15 名成年人饮酒后做模拟驾驶等测试：咖啡因让刹车反应快回来一部分，仍然比没喝酒时慢；另一项反应时间测试和身体摇晃程度则没有改善。\n\nNIAAA 还写道，没有办法让人醒得更快，只有时间管用，洗个澡也一样要等。对酒精过量的人，NIAAA 明确写着：冷水澡、热咖啡和散步都逆转不了酒精的作用，还可能让情况更糟。",
+    "origin": "咖啡提神是实实在在的感受。人一精神起来，很容易以为自己也清醒了。影视剧里「灌咖啡、冲冷水」的桥段又让这套做法显得理所当然。",
+    "instead": "喝了酒就别开车，喝完咖啡也一样，提前安排好代驾或公共交通。如果身边的人叫不醒、呼吸很慢或不规律、抽搐：先打急救电话，然后守在旁边，躺着的帮对方侧过身。别等所有危险信号都出现。",
+    "stakes": "risky",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国国家酒精滥用与酒精中毒研究所（NIAAA）—— 节日饮酒真相（2025 年 12 月更新）",
+        "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/truth-about-holiday-spirits"
+      },
+      {
+        "label": "NIAAA —— 识别酒精过量的危险信号",
+        "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose"
+      },
+      {
+        "label": "Liguori & Robinson, Drug and Alcohol Dependence 2001 —— 咖啡因与酒后模拟驾驶",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11376916/"
+      }
+    ],
+    "en": {
+      "belief": "A strong coffee and a shower will sober you up",
+      "truth": "Coffee can take the edge off sleepiness, but your judgement and coordination are still affected. Sobering up takes time.",
+      "detail": "The US National Institute on Alcohol Abuse and Alcoholism (NIAAA) lists 'coffee will sober you up' as a myth: caffeine may help with drowsiness, but it does not help with alcohol's effects on decision-making or coordination. Your body needs time to break the alcohol down.\n\nLab work points the same way. In a small double-blind trial from 2001, 15 adults drank alcohol and then did tests including simulated driving. Caffeine won back some braking speed, though braking was still slower than without alcohol. A separate reaction-time test and body sway did not improve.\n\nNIAAA also says there is no way to sober up faster and that only time helps, so a shower leaves you waiting just the same. For someone who has had a dangerous amount, NIAAA says cold showers, hot coffee and walking do not reverse the effects of alcohol and could make things worse.",
+      "origin": "The lift from coffee is real, and feeling more awake is easy to mistake for being sober. Film and TV scenes of black coffee and cold water make the routine look like common sense.",
+      "instead": "If you've been drinking, don't drive, coffee or no coffee. Arrange a lift or public transport beforehand. If someone can't be woken, is breathing slowly or irregularly, or has a seizure: call emergency services first, then stay with them and roll them onto their side if they're lying down. Don't wait for every warning sign.",
+      "sources": [
+        {
+          "label": "US National Institute on Alcohol Abuse and Alcoholism (NIAAA): The Truth About Holiday Spirits (updated December 2025)",
+          "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/truth-about-holiday-spirits"
+        },
+        {
+          "label": "NIAAA: Understanding the Dangers of Alcohol Overdose",
+          "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose"
+        },
+        {
+          "label": "Liguori & Robinson, Drug and Alcohol Dependence 2001: caffeine and alcohol-impaired simulated driving",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11376916/"
+        }
+      ]
+    },
+    "scene": "a floating plain white coffee cup beside an empty tilted glass, tiny red spoon",
+    "verification": "(1) https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/truth-about-holiday-spirits（WebFetch+curl）原文：'Myth: Drink coffee. Caffeine will sober you up. Fact: Caffeine may help with drowsiness but not with the effects of alcohol on decision-making or coordination. The body needs time to metabolize (break down) alcohol...' 'Updated: December 2025'；同页另有 'there’s no way to sober up faster' 与 'There are no quick cures—only time will help.'（「洗澡也一样」由这两句推出）。(2) https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose（WebFetch）原文：'cold showers, hot coffee, and walking do not reverse the effects of alcohol overdose and could actually make things worse'；并写 call 911、不要等所有症状、侧卧。注意：这句针对的是酒精过量，正文已照此限定。(3) PMID 11376916（E-utilities 取摘要；XML 无 CommentsCorrections）：'Both caffeine doses comparably counteracted alcohol impairment of brake latency but not CRT or body sway. Brake latency with either alcohol-caffeine combination remained significantly longer than that with placebo.' 'will not completely counteract alcohol impairment in a driver'。pubmed 网页版对 WebFetch 只显示 cookie 提示，内容经 NCBI 接口读取。「影视桥段」是传播解释，无出处。"
+  },
+  {
+    "id": "kids-strength-training-height",
+    "category": "move",
+    "belief": "小孩子练力量会压得长不高",
+    "truth": "有人指导、方法得当的力量训练，研究里没有看到它影响孩子长个子。",
+    "detail": "2006 年一篇证据综述汇总了 22 份针对青春期前和青春早期孩子的力量训练研究：参加训练并没有影响身高和体重的增长，力气则明显变大。结论是，在有人监督、每个教练带的孩子不多的情况下，用重量和器械训练相对安全，对生长发育没有负面影响。\n\n这里的前提很要紧。这些研究里的训练多数只持续 8 到 12 周，又都有人看着。美国儿科学会同样提醒：没人指导地乱练，可能伤到脊柱的椎间盘和生长板，甚至有重物砸胸致死的个案。",
+    "origin": "孩子骨头两端有还在生长的软骨（生长板），家长担心重物会把它压坏。没人指导时受伤的风险确实存在，这份担心慢慢被说成了「练了就长不高」。",
+    "instead": "找合格的教练，保证有人看护，先学动作，再一点点加重量，用较轻的重量、较多的次数。骨骼成熟以前不要试最大重量，疼了就停。孩子有高血压、癫痫、心脏病等情况的，开始前先问医生。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Malina, Clinical Journal of Sport Medicine 2006 —— 青少年力量训练与生长发育的证据综述",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17119361/"
+      },
+      {
+        "label": "美国儿科学会（AAP）HealthyChildren.org —— 力量训练问答（2011）",
+        "url": "https://www.healthychildren.org/English/healthy-living/sports/Pages/Strength-Training.aspx"
+      }
+    ],
+    "en": {
+      "belief": "Strength training will stunt a child's growth",
+      "truth": "With proper supervision and technique, studies have found no sign that strength training affects how tall children grow.",
+      "detail": "A 2006 evidence-based review looked at 22 reports of strength training in children before and in early puberty. The programmes did not affect growth in height or weight, and the children got noticeably stronger. It concluded that supervised training with weights and machines, with few children per instructor, is relatively safe and does not harm growth and maturation.\n\nThose conditions matter. Most of the programmes ran for only 8 to 12 weeks, and someone was watching. The American Academy of Pediatrics also warns that unsupervised lifting can injure the discs and growth plates of the spine, and that weights falling on the chest have occasionally caused deaths.",
+      "origin": "Children's bones have growth plates near the ends that are still developing, and parents worry that heavy loads will crush them. Unsupervised lifting does carry real injury risk, and that worry has hardened into 'lifting stops you growing'.",
+      "instead": "Find a qualified coach and keep an adult watching. Learn the movements first, add weight gradually, and favour lighter loads with more repetitions. No maximum lifts before the skeleton has matured, and stop if something hurts. Children with conditions such as high blood pressure, seizures or heart disease should see a doctor before starting.",
+      "sources": [
+        {
+          "label": "Malina, Clinical Journal of Sport Medicine 2006: evidence-based review of youth weight training, growth and maturation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17119361/"
+        },
+        {
+          "label": "American Academy of Pediatrics, HealthyChildren.org: Strength Training (2011)",
+          "url": "https://www.healthychildren.org/English/healthy-living/sports/Pages/Strength-Training.aspx"
+        }
+      ]
+    },
+    "scene": "a child's plain sneaker floating beside a small blank dumbbell, red lace",
+    "verification": "(1) PMID 17119361（E-utilities 取摘要；XML 无 CommentsCorrections）：'Twenty-two reports...'；'Experimental resistance training programs did not influence growth in height and weight of pre- and early-adolescent youth'；'8- and 12-week durations'；'with supervision and low instructor/participant ratios are relatively safe and do not negatively impact growth and maturation'。pubmed 网页版只显示 cookie 提示。(2) healthychildren.org Strength-Training（WebFetch+curl）原文：'risks of participating in an unsupervised strength training program include injury to the discs and growth plates of the spine and even occasionally death from weights landing on the chest wall'；'Strength training is not harmful to the growth plates when done in supervised settings using low weight and high repetitions'；'No 1-repetition maximums ... before reaching skeletal maturity'；禁忌含 uncontrolled high blood pressure、seizure disorders、化疗史、复杂先心病。页面 Last Updated 7/8/2011，偏旧。confidence 设 limited：训练期短，长期身高结局证据有限。AAP 2020 临床报告摘要不谈生长，全文 403，未引用。"
+  },
+  {
+    "id": "yawn-brain-oxygen",
+    "category": "sleep",
+    "belief": "打哈欠是因为大脑缺氧",
+    "truth": "实验里给人吸纯氧，哈欠并没有变少。「缺氧才打哈欠」在实验里没有得到支持。",
+    "detail": "1987 年，心理学家 Provine 等人专门检验了这个说法：让大学年龄的受试者分别吸普通压缩空气、纯氧，以及二氧化碳含量偏高（3% 或 5%）的气体。如果缺氧或二氧化碳太多会引出哈欠，次数应该跟着变。结果纯氧和高二氧化碳都没有带来明显差别，呼吸频率倒是变快了。\n\n他们又让人运动到呼吸频率翻倍，打哈欠还是没有受影响。\n\n这是一项规模不大的老实验。2022 年一篇综述指出，打哈欠的主要作用到现在仍没有共识。",
+    "origin": "打哈欠看上去就是一次又长又深的吸气，很像身体在「补气」。这个解释顺口又好懂，在被实验检验之前就已经流传很广。",
+    "instead": "把哈欠当成一个普通的身体动作就好。犯困了就歇一歇，晚上睡够。开窗透气照常开，只是别指望靠多吸几口气把哈欠止住。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Provine 等, Behavioral and Neural Biology 1987 —— 吸入氧气、二氧化碳与运动对打哈欠的影响",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3120687/"
+      },
+      {
+        "label": "Doelman & Rijken, Sleep and Breathing 2022 —— 打哈欠与气道生理的范围综述",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35122606/"
+      }
+    ],
+    "en": {
+      "belief": "We yawn because the brain is short of oxygen",
+      "truth": "In an experiment, breathing pure oxygen did not reduce yawning. The experiment gave no support to the low-oxygen explanation.",
+      "detail": "In 1987 the psychologist R. R. Provine and colleagues put the idea to the test. College-age volunteers breathed ordinary compressed air, pure oxygen, or gas with extra carbon dioxide (3% or 5%). If too little oxygen or too much carbon dioxide triggered yawns, the yawn rate should have shifted. Neither pure oxygen nor the extra carbon dioxide made a significant difference, although both made people breathe faster.\n\nThe team also had people exercise hard enough to double their breathing rate. Yawning was unaffected.\n\nIt is a small, old study. A 2022 review notes that there is still no agreement on what yawning is mainly for.",
+      "origin": "A yawn looks like one long, deep breath, as if the body were topping up on air. The explanation is tidy and easy to repeat, and it was widely cited before anyone had tested it.",
+      "instead": "Treat a yawn as an ordinary bit of body behaviour. If you're sleepy, take a break and get enough sleep at night. Open the window if you like, but don't expect extra air to switch the yawns off.",
+      "sources": [
+        {
+          "label": "Provine et al., Behavioral and Neural Biology 1987: Yawning: no effect of 3-5% CO2, 100% O2, and exercise",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3120687/"
+        },
+        {
+          "label": "Doelman & Rijken, Sleep and Breathing 2022: scoping review of yawning and airway physiology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35122606/"
+        }
+      ]
+    },
+    "scene": "a plump pillow floating beside a smooth blank oxygen cylinder, red valve",
+    "verification": "(1) PMID 3120687（E-utilities 取摘要；XML 无 CommentsCorrections）：'commonly cited but previously untested hypothesis'；'breathing neither pure O2 nor gases high in CO2 had a significant effect on yawning although both increased breathing rate'；'exercise sufficient to double breathing rate had no effect on yawning'。(2) PMID 35122606（E-utilities 取摘要；XML 无 CommentsCorrections）：'as of yet there is no consensus on its main function'。pubmed 网页版只显示 cookie 提示。注意：该综述自己提出的新假说认为哈欠可能通过扩张气道帮助长期供氧（未验证），正文只否定「缺氧触发哈欠」。"
+  }
+]

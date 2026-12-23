@@ -306,6 +306,7 @@ SKIP = {'film-drowning-loud-splash',  # 与现有 drowning-silent 重复
                                       # 也没有更权威的页面。研究员自己也建议整条弃用。留稿待 Paul 定。
 URL_FIX = {'https://www.hsph.harvard.edu/nutritionsource/salt-and-sodium/': 'https://nutritionsource.hsph.harvard.edu/salt-and-sodium/',
            'http://www.diffordsguide.com/encyclopedia/2292/cocktails/origins-of-the-word-cocktail': 'https://www.diffordsguide.com/encyclopedia/2292/cocktails/origins-of-the-word-cocktail'}
+LABEL_FIX = {}  # id -> {url: (zh_label, en_label)}，2026-12-23 加
 DROP_SOURCES = {'luxun-coffee-genius': 'http://taozhi.cn/a/96.htm', 'word-qiyue-liuhuo': 'https://dict.revised.moe.edu.tw/search.jsp?md=1&word=%E4%B8%83%E6%9C%88%E6%B5%81%E7%81%AB',
                 # 2026-12-18：pub4 已被 2020 年的 pub5 取代，换成最新一版（见 PATCHES 里的说明）。
                 'omega3-fish-oil-heart': 'https://pubmed.ncbi.nlm.nih.gov/30521670/'}
@@ -400,6 +401,75 @@ ADD_SOURCES.update({
  'frozen-vegetables-less-nutritious': ('Allison Aubrey, NPR The Salt, 2018-05-17 —— 冷冻蔬果与新鲜同样有营养（文中写明该研究由冷冻食品基金会资助，以及巴雷特对此的回应）', 'Allison Aubrey, NPR The Salt, 2018-05-17 — frozen produce is as healthy as fresh (states that the study was funded by the Frozen Food Foundation, with Barrett’s response)', 'https://www.npr.org/sections/thesalt/2018/05/17/611693137/frozen-food-fan-as-sales-rise-studies-show-frozen-produce-is-as-healthy-as-fresh'),
 })
 
+# —— 2026-12-23 批次（复核后的改动，理由见 daily-2026-12-23.log.md）——
+# 爱迪生那条原稿写「1929年他对记者讲自己的发明」，这个年份在 Quote Investigator 的 genius-ratio 页
+# 和英文维基语录的 Thomas Edison 条目上都查不到。能查到的是 1927 年那封信（维基语录引，
+# 原话 "it is quite true I once made the statement that genius is one percent inspiration and
+# 99 percent perspiration, and I am still of the same opinion"），改用这一条。
+# 另把「指责教材删改」收成中性转述：那是 2005 年那篇转载帖自己的说法，本条只记录，不跟着下判断。
+PATCHES.update({
+ 'world-edison-inspiration-second-half': {
+  ('zh','detail'): [
+    ('1929年他对记者讲自己的发明，说法也是一遍遍试验，归结起来是1%的灵感加99%的汗水。两处都没有接着说灵感更重要。',
+     '1927年他在一封信里写道，自己确实说过「天才是百分之一的灵感，百分之九十九的汗水」，而且至今仍是这个看法。两处都没有接着说灵感更重要。'),
+    ('帖子指责教材删改了名言，原始出处没有给出。', '帖子称教材删掉了后半句，原始出处没有给出。'),
+  ],
+  ('en','detail'): [
+    ('In 1929 Edison described his inventing to the press the same way: trial after trial, boiling down to 1% and 99%. Neither goes on to rank inspiration higher.',
+     'In a letter of 1927 he wrote that he had indeed made the statement that genius is one percent inspiration and 99 percent perspiration, and that he was still of the same opinion. Neither goes on to rank inspiration higher.'),
+    ('a 2005 reposted forum thread accusing textbooks of cutting the quote, with no original source given.',
+     'a 2005 reposted forum thread which said textbooks had cut the second half, with no original source given.'),
+  ],
+ },
+ # Paul 的规矩：画面与正文都不要让人倒胃口（观众可能正在吃饭）。原稿「反酸、呕吐」改成中性说法。
+ 'swim-after-eating': {
+  ('zh','detail'): [('潜水等动作还可能引起反酸、呕吐。', '潜水等动作还可能引起反酸、胃里不舒服。')],
+  ('en','detail'): [('movements such as diving may cause reflux or vomiting', 'movements such as diving may cause reflux or an unsettled stomach')],
+ },
+})
+
+# 出处标签的年份修正（按 url 命中，中英分别换）。
+LABEL_FIX.update({
+ 'world-edison-inspiration-second-half': {
+  'https://en.wikiquote.org/wiki/Thomas_Edison': (
+    'Wikiquote —— Thomas Edison（1927 年信件与 1932 年《哈泼斯》的记录）',
+    'Wikiquote — Thomas Edison (the 1927 letter and the 1932 Harper\'s record)'),
+ },
+})
+
+# 12-23 的 scene：在研究员稿子的基础上逐条收紧，补上 BRIEF-SUPPLEMENT 第三节的禁令
+# （无桌面地面地平线边框、无文字字母数字商标、无人脸手、只有一处小红点缀、主体居中）。
+EXTRA_SCENES.update({
+ # 旅鼠是动物不是人，可画；胶片卷必须素面，不得出现任何片名或齿孔以外的标记。
+ 'film-lemming-mass-suicide': 'a small brown lemming floating beside a blank film reel and one small red berry',
+ 'film-tumbleweed-russian-immigrant': 'a round dry tumbleweed floating beside a plain cowboy hat with a red band, no logos',
+ # 头骨是化石标本，不要画成电影里的造型，也不要画眼珠（会显得凶）。红色点缀放在别处。
+ 'film-t-rex-motion-vision': 'a pale fossil tyrannosaur skull floating beside one small red magnifying glass, museum specimen look, empty eye socket',
+ 'why-marathon-distance-42195': 'a plain running shoe with no logos and no stripes floating beside a small gold crown with one red jewel',
+ 'why-golf-18-holes': 'a white golf ball floating beside a tiny red flag on a plain pin',
+ # 达尔文那条不画人像；贝壳与雀鸟都是中性物件。
+ 'world-darwin-most-adaptable': 'a small finch floating beside a pale spiral fossil shell with one red feather',
+ # 线装书与印石必须完全素面，书页上不得出现任何文字或笔画。
+ 'zh-tianxia-xingwang-gu-yanwu': 'an old thread-bound book with completely blank pages floating beside a small red seal stone',
+ 'world-edison-inspiration-second-half': 'a plain glowing bare light bulb floating beside one small red water droplet',
+ 'world-ford-faster-horses': 'a wooden toy horse floating beside a plain spoked wheel with a red hub',
+ # 竹简同样要素面，不得出现任何汉字。
+ 'world-franklin-tell-me-involve-me': 'a blank bamboo slip scroll with no writing, a plain paper kite and a small red spool of thread, floating',
+ # 生鸡腿要画成扁平插画的淡色造型，不要血水、不要写实，免得倒胃口。
+ 'raw-chicken-washing': 'one pale raw chicken drumstick in flat stylised illustration, a few water droplets and a tiny red chilli, no blood',
+ 'handwashing-hot-water': 'a plain chrome tap floating with a blank bar of soap, a few bubbles and one tiny red dot',
+ # 牙膏管与牙刷柄必须素面，不得出现品牌、文字或刻度。
+ 'rinse-after-brushing': 'a plain toothbrush with a small red tip and a pea of toothpaste, no tube, no text, floating',
+ 'swim-after-eating': 'floating swim goggles, a plain bread roll and one tiny red cherry',
+})
+EXTRA.update({k: {'scene': v} for k, v in EXTRA_SCENES.items()})
+
+ADD_SOURCES.update({
+ # 「儿童只吐不漱」这句出自《改善口腔健康》第 8 章（口腔卫生），不在原稿引的第 9 章里，补登记。
+ 'rinse-after-brushing': ('英国政府《改善口腔健康》指南第 8 章 —— 口腔卫生（写明儿童应吐掉多余牙膏、刷后不用清水漱口）', 'UK government, Delivering Better Oral Health, chapter 8 — oral hygiene (children should spit out excess toothpaste and not rinse with water after brushing)', 'https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention/chapter-8-oral-hygiene'),
+})
+
+
 import re
 VOICE_ZH = [
  (r'我把', '本站把'), (r'我在《', '本站在《'), (r'我没有', '本站没有'), (r'我没能', '本站没能'), (r'我没找到', '本站没找到'),
@@ -451,6 +521,11 @@ def apply(e):
     for lst in (e['sources'], e['en']['sources']):
         for x in lst:
             if x.get('url') in URL_FIX: x['url'] = URL_FIX[x['url']]
+    if e['id'] in LABEL_FIX:
+        for lst, idx in ((e['sources'], 0), (e['en']['sources'], 1)):
+            for x in lst:
+                if x.get('url') in LABEL_FIX[e['id']]:
+                    x['label'] = LABEL_FIX[e['id']][x['url']][idx]
     if e['id'] in DROP_SOURCES:
         u = DROP_SOURCES[e['id']]
         e['sources'] = [x for x in e['sources'] if x.get('url') != u]; e['en']['sources'] = [x for x in e['en']['sources'] if x.get('url') != u]
@@ -458,6 +533,27 @@ def apply(e):
         zl, el, u = ADD_SOURCES[e['id']]
         e['sources'].insert(0, {'label': zl, 'url': u}); e['en']['sources'].insert(0, {'label': el, 'url': u})
     return e
+
+# ============ 2026-12-24 审稿改动 ============
+# 1) film-snakebite-cut-and-suck：美国红十字会那一页本次复核时整站在维护，返回
+#    "Our site is currently undergoing maintenance"（两次都是），按红线「打不开的页面不能当出处」撤掉该出处，
+#    正文里对它的引述一并去掉。MedlinePlus、healthdirect、德州公园与野生动物部与两项 PubMed 研究足以支撑结论。
+#    origin 里「红十字会 1978 年指南」这一句的出处是德州公园与野生动物部的文章（原话已复核），保留不动。
+# 2) yawn-brain-oxygen：原稿只引了 2022 年综述「主要作用仍无共识」那半句。按「有争议要留余地」的规矩，
+#    把该综述自己提出、尚未验证的假说（哈欠可能通过撑开气道帮助长期供氧）也写进去，中英同改。
+DROP_SOURCES.update({
+ 'film-snakebite-cut-and-suck': 'https://www.redcross.org/take-a-class/resources/learn-first-aid/venomous-snake-bites',
+})
+PATCHES.update({
+ 'film-snakebite-cut-and-suck': {
+  ('zh','detail'): [('美国红十字会和澳大利亚的 healthdirect 也都把划开、吸吮列为不该做的事。', '澳大利亚的 healthdirect 同样把划开、吸吮列为不该做的事。')],
+  ('en','detail'): [("The American Red Cross and Australia's healthdirect also list cutting and suction as things to avoid.", "Australia's healthdirect likewise lists cutting and suction as things to avoid.")],
+ },
+ 'yawn-brain-oxygen': {
+  ('zh','detail'): [('2022 年一篇综述指出，打哈欠的主要作用到现在仍没有共识。', '2022 年一篇综述指出，打哈欠的主要作用到现在仍没有共识；那篇综述自己提出的假说是，哈欠也许靠调整肌肉、撑开气道来帮助长期供氧，这个想法还没有得到验证。')],
+  ('en','detail'): [('A 2022 review notes that there is still no agreement on what yawning is mainly for.', 'A 2022 review notes that there is still no agreement on what yawning is mainly for; that review puts forward its own hypothesis, that yawning may help long-term oxygenation by repositioning muscles and widening the airway, and that idea remains untested.')],
+ },
+})
 
 for name in sys.argv[1:]:
     data = [apply(e) for e in json.load(open(f'{name}.json')) if e['id'] not in SKIP]

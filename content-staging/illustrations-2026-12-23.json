@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-23",
+  "source": "待定 —— 本轮开工时 ChatGPT 网页版（Chrome profile paul95，同一个「Toy Car Illustration」对话，GPT-6.2 Sol）的图像生成额度已用完：发第一张（旅鼠）时页面回「The image generator has reached its usage limit」，它改用自己画的 SVG 顶替，不是这套房屋风格，已弃用不采。页面没有给出额度恢复时间。",
+  "original_size": "1536×1024 png（额度恢复后沿用）",
+  "style_prompt": "Same house style exactly (flat minimalist editorial, plain warm cream #f7f4ee background filling the frame, no table or desk or ground or horizon or border, objects floating with a faint soft shadow, muted earthy palette with exactly ONE small red accent #c13024, flat vector look, no text, no letters, no numbers, no people, no hands, no logos, objects centred with generous empty cream space above and below, landscape 3:2). New scene: …",
+  "note": "本批 scene 已在 approve.py 的 EXTRA_SCENES 里逐条收紧：霸王龙只画化石标本头骨、不画眼珠也不画电影造型；线装书与竹简必须整页空白、不得出现任何汉字；跑鞋 no logos no stripes；牙刷不画牙膏管与文字；生鸡腿画成扁平淡色、不带血水（Paul：观众可能正在吃饭）。额度恢复后每张仍要用 scripts/illu-sheet.mjs 拼图目视检查：无文字、无人物、无水印，主体居中、3:1 横幅裁切完整。",
+  "chatgpt_account": "该 Chrome profile（paul95）里的 ChatGPT 登录的是 Paul 的 Monash EDU workspace（monash-university-prod），12-15 起六批插画都在这个账号的同一个对话里生成。",
+  "scenes": {
+    "film-lemming-mass-suicide": "a small brown lemming floating beside a blank film reel and one small red berry",
+    "film-tumbleweed-russian-immigrant": "a round dry tumbleweed floating beside a plain cowboy hat with a red band, no logos",
+    "film-t-rex-motion-vision": "a pale fossil tyrannosaur skull floating beside one small red magnifying glass, museum specimen look, empty eye socket",
+    "why-marathon-distance-42195": "a plain running shoe with no logos and no stripes floating beside a small gold crown with one red jewel",
+    "why-golf-18-holes": "a white golf ball floating beside a tiny red flag on a plain pin",
+    "world-darwin-most-adaptable": "a small finch floating beside a pale spiral fossil shell with one red feather",
+    "zh-tianxia-xingwang-gu-yanwu": "an old thread-bound book with completely blank pages floating beside a small red seal stone",
+    "world-edison-inspiration-second-half": "a plain glowing bare light bulb floating beside one small red water droplet",
+    "world-ford-faster-horses": "a wooden toy horse floating beside a plain spoked wheel with a red hub",
+    "world-franklin-tell-me-involve-me": "a blank bamboo slip scroll with no writing, a plain paper kite and a small red spool of thread, floating",
+    "raw-chicken-washing": "one pale raw chicken drumstick in flat stylised illustration, a few water droplets and a tiny red chilli, no blood",
+    "handwashing-hot-water": "a plain chrome tap floating with a blank bar of soap, a few bubbles and one tiny red dot",
+    "rinse-after-brushing": "a plain toothbrush with a small red tip and a pea of toothpaste, no tube, no text, floating",
+    "swim-after-eating": "floating swim goggles, a plain bread roll and one tiny red cherry"
+  }
+}

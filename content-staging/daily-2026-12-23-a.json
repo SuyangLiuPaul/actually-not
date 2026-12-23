@@ -1,0 +1,240 @@
+[
+  {
+    "id": "film-lemming-mass-suicide",
+    "category": "film",
+    "belief": "旅鼠会成群结队跳下悬崖，集体自杀",
+    "truth": "旅鼠不会集体自杀。让全世界记住的那段跳崖镜头，是摄制组摆拍的。",
+    "detail": "1958 年的迪士尼自然纪录片《白色荒野》里有一段名场面：一群旅鼠涌到崖边，接连跳进水里。阿拉斯加鱼类与野生动物部的介绍写得很直接：旅鼠不会集体自杀。加拿大广播公司制片人 Brian Vallee 1983 年的调查发现，这段画面是造出来的，跳崖的旅鼠是被拍摄人员扔下去的；浩浩荡荡的「大迁徙」则是几十只旅鼠在铺了雪的转盘上跑，靠剪辑和取景拼成的。\n\n连外景地也对不上。影片在加拿大内陆的艾伯塔省拍摄，当地没有旅鼠，剧组是从曼尼托巴省的因纽特孩子手里买来的。\n\n传说也有一点真实的影子：旅鼠数量多起来、食物不够时会向外扩散，途中会游过水面，有些会淹死。这是搬家路上的意外，和寻死是两回事。",
+    "origin": "阿拉斯加州的一位野生动物学家认为，迪士尼很可能把旅鼠向外扩散当成了大迁徙，再把一点事实放大成戏剧。画面又实在太有冲击力，看过的人很难忘掉。",
+    "instead": "看到自然纪录片里特别「有剧情」的一幕，可以多问一句：这是跟拍到的，还是搭出来的？形容盲从时不妨换个比方，旅鼠担不起这个名声。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "阿拉斯加鱼类与野生动物部（ADF&G），Riley Woodford 2003 —— Lemming Suicide Myth",
+        "url": "https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=56"
+      },
+      {
+        "label": "Live Science —— 旅鼠真的会跳崖吗",
+        "url": "https://www.livescience.com/animals/land-mammals/do-lemmings-actually-jump-off-of-cliffs"
+      }
+    ],
+    "en": {
+      "belief": "Lemmings march to the cliff and throw themselves off in a mass suicide",
+      "truth": "Lemmings do not commit mass suicide. The cliff scene that made the idea famous was staged by the film crew.",
+      "detail": "Disney's 1958 nature documentary White Wilderness has a famous sequence: a crowd of lemmings reaches a cliff edge and plunges into the water one after another. The Alaska Department of Fish and Game puts it plainly: lemmings do not commit mass suicide. A 1983 investigation by Canadian Broadcasting Corporation producer Brian Vallee found the scenes were faked. The lemmings going over the cliff had been thrown off by the filmmakers, and the great 'migration' was a few dozen lemmings running on a snow-covered turntable, shot and edited to look like a horde.\n\nThe location does not fit either. It was filmed in landlocked Alberta, in an area with no lemmings, so the crew bought them from Inuit children in Manitoba.\n\nThere is a grain of truth behind the legend. When numbers boom and food runs short, lemmings spread out, swim across water on the way, and some drown. That is an accident on the road, a long way from choosing to die.",
+      "origin": "One Alaska state wildlife biologist thinks Disney likely mistook dispersal for migration and then inflated a kernel of fact into drama. The images were so striking that people found them hard to forget.",
+      "instead": "When a nature film delivers a moment with an unusually neat storyline, it is fair to ask whether it was observed or arranged. And for blind conformity, pick another comparison: the lemming has not earned it.",
+      "sources": [
+        {
+          "label": "Alaska Department of Fish and Game, Riley Woodford, 2003 — Lemming Suicide Myth",
+          "url": "https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=56"
+        },
+        {
+          "label": "Live Science — Do lemmings actually jump off of cliffs?",
+          "url": "https://www.livescience.com/animals/land-mammals/do-lemmings-actually-jump-off-of-cliffs"
+        }
+      ]
+    },
+    "scene": "a small brown lemming beside a blank film reel and one red berry",
+    "verification": "curl 打开两页（均 200）。ADF&G：\"Lemmings do not commit mass suicide. It's a myth, but it's remarkable how many people believe it.\"（证明有人信）；\"According to a 1983 investigation by Canadian Broadcasting Corporation producer Brian Vallee, the lemming scenes were faked. The lemmings supposedly committing mass suicide by leaping into the ocean were actually thrown off a cliff by the Disney filmmakers.\"；\"a few dozen lemmings running on snow covered lazy-Susan style turntable\"；\"So the Disney people bought lemmings from Inuit children a couple provinces away in Manitoba\"；\"Disney likely confused dispersal with migration\"；\"Lemmings can swim and will cross bodies of water ... Sometimes they drown.\" Live Science：\"In fact, Disney faked the whole scene\"。"
+  },
+  {
+    "id": "film-tumbleweed-russian-immigrant",
+    "category": "film",
+    "belief": "西部片里满地打滚的风滚草，是美国西部土生土长的老住户",
+    "truth": "最常见的那种风滚草来自欧亚草原，1870 年代才混在亚麻籽里进了美国。",
+    "detail": "决斗前的空街、呼啸的风、一团滚过的枯草，风滚草几乎是西部片的标配。可我们脑子里那一团，多半是俄罗斯蓟（学名 Salsola tragus，属于苋科），原产于欧亚大陆的干旱草原。一般认为它在 1873 年前后随俄国移民带来的亚麻籽抵达南达科他州，种子里掺了它。\n\n它扩散得极快。长成以后整株干枯、从根部断开，被风推着走，一路撒种，一株能撒大约 25 万粒。到 1900 年，它已经滚到了加利福尼亚。\n\n西部的一些老城建镇比它来得早：道奇城 1872 年建镇，拉勒米、夏延在 1860 年代就有了，那时街上还没有俄罗斯蓟可滚。",
+    "origin": "拍西部片需要一个一眼就懂的「荒凉」符号，风滚草会动、好认，一部接一部地用下来，就和牛仔帽一样成了西部的象征。等观众记住它的时候，它在当地也确实到处都是了，于是很少有人想到它是外来的。",
+    "instead": "看西部片时可以留意故事发生在哪一年。想说「地道的美国西部植物」，仙人掌和蒿丛更稳妥；风滚草算是一位后来的移民。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "英国自然历史博物馆，Emily Osterloff —— 风滚草：美国史上最快的植物入侵之一",
+        "url": "https://www.nhm.ac.uk/discover/tumbleweeds-fastest-plant-invasion-in-usa-history.html"
+      },
+      {
+        "label": "科罗拉多大学博尔德分校文理学院杂志 2018 —— Tumbleweeds, despised icons of the West",
+        "url": "https://www.colorado.edu/asmagazine/2018/02/09/tumbleweeds-despised-icons-west"
+      },
+      {
+        "label": "TodayIFoundOut 2023 —— 风滚草到底是什么，怎么成了西部的象征",
+        "url": "https://www.todayifoundout.com/index.php/2023/03/so-what-actually-is-a-tumbleweed-anyway-and-how-did-it-become-associated-with-the-american-west/"
+      }
+    ],
+    "en": {
+      "belief": "The tumbleweeds bouncing through Westerns are old natives of the American West",
+      "truth": "The best-known tumbleweed comes from the Eurasian steppes and only reached the United States in the 1870s, mixed in with flax seed.",
+      "detail": "An empty street before a showdown, a howling wind, a ball of dry brush rolling past: tumbleweed is standard issue in a Western. The one most of us picture is Russian thistle (Salsola tragus), a plant native to the dry steppes of Eurasia. It is generally thought to have arrived in South Dakota around 1873 in flax seed brought by immigrants from Russia, with its own seeds mixed in.\n\nIt spread remarkably fast. A mature plant dries out, snaps off at the base and rolls with the wind, scattering seed as it goes, around 250,000 per plant. By 1900 it had reached California.\n\nSome famous Western towns are older than its arrival. Dodge City was founded in 1872, and Laramie and Cheyenne date from the 1860s, when there was no Russian thistle to roll down their streets.",
+      "origin": "Westerns needed an instant sign for desolation, and tumbleweed moves and is easy to recognise. Film after film used it until it stood for the West as firmly as a cowboy hat. By then it really was everywhere out there, so few people wondered whether it had come from somewhere else.",
+      "instead": "Next time you watch a Western, check what year the story is set. For a plant that truly belongs to the old West, cactus and sagebrush are safer picks. Tumbleweed is a later migrant.",
+      "sources": [
+        {
+          "label": "Natural History Museum, London, Emily Osterloff — Tumbleweeds: the fastest plant invasion in the USA's history",
+          "url": "https://www.nhm.ac.uk/discover/tumbleweeds-fastest-plant-invasion-in-usa-history.html"
+        },
+        {
+          "label": "University of Colorado Boulder, Arts and Sciences Magazine, 2018 — Tumbleweeds, despised icons of the West",
+          "url": "https://www.colorado.edu/asmagazine/2018/02/09/tumbleweeds-despised-icons-west"
+        },
+        {
+          "label": "TodayIFoundOut, 2023 — So What Actually is a Tumbleweed?",
+          "url": "https://www.todayifoundout.com/index.php/2023/03/so-what-actually-is-a-tumbleweed-anyway-and-how-did-it-become-associated-with-the-american-west/"
+        }
+      ]
+    },
+    "scene": "a round dry tumbleweed floating beside a plain cowboy hat with red band",
+    "verification": "curl 打开三页（均 200）。NHM：\"This plant is an icon of the Old West, featured in movies, song lyrics and more, however, its representation in media may be somewhat misleading.\"；\"made its first known appearance in North America in the 1870s, in Bonhomme County, South Dakota ... flaxseed imported from what was then the Russian Empire.\" CU：\"Although tumbleweeds were familiar icons of the West, they were not native to the West, nor were they growing around the early western towns when they were established (Boulder, 1858; Abilene, Kansas, 1860; Laramie, Wyo., mid-1860s; Cheyenne, Wyo., 1867; Dodge City, 1872) ... 1873\"。TodayIFoundOut：\"you may be surprised to learn that it is not actually native to that area\"（证明大众默认它是本地的）；\"thought to have arrived in North America in 1873\"；\"around 250,000 per plant\"；\"by 1900 they had spread as far west as Bakersfield, California\"。注意：别处也有本土的滚草型植物，所以正文限定为「最常见的那种」。"
+  },
+  {
+    "id": "film-t-rex-motion-vision",
+    "category": "film",
+    "belief": "碰上霸王龙只要一动不动，它就看不见你",
+    "truth": "按化石头骨复原推算，霸王龙视力很好，「不动就看不见」在化石上找不到依据。",
+    "detail": "《侏罗纪公园》里有个经典场面：暴雨中霸王龙逼近吉普车，古生物学家压低声音叫大家别动，说不动它就看不见。\n\n俄勒冈大学的 Kent Stevens 用按化石做的头部复原模型，测量了几种兽脚类恐龙两只眼睛能同时看到的范围，2006 年发表在《古脊椎动物学杂志》上。霸王龙等类群的双眼重叠视野宽约 45–60 度，和现代猛禽相近；到暴龙类这一支，甚至比现代的鹰还宽。双眼视野越宽，越容易判断距离、分辨静止的东西。研究对它视觉清晰度的最乐观估计，是人类的 13 倍。\n\n这些数字来自复原模型和现存近亲动物的推算，没有人能给活的霸王龙验光。不过现有证据都指向视力出色，「看不见不动的东西」在化石上找不到依据。",
+    "origin": "这个设定随 1993 年的电影传遍全球。那场雨夜戏太紧张、太好记，很多人从此把一句台词当成了恐龙知识。",
+    "instead": "把它当成一场精彩的电影设计就好。想知道恐龙能看见什么，可以留意古生物学家怎样从头骨和眼眶去推算。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Stevens KA. Journal of Vertebrate Paleontology 2006;26(2):321–330 —— Binocular vision in theropod dinosaurs"
+      },
+      {
+        "label": "俄勒冈大学 Kent Stevens 项目页 —— 兽脚类恐龙的双眼视觉",
+        "url": "https://ix.cs.uoregon.edu/~kent/paleontology/binocularVision/index.html"
+      },
+      {
+        "label": "JSTOR Daily —— 关于霸王龙你多半弄错的五件事",
+        "url": "https://daily.jstor.org/five-things-you-probably-have-wrong-about-the-t-rex/"
+      },
+      {
+        "label": "TodayIFoundOut 2014 —— 不动霸王龙就看不见你吗",
+        "url": "https://www.todayifoundout.com/index.php/2014/05/true-t-rex-couldnt-see-didnt-move/"
+      }
+    ],
+    "en": {
+      "belief": "If you meet a T. rex, stay perfectly still and it can't see you",
+      "truth": "Reconstructions from fossil skulls point to very good eyesight in T. rex, and the fossils offer no support for the stand-still trick.",
+      "detail": "Jurassic Park has a classic scene: a T. rex closes in on a jeep in a downpour and the palaeontologist hisses at everyone not to move, because it cannot see them if they stay still.\n\nKent Stevens of the University of Oregon built head reconstructions based on fossils and mapped how much several theropods could see with both eyes at once, publishing in the Journal of Vertebrate Paleontology in 2006. Tyrannosaurus and its relatives in the study had binocular fields about 45 to 60 degrees wide, similar to modern birds of prey, and in tyrannosaurids the overlap grew broader than that of a modern hawk. A wider binocular field helps with judging distance and picking out things that are not moving. The most generous estimate of its visual sharpness is 13 times a human's.\n\nThese figures come from models and from living relatives, since nobody can give a live T. rex an eye test. Still, the evidence points to excellent sight, and the fossils offer no support for an animal that loses track of anything motionless.",
+      "origin": "The idea travelled the world with the 1993 film. The rain-soaked scene is so tense and memorable that many people have taken one line of dialogue for a fact about dinosaurs.",
+      "instead": "Enjoy it as a great piece of film-making. If you are curious what a dinosaur could see, look at how palaeontologists work it out from skulls and eye sockets.",
+      "sources": [
+        {
+          "label": "Stevens KA. Journal of Vertebrate Paleontology 2006;26(2):321–330 — Binocular vision in theropod dinosaurs"
+        },
+        {
+          "label": "Kent Stevens, University of Oregon — project page on theropod binocular vision",
+          "url": "https://ix.cs.uoregon.edu/~kent/paleontology/binocularVision/index.html"
+        },
+        {
+          "label": "JSTOR Daily — Five things you probably have wrong about the T. rex",
+          "url": "https://daily.jstor.org/five-things-you-probably-have-wrong-about-the-t-rex/"
+        },
+        {
+          "label": "TodayIFoundOut, 2014 — Is it true that a T-Rex couldn't see you if you didn't move?",
+          "url": "https://www.todayifoundout.com/index.php/2014/05/true-t-rex-couldnt-see-didnt-move/"
+        }
+      ]
+    },
+    "scene": "a fossil tyrannosaur skull floating with one small red glass eye",
+    "verification": "摘要原文经 OpenAlex API 读取（https://api.openalex.org/works/doi:10.1671/0272-4634(2006)26%5B321:BVITD%5D2.0.CO;2 ；期刊页本身没打开，所以该条来源不挂链接）：\"Tyrannosaurus ... had cranial designs that afforded binocular fields between 45–60° in width, similar to those of modern raptorial birds.\" \"The progressive increase in frontal vision in the tyrannosaurids culminates in broader binocular overlap than that of a modern hawk.\" curl 打开 uoregon 项目页：\"Tyrannosaurus rex had excellent vision above and aside the snout.\" JSTOR Daily：\"standing still would not hide you from a hungry T. rex\"、\"13 times better than a human\"。TodayIFoundOut：读者提问 \"Is it true that a T-Rex couldn't see you if you didn't move?\"（证明有人信/在问），引电影台词 \"Don't move! He can't see you, if you don't move.\"，并写明 13 倍是 \"best-case\"（该页下方读者评论区的内容一律没采用）。confidence 取 limited：结论靠单一复原研究推算。"
+  },
+  {
+    "id": "why-marathon-distance-42195",
+    "category": "why",
+    "belief": "马拉松跑 42.195 公里，是因为当年报信的希腊士兵就跑了这么远",
+    "truth": "零头来自 1908 年伦敦奥运会的路线：起点在温莎城堡，终点在王室包厢前。",
+    "detail": "传说里，希腊士兵从马拉松跑回雅典报捷，说完就倒下了。1896 年第一届现代奥运会照着这个故事设了长跑，距离大约 40 公里。此后几届的长度各不相同，大致在 40 到 42 公里多一点之间。\n\n定下今天这个数字的是 1908 年伦敦奥运会。主办方把起点放在温莎城堡的东草坪，终点设在白城体育场的王室包厢正前方，全程是 26 英里 385 码，换算过来正好 42.195 公里。流传很广的一个细节是：起点这样安排，方便王室的孩子从育婴室窗口观看。\n\n那场比赛的结尾极富戏剧性，领先的意大利选手皮耶特里几次跌倒，被人扶过终点后取消了成绩。随后几年的复赛沿用了同一距离，到 1920 年代它被正式定为标准。",
+    "origin": "赛事名字叫「马拉松」，纪念的又是那位报信人，大家自然以为距离也是照他量的。其实连传说本身，历史学界也有疑问。",
+    "instead": "跑完全马可以这样讲：故事来自古希腊，多出来的 2.195 公里要算在 1908 年的伦敦头上。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "World Athletics —— 马拉松项目介绍",
+        "url": "https://www.worldathletics.org/en/disciplines/road-running/marathon"
+      },
+      {
+        "label": "国际奥委会奥林匹克研究中心通讯 —— 1908 年马拉松秩序册",
+        "url": "https://oscnewsletter.olympics.com/article/34/hidden-treasures_lang=en.html"
+      },
+      {
+        "label": "AIMS（国际马拉松和路跑协会），Hugh Jones 2008 —— Going the distance",
+        "url": "https://aims-worldrunning.org/articles/678.html"
+      }
+    ],
+    "en": {
+      "belief": "A marathon is 42.195 km because that is how far the Greek messenger ran",
+      "truth": "The odd figure comes from the 1908 London Olympics course, which started at Windsor Castle and finished in front of the royal box.",
+      "detail": "In the legend, a Greek messenger runs from Marathon to Athens, announces the victory and collapses. The first modern Olympics in 1896 created a long-distance race in honour of that story, over about 40 km. The length then varied from one Games to the next, roughly between 40 and a little over 42 km.\n\nToday's figure was set at London in 1908. Organisers put the start on the East Lawn of Windsor Castle and the finish at White City stadium, directly in front of the royal box. The distance came to 26 miles 385 yards, which is 42.195 km. A widely told detail is that the start let the royal children watch from the nursery.\n\nThe finish of that race was high drama: the Italian leader, Dorando Pietri, fell several times, was helped across the line and was disqualified. Rematches over the following years kept the same distance, and in the 1920s it was formally adopted as the standard.",
+      "origin": "The race is called a marathon and it honours the messenger, so it seems natural that the length was measured from his run. Historians have doubts about parts of the legend itself.",
+      "instead": "If you finish a full marathon, you can tell it this way: the story comes from ancient Greece, and the extra 2.195 km can be blamed on London in 1908.",
+      "sources": [
+        {
+          "label": "World Athletics — Marathon discipline page",
+          "url": "https://www.worldathletics.org/en/disciplines/road-running/marathon"
+        },
+        {
+          "label": "IOC Olympic Studies Centre newsletter — the 1908 marathon programme",
+          "url": "https://oscnewsletter.olympics.com/article/34/hidden-treasures_lang=en.html"
+        },
+        {
+          "label": "AIMS, Hugh Jones, 2008 — Going the distance",
+          "url": "https://aims-worldrunning.org/articles/678.html"
+        }
+      ]
+    },
+    "scene": "a plain running shoe floating beside a small gold crown with red jewel",
+    "verification": "Browser 打开 World Athletics 页：\"A 40km (24.8 miles) men’s marathon featured at the first modern Olympic Games in Athens in 1896\"；\"then increased by another 385 yards to the distance we know today so children at the Royal Nursery in Windsor could watch\"；\"standardised at 26 miles 385 yards (42.195km) in 1921\"。curl 打开 OSC：\"Up until 1908, the Olympic marathon had been contested at various distances ranging from 40 to 42 kilometres\"；\"start on the East Lawn at Windsor Castle and finish in the White City Stadium directly in front of the Royal box\"，并记 Pietri 被取消成绩。AIMS：\"the distance had been based on that between Marathon and Athens, about 40km\"；385 码是体育场入口到王室包厢下终点的距离；主管机构在 16 年后才裁定（即 1924），与 WA 的 1921 不同，故正文写「1920 年代」。有人信的证据：新浪跑步文章 https://sports.sina.cn/running/2016-10-09/detail-ifxwrhpm2692864.d.html?vt=4 \"你竟然还相信这个距离是从古希腊时候的那一次就定下来的？\"。育婴室细节各家说法有出入，正文写成「流传很广的一个细节」。"
+  },
+  {
+    "id": "why-golf-18-holes",
+    "category": "why",
+    "belief": "高尔夫打 18 洞，是因为一瓶威士忌刚好能倒 18 小杯",
+    "truth": "18 这个数来自圣安德鲁斯球场 1764 年的一次并洞：22 洞改成了 18 洞。",
+    "detail": "酒瓶版本很有画面：苏格兰球手每洞喝一口，18 口喝完一瓶，球局也就结束了。能查到的记录讲的是另一回事。\n\n1764 年以前，圣安德鲁斯球场沿海岸排着 12 个洞，打出去再折返，其中 10 个洞要打两遍，一轮共 22 洞。1764 年 10 月 4 日，当地球会开会，会议记录写着：在场会员认为，把最前面四个洞并成两个，会让球场更好。因为去程和回程共用这些洞，一轮就从 22 洞变成了 18 洞。留下来的这句记录，给出的理由是让球场更好。\n\n18 洞也没有立刻通行。当时各地球场洞数五花八门，5 洞、7 洞、12 洞都有，过了大约一百年，别的球场才陆续跟进。圣安德鲁斯的球会后来就是皇家古老高尔夫球会（R&A），它的影响力帮这个数字成了标准。",
+    "origin": "威士忌故事作为高尔夫老传说一直在口头和球场趣闻里流传，数字对得上、又好笑，比一条两百多年前的会议记录好记得多。",
+    "instead": "讲给球友时可以两个都讲：酒瓶那个当笑话，1764 年并洞那个当答案。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Golf Business News —— 2014 年圣安德鲁斯 18 洞 250 周年（附 1764 年会议记录原句）",
+        "url": "https://golfbusinessnews.com/news/management-topics/st-andrews-links-celebrates-250th-anniversary-of-18-holes-at-the-old-course/"
+      },
+      {
+        "label": "Scottish Golf History —— 18 Hole Round",
+        "url": "https://www.scottishgolfhistory.org/origin-of-golf-terms/18-hole-round/"
+      },
+      {
+        "label": "Your Golf Travel —— 18 杯与 18 洞的老传说",
+        "url": "https://www.yourgolftravel.com/19th-hole/18-shots-for-18-holes/"
+      }
+    ],
+    "en": {
+      "belief": "Golf has 18 holes because a bottle of whisky pours exactly 18 shots",
+      "truth": "The number comes from a change at St Andrews in 1764, when holes were combined and a 22-hole round became 18.",
+      "detail": "The bottle story paints a great picture: a Scottish golfer takes one nip per hole, the bottle runs dry after 18, and the round is over. The records tell a different tale.\n\nBefore 1764 the St Andrews links had 12 holes strung along the coast, played out and back, with 10 of them played twice for a round of 22. On 4 October 1764 the golfing society met, and its minute records the members' opinion that it would improve the Links if the first four holes were converted into two. Because the same ground was used going out and coming in, the round dropped from 22 holes to 18. The reason given in that recorded line is the improvement of the course.\n\nNor did 18 catch on overnight. Courses then had all sorts of totals, such as 5, 7 or 12 holes, and it took about a century for others to follow. The St Andrews society later became the Royal and Ancient Golf Club, whose influence helped make the number standard.",
+      "origin": "The whisky tale has circulated for years as an old golfing legend. The numbers match and it gets a laugh, which makes it far easier to remember than a minute from more than two centuries ago.",
+      "instead": "Tell your golfing mates both: the bottle as the joke, the 1764 change as the answer.",
+      "sources": [
+        {
+          "label": "Golf Business News, 2014 — St Andrews marks 250 years of 18 holes (quotes the 1764 minute)",
+          "url": "https://golfbusinessnews.com/news/management-topics/st-andrews-links-celebrates-250th-anniversary-of-18-holes-at-the-old-course/"
+        },
+        {
+          "label": "Scottish Golf History — 18 Hole Round",
+          "url": "https://www.scottishgolfhistory.org/origin-of-golf-terms/18-hole-round/"
+        },
+        {
+          "label": "Your Golf Travel — 18 shots for 18 holes",
+          "url": "https://www.yourgolftravel.com/19th-hole/18-shots-for-18-holes/"
+        }
+      ]
+    },
+    "scene": "a white golf ball floating beside a tiny red flag on a pin",
+    "verification": "curl 打开三页（均 200）。Golf Business News：会议记录原句 \"The Captain and Gentlemen Golfers present are of the opinion that it would be for the improvement of the Links that the four first holes should be converted into two.\"；\"on October 4, 1764\"；\"from 22 to 18 holes\"。Scottish Golf History：\"12 holes by 1764 ... 10 holes were played twice ... a 'round' of 22 holes\"；\"it would be hundred years before there were eighteen holes and other courses followed suit\"，并列出 5、7 洞等球场。Your Golf Travel：\"There is an old golfing legend that claims 18 holes were chosen because ... it took exactly 18 shots to finish a fifth of scotch\"（证明传说在流传）。另读 Links Magazine，它写 1763，会议记录日期为 1764，取 1764。Golf Monthly 写成 1874 并洞，与会议记录冲突，不引。"
+  }
+]

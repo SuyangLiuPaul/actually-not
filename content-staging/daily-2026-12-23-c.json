@@ -1,0 +1,218 @@
+[
+  {
+    "id": "raw-chicken-washing",
+    "category": "eat",
+    "belief": "生鸡肉下锅前要先洗一洗才干净",
+    "truth": "生鸡肉不用洗。水一冲，细菌会跟着水花溅开；把肉彻底煮熟才能杀死它们。",
+    "detail": "生鸡肉上可能带有弯曲菌、沙门氏菌等致病菌。美国疾控中心的说法很直接：生鸡肉可以直接下锅，不需要先洗。英国食品标准局提醒，清洗生鸡肉会把弯曲菌溅到手上、台面、衣服和厨具上，而这种菌只要很少的数量就能让人生病。\n\n洗完把水槽擦一遍，也未必就干净了。美国疾控中心引用美国农业部的一项研究：洗过鸡肉又清洁了水槽的人里，每 7 个就有 1 个水槽里仍然有细菌。荷兰国家公共卫生与环境研究所 2008 年的实验也发现，家常的洗手、洗砧板方式一般挡不住弯曲菌从生鸡肉转移到沙拉里。\n\n真正起作用的是加热。高温能把这些细菌杀死，清水做不到。",
+    "origin": "洗菜、淘米、洗肉，是很多家庭下锅前的习惯动作。肉表面的血水和黏液看着不清爽，冲一冲感觉放心，可细菌用肉眼看不见，水冲过之后去了哪里也看不见。",
+    "instead": "生鸡肉从包装里拿出来直接下锅。碰过生肉的手、刀和砧板用热水加清洁剂洗干净，生熟分开。鸡肉要热透：最厚处切开没有粉红色、肉汁清亮；有食物温度计的话，中心达到 74°C。实在想洗，就把水开小、减少飞溅，洗完马上清洁并消毒水槽和周围。",
+    "stakes": "risky",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国疾控中心 (CDC) —— 鸡肉与食物中毒",
+        "url": "https://www.cdc.gov/food-safety/foods/chicken.html"
+      },
+      {
+        "label": "英国食品标准局 (FSA) —— Campylobacter",
+        "url": "https://www.gov.uk/government/publications/campylobacter/campylobacter"
+      },
+      {
+        "label": "de Jong 等, Journal of Applied Microbiology 2008 —— 厨房里的交叉污染",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18341559/"
+      }
+    ],
+    "en": {
+      "belief": "You should rinse raw chicken before cooking to get it clean",
+      "truth": "Raw chicken doesn't need washing. Rinsing can splash germs around; thorough cooking is what kills them.",
+      "detail": "Raw chicken can carry Campylobacter, Salmonella and other germs. The US Centers for Disease Control and Prevention puts it plainly: it is ready to cook and doesn't need to be washed first. The UK Food Standards Agency warns that washing can splash Campylobacter onto hands, work surfaces, clothing and cooking equipment, and that only a small number of these bacteria can make someone ill.\n\nCleaning the sink afterwards doesn't always finish the job. The CDC cites a US Department of Agriculture study in which 1 in 7 people who cleaned their sink after washing chicken still had germs in it. A 2008 experiment by the Dutch public health institute (RIVM) also found that ordinary home-style washing of hands and chopping boards generally did not stop Campylobacter moving from raw chicken into a salad.\n\nHeat does the real work. Cooking kills these bacteria; a rinse under the tap does not.",
+      "origin": "Washing things before cooking is a deeply ingrained kitchen habit. The liquid on the surface of meat looks unappealing, and a rinse feels reassuring. The bacteria are invisible, and so is where the splashes carry them.",
+      "instead": "Take the chicken from the pack straight to the pan or tray. Wash hands, knives and boards with hot soapy water and keep raw and ready-to-eat food apart. Cook until no pink remains at the thickest part and the juices run clear, or to 74°C at the centre if you have a food thermometer. If you still choose to rinse it, run the water gently, then clean and sanitise the sink and surrounds at once.",
+      "sources": [
+        {
+          "label": "US CDC — Chicken and Food Poisoning",
+          "url": "https://www.cdc.gov/food-safety/foods/chicken.html"
+        },
+        {
+          "label": "UK Food Standards Agency — Campylobacter",
+          "url": "https://www.gov.uk/government/publications/campylobacter/campylobacter"
+        },
+        {
+          "label": "de Jong et al., Journal of Applied Microbiology 2008 — cross-contamination in the kitchen",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18341559/"
+        }
+      ]
+    },
+    "scene": "one pale raw chicken drumstick, splashing water droplets and a tiny red chilli",
+    "verification": "1) CDC chicken.html (内置浏览器打开读全文; UPDATED April 29, 2024): \"Raw chicken is ready to cook. It doesn't need to be washed first.\" / \"According to a USDA study, 1 in 7 people who cleaned their sink after washing chicken still had germs in the sink.\" / \"raw chicken can be contaminated with Campylobacter, Salmonella, or Clostridium perfringens germs\" / \"cooked to a safe internal temperature of 165°F\" / \"If you choose to wash chicken... Run the water gently over the chicken to reduce splashing.\" 2) gov.uk campylobacter HTML (curl): \"washing raw chicken can spread campylobacter by splashing it onto hands, work surfaces, clothing and cooking equipment. Campylobacter has a low infective dose\" / \"never wash chicken/poultry\" / \"none of the meat is pink...\" / \"any juices run clear\". 3) PubMed 18341559 (efetch, 无 Update in): \"generally was not prevented using consumer-style cleaning methods for hands and cutting board\"。USDA/FSIS 原页 403，未打开，数字只按 CDC 转述引用。"
+  },
+  {
+    "id": "handwashing-hot-water",
+    "category": "life",
+    "belief": "洗手要用热水，才能把细菌洗掉",
+    "truth": "冷水和温水洗掉的细菌一样多。起作用的是肥皂、搓洗和流水冲净。",
+    "detail": "美国疾控中心的常见问题里写得很清楚：冷水温水随你喜欢，两者从手上去掉的细菌数量相同。水本身一般杀不了菌，要热到能杀菌，手早就烫伤了。水温偏高反而更容易刺激皮肤，也更费能源。\n\n实验结果也一致。美国罗格斯大学 2017 年让 20 名志愿者先在手上沾上一种不致病的大肠杆菌再洗手，15°C 到 38°C 的水温对去菌效果没有显著影响。这项研究规模不大，部分作者来自洗手液厂商 GOJO，结论与疾控中心的说法方向一致。",
+    "origin": "热水能烫碗、煮沸能消毒，很容易让人以为洗手也是越热越好。不少政府和健康机构的宣传材料也长期建议用温水或热水。2013 年一项对 510 名美国成年人的调查里，大约 69% 的人认为水温高一些洗得更干净。",
+    "instead": "挑一个自己舒服的水温。打湿双手，抹上肥皂，手心、手背、指缝、指甲缝都搓到，至少 20 秒，再用流水冲净、擦干。冬天嫌冷可以用温水，图的是舒服，好让自己愿意多搓一会儿。",
+    "stakes": "wasteful",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国疾控中心 (CDC) —— 手卫生常见问题",
+        "url": "https://www.cdc.gov/clean-hands/faq/index.html"
+      },
+      {
+        "label": "美国疾控中心 (CDC) —— 手部清洁：事实与数据",
+        "url": "https://www.cdc.gov/clean-hands/data-research/facts-stats/index.html"
+      },
+      {
+        "label": "Jensen 等, Journal of Food Protection 2017 —— 水温、皂量、搓洗时间与去菌效果",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28504614/"
+      },
+      {
+        "label": "Carrico 等, International Journal of Consumer Studies 2013 —— 公众对洗手水温的看法",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23814480/"
+      }
+    ],
+    "en": {
+      "belief": "You need hot water to wash the germs off your hands",
+      "truth": "Cold and warm water remove the same number of germs. Soap, rubbing and rinsing do the job.",
+      "detail": "The US CDC answers this directly: use whichever temperature you prefer, because warm and cold water remove the same number of germs. Water itself doesn't usually kill germs, and water hot enough to do so would scald you. Warmer water can also irritate skin more and costs more energy.\n\nExperiments point the same way. In a 2017 Rutgers University study, 20 volunteers had a harmless strain of E. coli put on their hands before washing, and water temperatures from 15°C to 38°C made no significant difference to how much was removed. The study was small and some authors worked for GOJO, a maker of hand hygiene products; its finding matches the CDC's position.",
+      "origin": "Boiling water disinfects and hot water cuts grease on dishes, so it seems natural that hotter means cleaner hands. Many government and health bodies have also long advised warm or hot water. In a 2013 survey of 510 US adults, about 69% believed a higher temperature made handwashing more effective.",
+      "instead": "Pick a temperature that feels comfortable. Wet your hands, lather with soap, and scrub palms, backs, between the fingers and under the nails for at least 20 seconds, then rinse under running water and dry. Warm water on a cold day is fine if it keeps you scrubbing longer.",
+      "sources": [
+        {
+          "label": "US CDC — Hand Hygiene FAQs",
+          "url": "https://www.cdc.gov/clean-hands/faq/index.html"
+        },
+        {
+          "label": "US CDC — Clean Hands: Facts and Stats",
+          "url": "https://www.cdc.gov/clean-hands/data-research/facts-stats/index.html"
+        },
+        {
+          "label": "Jensen et al., Journal of Food Protection 2017 — water temperature, soap volume and lather time",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28504614/"
+        },
+        {
+          "label": "Carrico et al., International Journal of Consumer Studies 2013 — public beliefs about water temperature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23814480/"
+        }
+      ]
+    },
+    "scene": "a plain chrome tap with one tiny red dot, soap bar and bubbles",
+    "verification": "1) CDC FAQ (内置浏览器打开, 原句已逐字比对): \"Use your preferred water temperature – cold or warm – to wash your hands.\" / \"Warm and cold water remove the same number of germs from your hands.\" / \"Water itself does not usually kill germs; to kill germs, water would need to be hot enough to scald your hands.\" 2) CDC facts-stats (内置浏览器打开): \"The temperature of the water does not appear to affect germ removal; however, warmer water may cause more skin irritation and is more environmentally costly.\" 3) PMID 28504614 (efetch, 无 Update in): \"Twenty volunteers\"; \"Water temperature as high as 38°C (100°F) and as low as 15°C (60°F) did not have a significant effect\"; 作者单位 GOJO Industries。4) PMID 23814480 (efetch): \"survey of 510 adults\"; \"Roughly 69% of the sample believed that elevated temperatures improve handwashing efficacy\"; \"Multiple government and health organizations recommend the use of warm or hot water\"。"
+  },
+  {
+    "id": "rinse-after-brushing",
+    "category": "life",
+    "belief": "刷完牙要多漱几口，把牙膏漱干净",
+    "truth": "把多余的牙膏吐掉就好，别马上用清水漱口，让含氟牙膏在牙上多留一会儿。",
+    "detail": "英国国民保健署（NHS）的建议是：刷完吐掉多余的牙膏，不要紧接着漱口，因为清水会冲走残留牙膏里浓度较高的氟，削弱防蛀效果。英国官方的口腔预防指南强调要让氟留在嘴里、别被冲掉，并明确建议儿童只吐不漱。\n\n证据的分量要说清楚。指南的措辞是，用含氟量较高的牙膏、每天刷两次、刷后不漱口这一组习惯，看起来与青少年蛀牙增长较少有关。其中一项常被引用的研究跟踪了 3005 名苏格兰学童三年，用杯子漱口的孩子新增蛀牙较多；这是对习惯的观察，研究者来自牙膏生产商联合利华。另有两项为期两年的随机试验（分别在沙特成年人和瑞典研究团队的矫牙患者中做），把不漱口和其他几个步骤打包在一起，蛀牙更少，但分不出其中多少归功于不漱口。\n\n2026 年泰国一项 18 名 6 岁儿童的交叉试验发现，不漱口时口腔里的氟起初明显更高，从第 5 分钟起两种做法就差不多了，同时不漱口的孩子吞进的氟略多一些。所以这条建议有道理、成本几乎为零，单独能少蛀多少牙还没有很硬的数据。",
+    "origin": "漱口漱到没有泡沫、嘴里清清爽爽，才像是“洗干净了”。很多人从小就是一手牙刷一手漱口杯这样学的，衣服要漂净、碗要冲净，牙齿似乎也该如此。",
+    "instead": "每天两次、每次约两分钟，用含氟牙膏；刷完吐掉泡沫，不接着漱。想用漱口水，换个时间用，例如午饭后。小孩子牙膏用量要少（3 岁以下薄薄一层，3 到 6 岁豌豆大小），由大人看着，教他们吐出来、不要吞。",
+    "stakes": "wasteful",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "英国 NHS —— 如何保持牙齿清洁",
+        "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/"
+      },
+      {
+        "label": "英国政府《改善口腔健康》指南第 9 章 —— 氟化物",
+        "url": "https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention/chapter-9-fluoride"
+      },
+      {
+        "label": "Chesters 等, Caries Research 1992 —— 青少年口腔护理习惯与龋齿",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1423447/"
+      },
+      {
+        "label": "Sitthisettapong 等, International Journal of Paediatric Dentistry 2026 —— 漱口与不漱口的唾液氟浓度",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42104582/"
+      },
+      {
+        "label": "Sonbul 等, Community Dental Health 2011 —— 改良含氟牙膏用法的 2 年试验",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22320068/"
+      },
+      {
+        "label": "Al Mulla 等, Am J Orthod Dentofacial Orthop 2010 —— 矫牙患者的 2 年试验",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20816297/"
+      }
+    ],
+    "en": {
+      "belief": "After brushing, rinse well until all the toothpaste is gone",
+      "truth": "Spit out the extra toothpaste and skip the water rinse, so the fluoride stays on your teeth longer.",
+      "detail": "The UK's National Health Service advises spitting out excess toothpaste and not rinsing straight afterwards, because water washes away the concentrated fluoride left behind and reduces its protective effect. The UK government's oral health toolkit likewise stresses keeping fluoride in the mouth without rinsing it away, and tells children to spit and not rinse.\n\nThe strength of the evidence matters here. The toolkit says that a combination of habits — higher-fluoride paste, brushing twice a day and not rinsing — appears to be associated with less new decay in teenagers. One often-cited study followed 3,005 Scottish schoolchildren for three years and found more new cavities in those who rinsed with a cup of water. That was an observation of habits, and it was run by researchers at Unilever, a toothpaste maker. Two two-year randomised trials (in Saudi adults, and in orthodontic patients studied by a Swedish group) found fewer cavities with a package of steps that included not rinsing, although they cannot show how much of that came from skipping the rinse.\n\nA 2026 crossover trial in 18 Thai six-year-olds found fluoride in saliva was much higher at first without rinsing, but similar either way from five minutes on, and the children swallowed slightly more fluoride when they didn't rinse. The advice is sensible and costs almost nothing; how many cavities it prevents on its own is still not firmly established.",
+      "origin": "A mouth free of foam feels properly clean. Many of us learned to brush with a rinsing cup in the other hand, and since clothes and dishes get rinsed until clear, teeth seem to deserve the same.",
+      "instead": "Brush twice a day for about two minutes with fluoride toothpaste, spit, and don't rinse. If you use mouthwash, use it at another time, such as after lunch. Young children need only a little paste (a smear under 3, pea-sized from 3 to 6), with an adult watching and teaching them to spit it out.",
+      "sources": [
+        {
+          "label": "NHS — How to keep your teeth clean",
+          "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/"
+        },
+        {
+          "label": "UK Government, Delivering Better Oral Health, chapter 9 — Fluoride",
+          "url": "https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention/chapter-9-fluoride"
+        },
+        {
+          "label": "Chesters et al., Caries Research 1992 — oral care habits and caries in adolescents",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1423447/"
+        },
+        {
+          "label": "Sitthisettapong et al., International Journal of Paediatric Dentistry 2026 — salivary fluoride with and without rinsing",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42104582/"
+        },
+        {
+          "label": "Sonbul et al., Community Dental Health 2011 — two-year trial of a modified fluoride toothpaste technique",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22320068/"
+        },
+        {
+          "label": "Al Mulla et al., Am J Orthod Dentofacial Orthop 2010 — two-year trial in orthodontic patients",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20816297/"
+        }
+      ]
+    },
+    "scene": "a toothbrush with a small red tip and a pea of toothpaste",
+    "verification": "1) NHS 页 (curl, reviewed 30 June 2025): \"Don't rinse your mouth immediately after brushing, as it'll wash away the concentrated fluoride in the remaining toothpaste.\" / \"Rinsing dilutes it and reduces its preventative effects.\" / 漱口水: \"Choose a different time to use mouthwash, such as after lunch.\" 儿童牙膏用量同页。 2) gov.uk ch.9 (curl): \"avoiding rinsing after brushing appears to be associated with reducing the dental caries increment in adolescents\" / \"adults should be encouraged to spit out excess toothpaste and avoid rinsing\"；ch.8 (curl): 儿童 \"spit out excess toothpaste, and not to rinse with water after brushing\"。 3) PMID 1423447 (efetch, 无 Update in): 3,005 schoolchildren, 3-year; \"Subjects using beakers had consistently higher increments\"; 单位 Unilever Dental Research。4) PMID 42104582 (efetch, 2026, 无 Update in): 18 名 6 岁儿童; \"comparable between rinsing methods from 5 min onward\"; intake 0.216 vs 0.176 mgF。5) PMID 22320068 (efetch, 无 Update in): 沙特成人, \"preventive fraction of 44%\"，打包做法含 no post-brushing water rinsing。6) PMID 20816297 (efetch, 无 Update in): 100 名矫牙患者, 打包做法 (MFTT), 新龋减少。ch.9 另有 \"ensure that fluoride stays in the oral cavity and is not rinsed away\"；成人 spit/avoid rinsing 那句位于处方高氟牙膏一节，正文未当作一般成人建议引用。confidence 定 limited。"
+  },
+  {
+    "id": "swim-after-eating",
+    "category": "move",
+    "belief": "刚吃完饭不能下水游泳，会抽筋溺水",
+    "truth": "没有有力证据支持“饭后要等很久才能下水”。吃撑了猛游可能不舒服，溺水更该防的是酒和不会游。",
+    "detail": "哈佛健康出版社 2023 年的文章说，医学文献里找不到有力证据支持饭后长时间等待，不过也没有研究明确推翻它。就算因为刚吃完而出事，也很罕见。\n\n担心是有来由的：饭后血液会更多流向肠胃，剧烈运动时可能出现岔气一类的腹痛，潜水等动作还可能引起反酸、呕吐。澳大利亚格里菲斯大学的 Milburn 教授认为，人体的血量足够同时照应消化和四肢；他在 2012 年指出，澳大利亚救生协会近几年的溺水报告里没有提到因进食导致的死亡。\n\n也要留余地：溺水记录里通常没有写明最后一餐是什么时候吃的，所以只能说没看到风险的证据，还不能说已经证明完全没有风险。",
+    "origin": "常见的解释听上去很顺：刚吃完饭，血液都跑去胃里消化了，手脚供血不足就会抽筋，在水里一抽筋就危险。家长让孩子饭后等半小时、一小时再下水，也就一代代传了下来。",
+    "instead": "小吃一点就下水，一般不用掐着表。大餐之后想游得猛，歇一会儿会舒服些；游的时候肚子疼、抽筋或特别乏力，就先上岸。更要紧的几件事：喝了酒别下水，不会游的人穿好救生衣，在有人看护的地方游，孩子下水大人眼睛别离开。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "哈佛健康出版社 (Harvard Health) —— 吃东西与游泳的真相 2023",
+        "url": "https://www.harvardhealth.org/column/the-truth-about-eating-and-swimming"
+      },
+      {
+        "label": "Peter Milburn, The Conversation 2012 —— 饭后要等 30 分钟才能游泳吗",
+        "url": "https://theconversation.com/mondays-medical-myth-wait-30-minutes-after-eating-before-you-swim-10653"
+      }
+    ],
+    "en": {
+      "belief": "Don't swim straight after eating — you'll cramp and drown",
+      "truth": "There's no compelling evidence for a long wait. A big meal can make hard swimming uncomfortable; alcohol and weak swimming skills matter far more.",
+      "detail": "A 2023 Harvard Health column says research gives no compelling support for a long wait after eating, although no study clearly refutes the advice either. If people have got into trouble because they didn't wait long enough, it is rare.\n\nThe worry has a basis: after a meal more blood flows to the gut, so hard exercise may bring on a stitch, and movements such as diving may cause reflux or vomiting. Professor Peter Milburn of Griffith University argues that we have enough blood to supply digestion and limbs at once, and noted in 2012 that several years of Royal Life Saving drowning reports in Australia mentioned no deaths linked to eating.\n\nOne caution: drowning records usually don't document the last meal. So the fair statement is that no evidence of the danger has been found, which falls short of proof that there is none.",
+      "origin": "The usual explanation sounds tidy: blood rushes to the stomach to digest the meal, the limbs run short, they cramp, and a cramp in the water is dangerous. Parents have long told children to wait half an hour or an hour.",
+      "instead": "After a snack there's no need to watch the clock. After a big meal, waiting a while before swimming hard will feel better, and if you get pain, cramp or unusual fatigue, get out. The bigger safeguards: no alcohol before swimming, lifejackets for weak swimmers, swim where someone is watching, and never take your eyes off children in the water.",
+      "sources": [
+        {
+          "label": "Harvard Health — The truth about eating and swimming, 2023",
+          "url": "https://www.harvardhealth.org/column/the-truth-about-eating-and-swimming"
+        },
+        {
+          "label": "Peter Milburn, The Conversation 2012 — Wait 30 minutes after eating before you swim",
+          "url": "https://theconversation.com/mondays-medical-myth-wait-30-minutes-after-eating-before-you-swim-10653"
+        }
+      ]
+    },
+    "scene": "floating swim goggles, a plain bread roll and one tiny red cherry",
+    "verification": "1) Harvard Health (curl, Shmerling, May 4, 2023): \"research provides no compelling support for a prolonged waiting period before swimming after eating. On the other hand, no studies clearly refute the recommendation either.\" / \"if drownings or near-drownings have occurred because a person did not wait long enough after eating, these events are rare.\" / \"documentation of the specifics of recent meals ... is simply unavailable\"。2) The Conversation (curl, 19 Nov 2012, Peter Milburn): \"we have enough blood to keep all our body parts functioning after a big meal\" / \"Royal Lifesaving Association's Australian reports on drowning over the past few years gives no mention of lives being lost after eating\" / \"unlikely to put you at greater risk of drowning\"。美国红十字会 2011 年综述 (IJARE 5(4):12) 全文与官网文章均 403，只在搜索摘要里见过，未引用。"
+  }
+]

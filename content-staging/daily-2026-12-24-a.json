@@ -1,0 +1,242 @@
+[
+  {
+    "id": "film-missing-person-24-hours",
+    "category": "film",
+    "belief": "人失踪了，要等满 24 小时才能报警",
+    "truth": "不用等。一发现人找不到、又担心对方的安全，马上就可以报警。",
+    "detail": "澳大利亚维多利亚州警方写得很直白：发现有人失踪就立即报案，不必等 24 小时，也没有任何时间门槛。澳大利亚联邦警察的说法一样：只要你担心对方的安全或处境，又不知道人在哪里，就去当地警署报案。\n\n在中国，2014 年公安部打拐办主任陈士渠公开澄清过：儿童、少女失踪或走失，监护人应立即报案，警方接报后第一时间立案调查，不需要等 24 小时。\n\n这句话在现实里确实有过影子。当年有评论指出，一些基层单位长期按「满 24 小时才立案」办事，公安部等部门 2009、2011 年多次要求儿童失踪必须立即立案后，执行上仍有参差。所以听过这个说法的人并不奇怪，只是它早就不该拦住任何人报警。",
+    "origin": "影视剧常拿这 24 小时制造紧张感。2014 年电影《亲爱的》里一句「失踪超过 24 小时，警方才会立案」引起热议，公安部随即出面澄清。美国田纳西州一位办理失踪案的警探受访时也认为，好莱坞让这个说法一传再传。当时的报道还提到，银川一位母亲在 6 岁女儿走失后，听信这个说法，等了 24 小时才报警。",
+    "instead": "担心就报，当下就报（中国拨 110）。带上近照，说清最后一次见到人的时间、地点、衣着和可能去的地方。失踪的是孩子、老人或身体、精神状况需要照护的人，更要抓紧。如果对方当场表示要等，可以明确说明情况紧急并要求登记。",
+    "stakes": "risky",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Victoria Police —— Report a missing person",
+        "url": "https://www.police.vic.gov.au/report-missing-person"
+      },
+      {
+        "label": "澳大利亚联邦警察（AFP）—— Missing persons",
+        "url": "https://afp.gov.au/our-services/national-policing-services/missing-persons"
+      },
+      {
+        "label": "中新网转载《新京报》2014 ——「24小时才立案」，误解仍待消除",
+        "url": "https://www.chinanews.com.cn/fz/2014/10-06/6651016.shtml"
+      },
+      {
+        "label": "中国之声（澎湃号）2021 —— 千万记住！这事不要等24小时！",
+        "url": "https://m.thepaper.cn/newsDetail_forward_11434942"
+      },
+      {
+        "label": "Police Magazine —— No Waiting: Detective Busts Missing Persons Myth",
+        "url": "https://www.policemag.com/digital-cover-features/no-waiting-detective-busts-missing-persons-myth"
+      }
+    ],
+    "en": {
+      "belief": "You have to wait 24 hours before reporting someone missing",
+      "truth": "There is no waiting period. If you can't find someone and you're worried about their safety, report it straight away.",
+      "detail": "Victoria Police put it plainly: make an immediate report, you do not have to wait 24 hours, and there is no time limit. The Australian Federal Police say the same: if you're concerned for someone's safety or welfare and don't know where they are, file a report at your local police station.\n\nIn China, the head of the Ministry of Public Security's anti-trafficking office stated publicly in 2014 that when a child or teenage girl goes missing, guardians should report at once and police will open a case immediately, with no 24-hour wait.\n\nThe line did have a basis in practice. A commentary at the time noted that some local police had long waited 24 hours before opening a case, and that compliance was still uneven after orders in 2009 and 2011 that missing-child cases be opened immediately. It should no longer stop anyone from reporting.",
+      "origin": "Screen dramas like the 24-hour wait because it builds tension. In 2014 the Chinese film Dearest included a line saying police only open a case after 24 hours, and the public security ministry stepped in to correct it. A detective in Tennessee who works missing-person cases also blames Hollywood for keeping the idea alive. A newspaper commentary of the time mentioned a mother in Yinchuan who waited 24 hours to report her missing six-year-old because she had heard this rule.",
+      "instead": "Report as soon as you are worried (000 in Australia for emergencies, or your local police station). Bring a recent photo and say when and where the person was last seen, what they were wearing and where they might go. Be especially quick for children, older people and anyone who needs care. If you're told to wait, say clearly why you're concerned and ask for the report to be taken.",
+      "sources": [
+        {
+          "label": "Victoria Police — Report a missing person",
+          "url": "https://www.police.vic.gov.au/report-missing-person"
+        },
+        {
+          "label": "Australian Federal Police — Missing persons",
+          "url": "https://afp.gov.au/our-services/national-policing-services/missing-persons"
+        },
+        {
+          "label": "China News Service (from The Beijing News), 2014 — commentary on the 24-hour misunderstanding (Chinese)",
+          "url": "https://www.chinanews.com.cn/fz/2014/10-06/6651016.shtml"
+        },
+        {
+          "label": "China National Radio (The Paper), 2021 — Remember: don't wait 24 hours for this (Chinese)",
+          "url": "https://m.thepaper.cn/newsDetail_forward_11434942"
+        },
+        {
+          "label": "Police Magazine — No Waiting: Detective Busts Missing Persons Myth",
+          "url": "https://www.policemag.com/digital-cover-features/no-waiting-detective-busts-missing-persons-myth"
+        }
+      ]
+    },
+    "scene": "a pale sand hourglass beside a brass lantern with tiny red tassel",
+    "verification": "curl 打开，均 200。(1) police.vic.gov.au/report-missing-person：'When you notice that someone has gone missing, make an immediate report to police. You do not have to wait 24 hours to report someone as missing.' / 'There is no time limit or period to wait.' (2) afp.gov.au：'You don't have to wait 24 hours to report someone missing. If you're concerned for someone's safety or welfare and you don't know where they are, file a missing persons report at your local police station.' (3) chinanews（GB18030 解码）：电影《亲爱的》台词「失踪超过24小时，警方才会立案」；陈士渠澄清「儿童、少女失踪或走失，监护人或家长都应立即报案…不需要等24小时」；银川母亲等了24小时才报警；「很多基层公安机关长期以来执行的『规则』」；2009、2011 年三令五申后「也没有100%做到」。(4) m.thepaper.cn 11434942（中国之声，200）：安徽亳州一位妈妈称听人说没到24小时不能报警，民警告知「不需要等24小时 发现孩子走失应立即报警！」；「失踪后不需要等待24小时，请马上拨打110报警」；引 2010 年四部门意见：儿童及已满14周岁不满18周岁妇女失踪报案应立即以刑事案件立案。中国部分的依据只覆盖儿童和少女；成年人部分依据为澳大利亚警方。(5) policemag：'widely held belief that one must wait 24 or 48 hours'；'Stephens blames Hollywood for creating and perpetuating the myth.'（这是其个人看法，正文按此归属）。instead 里的 110、携带照片等为通用做法。"
+  },
+  {
+    "id": "film-snakebite-cut-and-suck",
+    "category": "film",
+    "belief": "被毒蛇咬了，赶紧划开伤口把毒吸出来",
+    "truth": "别划也别吸。先打急救电话，让伤者保持安静、尽量别动，等专业救治。",
+    "detail": "美国国家医学图书馆的 MedlinePlus 明确写着：不要用刀片划开蛇咬伤口，不要用嘴吸毒。美国红十字会和澳大利亚的 healthdirect 也都把划开、吸吮列为不该做的事。\n\n连专门的吸毒器械也不灵。2004 年一项研究给 8 名志愿者的小腿注入带放射标记的「模拟蛇毒」，用一款常见的吸毒泵抽了 15 分钟，抽出来的量只有注入量的约 0.04%。另一项用猪做的实验也没看到肿胀减轻，个别吸过的部位还出现了皮肤坏死。\n\n划一刀只会多添一个伤口。",
+    "origin": "这招曾经是正经的急救建议。据德州公园与野生动物部的文章，到 19 世纪 50 年代，切开吸毒已是美国最常见的蛇咬处理法，带刀片和吸杯的蛇伤急救包卖出成千上万；美国红十字会 1978 年的指南里还写着严重时应立即切开抽吸。后来研究推翻了它，老西部片里的那一幕却一直留在人们脑子里。",
+    "instead": "先打急救电话（中国 120，澳大利亚 000，美国 911）。离开蛇的活动范围，让伤者冷静、躺着或坐着别走动。不划、不吸、不冰敷、不扎止血带，也不要去抓蛇。包扎固定的方法各地指南不一，按接线员和当地指南的指示做。",
+    "stakes": "risky",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "MedlinePlus（美国国家医学图书馆）—— Snake bites",
+        "url": "https://medlineplus.gov/ency/article/000031.htm"
+      },
+      {
+        "label": "American Red Cross —— Venomous Snake Bites",
+        "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/venomous-snake-bites"
+      },
+      {
+        "label": "healthdirect（澳大利亚）—— Snake bites",
+        "url": "https://www.healthdirect.gov.au/accidents-and-injuries/bites-and-stings/snake-bites"
+      },
+      {
+        "label": "Alberts et al., Annals of Emergency Medicine 2004 —— 吸毒泵抽取「模拟蛇毒」实验",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/14747805/"
+      },
+      {
+        "label": "Bush et al., Wilderness & Environmental Medicine 2000 —— 吸毒器的猪模型实验",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11055564/"
+      },
+      {
+        "label": "Texas Parks & Wildlife —— Snake Bit!（1995，2008 修订）",
+        "url": "https://tpwd.texas.gov/education/resources/texas-junior-naturalists/snakes-alive/snake-bit"
+      },
+      {
+        "label": "Mental Floss —— Can You Actually Suck the Poison Out of a Snakebite?",
+        "url": "https://www.mentalfloss.com/columns/survival-tactics/can-you-suck-poison-out-snakebite"
+      }
+    ],
+    "en": {
+      "belief": "If a snake bites you, cut the wound and suck the venom out",
+      "truth": "Don't cut and don't suck. Call an ambulance first, keep the person calm and still, and get medical care.",
+      "detail": "MedlinePlus, from the US National Library of Medicine, says not to cut into a snake bite and not to try to suck the venom out by mouth. The American Red Cross and Australia's healthdirect also list cutting and suction as things to avoid.\n\nPurpose-built suction devices don't work either. In a 2004 study, researchers injected radioactively labelled mock venom into the lower legs of eight volunteers, then ran a popular suction pump for 15 minutes. It recovered about 0.04% of what went in. A pig experiment found no reduction in swelling, and some suctioned sites developed dead skin.\n\nA cut simply adds a second wound.",
+      "origin": "This used to be official advice. According to a Texas Parks and Wildlife article, incision and suction had become the most widely used snakebite treatment in the United States by the 1850s, and thousands of kits with a razor blade and suction cups were sold. American Red Cross guidelines in 1978 still called for it in severe cases. Research later overturned it, but the scene from old westerns stuck.",
+      "instead": "Call emergency services first (000 in Australia, 911 in the US, 120 in mainland China). Move away from the snake and keep the person sitting or lying still. No cutting, sucking, ice or tourniquet, and don't try to catch the snake. Bandaging advice differs between countries, so follow the call-taker and local guidelines.",
+      "sources": [
+        {
+          "label": "MedlinePlus (US National Library of Medicine) — Snake bites",
+          "url": "https://medlineplus.gov/ency/article/000031.htm"
+        },
+        {
+          "label": "American Red Cross — Venomous Snake Bites",
+          "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/venomous-snake-bites"
+        },
+        {
+          "label": "healthdirect (Australia) — Snake bites",
+          "url": "https://www.healthdirect.gov.au/accidents-and-injuries/bites-and-stings/snake-bites"
+        },
+        {
+          "label": "Alberts et al., Annals of Emergency Medicine 2004 — Suction for venomous snakebite: a mock venom study",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14747805/"
+        },
+        {
+          "label": "Bush et al., Wilderness & Environmental Medicine 2000 — Extractor device in a porcine model",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11055564/"
+        },
+        {
+          "label": "Texas Parks & Wildlife — Snake Bit! (1995, revised 2008)",
+          "url": "https://tpwd.texas.gov/education/resources/texas-junior-naturalists/snakes-alive/snake-bit"
+        },
+        {
+          "label": "Mental Floss — Can You Actually Suck the Poison Out of a Snakebite?",
+          "url": "https://www.mentalfloss.com/columns/survival-tactics/can-you-suck-poison-out-snakebite"
+        }
+      ]
+    },
+    "scene": "a coiled rubber toy snake with red tongue floating beside rolled bandage",
+    "verification": "curl 打开，均 200。medlineplus：'Do not cut into a snake bite with a knife or razor. Do not try to suck out the venom by mouth.' 'Do not apply a tourniquet…Do not apply ice'。redcross：'do not cut, apply suction and/or use electric shock to the wound.' healthdirect：'call triple zero (000)…' 'Do not cut the wound. Do not try to suck the venom (poison) out.' TPWD：'By the 1850s, incision and suction had become the most widely used treatment…' 'thousands of snakebite kits containing a razor blade and rubber suction cups'，并引红十字会 1978 指南 'incision and suction should be performed immediately'。mentalfloss：'the old cowboy trick…' 'You really shouldn't get your wilderness first aid training from an old cowboy movie.'。PMID 14747805、11055564 的摘要经 NCBI E-utilities efetch 读取（pubmed 网页对抓取工具要求 cookie，没打开网页本身）：0.04%、8 名志愿者、15 分钟；猪模型 'No benefit was demonstrated'，2 头猪吸杯处出现坏死。两条摘要均无 'Update in'。这两项测的是吸毒器械，非用嘴吸，正文已按此写。"
+  },
+  {
+    "id": "why-camel-hump-fat",
+    "category": "why",
+    "belief": "骆驼背上的驼峰是个水囊，里面存着水",
+    "truth": "驼峰里装的是脂肪，一滴水也没存。",
+    "detail": "英国自然历史博物馆说得很清楚：骆驼不在驼峰里储水，驼峰由脂肪组成。在食物和水都稀缺的地方，这份脂肪储备可以转化成能量，帮它撑过去。\n\n为什么脂肪要堆在背上？哺乳动物常把脂肪铺在身体各处，像裹了层毯子。骆驼把大部分脂肪集中到驼峰里，身体其他部位就更容易散热，适合炎热的环境。\n\n骆驼耐渴另有本事：尿很浓稠，粪便很干，很少出汗，体温还能随气温上下浮动。它能承受相当于体重三成的水分流失。喝起水来又快又多，喝下去的水进入消化和循环系统，用来补足身体缺掉的部分。",
+    "origin": "驼峰常让人联想到骆驼长时间不喝水的本领，于是「里面装着水」听上去顺理成章。西德州农工大学一位物理学副教授的科普文章推测，骆驼能在很短时间内喝下大量的水，这可能也是误会的来源。",
+    "instead": "看到驼峰，可以把它想成随身带的干粮袋。单峰驼一个袋子，双峰驼两个。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "英国自然历史博物馆 —— How do camels survive in deserts?",
+        "url": "https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html"
+      },
+      {
+        "label": "Christopher S. Baird（West Texas A&M University）—— How much water can a camel store in its hump?",
+        "url": "https://www.wtamu.edu/~cbaird/sq/2013/09/18/how-much-water-can-a-camel-store-in-its-hump/"
+      }
+    ],
+    "en": {
+      "belief": "A camel's hump is a water tank",
+      "truth": "The hump is made of fat. No water is stored in it.",
+      "detail": "London's Natural History Museum is clear: camels don't store water in their humps, which are made of fat. Where food and water are scarce, that reserve can be turned into energy.\n\nWhy pile it on the back? Fat spread all over a body acts like a blanket. By keeping most of it in the hump, a camel can shed heat more easily from the rest of its body, which suits a hot climate.\n\nIts tolerance for thirst comes from other tricks: thick urine, very dry droppings, little sweating and a body temperature that rises and falls with the day. It can cope with losing water equal to 30% of its body weight. When it does drink, it drinks a lot, fast, and the water goes into the digestive and circulatory systems to replace what was lost.",
+      "origin": "Humps are often linked with the camel's ability to go long periods without drinking, so a tank of water sounds logical. A science article by an associate professor of physics at West Texas A&M University suggests the huge amounts camels drink in one go may also have fed the idea.",
+      "instead": "Think of the hump as a packed lunch carried on board. Dromedaries have one and Bactrian camels have two.",
+      "sources": [
+        {
+          "label": "Natural History Museum, London — How do camels survive in deserts?",
+          "url": "https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html"
+        },
+        {
+          "label": "Christopher S. Baird, West Texas A&M University — How much water can a camel store in its hump?",
+          "url": "https://www.wtamu.edu/~cbaird/sq/2013/09/18/how-much-water-can-a-camel-store-in-its-hump/"
+        }
+      ]
+    },
+    "scene": "wooden toy camel with round hump and tiny red tassel, floating",
+    "verification": "curl 打开，均 200。NHM：'Camels' humps are often associated with these animals' ability to go for long periods without taking a drink. But they don't store water in them. Instead, their humps are made of fat.' 'Their fat store can be converted to energy…' 'most of a camel's fat is stored in its humps, which allows for better thermoregulation' 'loss of up to 30% of their bodyweight in water' 'take in vast amounts of liquid… don't store it for later'。wtamu：'Camels do not store water in their humps.'；脂肪像毯子、集中放在驼峰利于散热；'Perhaps this is where the misunderstanding arises…'（origin 按推测归属）；'the water goes into the animal's digestion and circulatory system'。"
+  },
+  {
+    "id": "why-zebra-stripes-flies",
+    "category": "why",
+    "belief": "斑马的条纹是保护色，专门用来躲狮子",
+    "truth": "条纹很难帮斑马瞒过狮子。目前证据最扎实的用处，是让吸血的马蝇难以落脚。",
+    "detail": "2016 年，一组研究者把斑马照片处理成狮子和鬣狗眼中的样子。结果是：白天超过约 50 米、黄昏超过约 30 米，这些猎手就很难分辨出条纹，人眼却看得出。在斑马常待的开阔草地上，狮子认出它和认出个头相近的其他食草动物一样清楚。作者认为条纹极不可能是躲避天敌的伪装。\n\n苍蝇这边的证据就热闹多了。2019 年英国一个农场的观察里，落在斑马身上的马蝇比落在纯色马身上的明显更少；给马披上条纹布衣，身上被马蝇碰触和降落的次数大减，露在外面的头部则没有差别。录像显示，马蝇靠近条纹时没有减速，常常撞一下就走。\n\n谜还没有完全解开。2025 年一篇综述认为防虫说支持最强，但解释不了条纹的全部特点；2026 年也有研究提出，臀部的宽条纹可能仍和应付天敌有关。",
+    "origin": "「条纹帮斑马藏身、躲过猎手」的想法流传了一百多年，听着很合理：黑白条纹好像能把身形打散，混进草丛树影。可人的眼睛比狮子分辨得细，人看到的花纹，狮子在远处未必看得见。",
+    "instead": "想象一只马蝇正要降落，眼前黑白交错，刹车没踩好。讲给孩子听时可以补一句：科学家还在研究条纹的其他用处。",
+    "stakes": "harmless",
+    "confidence": "debated",
+    "sources": [
+      {
+        "label": "Melin et al., PLOS ONE 2016 —— 天敌、斑马和人眼中的斑马条纹",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0145679"
+      },
+      {
+        "label": "Caro et al., PLOS ONE 2019 —— 马蝇在斑马与家马身边的行为",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0210831"
+      },
+      {
+        "label": "Ireland & Ruxton, Biological Reviews 2025 —— 斑马条纹各种假说的综述",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40745963/"
+      },
+      {
+        "label": "Muhl-Richardson et al., Perception 2026 —— 臀部条纹与天敌视觉",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41295970/"
+      }
+    ],
+    "en": {
+      "belief": "A zebra's stripes are camouflage to hide it from lions",
+      "truth": "The stripes do little to hide a zebra from lions. The best-supported use is making it hard for biting horseflies to land.",
+      "detail": "In 2016 researchers filtered zebra photos to show them as lions and hyenas would see them. Beyond about 50 metres in daylight and 30 metres at twilight, these hunters would struggle to make out the stripes, though humans can. On the open plains where zebras spend most of their time, a lion would pick one out as clearly as a similar-sized grazer. The authors concluded that stripes are highly unlikely to be anti-predator camouflage.\n\nFlies tell a livelier story. At a British farm in a 2019 study, significantly fewer horseflies landed on zebras than on plain horses. Horses wearing striped cloth coats got far fewer touches and landings on the coat, with no difference on their bare heads. Video showed flies failing to slow down as they reached stripes, often bumping and leaving.\n\nThe puzzle isn't fully solved. A 2025 review found fly deterrence has the strongest support but can't explain every feature of the stripes, and a 2026 study suggests the broad rump stripes may still play a role against predators.",
+      "origin": "The idea that stripes hide zebras from hunters has been around for more than a century, and it sounds plausible: bold bands seem to break up the body against grass and tree shadows. Human eyes, though, resolve much finer detail than a lion's, so patterns we see may be a blur to a lion at a distance.",
+      "instead": "Picture a horsefly coming in to land, meeting black and white bands and fluffing the braking. When telling children, add that scientists are still studying what else the stripes might do.",
+      "sources": [
+        {
+          "label": "Melin et al., PLOS ONE 2016 — Zebra stripes through the eyes of their predators, zebras, and humans",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0145679"
+        },
+        {
+          "label": "Caro et al., PLOS ONE 2019 — Behaviour of tabanid flies around zebras and horses",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0210831"
+        },
+        {
+          "label": "Ireland & Ruxton, Biological Reviews 2025 — Zebra stripes: the questions raised by the answers",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40745963/"
+        },
+        {
+          "label": "Muhl-Richardson et al., Perception 2026 — Perceiving zebra rump stripes through the eyes of their predators",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41295970/"
+        }
+      ]
+    },
+    "scene": "wooden toy zebra floating beside one small horsefly with red eyes",
+    "verification": "PLOS 两篇 curl 打开网页全文（200）。0145679：'beyond ca. 50 m (daylight) and 30 m (twilight) zebra stripes are difficult for the estimated visual systems of large carnivores to resolve, but not humans'；'zebras are as clearly identified by the lion visual system as are similar-sized ungulates'；'highly unlikely that stripes are a form of anti-predator camouflage'；'century-old idea'。其更正 journal.pone.0151660 也打开看过，只改图 1 和一处数据链接。0210831：'fewer tabanids landed on zebras than on horses'；条纹布衣实验 'no differences in attack rates to their naked heads'；'failed to decelerate'。PMID 40745963、41295970 摘要经 NCBI E-utilities efetch 读取（pubmed/PMC 网页要验证，没打开网页本身）：'Deterrence of biting flies is the theory that currently has strongest empirical support, but this theory alone struggles…'；'Rump stripes, however, are different… consistent with an antipredator role'。均无 'Update in'。"
+  }
+]

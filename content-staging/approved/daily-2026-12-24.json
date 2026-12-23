@@ -1,0 +1,551 @@
+[
+  {
+    "id": "film-missing-person-24-hours",
+    "category": "film",
+    "belief": "人失踪了，要等满 24 小时才能报警",
+    "truth": "不用等。一发现人找不到、又担心对方的安全，马上就可以报警。",
+    "detail": "澳大利亚维多利亚州警方写得很直白：发现有人失踪就立即报案，不必等 24 小时，也没有任何时间门槛。澳大利亚联邦警察的说法一样：只要你担心对方的安全或处境，又不知道人在哪里，就去当地警署报案。\n\n在中国，2014 年公安部打拐办主任陈士渠公开澄清过：儿童、少女失踪或走失，监护人应立即报案，警方接报后第一时间立案调查，不需要等 24 小时。\n\n这句话在现实里确实有过影子。当年有评论指出，一些基层单位长期按「满 24 小时才立案」办事，公安部等部门 2009、2011 年多次要求儿童失踪必须立即立案后，执行上仍有参差。所以听过这个说法的人并不奇怪，只是它早就不该拦住任何人报警。",
+    "origin": "影视剧常拿这 24 小时制造紧张感。2014 年电影《亲爱的》里一句「失踪超过 24 小时，警方才会立案」引起热议，公安部随即出面澄清。美国田纳西州一位办理失踪案的警探受访时也认为，好莱坞让这个说法一传再传。当时的报道还提到，银川一位母亲在 6 岁女儿走失后，听信这个说法，等了 24 小时才报警。",
+    "instead": "担心就报，当下就报（中国拨 110）。带上近照，说清最后一次见到人的时间、地点、衣着和可能去的地方。失踪的是孩子、老人或身体、精神状况需要照护的人，更要抓紧。如果对方当场表示要等，可以明确说明情况紧急并要求登记。",
+    "stakes": "risky",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Victoria Police —— Report a missing person",
+        "url": "https://www.police.vic.gov.au/report-missing-person"
+      },
+      {
+        "label": "澳大利亚联邦警察（AFP）—— Missing persons",
+        "url": "https://afp.gov.au/our-services/national-policing-services/missing-persons"
+      },
+      {
+        "label": "中新网转载《新京报》2014 ——「24小时才立案」，误解仍待消除",
+        "url": "https://www.chinanews.com.cn/fz/2014/10-06/6651016.shtml"
+      },
+      {
+        "label": "中国之声（澎湃号）2021 —— 千万记住！这事不要等24小时！",
+        "url": "https://m.thepaper.cn/newsDetail_forward_11434942"
+      },
+      {
+        "label": "Police Magazine —— No Waiting: Detective Busts Missing Persons Myth",
+        "url": "https://www.policemag.com/digital-cover-features/no-waiting-detective-busts-missing-persons-myth"
+      }
+    ],
+    "en": {
+      "belief": "You have to wait 24 hours before reporting someone missing",
+      "truth": "There is no waiting period. If you can't find someone and you're worried about their safety, report it straight away.",
+      "detail": "Victoria Police put it plainly: make an immediate report, you do not have to wait 24 hours, and there is no time limit. The Australian Federal Police say the same: if you're concerned for someone's safety or welfare and don't know where they are, file a report at your local police station.\n\nIn China, the head of the Ministry of Public Security's anti-trafficking office stated publicly in 2014 that when a child or teenage girl goes missing, guardians should report at once and police will open a case immediately, with no 24-hour wait.\n\nThe line did have a basis in practice. A commentary at the time noted that some local police had long waited 24 hours before opening a case, and that compliance was still uneven after orders in 2009 and 2011 that missing-child cases be opened immediately. It should no longer stop anyone from reporting.",
+      "origin": "Screen dramas like the 24-hour wait because it builds tension. In 2014 the Chinese film Dearest included a line saying police only open a case after 24 hours, and the public security ministry stepped in to correct it. A detective in Tennessee who works missing-person cases also blames Hollywood for keeping the idea alive. A newspaper commentary of the time mentioned a mother in Yinchuan who waited 24 hours to report her missing six-year-old because she had heard this rule.",
+      "instead": "Report as soon as you are worried (000 in Australia for emergencies, or your local police station). Bring a recent photo and say when and where the person was last seen, what they were wearing and where they might go. Be especially quick for children, older people and anyone who needs care. If you're told to wait, say clearly why you're concerned and ask for the report to be taken.",
+      "sources": [
+        {
+          "label": "Victoria Police — Report a missing person",
+          "url": "https://www.police.vic.gov.au/report-missing-person"
+        },
+        {
+          "label": "Australian Federal Police — Missing persons",
+          "url": "https://afp.gov.au/our-services/national-policing-services/missing-persons"
+        },
+        {
+          "label": "China News Service (from The Beijing News), 2014 — commentary on the 24-hour misunderstanding (Chinese)",
+          "url": "https://www.chinanews.com.cn/fz/2014/10-06/6651016.shtml"
+        },
+        {
+          "label": "China National Radio (The Paper), 2021 — Remember: don't wait 24 hours for this (Chinese)",
+          "url": "https://m.thepaper.cn/newsDetail_forward_11434942"
+        },
+        {
+          "label": "Police Magazine — No Waiting: Detective Busts Missing Persons Myth",
+          "url": "https://www.policemag.com/digital-cover-features/no-waiting-detective-busts-missing-persons-myth"
+        }
+      ]
+    },
+    "scene": "a pale sand hourglass beside a brass lantern with tiny red tassel"
+  },
+  {
+    "id": "film-snakebite-cut-and-suck",
+    "category": "film",
+    "belief": "被毒蛇咬了，赶紧划开伤口把毒吸出来",
+    "truth": "别划也别吸。先打急救电话，让伤者保持安静、尽量别动，等专业救治。",
+    "detail": "美国国家医学图书馆的 MedlinePlus 明确写着：不要用刀片划开蛇咬伤口，不要用嘴吸毒。澳大利亚的 healthdirect 同样把划开、吸吮列为不该做的事。\n\n连专门的吸毒器械也不灵。2004 年一项研究给 8 名志愿者的小腿注入带放射标记的「模拟蛇毒」，用一款常见的吸毒泵抽了 15 分钟，抽出来的量只有注入量的约 0.04%。另一项用猪做的实验也没看到肿胀减轻，个别吸过的部位还出现了皮肤坏死。\n\n划一刀只会多添一个伤口。",
+    "origin": "这招曾经是正经的急救建议。据德州公园与野生动物部的文章，到 19 世纪 50 年代，切开吸毒已是美国最常见的蛇咬处理法，带刀片和吸杯的蛇伤急救包卖出成千上万；美国红十字会 1978 年的指南里还写着严重时应立即切开抽吸。后来研究推翻了它，老西部片里的那一幕却一直留在人们脑子里。",
+    "instead": "先打急救电话（中国 120，澳大利亚 000，美国 911）。离开蛇的活动范围，让伤者冷静、躺着或坐着别走动。不划、不吸、不冰敷、不扎止血带，也不要去抓蛇。包扎固定的方法各地指南不一，按接线员和当地指南的指示做。",
+    "stakes": "risky",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "MedlinePlus（美国国家医学图书馆）—— Snake bites",
+        "url": "https://medlineplus.gov/ency/article/000031.htm"
+      },
+      {
+        "label": "healthdirect（澳大利亚）—— Snake bites",
+        "url": "https://www.healthdirect.gov.au/accidents-and-injuries/bites-and-stings/snake-bites"
+      },
+      {
+        "label": "Alberts et al., Annals of Emergency Medicine 2004 —— 吸毒泵抽取「模拟蛇毒」实验",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/14747805/"
+      },
+      {
+        "label": "Bush et al., Wilderness & Environmental Medicine 2000 —— 吸毒器的猪模型实验",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11055564/"
+      },
+      {
+        "label": "Texas Parks & Wildlife —— Snake Bit!（1995，2008 修订）",
+        "url": "https://tpwd.texas.gov/education/resources/texas-junior-naturalists/snakes-alive/snake-bit"
+      },
+      {
+        "label": "Mental Floss —— Can You Actually Suck the Poison Out of a Snakebite?",
+        "url": "https://www.mentalfloss.com/columns/survival-tactics/can-you-suck-poison-out-snakebite"
+      }
+    ],
+    "en": {
+      "belief": "If a snake bites you, cut the wound and suck the venom out",
+      "truth": "Don't cut and don't suck. Call an ambulance first, keep the person calm and still, and get medical care.",
+      "detail": "MedlinePlus, from the US National Library of Medicine, says not to cut into a snake bite and not to try to suck the venom out by mouth. Australia's healthdirect likewise lists cutting and suction as things to avoid.\n\nPurpose-built suction devices don't work either. In a 2004 study, researchers injected radioactively labelled mock venom into the lower legs of eight volunteers, then ran a popular suction pump for 15 minutes. It recovered about 0.04% of what went in. A pig experiment found no reduction in swelling, and some suctioned sites developed dead skin.\n\nA cut simply adds a second wound.",
+      "origin": "This used to be official advice. According to a Texas Parks and Wildlife article, incision and suction had become the most widely used snakebite treatment in the United States by the 1850s, and thousands of kits with a razor blade and suction cups were sold. American Red Cross guidelines in 1978 still called for it in severe cases. Research later overturned it, but the scene from old westerns stuck.",
+      "instead": "Call emergency services first (000 in Australia, 911 in the US, 120 in mainland China). Move away from the snake and keep the person sitting or lying still. No cutting, sucking, ice or tourniquet, and don't try to catch the snake. Bandaging advice differs between countries, so follow the call-taker and local guidelines.",
+      "sources": [
+        {
+          "label": "MedlinePlus (US National Library of Medicine) — Snake bites",
+          "url": "https://medlineplus.gov/ency/article/000031.htm"
+        },
+        {
+          "label": "healthdirect (Australia) — Snake bites",
+          "url": "https://www.healthdirect.gov.au/accidents-and-injuries/bites-and-stings/snake-bites"
+        },
+        {
+          "label": "Alberts et al., Annals of Emergency Medicine 2004 — Suction for venomous snakebite: a mock venom study",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14747805/"
+        },
+        {
+          "label": "Bush et al., Wilderness & Environmental Medicine 2000 — Extractor device in a porcine model",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11055564/"
+        },
+        {
+          "label": "Texas Parks & Wildlife — Snake Bit! (1995, revised 2008)",
+          "url": "https://tpwd.texas.gov/education/resources/texas-junior-naturalists/snakes-alive/snake-bit"
+        },
+        {
+          "label": "Mental Floss — Can You Actually Suck the Poison Out of a Snakebite?",
+          "url": "https://www.mentalfloss.com/columns/survival-tactics/can-you-suck-poison-out-snakebite"
+        }
+      ]
+    },
+    "scene": "a coiled rubber toy snake with red tongue floating beside rolled bandage"
+  },
+  {
+    "id": "why-camel-hump-fat",
+    "category": "why",
+    "belief": "骆驼背上的驼峰是个水囊，里面存着水",
+    "truth": "驼峰里装的是脂肪，一滴水也没存。",
+    "detail": "英国自然历史博物馆说得很清楚：骆驼不在驼峰里储水，驼峰由脂肪组成。在食物和水都稀缺的地方，这份脂肪储备可以转化成能量，帮它撑过去。\n\n为什么脂肪要堆在背上？哺乳动物常把脂肪铺在身体各处，像裹了层毯子。骆驼把大部分脂肪集中到驼峰里，身体其他部位就更容易散热，适合炎热的环境。\n\n骆驼耐渴另有本事：尿很浓稠，粪便很干，很少出汗，体温还能随气温上下浮动。它能承受相当于体重三成的水分流失。喝起水来又快又多，喝下去的水进入消化和循环系统，用来补足身体缺掉的部分。",
+    "origin": "驼峰常让人联想到骆驼长时间不喝水的本领，于是「里面装着水」听上去顺理成章。西德州农工大学一位物理学副教授的科普文章推测，骆驼能在很短时间内喝下大量的水，这可能也是误会的来源。",
+    "instead": "看到驼峰，可以把它想成随身带的干粮袋。单峰驼一个袋子，双峰驼两个。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "英国自然历史博物馆 —— How do camels survive in deserts?",
+        "url": "https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html"
+      },
+      {
+        "label": "Christopher S. Baird（West Texas A&M University）—— How much water can a camel store in its hump?",
+        "url": "https://www.wtamu.edu/~cbaird/sq/2013/09/18/how-much-water-can-a-camel-store-in-its-hump/"
+      }
+    ],
+    "en": {
+      "belief": "A camel's hump is a water tank",
+      "truth": "The hump is made of fat. No water is stored in it.",
+      "detail": "London's Natural History Museum is clear: camels don't store water in their humps, which are made of fat. Where food and water are scarce, that reserve can be turned into energy.\n\nWhy pile it on the back? Fat spread all over a body acts like a blanket. By keeping most of it in the hump, a camel can shed heat more easily from the rest of its body, which suits a hot climate.\n\nIts tolerance for thirst comes from other tricks: thick urine, very dry droppings, little sweating and a body temperature that rises and falls with the day. It can cope with losing water equal to 30% of its body weight. When it does drink, it drinks a lot, fast, and the water goes into the digestive and circulatory systems to replace what was lost.",
+      "origin": "Humps are often linked with the camel's ability to go long periods without drinking, so a tank of water sounds logical. A science article by an associate professor of physics at West Texas A&M University suggests the huge amounts camels drink in one go may also have fed the idea.",
+      "instead": "Think of the hump as a packed lunch carried on board. Dromedaries have one and Bactrian camels have two.",
+      "sources": [
+        {
+          "label": "Natural History Museum, London — How do camels survive in deserts?",
+          "url": "https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html"
+        },
+        {
+          "label": "Christopher S. Baird, West Texas A&M University — How much water can a camel store in its hump?",
+          "url": "https://www.wtamu.edu/~cbaird/sq/2013/09/18/how-much-water-can-a-camel-store-in-its-hump/"
+        }
+      ]
+    },
+    "scene": "wooden toy camel with round hump and tiny red tassel, floating"
+  },
+  {
+    "id": "why-zebra-stripes-flies",
+    "category": "why",
+    "belief": "斑马的条纹是保护色，专门用来躲狮子",
+    "truth": "条纹很难帮斑马瞒过狮子。目前证据最扎实的用处，是让吸血的马蝇难以落脚。",
+    "detail": "2016 年，一组研究者把斑马照片处理成狮子和鬣狗眼中的样子。结果是：白天超过约 50 米、黄昏超过约 30 米，这些猎手就很难分辨出条纹，人眼却看得出。在斑马常待的开阔草地上，狮子认出它和认出个头相近的其他食草动物一样清楚。作者认为条纹极不可能是躲避天敌的伪装。\n\n苍蝇这边的证据就热闹多了。2019 年英国一个农场的观察里，落在斑马身上的马蝇比落在纯色马身上的明显更少；给马披上条纹布衣，身上被马蝇碰触和降落的次数大减，露在外面的头部则没有差别。录像显示，马蝇靠近条纹时没有减速，常常撞一下就走。\n\n谜还没有完全解开。2025 年一篇综述认为防虫说支持最强，但解释不了条纹的全部特点；2026 年也有研究提出，臀部的宽条纹可能仍和应付天敌有关。",
+    "origin": "「条纹帮斑马藏身、躲过猎手」的想法流传了一百多年，听着很合理：黑白条纹好像能把身形打散，混进草丛树影。可人的眼睛比狮子分辨得细，人看到的花纹，狮子在远处未必看得见。",
+    "instead": "想象一只马蝇正要降落，眼前黑白交错，刹车没踩好。讲给孩子听时可以补一句：科学家还在研究条纹的其他用处。",
+    "stakes": "harmless",
+    "confidence": "debated",
+    "sources": [
+      {
+        "label": "Melin et al., PLOS ONE 2016 —— 天敌、斑马和人眼中的斑马条纹",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0145679"
+      },
+      {
+        "label": "Caro et al., PLOS ONE 2019 —— 马蝇在斑马与家马身边的行为",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0210831"
+      },
+      {
+        "label": "Ireland & Ruxton, Biological Reviews 2025 —— 斑马条纹各种假说的综述",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40745963/"
+      },
+      {
+        "label": "Muhl-Richardson et al., Perception 2026 —— 臀部条纹与天敌视觉",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41295970/"
+      }
+    ],
+    "en": {
+      "belief": "A zebra's stripes are camouflage to hide it from lions",
+      "truth": "The stripes do little to hide a zebra from lions. The best-supported use is making it hard for biting horseflies to land.",
+      "detail": "In 2016 researchers filtered zebra photos to show them as lions and hyenas would see them. Beyond about 50 metres in daylight and 30 metres at twilight, these hunters would struggle to make out the stripes, though humans can. On the open plains where zebras spend most of their time, a lion would pick one out as clearly as a similar-sized grazer. The authors concluded that stripes are highly unlikely to be anti-predator camouflage.\n\nFlies tell a livelier story. At a British farm in a 2019 study, significantly fewer horseflies landed on zebras than on plain horses. Horses wearing striped cloth coats got far fewer touches and landings on the coat, with no difference on their bare heads. Video showed flies failing to slow down as they reached stripes, often bumping and leaving.\n\nThe puzzle isn't fully solved. A 2025 review found fly deterrence has the strongest support but can't explain every feature of the stripes, and a 2026 study suggests the broad rump stripes may still play a role against predators.",
+      "origin": "The idea that stripes hide zebras from hunters has been around for more than a century, and it sounds plausible: bold bands seem to break up the body against grass and tree shadows. Human eyes, though, resolve much finer detail than a lion's, so patterns we see may be a blur to a lion at a distance.",
+      "instead": "Picture a horsefly coming in to land, meeting black and white bands and fluffing the braking. When telling children, add that scientists are still studying what else the stripes might do.",
+      "sources": [
+        {
+          "label": "Melin et al., PLOS ONE 2016 — Zebra stripes through the eyes of their predators, zebras, and humans",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0145679"
+        },
+        {
+          "label": "Caro et al., PLOS ONE 2019 — Behaviour of tabanid flies around zebras and horses",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0210831"
+        },
+        {
+          "label": "Ireland & Ruxton, Biological Reviews 2025 — Zebra stripes: the questions raised by the answers",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40745963/"
+        },
+        {
+          "label": "Muhl-Richardson et al., Perception 2026 — Perceiving zebra rump stripes through the eyes of their predators",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41295970/"
+        }
+      ]
+    },
+    "scene": "wooden toy zebra floating beside one small horsefly with red eyes"
+  },
+  {
+    "id": "origin-nero-fiddle",
+    "category": "origin",
+    "belief": "罗马大火时，暴君尼禄一边看着火海一边拉小提琴",
+    "truth": "小提琴要到大约一千五百年后的 16 世纪才在意大利出现。古代史家留下的说法是他「唱歌」，连这件事也有两种讲法。",
+    "detail": "罗马大火发生在公元 64 年。小提琴最早在 16 世纪初的意大利制作出来，尼禄手里不可能有这件乐器。\n\n史家塔西佗写道，起火时尼禄在海滨城市安提乌姆，直到火势逼近自己的宫宅才返回罗马。他回来后开放战神广场和自家园林安置灾民，运来粮食、压低粮价。可是城里仍流传一个谣言：大火正烧着的时候，皇帝登上自己的私人舞台，吟唱特洛伊的陷落。塔西佗是把它当作谣言记下的。\n\n另一位史家苏埃托尼乌斯说得很肯定：尼禄在梅塞纳斯塔上观火，穿着演出服唱完了整部《伊利昂的陷落》。所以「唱歌」一事，古书里有分歧；「拉小提琴」则完全对不上年代。",
+    "origin": "尼禄爱登台演唱，在古代记载里名声很差，「城在烧，皇帝在表演」的画面很早就有了。旧传说里他弹的是里拉琴一类的古乐器；英语成语 fiddle while Rome burns（大难当前却不理正事）让「拉琴」的画面深入人心。",
+    "instead": "成语照样可以用，当作比喻就好。讲历史时可以说：「传说尼禄在大火中吟唱特洛伊的陷落，塔西佗记为谣言，苏埃托尼乌斯则信以为真。」",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "塔西佗《编年史》第 15 卷（英译，维基文库）",
+        "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15"
+      },
+      {
+        "label": "苏埃托尼乌斯《罗马十二帝王传·尼禄传》第 38 章（英译，维基文库）",
+        "url": "https://en.wikisource.org/wiki/The_Lives_of_the_Twelve_Caesars/Nero"
+      },
+      {
+        "label": "Wikipedia —— History of the violin（小提琴的出现年代）",
+        "url": "https://en.wikipedia.org/wiki/History_of_the_violin"
+      },
+      {
+        "label": "Wikipedia —— Great Fire of Rome（大火年代）",
+        "url": "https://en.wikipedia.org/wiki/Great_Fire_of_Rome"
+      },
+      {
+        "label": "Wiktionary —— fiddle while Rome burns（成语来历）",
+        "url": "https://en.wiktionary.org/wiki/fiddle_while_Rome_burns"
+      }
+    ],
+    "en": {
+      "belief": "While Rome burned, the tyrant Nero watched the flames and played the violin.",
+      "truth": "The violin appeared in Italy in the 16th century, about 1,500 years later. The ancient writers talk about singing, and they disagree even on that.",
+      "detail": "The Great Fire of Rome broke out in AD 64. Violins were first built in Italy in the early 16th century, so Nero could not have owned one.\n\nThe historian Tacitus writes that Nero was at the seaside town of Antium when the fire started, and came back only as it neared his own house. He then opened the Campus Martius and his gardens to the homeless, brought in food and cut the price of grain. A rumour still went round that while the city burned, the emperor had stepped onto a private stage and sung of the destruction of Troy. Tacitus records it as a rumour.\n\nSuetonius, another historian, states it as fact: Nero watched from the tower of Maecenas and sang the whole of the 'Sack of Ilium' in his stage costume. So the singing is disputed in the ancient sources, while the violin is simply centuries too early.",
+      "origin": "Nero loved performing, and ancient writers held it against him, so the picture of an emperor putting on a show while his city burned is very old. In the old rumour the instrument was a lyre. The English phrase 'fiddle while Rome burns', meaning to ignore a crisis, fixed the picture of a violin in people's minds.",
+      "instead": "The idiom is fine as a figure of speech. For the history, say: 'Nero was rumoured to have sung about the fall of Troy during the fire. Tacitus calls it a rumour; Suetonius believed it.'",
+      "sources": [
+        {
+          "label": "Tacitus, Annals, Book 15 (English translation, Wikisource)",
+          "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15"
+        },
+        {
+          "label": "Suetonius, Life of Nero, ch. 38 (English translation, Wikisource)",
+          "url": "https://en.wikisource.org/wiki/The_Lives_of_the_Twelve_Caesars/Nero"
+        },
+        {
+          "label": "Wikipedia — History of the violin",
+          "url": "https://en.wikipedia.org/wiki/History_of_the_violin"
+        },
+        {
+          "label": "Wikipedia — Great Fire of Rome",
+          "url": "https://en.wikipedia.org/wiki/Great_Fire_of_Rome"
+        },
+        {
+          "label": "Wiktionary — fiddle while Rome burns",
+          "url": "https://en.wiktionary.org/wiki/fiddle_while_Rome_burns"
+        }
+      ]
+    },
+    "scene": "a plain violin floating beside a laurel wreath with one red berry"
+  },
+  {
+    "id": "origin-croissant-vienna-siege",
+    "category": "origin",
+    "belief": "可颂是 1683 年维也纳面包师为庆祝打退奥斯曼军队而发明的",
+    "truth": "可颂的前身是弯月形的奥地利面点 kipferl，13 世纪就有记载，比维也纳之围早四百多年。",
+    "detail": "可颂的造型来自奥地利的 kipferl。这种弯月形面点至少从 13 世纪起就出现在奥地利，记载可追到 1227 年，那时离 1683 年的维也纳之围还很远。\n\n流行的故事说，面包师天不亮干活时听见敌军挖地道，及时报了警，事后照着敌旗上的新月做出这款面包。有个版本连面包师的名字都有：彼得·文德勒（Peter Wendler）。奥地利农业部门的传统食品名录指出，这位师傅在 1680 年就去世了，没赶上三年后的围城。\n\n今天层层起酥的可颂出现得晚得多：19 世纪 30 年代末，奥地利军官奥古斯特·张（August Zang）在巴黎开了一家维也纳面包房；到 20 世纪初，法国面包师把 kipferl 的面团换成了加酵母的起酥面团。",
+    "origin": "弯月形状很容易让人联想到旗帜上的新月，再配上一个半夜救城的面包师，一口点心就有了英雄故事。这类传说从 19 世纪起流传。",
+    "instead": "可以说：「可颂的祖先是奥地利的 kipferl，在法国变成了今天的样子。」围城的故事当作传说来讲就好。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "奥地利农业主管部门传统食品名录 —— Kipfel（德文）",
+        "url": "https://www.bmluk.gv.at/themen/lebensmittel/trad-lebensmittel/backerzeugnisse/kipfel.html"
+      },
+      {
+        "label": "Wikipedia —— Croissant（起源与传说一节）",
+        "url": "https://en.wikipedia.org/wiki/Croissant"
+      },
+      {
+        "label": "Wikipedia —— Kipferl",
+        "url": "https://en.wikipedia.org/wiki/Kipferl"
+      }
+    ],
+    "en": {
+      "belief": "Viennese bakers invented the croissant in 1683 to celebrate beating back the Ottoman army.",
+      "truth": "The croissant's ancestor, a crescent-shaped Austrian pastry called the kipferl, was on record in the 13th century, more than four hundred years before the siege.",
+      "detail": "The croissant takes its shape from the Austrian kipferl. This crescent pastry goes back to at least the 13th century, with a record from 1227, long before the 1683 siege of Vienna.\n\nIn the popular tale, bakers working before dawn heard the enemy tunnelling, raised the alarm, and later shaped a bread after the crescent on the enemy's flags. One version even names the baker, Peter Wendler. Austria's register of traditional foods points out that he died in 1680, three years before the siege.\n\nThe flaky croissant we eat today came much later. In the late 1830s an Austrian officer, August Zang, opened a Viennese bakery in Paris, and by the early 20th century French bakers had swapped the kipferl's dough for a yeasted, layered one.",
+      "origin": "A crescent shape easily suggests the crescent on a flag. Add a baker who saves the city at night, and a breakfast pastry gets a hero story. Such tales have circulated since the 19th century.",
+      "instead": "Try: 'The croissant descends from the Austrian kipferl and took its present form in France.' Tell the siege story as a legend.",
+      "sources": [
+        {
+          "label": "Austrian agriculture ministry, register of traditional foods: Kipfel (in German)",
+          "url": "https://www.bmluk.gv.at/themen/lebensmittel/trad-lebensmittel/backerzeugnisse/kipfel.html"
+        },
+        {
+          "label": "Wikipedia — Croissant",
+          "url": "https://en.wikipedia.org/wiki/Croissant"
+        },
+        {
+          "label": "Wikipedia — Kipferl",
+          "url": "https://en.wikipedia.org/wiki/Kipferl"
+        }
+      ]
+    },
+    "scene": "a golden croissant and a crescent bread roll floating, one red berry"
+  },
+  {
+    "id": "zh-hegel-existence-is-reasonable",
+    "category": "quote",
+    "belief": "「存在即合理。」——黑格尔",
+    "truth": "黑格尔的原话讲的是「合乎理性」与「现实」。他还特意说明，偶然存在的东西配不上「现实」这个称呼。",
+    "detail": "这句话出自黑格尔《法哲学原理》序言，通行中译是：「凡是合乎理性的东西都是现实的，凡是现实的东西都是合乎理性的。」\n\n关键在「现实」二字。黑格尔后来在《小逻辑》导言里专门回应过批评：存在的东西有一部分只是现象，日常生活里人们随口把任何谬误、罪恶和转瞬即逝的事物都叫作现实，可偶然的存在担不起这个名称。\n\n这句话也确实有肯定现状的一面：恩格斯指出，每个历史阶段对它发生的时代和条件来说，都有它存在的理由。可条件一变，理由也会消失。按他的解释，现实性只属于那些同时具有必然性的东西；1789 年的法国君主制已经丧失必然性，革命就成了现实的一方。他由此推出一个反过来的命题：凡是现存的，都是应当灭亡的。",
+    "origin": "原句在当年就引起争议，听上去像在替现状背书。进入中文后，「现实」容易被读成「存在」，「合乎理性」缩成「合理」，几经简化就成了五个字，常被用来劝人接受眼前的一切。",
+    "instead": "引用时写全：「凡是合乎理性的东西都是现实的，凡是现实的东西都是合乎理性的。」想表达「事情发生总有原因」，直接这么说就好，不必请黑格尔作证。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "恩格斯《路德维希·费尔巴哈和德国古典哲学的终结》（中文马克思主义文库）",
+        "url": "https://www.marxists.org/chinese/marx-engels/21/020.htm"
+      },
+      {
+        "label": "黑格尔《小逻辑》导言 §6（英译，marxists.org）",
+        "url": "https://www.marxists.org/reference/archive/hegel/works/sl/slintro.htm"
+      },
+      {
+        "label": "赵妙法《「存在即合理」吗？》（爱思想）",
+        "url": "https://www.aisixiang.com/data/28905.html"
+      }
+    ],
+    "en": {
+      "belief": "'Whatever exists is reasonable.' — Hegel",
+      "truth": "Hegel wrote about what is rational and what is actual, and he explained that things which merely happen to exist do not deserve to be called actual.",
+      "detail": "The line comes from the preface to Hegel's Philosophy of Right: 'What is rational is real; and what is real is rational.' The popular Chinese version boils it down to five characters meaning 'to exist is to be reasonable'.\n\nThe key word is 'actual' (wirklich). Answering his critics in the introduction to the Encyclopaedia Logic, Hegel said existence is partly mere appearance. In everyday talk any error, evil or passing thing gets called actual, but a chance existence has not earned that name.\n\nThe sentence does have a side that affirms things as they are: Engels noted that every stage of history has its justification for its own time and conditions. When the conditions change, so does the verdict. In his reading, actuality belongs to what is also necessary. The French monarchy of 1789 had lost its necessity, so the revolution became the actual thing. He even drew the reverse conclusion: all that exists deserves to perish.",
+      "origin": "The sentence caused a stir from the start because it sounded like a blessing on things as they were. In Chinese, 'actual' is easily read as 'existing', and after several rounds of shortening it became a handy way to tell people to accept whatever is in front of them.",
+      "instead": "Quote both halves: 'What is rational is actual, and what is actual is rational.' If you mean that everything has a cause, just say that.",
+      "sources": [
+        {
+          "label": "Engels, Ludwig Feuerbach and the End of Classical German Philosophy (Chinese text, marxists.org)",
+          "url": "https://www.marxists.org/chinese/marx-engels/21/020.htm"
+        },
+        {
+          "label": "Hegel, Encyclopaedia Logic, Introduction §6 (English translation, marxists.org)",
+          "url": "https://www.marxists.org/reference/archive/hegel/works/sl/slintro.htm"
+        },
+        {
+          "label": "Zhao Miaofa, 'Is whatever exists reasonable?' (Aisixiang, in Chinese)",
+          "url": "https://www.aisixiang.com/data/28905.html"
+        }
+      ]
+    },
+    "scene": "a smooth grey stone floating beside a dry leaf, one red bud"
+  },
+  {
+    "id": "world-galileo-and-yet-it-moves",
+    "category": "quote",
+    "belief": "伽利略被迫认错后低声说：「可是地球还是在转动啊。」",
+    "truth": "迄今查不到可靠出处，最早能查到的是 1757 年巴雷蒂的《意大利书库》，距伽利略去世已一百多年。",
+    "detail": "科学史家安东尼奥·法瓦罗（Antonio Favaro）花了几十年研究伽利略，他考订出这句话最早见于意大利作家朱塞佩·巴雷蒂（Giuseppe Baretti）1757 年在伦敦出版的《意大利书库》。书里的场面很生动：伽利略一获自由，抬头望天、低头看地，跺着脚说出了这句话。\n\n天体物理学家马里奥·利维奥（Mario Livio）在《科学美国人》撰文指出，当着审判者的面说这种话会极其危险。后来比利时出现过一幅带有这句格言的画，据称作于 1640 年代，可它的年代一直无法证实，还有一幅几乎一样的画作于 1837 年。\n\n他的结论是：这句话很可能是后人附会的。私下里有没有说过，没人能断定。",
+    "origin": "巴雷蒂的故事短小有力，一个跺脚的动作就把不屈的科学家立了起来，此后被传记、课本和画作一再复述。",
+    "instead": "可以说：「相传伽利略说过『可是它仍在转动』，这个说法到 18 世纪中叶才见于记载。」",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Mario Livio, Scientific American 2020 —— Did Galileo Truly Say, 'And Yet It Moves'?",
+        "url": "https://www.scientificamerican.com/blog/observations/did-galileo-truly-say-and-yet-it-moves-a-modern-detective-story/"
+      },
+      {
+        "label": "Wikiquote —— Galileo Galilei（Misattributed 一节）",
+        "url": "https://en.wikiquote.org/wiki/Galileo_Galilei"
+      }
+    ],
+    "en": {
+      "belief": "Forced to recant, Galileo muttered, 'And yet it moves.'",
+      "truth": "No record from his lifetime has him saying it. The earliest known printed version is from 1757, more than a century after he died.",
+      "detail": "The historian of science Antonio Favaro, who spent decades on Galileo, traced the earliest printed mention to The Italian Library, published in London in 1757 by the Italian writer Giuseppe Baretti. The scene there is vivid: the moment Galileo was set free, he looked up at the sky and down at the ground, stamped his foot and said the words.\n\nThe astrophysicist Mario Livio, writing in Scientific American, notes that saying this in front of the inquisitors would have been insanely risky. A painting bearing the motto later surfaced in Belgium and was claimed to date from the 1640s, but that date has never been confirmed, and a nearly identical picture was painted in 1837.\n\nHis verdict is that the motto is likely apocryphal. Whether Galileo ever said it in private, nobody can tell.",
+      "origin": "Baretti's anecdote is short and dramatic: one stamp of the foot gives you the unbowed scientist. Biographies, textbooks and paintings have retold it ever since.",
+      "instead": "Try: 'Galileo is said to have muttered \"And yet it moves\", a story first recorded in the mid-18th century.'",
+      "sources": [
+        {
+          "label": "Mario Livio, Scientific American 2020 — Did Galileo truly say 'And yet it moves'?",
+          "url": "https://www.scientificamerican.com/blog/observations/did-galileo-truly-say-and-yet-it-moves-a-modern-detective-story/"
+        },
+        {
+          "label": "Wikiquote — Galileo Galilei (Misattributed section)",
+          "url": "https://en.wikiquote.org/wiki/Galileo_Galilei"
+        }
+      ]
+    },
+    "scene": "a plain brass telescope floating beside a blank sphere, one red dot"
+  },
+  {
+    "id": "coffee-sobers-you-up",
+    "category": "life",
+    "belief": "喝多了，灌杯浓咖啡、冲个澡就醒酒了",
+    "truth": "咖啡能赶走一点困意，判断力和协调性照样受酒精影响。醒酒靠时间。",
+    "detail": "美国国家酒精滥用与酒精中毒研究所（NIAAA）把「喝咖啡能醒酒」直接列为误区：咖啡因也许能让人没那么困，对酒精造成的决策和协调问题没有帮助。身体需要时间把酒精代谢掉。\n\n实验室里看到的情况也类似。2001 年一项小型双盲试验让 15 名成年人饮酒后做模拟驾驶等测试：咖啡因让刹车反应快回来一部分，仍然比没喝酒时慢；另一项反应时间测试和身体摇晃程度则没有改善。\n\nNIAAA 还写道，没有办法让人醒得更快，只有时间管用，洗个澡也一样要等。对酒精过量的人，NIAAA 明确写着：冷水澡、热咖啡和散步都逆转不了酒精的作用，还可能让情况更糟。",
+    "origin": "咖啡提神是实实在在的感受。人一精神起来，很容易以为自己也清醒了。影视剧里「灌咖啡、冲冷水」的桥段又让这套做法显得理所当然。",
+    "instead": "喝了酒就别开车，喝完咖啡也一样，提前安排好代驾或公共交通。如果身边的人叫不醒、呼吸很慢或不规律、抽搐：先打急救电话，然后守在旁边，躺着的帮对方侧过身。别等所有危险信号都出现。",
+    "stakes": "risky",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国国家酒精滥用与酒精中毒研究所（NIAAA）—— 节日饮酒真相（2025 年 12 月更新）",
+        "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/truth-about-holiday-spirits"
+      },
+      {
+        "label": "NIAAA —— 识别酒精过量的危险信号",
+        "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose"
+      },
+      {
+        "label": "Liguori & Robinson, Drug and Alcohol Dependence 2001 —— 咖啡因与酒后模拟驾驶",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11376916/"
+      }
+    ],
+    "en": {
+      "belief": "A strong coffee and a shower will sober you up",
+      "truth": "Coffee can take the edge off sleepiness, but your judgement and coordination are still affected. Sobering up takes time.",
+      "detail": "The US National Institute on Alcohol Abuse and Alcoholism (NIAAA) lists 'coffee will sober you up' as a myth: caffeine may help with drowsiness, but it does not help with alcohol's effects on decision-making or coordination. Your body needs time to break the alcohol down.\n\nLab work points the same way. In a small double-blind trial from 2001, 15 adults drank alcohol and then did tests including simulated driving. Caffeine won back some braking speed, though braking was still slower than without alcohol. A separate reaction-time test and body sway did not improve.\n\nNIAAA also says there is no way to sober up faster and that only time helps, so a shower leaves you waiting just the same. For someone who has had a dangerous amount, NIAAA says cold showers, hot coffee and walking do not reverse the effects of alcohol and could make things worse.",
+      "origin": "The lift from coffee is real, and feeling more awake is easy to mistake for being sober. Film and TV scenes of black coffee and cold water make the routine look like common sense.",
+      "instead": "If you've been drinking, don't drive, coffee or no coffee. Arrange a lift or public transport beforehand. If someone can't be woken, is breathing slowly or irregularly, or has a seizure: call emergency services first, then stay with them and roll them onto their side if they're lying down. Don't wait for every warning sign.",
+      "sources": [
+        {
+          "label": "US National Institute on Alcohol Abuse and Alcoholism (NIAAA): The Truth About Holiday Spirits (updated December 2025)",
+          "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/truth-about-holiday-spirits"
+        },
+        {
+          "label": "NIAAA: Understanding the Dangers of Alcohol Overdose",
+          "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose"
+        },
+        {
+          "label": "Liguori & Robinson, Drug and Alcohol Dependence 2001: caffeine and alcohol-impaired simulated driving",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11376916/"
+        }
+      ]
+    },
+    "scene": "a floating plain white coffee cup beside an empty tilted glass, tiny red spoon"
+  },
+  {
+    "id": "kids-strength-training-height",
+    "category": "move",
+    "belief": "小孩子练力量会压得长不高",
+    "truth": "有人指导、方法得当的力量训练，研究里没有看到它影响孩子长个子。",
+    "detail": "2006 年一篇证据综述汇总了 22 份针对青春期前和青春早期孩子的力量训练研究：参加训练并没有影响身高和体重的增长，力气则明显变大。结论是，在有人监督、每个教练带的孩子不多的情况下，用重量和器械训练相对安全，对生长发育没有负面影响。\n\n这里的前提很要紧。这些研究里的训练多数只持续 8 到 12 周，又都有人看着。美国儿科学会同样提醒：没人指导地乱练，可能伤到脊柱的椎间盘和生长板，甚至有重物砸胸致死的个案。",
+    "origin": "孩子骨头两端有还在生长的软骨（生长板），家长担心重物会把它压坏。没人指导时受伤的风险确实存在，这份担心慢慢被说成了「练了就长不高」。",
+    "instead": "找合格的教练，保证有人看护，先学动作，再一点点加重量，用较轻的重量、较多的次数。骨骼成熟以前不要试最大重量，疼了就停。孩子有高血压、癫痫、心脏病等情况的，开始前先问医生。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Malina, Clinical Journal of Sport Medicine 2006 —— 青少年力量训练与生长发育的证据综述",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17119361/"
+      },
+      {
+        "label": "美国儿科学会（AAP）HealthyChildren.org —— 力量训练问答（2011）",
+        "url": "https://www.healthychildren.org/English/healthy-living/sports/Pages/Strength-Training.aspx"
+      }
+    ],
+    "en": {
+      "belief": "Strength training will stunt a child's growth",
+      "truth": "With proper supervision and technique, studies have found no sign that strength training affects how tall children grow.",
+      "detail": "A 2006 evidence-based review looked at 22 reports of strength training in children before and in early puberty. The programmes did not affect growth in height or weight, and the children got noticeably stronger. It concluded that supervised training with weights and machines, with few children per instructor, is relatively safe and does not harm growth and maturation.\n\nThose conditions matter. Most of the programmes ran for only 8 to 12 weeks, and someone was watching. The American Academy of Pediatrics also warns that unsupervised lifting can injure the discs and growth plates of the spine, and that weights falling on the chest have occasionally caused deaths.",
+      "origin": "Children's bones have growth plates near the ends that are still developing, and parents worry that heavy loads will crush them. Unsupervised lifting does carry real injury risk, and that worry has hardened into 'lifting stops you growing'.",
+      "instead": "Find a qualified coach and keep an adult watching. Learn the movements first, add weight gradually, and favour lighter loads with more repetitions. No maximum lifts before the skeleton has matured, and stop if something hurts. Children with conditions such as high blood pressure, seizures or heart disease should see a doctor before starting.",
+      "sources": [
+        {
+          "label": "Malina, Clinical Journal of Sport Medicine 2006: evidence-based review of youth weight training, growth and maturation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17119361/"
+        },
+        {
+          "label": "American Academy of Pediatrics, HealthyChildren.org: Strength Training (2011)",
+          "url": "https://www.healthychildren.org/English/healthy-living/sports/Pages/Strength-Training.aspx"
+        }
+      ]
+    },
+    "scene": "a child's plain sneaker floating beside a small blank dumbbell, red lace"
+  },
+  {
+    "id": "yawn-brain-oxygen",
+    "category": "sleep",
+    "belief": "打哈欠是因为大脑缺氧",
+    "truth": "实验里给人吸纯氧，哈欠并没有变少。「缺氧才打哈欠」在实验里没有得到支持。",
+    "detail": "1987 年，心理学家 Provine 等人专门检验了这个说法：让大学年龄的受试者分别吸普通压缩空气、纯氧，以及二氧化碳含量偏高（3% 或 5%）的气体。如果缺氧或二氧化碳太多会引出哈欠，次数应该跟着变。结果纯氧和高二氧化碳都没有带来明显差别，呼吸频率倒是变快了。\n\n他们又让人运动到呼吸频率翻倍，打哈欠还是没有受影响。\n\n这是一项规模不大的老实验。2022 年一篇综述指出，打哈欠的主要作用到现在仍没有共识；那篇综述自己提出的假说是，哈欠也许靠调整肌肉、撑开气道来帮助长期供氧，这个想法还没有得到验证。",
+    "origin": "打哈欠看上去就是一次又长又深的吸气，很像身体在「补气」。这个解释顺口又好懂，在被实验检验之前就已经流传很广。",
+    "instead": "把哈欠当成一个普通的身体动作就好。犯困了就歇一歇，晚上睡够。开窗透气照常开，只是别指望靠多吸几口气把哈欠止住。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Provine 等，Behavioral and Neural Biology 1987 —— 吸入氧气、二氧化碳与运动对打哈欠的影响",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3120687/"
+      },
+      {
+        "label": "Doelman & Rijken, Sleep and Breathing 2022 —— 打哈欠与气道生理的范围综述",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35122606/"
+      }
+    ],
+    "en": {
+      "belief": "We yawn because the brain is short of oxygen",
+      "truth": "In an experiment, breathing pure oxygen did not reduce yawning. The experiment gave no support to the low-oxygen explanation.",
+      "detail": "In 1987 the psychologist R. R. Provine and colleagues put the idea to the test. College-age volunteers breathed ordinary compressed air, pure oxygen, or gas with extra carbon dioxide (3% or 5%). If too little oxygen or too much carbon dioxide triggered yawns, the yawn rate should have shifted. Neither pure oxygen nor the extra carbon dioxide made a significant difference, although both made people breathe faster.\n\nThe team also had people exercise hard enough to double their breathing rate. Yawning was unaffected.\n\nIt is a small, old study. A 2022 review notes that there is still no agreement on what yawning is mainly for; that review puts forward its own hypothesis, that yawning may help long-term oxygenation by repositioning muscles and widening the airway, and that idea remains untested.",
+      "origin": "A yawn looks like one long, deep breath, as if the body were topping up on air. The explanation is tidy and easy to repeat, and it was widely cited before anyone had tested it.",
+      "instead": "Treat a yawn as an ordinary bit of body behaviour. If you're sleepy, take a break and get enough sleep at night. Open the window if you like, but don't expect extra air to switch the yawns off.",
+      "sources": [
+        {
+          "label": "Provine et al., Behavioral and Neural Biology 1987: Yawning: no effect of 3-5% CO2, 100% O2, and exercise",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3120687/"
+        },
+        {
+          "label": "Doelman & Rijken, Sleep and Breathing 2022: scoping review of yawning and airway physiology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35122606/"
+        }
+      ]
+    },
+    "scene": "a plump pillow floating beside a smooth blank oxygen cylinder, red valve"
+  }
+]

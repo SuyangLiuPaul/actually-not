@@ -1,0 +1,696 @@
+[
+  {
+    "id": "film-lemming-mass-suicide",
+    "category": "film",
+    "belief": "旅鼠会成群结队跳下悬崖，集体自杀",
+    "truth": "旅鼠不会集体自杀。让全世界记住的那段跳崖镜头，是摄制组摆拍的。",
+    "detail": "1958 年的迪士尼自然纪录片《白色荒野》里有一段名场面：一群旅鼠涌到崖边，接连跳进水里。阿拉斯加鱼类与野生动物部的介绍写得很直接：旅鼠不会集体自杀。加拿大广播公司制片人 Brian Vallee 1983 年的调查发现，这段画面是造出来的，跳崖的旅鼠是被拍摄人员扔下去的；浩浩荡荡的「大迁徙」则是几十只旅鼠在铺了雪的转盘上跑，靠剪辑和取景拼成的。\n\n连外景地也对不上。影片在加拿大内陆的艾伯塔省拍摄，当地没有旅鼠，剧组是从曼尼托巴省的因纽特孩子手里买来的。\n\n传说也有一点真实的影子：旅鼠数量多起来、食物不够时会向外扩散，途中会游过水面，有些会淹死。这是搬家路上的意外，和寻死是两回事。",
+    "origin": "阿拉斯加州的一位野生动物学家认为，迪士尼很可能把旅鼠向外扩散当成了大迁徙，再把一点事实放大成戏剧。画面又实在太有冲击力，看过的人很难忘掉。",
+    "instead": "看到自然纪录片里特别「有剧情」的一幕，可以多问一句：这是跟拍到的，还是搭出来的？形容盲从时不妨换个比方，旅鼠担不起这个名声。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "阿拉斯加鱼类与野生动物部（ADF&G），Riley Woodford 2003 —— Lemming Suicide Myth",
+        "url": "https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=56"
+      },
+      {
+        "label": "Live Science —— 旅鼠真的会跳崖吗",
+        "url": "https://www.livescience.com/animals/land-mammals/do-lemmings-actually-jump-off-of-cliffs"
+      }
+    ],
+    "en": {
+      "belief": "Lemmings march to the cliff and throw themselves off in a mass suicide",
+      "truth": "Lemmings do not commit mass suicide. The cliff scene that made the idea famous was staged by the film crew.",
+      "detail": "Disney's 1958 nature documentary White Wilderness has a famous sequence: a crowd of lemmings reaches a cliff edge and plunges into the water one after another. The Alaska Department of Fish and Game puts it plainly: lemmings do not commit mass suicide. A 1983 investigation by Canadian Broadcasting Corporation producer Brian Vallee found the scenes were faked. The lemmings going over the cliff had been thrown off by the filmmakers, and the great 'migration' was a few dozen lemmings running on a snow-covered turntable, shot and edited to look like a horde.\n\nThe location does not fit either. It was filmed in landlocked Alberta, in an area with no lemmings, so the crew bought them from Inuit children in Manitoba.\n\nThere is a grain of truth behind the legend. When numbers boom and food runs short, lemmings spread out, swim across water on the way, and some drown. That is an accident on the road, a long way from choosing to die.",
+      "origin": "One Alaska state wildlife biologist thinks Disney likely mistook dispersal for migration and then inflated a kernel of fact into drama. The images were so striking that people found them hard to forget.",
+      "instead": "When a nature film delivers a moment with an unusually neat storyline, it is fair to ask whether it was observed or arranged. And for blind conformity, pick another comparison: the lemming has not earned it.",
+      "sources": [
+        {
+          "label": "Alaska Department of Fish and Game, Riley Woodford, 2003 — Lemming Suicide Myth",
+          "url": "https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=56"
+        },
+        {
+          "label": "Live Science — Do lemmings actually jump off of cliffs?",
+          "url": "https://www.livescience.com/animals/land-mammals/do-lemmings-actually-jump-off-of-cliffs"
+        }
+      ]
+    },
+    "scene": "a small brown lemming beside a blank film reel and one red berry",
+    "verification": "curl 打开两页（均 200）。ADF&G：\"Lemmings do not commit mass suicide. It's a myth, but it's remarkable how many people believe it.\"（证明有人信）；\"According to a 1983 investigation by Canadian Broadcasting Corporation producer Brian Vallee, the lemming scenes were faked. The lemmings supposedly committing mass suicide by leaping into the ocean were actually thrown off a cliff by the Disney filmmakers.\"；\"a few dozen lemmings running on snow covered lazy-Susan style turntable\"；\"So the Disney people bought lemmings from Inuit children a couple provinces away in Manitoba\"；\"Disney likely confused dispersal with migration\"；\"Lemmings can swim and will cross bodies of water ... Sometimes they drown.\" Live Science：\"In fact, Disney faked the whole scene\"。"
+  },
+  {
+    "id": "film-tumbleweed-russian-immigrant",
+    "category": "film",
+    "belief": "西部片里满地打滚的风滚草，是美国西部土生土长的老住户",
+    "truth": "最常见的那种风滚草来自欧亚草原，1870 年代才混在亚麻籽里进了美国。",
+    "detail": "决斗前的空街、呼啸的风、一团滚过的枯草，风滚草几乎是西部片的标配。可我们脑子里那一团，多半是俄罗斯蓟（学名 Salsola tragus，属于苋科），原产于欧亚大陆的干旱草原。一般认为它在 1873 年前后随俄国移民带来的亚麻籽抵达南达科他州，种子里掺了它。\n\n它扩散得极快。长成以后整株干枯、从根部断开，被风推着走，一路撒种，一株能撒大约 25 万粒。到 1900 年，它已经滚到了加利福尼亚。\n\n西部的一些老城建镇比它来得早：道奇城 1872 年建镇，拉勒米、夏延在 1860 年代就有了，那时街上还没有俄罗斯蓟可滚。",
+    "origin": "拍西部片需要一个一眼就懂的「荒凉」符号，风滚草会动、好认，一部接一部地用下来，就和牛仔帽一样成了西部的象征。等观众记住它的时候，它在当地也确实到处都是了，于是很少有人想到它是外来的。",
+    "instead": "看西部片时可以留意故事发生在哪一年。想说「地道的美国西部植物」，仙人掌和蒿丛更稳妥；风滚草算是一位后来的移民。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "英国自然历史博物馆，Emily Osterloff —— 风滚草：美国史上最快的植物入侵之一",
+        "url": "https://www.nhm.ac.uk/discover/tumbleweeds-fastest-plant-invasion-in-usa-history.html"
+      },
+      {
+        "label": "科罗拉多大学博尔德分校文理学院杂志 2018 —— Tumbleweeds, despised icons of the West",
+        "url": "https://www.colorado.edu/asmagazine/2018/02/09/tumbleweeds-despised-icons-west"
+      },
+      {
+        "label": "TodayIFoundOut 2023 —— 风滚草到底是什么，怎么成了西部的象征",
+        "url": "https://www.todayifoundout.com/index.php/2023/03/so-what-actually-is-a-tumbleweed-anyway-and-how-did-it-become-associated-with-the-american-west/"
+      }
+    ],
+    "en": {
+      "belief": "The tumbleweeds bouncing through Westerns are old natives of the American West",
+      "truth": "The best-known tumbleweed comes from the Eurasian steppes and only reached the United States in the 1870s, mixed in with flax seed.",
+      "detail": "An empty street before a showdown, a howling wind, a ball of dry brush rolling past: tumbleweed is standard issue in a Western. The one most of us picture is Russian thistle (Salsola tragus), a plant native to the dry steppes of Eurasia. It is generally thought to have arrived in South Dakota around 1873 in flax seed brought by immigrants from Russia, with its own seeds mixed in.\n\nIt spread remarkably fast. A mature plant dries out, snaps off at the base and rolls with the wind, scattering seed as it goes, around 250,000 per plant. By 1900 it had reached California.\n\nSome famous Western towns are older than its arrival. Dodge City was founded in 1872, and Laramie and Cheyenne date from the 1860s, when there was no Russian thistle to roll down their streets.",
+      "origin": "Westerns needed an instant sign for desolation, and tumbleweed moves and is easy to recognise. Film after film used it until it stood for the West as firmly as a cowboy hat. By then it really was everywhere out there, so few people wondered whether it had come from somewhere else.",
+      "instead": "Next time you watch a Western, check what year the story is set. For a plant that truly belongs to the old West, cactus and sagebrush are safer picks. Tumbleweed is a later migrant.",
+      "sources": [
+        {
+          "label": "Natural History Museum, London, Emily Osterloff — Tumbleweeds: the fastest plant invasion in the USA's history",
+          "url": "https://www.nhm.ac.uk/discover/tumbleweeds-fastest-plant-invasion-in-usa-history.html"
+        },
+        {
+          "label": "University of Colorado Boulder, Arts and Sciences Magazine, 2018 — Tumbleweeds, despised icons of the West",
+          "url": "https://www.colorado.edu/asmagazine/2018/02/09/tumbleweeds-despised-icons-west"
+        },
+        {
+          "label": "TodayIFoundOut, 2023 — So What Actually is a Tumbleweed?",
+          "url": "https://www.todayifoundout.com/index.php/2023/03/so-what-actually-is-a-tumbleweed-anyway-and-how-did-it-become-associated-with-the-american-west/"
+        }
+      ]
+    },
+    "scene": "a round dry tumbleweed floating beside a plain cowboy hat with red band",
+    "verification": "curl 打开三页（均 200）。NHM：\"This plant is an icon of the Old West, featured in movies, song lyrics and more, however, its representation in media may be somewhat misleading.\"；\"made its first known appearance in North America in the 1870s, in Bonhomme County, South Dakota ... flaxseed imported from what was then the Russian Empire.\" CU：\"Although tumbleweeds were familiar icons of the West, they were not native to the West, nor were they growing around the early western towns when they were established (Boulder, 1858; Abilene, Kansas, 1860; Laramie, Wyo., mid-1860s; Cheyenne, Wyo., 1867; Dodge City, 1872) ... 1873\"。TodayIFoundOut：\"you may be surprised to learn that it is not actually native to that area\"（证明大众默认它是本地的）；\"thought to have arrived in North America in 1873\"；\"around 250,000 per plant\"；\"by 1900 they had spread as far west as Bakersfield, California\"。注意：别处也有本土的滚草型植物，所以正文限定为「最常见的那种」。"
+  },
+  {
+    "id": "film-t-rex-motion-vision",
+    "category": "film",
+    "belief": "碰上霸王龙只要一动不动，它就看不见你",
+    "truth": "按化石头骨复原推算，霸王龙视力很好，「不动就看不见」在化石上找不到依据。",
+    "detail": "《侏罗纪公园》里有个经典场面：暴雨中霸王龙逼近吉普车，古生物学家压低声音叫大家别动，说不动它就看不见。\n\n俄勒冈大学的 Kent Stevens 用按化石做的头部复原模型，测量了几种兽脚类恐龙两只眼睛能同时看到的范围，2006 年发表在《古脊椎动物学杂志》上。霸王龙等类群的双眼重叠视野宽约 45–60 度，和现代猛禽相近；到暴龙类这一支，甚至比现代的鹰还宽。双眼视野越宽，越容易判断距离、分辨静止的东西。研究对它视觉清晰度的最乐观估计，是人类的 13 倍。\n\n这些数字来自复原模型和现存近亲动物的推算，没有人能给活的霸王龙验光。不过现有证据都指向视力出色，「看不见不动的东西」在化石上找不到依据。",
+    "origin": "这个设定随 1993 年的电影传遍全球。那场雨夜戏太紧张、太好记，很多人从此把一句台词当成了恐龙知识。",
+    "instead": "把它当成一场精彩的电影设计就好。想知道恐龙能看见什么，可以留意古生物学家怎样从头骨和眼眶去推算。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Stevens KA. Journal of Vertebrate Paleontology 2006;26(2):321–330 —— Binocular vision in theropod dinosaurs"
+      },
+      {
+        "label": "俄勒冈大学 Kent Stevens 项目页 —— 兽脚类恐龙的双眼视觉",
+        "url": "https://ix.cs.uoregon.edu/~kent/paleontology/binocularVision/index.html"
+      },
+      {
+        "label": "JSTOR Daily —— 关于霸王龙你多半弄错的五件事",
+        "url": "https://daily.jstor.org/five-things-you-probably-have-wrong-about-the-t-rex/"
+      },
+      {
+        "label": "TodayIFoundOut 2014 —— 不动霸王龙就看不见你吗",
+        "url": "https://www.todayifoundout.com/index.php/2014/05/true-t-rex-couldnt-see-didnt-move/"
+      }
+    ],
+    "en": {
+      "belief": "If you meet a T. rex, stay perfectly still and it can't see you",
+      "truth": "Reconstructions from fossil skulls point to very good eyesight in T. rex, and the fossils offer no support for the stand-still trick.",
+      "detail": "Jurassic Park has a classic scene: a T. rex closes in on a jeep in a downpour and the palaeontologist hisses at everyone not to move, because it cannot see them if they stay still.\n\nKent Stevens of the University of Oregon built head reconstructions based on fossils and mapped how much several theropods could see with both eyes at once, publishing in the Journal of Vertebrate Paleontology in 2006. Tyrannosaurus and its relatives in the study had binocular fields about 45 to 60 degrees wide, similar to modern birds of prey, and in tyrannosaurids the overlap grew broader than that of a modern hawk. A wider binocular field helps with judging distance and picking out things that are not moving. The most generous estimate of its visual sharpness is 13 times a human's.\n\nThese figures come from models and from living relatives, since nobody can give a live T. rex an eye test. Still, the evidence points to excellent sight, and the fossils offer no support for an animal that loses track of anything motionless.",
+      "origin": "The idea travelled the world with the 1993 film. The rain-soaked scene is so tense and memorable that many people have taken one line of dialogue for a fact about dinosaurs.",
+      "instead": "Enjoy it as a great piece of film-making. If you are curious what a dinosaur could see, look at how palaeontologists work it out from skulls and eye sockets.",
+      "sources": [
+        {
+          "label": "Stevens KA. Journal of Vertebrate Paleontology 2006;26(2):321–330 — Binocular vision in theropod dinosaurs"
+        },
+        {
+          "label": "Kent Stevens, University of Oregon — project page on theropod binocular vision",
+          "url": "https://ix.cs.uoregon.edu/~kent/paleontology/binocularVision/index.html"
+        },
+        {
+          "label": "JSTOR Daily — Five things you probably have wrong about the T. rex",
+          "url": "https://daily.jstor.org/five-things-you-probably-have-wrong-about-the-t-rex/"
+        },
+        {
+          "label": "TodayIFoundOut, 2014 — Is it true that a T-Rex couldn't see you if you didn't move?",
+          "url": "https://www.todayifoundout.com/index.php/2014/05/true-t-rex-couldnt-see-didnt-move/"
+        }
+      ]
+    },
+    "scene": "a fossil tyrannosaur skull floating with one small red glass eye",
+    "verification": "摘要原文经 OpenAlex API 读取（https://api.openalex.org/works/doi:10.1671/0272-4634(2006)26%5B321:BVITD%5D2.0.CO;2 ；期刊页本身没打开，所以该条来源不挂链接）：\"Tyrannosaurus ... had cranial designs that afforded binocular fields between 45–60° in width, similar to those of modern raptorial birds.\" \"The progressive increase in frontal vision in the tyrannosaurids culminates in broader binocular overlap than that of a modern hawk.\" curl 打开 uoregon 项目页：\"Tyrannosaurus rex had excellent vision above and aside the snout.\" JSTOR Daily：\"standing still would not hide you from a hungry T. rex\"、\"13 times better than a human\"。TodayIFoundOut：读者提问 \"Is it true that a T-Rex couldn't see you if you didn't move?\"（证明有人信/在问），引电影台词 \"Don't move! He can't see you, if you don't move.\"，并写明 13 倍是 \"best-case\"（该页下方读者评论区的内容一律没采用）。confidence 取 limited：结论靠单一复原研究推算。"
+  },
+  {
+    "id": "why-marathon-distance-42195",
+    "category": "why",
+    "belief": "马拉松跑 42.195 公里，是因为当年报信的希腊士兵就跑了这么远",
+    "truth": "零头来自 1908 年伦敦奥运会的路线：起点在温莎城堡，终点在王室包厢前。",
+    "detail": "传说里，希腊士兵从马拉松跑回雅典报捷，说完就倒下了。1896 年第一届现代奥运会照着这个故事设了长跑，距离大约 40 公里。此后几届的长度各不相同，大致在 40 到 42 公里多一点之间。\n\n定下今天这个数字的是 1908 年伦敦奥运会。主办方把起点放在温莎城堡的东草坪，终点设在白城体育场的王室包厢正前方，全程是 26 英里 385 码，换算过来正好 42.195 公里。流传很广的一个细节是：起点这样安排，方便王室的孩子从育婴室窗口观看。\n\n那场比赛的结尾极富戏剧性，领先的意大利选手皮耶特里几次跌倒，被人扶过终点后取消了成绩。随后几年的复赛沿用了同一距离，到 1920 年代它被正式定为标准。",
+    "origin": "赛事名字叫「马拉松」，纪念的又是那位报信人，大家自然以为距离也是照他量的。其实连传说本身，历史学界也有疑问。",
+    "instead": "跑完全马可以这样讲：故事来自古希腊，多出来的 2.195 公里要算在 1908 年的伦敦头上。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "World Athletics —— 马拉松项目介绍",
+        "url": "https://www.worldathletics.org/en/disciplines/road-running/marathon"
+      },
+      {
+        "label": "国际奥委会奥林匹克研究中心通讯 —— 1908 年马拉松秩序册",
+        "url": "https://oscnewsletter.olympics.com/article/34/hidden-treasures_lang=en.html"
+      },
+      {
+        "label": "AIMS（国际马拉松和路跑协会），Hugh Jones 2008 —— Going the distance",
+        "url": "https://aims-worldrunning.org/articles/678.html"
+      }
+    ],
+    "en": {
+      "belief": "A marathon is 42.195 km because that is how far the Greek messenger ran",
+      "truth": "The odd figure comes from the 1908 London Olympics course, which started at Windsor Castle and finished in front of the royal box.",
+      "detail": "In the legend, a Greek messenger runs from Marathon to Athens, announces the victory and collapses. The first modern Olympics in 1896 created a long-distance race in honour of that story, over about 40 km. The length then varied from one Games to the next, roughly between 40 and a little over 42 km.\n\nToday's figure was set at London in 1908. Organisers put the start on the East Lawn of Windsor Castle and the finish at White City stadium, directly in front of the royal box. The distance came to 26 miles 385 yards, which is 42.195 km. A widely told detail is that the start let the royal children watch from the nursery.\n\nThe finish of that race was high drama: the Italian leader, Dorando Pietri, fell several times, was helped across the line and was disqualified. Rematches over the following years kept the same distance, and in the 1920s it was formally adopted as the standard.",
+      "origin": "The race is called a marathon and it honours the messenger, so it seems natural that the length was measured from his run. Historians have doubts about parts of the legend itself.",
+      "instead": "If you finish a full marathon, you can tell it this way: the story comes from ancient Greece, and the extra 2.195 km can be blamed on London in 1908.",
+      "sources": [
+        {
+          "label": "World Athletics — Marathon discipline page",
+          "url": "https://www.worldathletics.org/en/disciplines/road-running/marathon"
+        },
+        {
+          "label": "IOC Olympic Studies Centre newsletter — the 1908 marathon programme",
+          "url": "https://oscnewsletter.olympics.com/article/34/hidden-treasures_lang=en.html"
+        },
+        {
+          "label": "AIMS, Hugh Jones, 2008 — Going the distance",
+          "url": "https://aims-worldrunning.org/articles/678.html"
+        }
+      ]
+    },
+    "scene": "a plain running shoe floating beside a small gold crown with red jewel",
+    "verification": "Browser 打开 World Athletics 页：\"A 40km (24.8 miles) men’s marathon featured at the first modern Olympic Games in Athens in 1896\"；\"then increased by another 385 yards to the distance we know today so children at the Royal Nursery in Windsor could watch\"；\"standardised at 26 miles 385 yards (42.195km) in 1921\"。curl 打开 OSC：\"Up until 1908, the Olympic marathon had been contested at various distances ranging from 40 to 42 kilometres\"；\"start on the East Lawn at Windsor Castle and finish in the White City Stadium directly in front of the Royal box\"，并记 Pietri 被取消成绩。AIMS：\"the distance had been based on that between Marathon and Athens, about 40km\"；385 码是体育场入口到王室包厢下终点的距离；主管机构在 16 年后才裁定（即 1924），与 WA 的 1921 不同，故正文写「1920 年代」。有人信的证据：新浪跑步文章 https://sports.sina.cn/running/2016-10-09/detail-ifxwrhpm2692864.d.html?vt=4 \"你竟然还相信这个距离是从古希腊时候的那一次就定下来的？\"。育婴室细节各家说法有出入，正文写成「流传很广的一个细节」。"
+  },
+  {
+    "id": "why-golf-18-holes",
+    "category": "why",
+    "belief": "高尔夫打 18 洞，是因为一瓶威士忌刚好能倒 18 小杯",
+    "truth": "18 这个数来自圣安德鲁斯球场 1764 年的一次并洞：22 洞改成了 18 洞。",
+    "detail": "酒瓶版本很有画面：苏格兰球手每洞喝一口，18 口喝完一瓶，球局也就结束了。能查到的记录讲的是另一回事。\n\n1764 年以前，圣安德鲁斯球场沿海岸排着 12 个洞，打出去再折返，其中 10 个洞要打两遍，一轮共 22 洞。1764 年 10 月 4 日，当地球会开会，会议记录写着：在场会员认为，把最前面四个洞并成两个，会让球场更好。因为去程和回程共用这些洞，一轮就从 22 洞变成了 18 洞。留下来的这句记录，给出的理由是让球场更好。\n\n18 洞也没有立刻通行。当时各地球场洞数五花八门，5 洞、7 洞、12 洞都有，过了大约一百年，别的球场才陆续跟进。圣安德鲁斯的球会后来就是皇家古老高尔夫球会（R&A），它的影响力帮这个数字成了标准。",
+    "origin": "威士忌故事作为高尔夫老传说一直在口头和球场趣闻里流传，数字对得上、又好笑，比一条两百多年前的会议记录好记得多。",
+    "instead": "讲给球友时可以两个都讲：酒瓶那个当笑话，1764 年并洞那个当答案。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Golf Business News —— 2014 年圣安德鲁斯 18 洞 250 周年（附 1764 年会议记录原句）",
+        "url": "https://golfbusinessnews.com/news/management-topics/st-andrews-links-celebrates-250th-anniversary-of-18-holes-at-the-old-course/"
+      },
+      {
+        "label": "Scottish Golf History —— 18 Hole Round",
+        "url": "https://www.scottishgolfhistory.org/origin-of-golf-terms/18-hole-round/"
+      },
+      {
+        "label": "Your Golf Travel —— 18 杯与 18 洞的老传说",
+        "url": "https://www.yourgolftravel.com/19th-hole/18-shots-for-18-holes/"
+      }
+    ],
+    "en": {
+      "belief": "Golf has 18 holes because a bottle of whisky pours exactly 18 shots",
+      "truth": "The number comes from a change at St Andrews in 1764, when holes were combined and a 22-hole round became 18.",
+      "detail": "The bottle story paints a great picture: a Scottish golfer takes one nip per hole, the bottle runs dry after 18, and the round is over. The records tell a different tale.\n\nBefore 1764 the St Andrews links had 12 holes strung along the coast, played out and back, with 10 of them played twice for a round of 22. On 4 October 1764 the golfing society met, and its minute records the members' opinion that it would improve the Links if the first four holes were converted into two. Because the same ground was used going out and coming in, the round dropped from 22 holes to 18. The reason given in that recorded line is the improvement of the course.\n\nNor did 18 catch on overnight. Courses then had all sorts of totals, such as 5, 7 or 12 holes, and it took about a century for others to follow. The St Andrews society later became the Royal and Ancient Golf Club, whose influence helped make the number standard.",
+      "origin": "The whisky tale has circulated for years as an old golfing legend. The numbers match and it gets a laugh, which makes it far easier to remember than a minute from more than two centuries ago.",
+      "instead": "Tell your golfing mates both: the bottle as the joke, the 1764 change as the answer.",
+      "sources": [
+        {
+          "label": "Golf Business News, 2014 — St Andrews marks 250 years of 18 holes (quotes the 1764 minute)",
+          "url": "https://golfbusinessnews.com/news/management-topics/st-andrews-links-celebrates-250th-anniversary-of-18-holes-at-the-old-course/"
+        },
+        {
+          "label": "Scottish Golf History — 18 Hole Round",
+          "url": "https://www.scottishgolfhistory.org/origin-of-golf-terms/18-hole-round/"
+        },
+        {
+          "label": "Your Golf Travel — 18 shots for 18 holes",
+          "url": "https://www.yourgolftravel.com/19th-hole/18-shots-for-18-holes/"
+        }
+      ]
+    },
+    "scene": "a white golf ball floating beside a tiny red flag on a pin",
+    "verification": "curl 打开三页（均 200）。Golf Business News：会议记录原句 \"The Captain and Gentlemen Golfers present are of the opinion that it would be for the improvement of the Links that the four first holes should be converted into two.\"；\"on October 4, 1764\"；\"from 22 to 18 holes\"。Scottish Golf History：\"12 holes by 1764 ... 10 holes were played twice ... a 'round' of 22 holes\"；\"it would be hundred years before there were eighteen holes and other courses followed suit\"，并列出 5、7 洞等球场。Your Golf Travel：\"There is an old golfing legend that claims 18 holes were chosen because ... it took exactly 18 shots to finish a fifth of scotch\"（证明传说在流传）。另读 Links Magazine，它写 1763，会议记录日期为 1764，取 1764。Golf Monthly 写成 1874 并洞，与会议记录冲突，不引。"
+  },
+  {
+    "id": "world-darwin-most-adaptable",
+    "category": "quote",
+    "belief": "「能活下来的不是最强的物种，也不是最聪明的，而是最能适应变化的。」——达尔文",
+    "truth": "达尔文从没写过这句话，它出自1963年一位美国管理学教授对达尔文思想的概括。",
+    "detail": "剑桥大学的达尔文书信项目整理过一份「达尔文没说过的话」，这句排在第一条。《物种起源》里也找不到它。\n\n目前能查到的最早源头，是路易斯安那州立大学管理学教授莱昂·麦金森（Leon C. Megginson）1963年的一篇演讲。他用自己的话转述：按照《物种起源》，存活下来的，是最能适应和应对环境变化的物种。他当时没有加引号。\n\n1964年他在一本石油管理刊物上又写了一遍，句末带了一句「达尔文在《物种起源》里这么说」。此后几十年，句子被越磨越短，引号也加上了，署名只剩达尔文。",
+    "origin": "这句话在管理学书籍和培训课里特别流行，常用来讲企业要拥抱变化。它还一度被刻在加州科学院大楼的石地板上，署名后来去掉了。",
+    "instead": "想用这个意思，可以说「管理学者麦金森这样概括达尔文」。要引达尔文本人，就从《物种起源》原书里摘句子。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "剑桥大学达尔文书信项目 —— 达尔文没说过的六句话",
+        "url": "https://www.darwinproject.ac.uk/people/about-darwin/six-things-darwin-never-said"
+      },
+      {
+        "label": "达尔文书信项目 —— 一句误引的演变",
+        "url": "https://www.darwinproject.ac.uk/people/about-darwin/six-things-darwin-never-said/evolution-misquotation"
+      },
+      {
+        "label": "Quote Investigator, 2014 —— 这句「适应变化」名言的来历",
+        "url": "https://quoteinvestigator.com/2014/05/04/adapt/"
+      }
+    ],
+    "en": {
+      "belief": "\"It is not the strongest of the species that survives, nor the most intelligent, but the one most adaptable to change.\" — Charles Darwin",
+      "truth": "Darwin never wrote it. It grew out of a 1963 summary of his ideas by an American management professor.",
+      "detail": "Cambridge's Darwin Correspondence Project keeps a list of things Darwin never said, and this one heads it. You won't find it in On the Origin of Species.\n\nThe earliest source found so far is a 1963 speech by Leon C. Megginson, a management professor at Louisiana State University. In his own words, he said that according to the Origin, the species that survives is the one best able to adapt and adjust to its changing environment. He used no quotation marks.\n\nIn 1964 he wrote it again in a petroleum management journal, adding \"so says Charles Darwin\". Over the following decades the sentence was trimmed, given quotation marks and signed with Darwin's name alone.",
+      "origin": "The line took off in business books and training courses as a lesson about embracing change. It was even set into the stone floor of the California Academy of Sciences, though the attribution has since been removed.",
+      "instead": "Say \"as the management scholar Leon Megginson summed up Darwin\". If you want Darwin himself, quote from the Origin.",
+      "sources": [
+        {
+          "label": "Darwin Correspondence Project, University of Cambridge — Six things Darwin never said",
+          "url": "https://www.darwinproject.ac.uk/people/about-darwin/six-things-darwin-never-said"
+        },
+        {
+          "label": "Darwin Correspondence Project — The evolution of a misquotation",
+          "url": "https://www.darwinproject.ac.uk/people/about-darwin/six-things-darwin-never-said/evolution-misquotation"
+        },
+        {
+          "label": "Quote Investigator, 2014 — origin of the \"adaptable to change\" line",
+          "url": "https://quoteinvestigator.com/2014/05/04/adapt/"
+        }
+      ]
+    },
+    "scene": "a finch perched on a pale fossil shell with one red feather",
+    "verification": "打开：(1) darwinproject 'six things' 页：把 “It is not the strongest of the species that survives, nor the most intelligent that survives. It is the one that is most adaptable to change.” 列为 'never flowed from his pen'。(2) evolution-misquotation 页：'the source is the writings of Leon C. Megginson … Megginson wrote in 1963: According to Darwin's Origin of Species, it is not the most intellectual of the species that survives…'，并写到加州科学院石地板 'though the original attribution to Darwin has since been removed'。(3) QI：'There is no substantive evidence that Charles Darwin said or wrote this statement'；'Megginson did not use quotation marks'；1964 Petroleum Management '…so says Charles Darwin in his “Origin of Species.”'。"
+  },
+  {
+    "id": "zh-tianxia-xingwang-gu-yanwu",
+    "category": "quote",
+    "belief": "「天下兴亡，匹夫有责。」——顾炎武原话",
+    "truth": "顾炎武写的是「保天下者，匹夫之贱与有责焉耳矣」，八个字是后人压缩成的。",
+    "detail": "这段话出自《日知录》。顾炎武先分清两件事：「有亡国，有亡天下。」改朝换代叫亡国；仁义被堵塞、人与人相残，叫亡天下。\n\n接着他说：「保国者，其君其臣，肉食者谋之。保天下者，匹夫之贱与有责焉耳矣。」在他这里，「国」指一家一姓的王朝，由君臣去操心；普通人都有份的，是守住「天下」，也就是做人的道义。\n\n清末章太炎讲到这段时认为，顾炎武说的「国」相当于一姓皇室，他说的「天下」，到了当时应当理解为国家。所以今天用这句话讲爱国，有它的来路；顾炎武落笔时，着眼点在道义风俗。",
+    "origin": "梁启超1897年为女学堂写的启事里就用过，1915年的《痛定罪言》更明确写作顾亭林（顾炎武）所说。后来大家便把这八个字当成了顾炎武的原文。",
+    "instead": "引原文可以说「保天下者，匹夫之贱与有责焉耳矣」。用八个字时，说「语本顾炎武《日知录》」就很稳妥。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "顾炎武《日知录》「正始」条（维基文库点校本）",
+        "url": "https://zh.wikisource.org/wiki/%E6%97%A5%E7%9F%A5%E9%8C%84_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B717"
+      },
+      {
+        "label": "梁启超《倡设女学堂启》，1897（维基文库）",
+        "url": "https://zh.wikisource.org/wiki/%E5%80%A1%E8%A8%AD%E5%A5%B3%E5%AD%B8%E5%A0%82%E5%95%9F"
+      },
+      {
+        "label": "梁启超《痛定罪言》，1915（维基文库）",
+        "url": "https://zh.wikisource.org/wiki/%E7%97%9B%E5%AE%9A%E7%BD%AA%E8%A8%80"
+      },
+      {
+        "label": "章太炎《革命道德说》（维基文库）",
+        "url": "https://zh.wikisource.org/wiki/%E5%A4%AA%E7%82%8E%E6%96%87%E9%8C%84%E5%88%9D%E7%B7%A8/%E9%9D%A9%E5%91%BD%E9%81%93%E5%BE%B7%E8%AA%AC"
+      }
+    ],
+    "en": {
+      "belief": "\"The rise and fall of All-under-Heaven is every commoner's duty.\" — Gu Yanwu's own words",
+      "truth": "Gu Yanwu wrote a longer sentence about protecting All-under-Heaven. The famous eight characters are a later condensation.",
+      "detail": "The passage is in Gu's Rizhilu (Record of Daily Knowledge). He first separates two things: a state can perish, and All-under-Heaven can perish. A change of ruling house is the fall of a state. When humaneness and rightness are blocked and people prey on one another, that is the fall of All-under-Heaven.\n\nHe goes on: protecting the state is for the ruler and ministers, who live on its salaries, to plan; protecting All-under-Heaven is something even the humblest person has a share in. His \"state\" means one family's dynasty. What everyone shares is the duty to keep basic morality alive.\n\nThe late Qing scholar Zhang Taiyan argued that Gu's \"state\" matched a single imperial house, and that his \"All-under-Heaven\" should, in Zhang's day, be read as the nation. So the patriotic reading has a history, while Gu's own focus was morals and social conduct.",
+      "origin": "The eight characters were already in print in the late Qing: Liang Qichao used them in an 1897 appeal for a girls' school, and in a 1915 essay he explicitly credited them to Gu. Readers came to take those eight characters as Gu's original text.",
+      "instead": "Quote the original sentence, or say the eight-character line is \"based on Gu Yanwu's Rizhilu\".",
+      "sources": [
+        {
+          "label": "Gu Yanwu, Rizhilu, entry on the Zhengshi era (Chinese Wikisource)",
+          "url": "https://zh.wikisource.org/wiki/%E6%97%A5%E7%9F%A5%E9%8C%84_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B717"
+        },
+        {
+          "label": "Liang Qichao, appeal for a girls' school, 1897 (Chinese Wikisource)",
+          "url": "https://zh.wikisource.org/wiki/%E5%80%A1%E8%A8%AD%E5%A5%B3%E5%AD%B8%E5%A0%82%E5%95%9F"
+        },
+        {
+          "label": "Liang Qichao, Tong ding zui yan, 1915 (Chinese Wikisource)",
+          "url": "https://zh.wikisource.org/wiki/%E7%97%9B%E5%AE%9A%E7%BD%AA%E8%A8%80"
+        },
+        {
+          "label": "Zhang Taiyan, On Revolutionary Morality (Chinese Wikisource)",
+          "url": "https://zh.wikisource.org/wiki/%E5%A4%AA%E7%82%8E%E6%96%87%E9%8C%84%E5%88%9D%E7%B7%A8/%E9%9D%A9%E5%91%BD%E9%81%93%E5%BE%B7%E8%AA%AC"
+        }
+      ]
+    },
+    "scene": "a plain blank thread-bound book beside an uncarved red seal stone",
+    "verification": "用 ?action=raw 打开：(1)《日知錄 (維基文庫點校本)/卷17》：'有亡國，有亡天下，亡國與亡天下奚辨？曰，易姓改號謂之亡國。仁義充塞，而至於率獸食人，人將相食，謂之亡天下。' 及 '保國者，其君其臣，肉食者謀之。保天下者，匹夫之賤與有責焉耳矣。'（《日知錄集釋/13》同文；通行本为卷十三）。(2)《倡設女學堂啟》（author=梁啟超，notes=原刊1897年《時務報》第45冊）：'天下興亡，匹夫有責。昌而明之'。(3)《痛定罪言》（梁啟超，1915-06-20）：'斯乃真顧亭林所謂“天下興亡，匹夫有責”也。' (4) 章太炎《革命道德説》：'案顧所謂保國者，今當言保一姓。其云保天下者，今當言保國。'"
+  },
+  {
+    "id": "world-edison-inspiration-second-half",
+    "category": "quote",
+    "belief": "爱迪生那句名言还有后半句：「但那1%的灵感是最重要的，甚至比99%的汗水都重要。」",
+    "truth": "爱迪生可查到的说法里没有这后半句，他留下的话一直把分量压在汗水上。",
+    "detail": "通行的前半句有可靠记录：1932年《哈泼》杂志上，曾在他实验室工作的罗萨诺夫记下他的话：「天才是百分之一的灵感，百分之九十九的汗水。」1929年他对记者讲自己的发明，说法也是一遍遍试验，归结起来是1%的灵感加99%的汗水。两处都没有接着说灵感更重要。\n\n他别的说法方向也一样。1898年一本美国杂志记他的话：「灵感就是汗水。」1910年出版的传记里，有人夸他是天才，他回答说天才就是苦干、坚持和常识。\n\n这后半句主要在中文网络流传。有网友追查过，找到的较早版本是2005年天涯论坛上的一篇转载帖，帖子指责教材删改了名言，原始出处没有给出。",
+    "origin": "「名言被课本砍掉了后半句」这种说法很有吸引力，读者会觉得自己发现了被藏起来的真相。爱迪生这句因此常和另外几句「后半句」一起打包转发。",
+    "instead": "引用时停在「百分之九十九的汗水」就好。想说灵感也重要，当作自己的看法讲出来就行。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Quote Investigator, 2012 ——「1%灵感、99%汗水」的来历",
+        "url": "https://quoteinvestigator.com/2012/12/14/genius-ratio/"
+      },
+      {
+        "label": "Wikiquote —— Thomas Edison（1929、1932年的记录）",
+        "url": "https://en.wikiquote.org/wiki/Thomas_Edison"
+      },
+      {
+        "label": "搜狐号 2017 —— 爱迪生什么时候说过1%的灵感更重要（记录流传的后半句）",
+        "url": "https://www.sohu.com/a/203020355_99933273"
+      },
+      {
+        "label": "新浪博客 —— 爱迪生名言是否有后半句的调查",
+        "url": "https://blog.sina.com.cn/s/blog_627f41230100oaot.html"
+      }
+    ],
+    "en": {
+      "belief": "Edison's line has a hidden second half: \"but that 1% inspiration matters most, more than the 99% perspiration.\"",
+      "truth": "No known record of Edison has that second half. What he did say kept putting the weight on perspiration.",
+      "detail": "The familiar half is well recorded. In Harper's in 1932, M. A. Rosanoff, who had worked in Edison's lab, quoted him: \"Genius is one per cent inspiration, ninety-nine per cent perspiration.\" In 1929 Edison described his inventing to the press the same way: trial after trial, boiling down to 1% and 99%. Neither goes on to rank inspiration higher.\n\nHis other remarks point the same way. An American magazine in 1898 quoted him: \"Inspiration is perspiration.\" In a biography published in 1910, when someone praised his genius, he replied that genius is hard work, sticking to it and common sense.\n\nThe second half circulates mainly on the Chinese internet. One person who traced it found an early version in a 2005 reposted forum thread accusing textbooks of cutting the quote, with no original source given.",
+      "origin": "The idea that schoolbooks chopped off the second half is very appealing, because it feels like uncovering something hidden. So this line often travels in bundles of \"the missing half\" of famous sayings.",
+      "instead": "Stop at \"ninety-nine per cent perspiration\". If you think inspiration matters too, say it as your own view.",
+      "sources": [
+        {
+          "label": "Quote Investigator, 2012 — the genius ratio",
+          "url": "https://quoteinvestigator.com/2012/12/14/genius-ratio/"
+        },
+        {
+          "label": "Wikiquote — Thomas Edison (1929 and 1932 records)",
+          "url": "https://en.wikiquote.org/wiki/Thomas_Edison"
+        },
+        {
+          "label": "Sohu article, 2017 (Chinese) — records the circulating second half",
+          "url": "https://www.sohu.com/a/203020355_99933273"
+        },
+        {
+          "label": "Sina blog (Chinese) — an attempt to trace the second half",
+          "url": "https://blog.sina.com.cn/s/blog_627f41230100oaot.html"
+        }
+      ]
+    },
+    "scene": "a bare light bulb with a red filament beside a clear droplet",
+    "verification": "打开：(1) QI genius-ratio：1932 Harper's Rosanoff 引 'Genius is one per cent inspiration, ninety-nine per cent perspiration.'；Ladies' Home Journal 1898 'Genius is not inspired. Inspiration is perspiration.'；1910 Dyer & Martin 'Stuff! I tell you genius is hard work, stick-to-it-iveness, and common sense.' (2) en.wikiquote raw：1929 记者会 'I make trial after trial until it comes. What it boils down to is one per cent inspiration and ninety-nine percent perspiration.'（转引自 1987 年 Newton 一书）。(3) 搜狐：'但那1%的灵感是最重要的，甚至比99%的汗水都重要。'，称其在中国疯传。(4) 新浪博客：'目前我找到的最早的来源是2005年5月15日一篇发在天涯上的文章《中国教材为什么要篡改爱迪生和爱因斯坦的名言》当然作者已经标明了是转载，但是原文地址无法找到'。结论只到'可查记录里没有'，故 limited。"
+  },
+  {
+    "id": "world-ford-faster-horses",
+    "category": "quote",
+    "belief": "「如果我当初问顾客想要什么，他们会说要一匹更快的马。」——亨利·福特",
+    "truth": "查不到福特说过这话的可靠记录，把它安到福特头上的文字要到他去世几十年后才出现。",
+    "detail": "福特1947年去世。研究名言出处的网站 Quote Investigator 查到，最早把这个意思和福特连在一起的，是1999年一本邮轮业刊物：一位邮轮设计师打比方说，假如福特去问大家要不要造汽车，人家大概会说想要更快的马。他是在推测，没有说福特讲过。\n\n直接署福特名字的最早例子，是2001年英国《Marketing Week》上的一封读者来信。2006年福特的曾孙比尔·福特也引用过，并当成曾祖父的话，依据是什么并不清楚。\n\n「靠改良马匹得不到新发明」这个比方本身出现得更早，1930年的一本生物学刊物就用过类似说法。",
+    "origin": "这句话太适合讲创新了：一位家喻户晓的汽车大王，一个生动的画面，于是在商业书、发布会和培训课里一传再传。",
+    "instead": "可以说「有句常被归给福特的话」。讨论要不要听用户意见时，拿具体案例来讲更有说服力。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Quote Investigator, 2011 ——「更快的马」的来历",
+        "url": "https://quoteinvestigator.com/2011/07/28/ford-faster-horse/"
+      },
+      {
+        "label": "Wikiquote —— Henry Ford（列在 Misattributed 栏）",
+        "url": "https://en.wikiquote.org/wiki/Henry_Ford"
+      }
+    ],
+    "en": {
+      "belief": "\"If I had asked people what they wanted, they would have said faster horses.\" — Henry Ford",
+      "truth": "There's no good evidence Ford said it. Writing that links him to the line appears decades after his death.",
+      "detail": "Ford died in 1947. According to Quote Investigator, the earliest link between the idea and Ford is from a cruise industry periodical in 1999: a ship designer supposed that if Ford had surveyed people about building a car, they would probably have asked for a faster horse. He was speculating, and did not say Ford had said it.\n\nThe first direct attribution found is a reader's letter in Britain's Marketing Week in 2001. Ford's great-grandson, Bill Ford, also used it in 2006 as his forebear's words, on what basis is unclear.\n\nThe comparison itself is older. A biology journal used a similar image about breeding faster horses in 1930.",
+      "origin": "It is a perfect innovation story: a famous carmaker and a vivid picture. So it passes from business books to product launches to training courses.",
+      "instead": "Call it \"a line often credited to Ford\". When arguing about whether to listen to users, a concrete case will persuade better.",
+      "sources": [
+        {
+          "label": "Quote Investigator, 2011 — the faster horse",
+          "url": "https://quoteinvestigator.com/2011/07/28/ford-faster-horse/"
+        },
+        {
+          "label": "Wikiquote — Henry Ford (listed under Misattributed)",
+          "url": "https://en.wikiquote.org/wiki/Henry_Ford"
+        }
+      ]
+    },
+    "scene": "a wooden toy horse beside a plain spoked wheel with red hub",
+    "verification": "打开 QI ford-faster-horse：'The earliest linkage known to QI … appeared in “The Cruise Industry News Quarterly” in 1999. John McNeece … speculated'；'The earliest ascription to Ford that QI has located appeared in a letter sent to … Marketing Week in 2001'；'Henry Ford died in 1947'；2006 William Clay Ford Jr.；1930 Quarterly Review of Biology 'nor did breeding faster horses bring us the steam locomotive'；结论 'QI has not yet located compelling evidence that Henry Ford is responsible'。en.wikiquote Henry_Ford（?action=raw）的 Misattributed 栏列有 'If I had asked people what they wanted, they would have said faster horses.'。属查无出处，故 limited。"
+  },
+  {
+    "id": "world-franklin-tell-me-involve-me",
+    "category": "quote",
+    "belief": "「告诉我，我会忘记；教给我，我会记住；让我参与，我才能学会。」——富兰克林",
+    "truth": "没有可靠证据说明富兰克林说过这话，意思相近的文字在两千多年前的《荀子》里就有。",
+    "detail": "这句英文常署富兰克林，也有人署孔子。Quote Investigator 的结论是：找不到富兰克林写过它的实据，到1980年代，它已经挂在富兰克林名下。\n\n目前查到的最早近似文字在《荀子·儒效》：「不闻不若闻之，闻之不若见之，见之不若知之，知之不若行之，学至于行之而止矣。」意思是听到胜过没听到，看见胜过听到，懂得胜过看见，做到胜过懂得，学到能实行才算到头。\n\n两者并不是逐字对应。荀子讲的是修身求道要落到行动上，现代这三句讲教学要让人动手参与。Quote Investigator 认为荀子这段很可能是后来各种版本的种子。",
+    "origin": "20世纪中叶起，英语世界里流传着几种「中国谚语」版本：听过就忘，看过记得，做过才懂。句子几经改写，后来换上了富兰克林的名字，又随教学和培训材料传回中文世界。",
+    "instead": "讲「做中学」时，直接引《荀子》原句最稳：「闻之不若见之，见之不若知之，知之不若行之。」要用三句版，就说「一句流行的教育格言」。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Quote Investigator, 2019 ——「告诉我，我会忘记」的来历",
+        "url": "https://quoteinvestigator.com/2019/02/27/tell/"
+      },
+      {
+        "label": "《荀子·儒效》（维基文库）",
+        "url": "https://zh.wikisource.org/wiki/%E8%8D%80%E5%AD%90/%E5%84%92%E6%95%88%E7%AF%87"
+      }
+    ],
+    "en": {
+      "belief": "\"Tell me and I forget, teach me and I remember, involve me and I learn.\" — Benjamin Franklin",
+      "truth": "There's no solid evidence Franklin said it. A related passage appears in the Chinese philosopher Xunzi over two thousand years ago.",
+      "detail": "The line is usually credited to Franklin, sometimes to Confucius. Quote Investigator found no substantive evidence that Franklin wrote it. The attribution to him shows up by the 1980s.\n\nThe earliest partial match known is in Xunzi, a Confucian text from the third century BCE: not hearing is not as good as hearing, hearing is not as good as seeing, seeing is not as good as knowing, knowing is not as good as doing; learning reaches its goal in doing.\n\nThe match isn't word for word. Xunzi was writing about putting the Confucian way into practice, while the modern three-liner is about hands-on teaching. Quote Investigator thinks the Chinese passage probably seeded the later variants.",
+      "origin": "From the mid-twentieth century, English writers passed around \"Chinese proverb\" versions: I hear and forget, I see and remember, I do and understand. After many rewrites it picked up Franklin's name and travelled on through teaching and training materials.",
+      "instead": "For learning by doing, quote Xunzi directly. For the three-line version, call it a popular teaching maxim.",
+      "sources": [
+        {
+          "label": "Quote Investigator, 2019 — Tell me and I forget",
+          "url": "https://quoteinvestigator.com/2019/02/27/tell/"
+        },
+        {
+          "label": "Xunzi, chapter 8, The Achievements of the Ru (Chinese Wikisource)",
+          "url": "https://zh.wikisource.org/wiki/%E8%8D%80%E5%AD%90/%E5%84%92%E6%95%88%E7%AF%87"
+        }
+      ]
+    },
+    "scene": "a bamboo scroll, a paper kite and a small red spool of string",
+    "verification": "打开：(1) QI tell：'There is no substantive evidence that Benjamin Franklin crafted this expression. The earliest partial match known to QI occurred in the writings of Xunzi'；'This passage from Xunzi clearly differed from the statement under examination, yet QI believes that the Chinese saying acted as the seed'；'By the 1980s … Benjamin Franklin was incorrectly receiving credit'。(2) 维基文库原文：'不聞不若聞之，聞之不若見之，見之不若知之，知之不若行之，學至於行之而止矣。' 另看 en.wikiquote Benjamin Franklin raw：'There is no evidence that Franklin said this.'"
+  },
+  {
+    "id": "raw-chicken-washing",
+    "category": "eat",
+    "belief": "生鸡肉下锅前要先洗一洗才干净",
+    "truth": "生鸡肉不用洗。水一冲，细菌会跟着水花溅开；把肉彻底煮熟才能杀死它们。",
+    "detail": "生鸡肉上可能带有弯曲菌、沙门氏菌等致病菌。美国疾控中心的说法很直接：生鸡肉可以直接下锅，不需要先洗。英国食品标准局提醒，清洗生鸡肉会把弯曲菌溅到手上、台面、衣服和厨具上，而这种菌只要很少的数量就能让人生病。\n\n洗完把水槽擦一遍，也未必就干净了。美国疾控中心引用美国农业部的一项研究：洗过鸡肉又清洁了水槽的人里，每 7 个就有 1 个水槽里仍然有细菌。荷兰国家公共卫生与环境研究所 2008 年的实验也发现，家常的洗手、洗砧板方式一般挡不住弯曲菌从生鸡肉转移到沙拉里。\n\n真正起作用的是加热。高温能把这些细菌杀死，清水做不到。",
+    "origin": "洗菜、淘米、洗肉，是很多家庭下锅前的习惯动作。肉表面的血水和黏液看着不清爽，冲一冲感觉放心，可细菌用肉眼看不见，水冲过之后去了哪里也看不见。",
+    "instead": "生鸡肉从包装里拿出来直接下锅。碰过生肉的手、刀和砧板用热水加清洁剂洗干净，生熟分开。鸡肉要热透：最厚处切开没有粉红色、肉汁清亮；有食物温度计的话，中心达到 74°C。实在想洗，就把水开小、减少飞溅，洗完马上清洁并消毒水槽和周围。",
+    "stakes": "risky",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国疾控中心 (CDC) —— 鸡肉与食物中毒",
+        "url": "https://www.cdc.gov/food-safety/foods/chicken.html"
+      },
+      {
+        "label": "英国食品标准局 (FSA) —— Campylobacter",
+        "url": "https://www.gov.uk/government/publications/campylobacter/campylobacter"
+      },
+      {
+        "label": "de Jong 等, Journal of Applied Microbiology 2008 —— 厨房里的交叉污染",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18341559/"
+      }
+    ],
+    "en": {
+      "belief": "You should rinse raw chicken before cooking to get it clean",
+      "truth": "Raw chicken doesn't need washing. Rinsing can splash germs around; thorough cooking is what kills them.",
+      "detail": "Raw chicken can carry Campylobacter, Salmonella and other germs. The US Centers for Disease Control and Prevention puts it plainly: it is ready to cook and doesn't need to be washed first. The UK Food Standards Agency warns that washing can splash Campylobacter onto hands, work surfaces, clothing and cooking equipment, and that only a small number of these bacteria can make someone ill.\n\nCleaning the sink afterwards doesn't always finish the job. The CDC cites a US Department of Agriculture study in which 1 in 7 people who cleaned their sink after washing chicken still had germs in it. A 2008 experiment by the Dutch public health institute (RIVM) also found that ordinary home-style washing of hands and chopping boards generally did not stop Campylobacter moving from raw chicken into a salad.\n\nHeat does the real work. Cooking kills these bacteria; a rinse under the tap does not.",
+      "origin": "Washing things before cooking is a deeply ingrained kitchen habit. The liquid on the surface of meat looks unappealing, and a rinse feels reassuring. The bacteria are invisible, and so is where the splashes carry them.",
+      "instead": "Take the chicken from the pack straight to the pan or tray. Wash hands, knives and boards with hot soapy water and keep raw and ready-to-eat food apart. Cook until no pink remains at the thickest part and the juices run clear, or to 74°C at the centre if you have a food thermometer. If you still choose to rinse it, run the water gently, then clean and sanitise the sink and surrounds at once.",
+      "sources": [
+        {
+          "label": "US CDC — Chicken and Food Poisoning",
+          "url": "https://www.cdc.gov/food-safety/foods/chicken.html"
+        },
+        {
+          "label": "UK Food Standards Agency — Campylobacter",
+          "url": "https://www.gov.uk/government/publications/campylobacter/campylobacter"
+        },
+        {
+          "label": "de Jong et al., Journal of Applied Microbiology 2008 — cross-contamination in the kitchen",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18341559/"
+        }
+      ]
+    },
+    "scene": "one pale raw chicken drumstick, splashing water droplets and a tiny red chilli",
+    "verification": "1) CDC chicken.html (内置浏览器打开读全文; UPDATED April 29, 2024): \"Raw chicken is ready to cook. It doesn't need to be washed first.\" / \"According to a USDA study, 1 in 7 people who cleaned their sink after washing chicken still had germs in the sink.\" / \"raw chicken can be contaminated with Campylobacter, Salmonella, or Clostridium perfringens germs\" / \"cooked to a safe internal temperature of 165°F\" / \"If you choose to wash chicken... Run the water gently over the chicken to reduce splashing.\" 2) gov.uk campylobacter HTML (curl): \"washing raw chicken can spread campylobacter by splashing it onto hands, work surfaces, clothing and cooking equipment. Campylobacter has a low infective dose\" / \"never wash chicken/poultry\" / \"none of the meat is pink...\" / \"any juices run clear\". 3) PubMed 18341559 (efetch, 无 Update in): \"generally was not prevented using consumer-style cleaning methods for hands and cutting board\"。USDA/FSIS 原页 403，未打开，数字只按 CDC 转述引用。"
+  },
+  {
+    "id": "handwashing-hot-water",
+    "category": "life",
+    "belief": "洗手要用热水，才能把细菌洗掉",
+    "truth": "冷水和温水洗掉的细菌一样多。起作用的是肥皂、搓洗和流水冲净。",
+    "detail": "美国疾控中心的常见问题里写得很清楚：冷水温水随你喜欢，两者从手上去掉的细菌数量相同。水本身一般杀不了菌，要热到能杀菌，手早就烫伤了。水温偏高反而更容易刺激皮肤，也更费能源。\n\n实验结果也一致。美国罗格斯大学 2017 年让 20 名志愿者先在手上沾上一种不致病的大肠杆菌再洗手，15°C 到 38°C 的水温对去菌效果没有显著影响。这项研究规模不大，部分作者来自洗手液厂商 GOJO，结论与疾控中心的说法方向一致。",
+    "origin": "热水能烫碗、煮沸能消毒，很容易让人以为洗手也是越热越好。不少政府和健康机构的宣传材料也长期建议用温水或热水。2013 年一项对 510 名美国成年人的调查里，大约 69% 的人认为水温高一些洗得更干净。",
+    "instead": "挑一个自己舒服的水温。打湿双手，抹上肥皂，手心、手背、指缝、指甲缝都搓到，至少 20 秒，再用流水冲净、擦干。冬天嫌冷可以用温水，图的是舒服，好让自己愿意多搓一会儿。",
+    "stakes": "wasteful",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国疾控中心 (CDC) —— 手卫生常见问题",
+        "url": "https://www.cdc.gov/clean-hands/faq/index.html"
+      },
+      {
+        "label": "美国疾控中心 (CDC) —— 手部清洁：事实与数据",
+        "url": "https://www.cdc.gov/clean-hands/data-research/facts-stats/index.html"
+      },
+      {
+        "label": "Jensen 等, Journal of Food Protection 2017 —— 水温、皂量、搓洗时间与去菌效果",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28504614/"
+      },
+      {
+        "label": "Carrico 等, International Journal of Consumer Studies 2013 —— 公众对洗手水温的看法",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23814480/"
+      }
+    ],
+    "en": {
+      "belief": "You need hot water to wash the germs off your hands",
+      "truth": "Cold and warm water remove the same number of germs. Soap, rubbing and rinsing do the job.",
+      "detail": "The US CDC answers this directly: use whichever temperature you prefer, because warm and cold water remove the same number of germs. Water itself doesn't usually kill germs, and water hot enough to do so would scald you. Warmer water can also irritate skin more and costs more energy.\n\nExperiments point the same way. In a 2017 Rutgers University study, 20 volunteers had a harmless strain of E. coli put on their hands before washing, and water temperatures from 15°C to 38°C made no significant difference to how much was removed. The study was small and some authors worked for GOJO, a maker of hand hygiene products; its finding matches the CDC's position.",
+      "origin": "Boiling water disinfects and hot water cuts grease on dishes, so it seems natural that hotter means cleaner hands. Many government and health bodies have also long advised warm or hot water. In a 2013 survey of 510 US adults, about 69% believed a higher temperature made handwashing more effective.",
+      "instead": "Pick a temperature that feels comfortable. Wet your hands, lather with soap, and scrub palms, backs, between the fingers and under the nails for at least 20 seconds, then rinse under running water and dry. Warm water on a cold day is fine if it keeps you scrubbing longer.",
+      "sources": [
+        {
+          "label": "US CDC — Hand Hygiene FAQs",
+          "url": "https://www.cdc.gov/clean-hands/faq/index.html"
+        },
+        {
+          "label": "US CDC — Clean Hands: Facts and Stats",
+          "url": "https://www.cdc.gov/clean-hands/data-research/facts-stats/index.html"
+        },
+        {
+          "label": "Jensen et al., Journal of Food Protection 2017 — water temperature, soap volume and lather time",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28504614/"
+        },
+        {
+          "label": "Carrico et al., International Journal of Consumer Studies 2013 — public beliefs about water temperature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23814480/"
+        }
+      ]
+    },
+    "scene": "a plain chrome tap with one tiny red dot, soap bar and bubbles",
+    "verification": "1) CDC FAQ (内置浏览器打开, 原句已逐字比对): \"Use your preferred water temperature – cold or warm – to wash your hands.\" / \"Warm and cold water remove the same number of germs from your hands.\" / \"Water itself does not usually kill germs; to kill germs, water would need to be hot enough to scald your hands.\" 2) CDC facts-stats (内置浏览器打开): \"The temperature of the water does not appear to affect germ removal; however, warmer water may cause more skin irritation and is more environmentally costly.\" 3) PMID 28504614 (efetch, 无 Update in): \"Twenty volunteers\"; \"Water temperature as high as 38°C (100°F) and as low as 15°C (60°F) did not have a significant effect\"; 作者单位 GOJO Industries。4) PMID 23814480 (efetch): \"survey of 510 adults\"; \"Roughly 69% of the sample believed that elevated temperatures improve handwashing efficacy\"; \"Multiple government and health organizations recommend the use of warm or hot water\"。"
+  },
+  {
+    "id": "rinse-after-brushing",
+    "category": "life",
+    "belief": "刷完牙要多漱几口，把牙膏漱干净",
+    "truth": "把多余的牙膏吐掉就好，别马上用清水漱口，让含氟牙膏在牙上多留一会儿。",
+    "detail": "英国国民保健署（NHS）的建议是：刷完吐掉多余的牙膏，不要紧接着漱口，因为清水会冲走残留牙膏里浓度较高的氟，削弱防蛀效果。英国官方的口腔预防指南强调要让氟留在嘴里、别被冲掉，并明确建议儿童只吐不漱。\n\n证据的分量要说清楚。指南的措辞是，用含氟量较高的牙膏、每天刷两次、刷后不漱口这一组习惯，看起来与青少年蛀牙增长较少有关。其中一项常被引用的研究跟踪了 3005 名苏格兰学童三年，用杯子漱口的孩子新增蛀牙较多；这是对习惯的观察，研究者来自牙膏生产商联合利华。另有两项为期两年的随机试验（分别在沙特成年人和瑞典研究团队的矫牙患者中做），把不漱口和其他几个步骤打包在一起，蛀牙更少，但分不出其中多少归功于不漱口。\n\n2026 年泰国一项 18 名 6 岁儿童的交叉试验发现，不漱口时口腔里的氟起初明显更高，从第 5 分钟起两种做法就差不多了，同时不漱口的孩子吞进的氟略多一些。所以这条建议有道理、成本几乎为零，单独能少蛀多少牙还没有很硬的数据。",
+    "origin": "漱口漱到没有泡沫、嘴里清清爽爽，才像是“洗干净了”。很多人从小就是一手牙刷一手漱口杯这样学的，衣服要漂净、碗要冲净，牙齿似乎也该如此。",
+    "instead": "每天两次、每次约两分钟，用含氟牙膏；刷完吐掉泡沫，不接着漱。想用漱口水，换个时间用，例如午饭后。小孩子牙膏用量要少（3 岁以下薄薄一层，3 到 6 岁豌豆大小），由大人看着，教他们吐出来、不要吞。",
+    "stakes": "wasteful",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "英国 NHS —— 如何保持牙齿清洁",
+        "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/"
+      },
+      {
+        "label": "英国政府《改善口腔健康》指南第 9 章 —— 氟化物",
+        "url": "https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention/chapter-9-fluoride"
+      },
+      {
+        "label": "Chesters 等, Caries Research 1992 —— 青少年口腔护理习惯与龋齿",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1423447/"
+      },
+      {
+        "label": "Sitthisettapong 等, International Journal of Paediatric Dentistry 2026 —— 漱口与不漱口的唾液氟浓度",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42104582/"
+      },
+      {
+        "label": "Sonbul 等, Community Dental Health 2011 —— 改良含氟牙膏用法的 2 年试验",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22320068/"
+      },
+      {
+        "label": "Al Mulla 等, Am J Orthod Dentofacial Orthop 2010 —— 矫牙患者的 2 年试验",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20816297/"
+      }
+    ],
+    "en": {
+      "belief": "After brushing, rinse well until all the toothpaste is gone",
+      "truth": "Spit out the extra toothpaste and skip the water rinse, so the fluoride stays on your teeth longer.",
+      "detail": "The UK's National Health Service advises spitting out excess toothpaste and not rinsing straight afterwards, because water washes away the concentrated fluoride left behind and reduces its protective effect. The UK government's oral health toolkit likewise stresses keeping fluoride in the mouth without rinsing it away, and tells children to spit and not rinse.\n\nThe strength of the evidence matters here. The toolkit says that a combination of habits — higher-fluoride paste, brushing twice a day and not rinsing — appears to be associated with less new decay in teenagers. One often-cited study followed 3,005 Scottish schoolchildren for three years and found more new cavities in those who rinsed with a cup of water. That was an observation of habits, and it was run by researchers at Unilever, a toothpaste maker. Two two-year randomised trials (in Saudi adults, and in orthodontic patients studied by a Swedish group) found fewer cavities with a package of steps that included not rinsing, although they cannot show how much of that came from skipping the rinse.\n\nA 2026 crossover trial in 18 Thai six-year-olds found fluoride in saliva was much higher at first without rinsing, but similar either way from five minutes on, and the children swallowed slightly more fluoride when they didn't rinse. The advice is sensible and costs almost nothing; how many cavities it prevents on its own is still not firmly established.",
+      "origin": "A mouth free of foam feels properly clean. Many of us learned to brush with a rinsing cup in the other hand, and since clothes and dishes get rinsed until clear, teeth seem to deserve the same.",
+      "instead": "Brush twice a day for about two minutes with fluoride toothpaste, spit, and don't rinse. If you use mouthwash, use it at another time, such as after lunch. Young children need only a little paste (a smear under 3, pea-sized from 3 to 6), with an adult watching and teaching them to spit it out.",
+      "sources": [
+        {
+          "label": "NHS — How to keep your teeth clean",
+          "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/"
+        },
+        {
+          "label": "UK Government, Delivering Better Oral Health, chapter 9 — Fluoride",
+          "url": "https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention/chapter-9-fluoride"
+        },
+        {
+          "label": "Chesters et al., Caries Research 1992 — oral care habits and caries in adolescents",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1423447/"
+        },
+        {
+          "label": "Sitthisettapong et al., International Journal of Paediatric Dentistry 2026 — salivary fluoride with and without rinsing",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42104582/"
+        },
+        {
+          "label": "Sonbul et al., Community Dental Health 2011 — two-year trial of a modified fluoride toothpaste technique",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22320068/"
+        },
+        {
+          "label": "Al Mulla et al., Am J Orthod Dentofacial Orthop 2010 — two-year trial in orthodontic patients",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20816297/"
+        }
+      ]
+    },
+    "scene": "a toothbrush with a small red tip and a pea of toothpaste",
+    "verification": "1) NHS 页 (curl, reviewed 30 June 2025): \"Don't rinse your mouth immediately after brushing, as it'll wash away the concentrated fluoride in the remaining toothpaste.\" / \"Rinsing dilutes it and reduces its preventative effects.\" / 漱口水: \"Choose a different time to use mouthwash, such as after lunch.\" 儿童牙膏用量同页。 2) gov.uk ch.9 (curl): \"avoiding rinsing after brushing appears to be associated with reducing the dental caries increment in adolescents\" / \"adults should be encouraged to spit out excess toothpaste and avoid rinsing\"；ch.8 (curl): 儿童 \"spit out excess toothpaste, and not to rinse with water after brushing\"。 3) PMID 1423447 (efetch, 无 Update in): 3,005 schoolchildren, 3-year; \"Subjects using beakers had consistently higher increments\"; 单位 Unilever Dental Research。4) PMID 42104582 (efetch, 2026, 无 Update in): 18 名 6 岁儿童; \"comparable between rinsing methods from 5 min onward\"; intake 0.216 vs 0.176 mgF。5) PMID 22320068 (efetch, 无 Update in): 沙特成人, \"preventive fraction of 44%\"，打包做法含 no post-brushing water rinsing。6) PMID 20816297 (efetch, 无 Update in): 100 名矫牙患者, 打包做法 (MFTT), 新龋减少。ch.9 另有 \"ensure that fluoride stays in the oral cavity and is not rinsed away\"；成人 spit/avoid rinsing 那句位于处方高氟牙膏一节，正文未当作一般成人建议引用。confidence 定 limited。"
+  },
+  {
+    "id": "swim-after-eating",
+    "category": "move",
+    "belief": "刚吃完饭不能下水游泳，会抽筋溺水",
+    "truth": "没有有力证据支持“饭后要等很久才能下水”。吃撑了猛游可能不舒服，溺水更该防的是酒和不会游。",
+    "detail": "哈佛健康出版社 2023 年的文章说，医学文献里找不到有力证据支持饭后长时间等待，不过也没有研究明确推翻它。就算因为刚吃完而出事，也很罕见。\n\n担心是有来由的：饭后血液会更多流向肠胃，剧烈运动时可能出现岔气一类的腹痛，潜水等动作还可能引起反酸、呕吐。澳大利亚格里菲斯大学的 Milburn 教授认为，人体的血量足够同时照应消化和四肢；他在 2012 年指出，澳大利亚救生协会近几年的溺水报告里没有提到因进食导致的死亡。\n\n也要留余地：溺水记录里通常没有写明最后一餐是什么时候吃的，所以只能说没看到风险的证据，还不能说已经证明完全没有风险。",
+    "origin": "常见的解释听上去很顺：刚吃完饭，血液都跑去胃里消化了，手脚供血不足就会抽筋，在水里一抽筋就危险。家长让孩子饭后等半小时、一小时再下水，也就一代代传了下来。",
+    "instead": "小吃一点就下水，一般不用掐着表。大餐之后想游得猛，歇一会儿会舒服些；游的时候肚子疼、抽筋或特别乏力，就先上岸。更要紧的几件事：喝了酒别下水，不会游的人穿好救生衣，在有人看护的地方游，孩子下水大人眼睛别离开。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "哈佛健康出版社 (Harvard Health) —— 吃东西与游泳的真相 2023",
+        "url": "https://www.harvardhealth.org/column/the-truth-about-eating-and-swimming"
+      },
+      {
+        "label": "Peter Milburn, The Conversation 2012 —— 饭后要等 30 分钟才能游泳吗",
+        "url": "https://theconversation.com/mondays-medical-myth-wait-30-minutes-after-eating-before-you-swim-10653"
+      }
+    ],
+    "en": {
+      "belief": "Don't swim straight after eating — you'll cramp and drown",
+      "truth": "There's no compelling evidence for a long wait. A big meal can make hard swimming uncomfortable; alcohol and weak swimming skills matter far more.",
+      "detail": "A 2023 Harvard Health column says research gives no compelling support for a long wait after eating, although no study clearly refutes the advice either. If people have got into trouble because they didn't wait long enough, it is rare.\n\nThe worry has a basis: after a meal more blood flows to the gut, so hard exercise may bring on a stitch, and movements such as diving may cause reflux or vomiting. Professor Peter Milburn of Griffith University argues that we have enough blood to supply digestion and limbs at once, and noted in 2012 that several years of Royal Life Saving drowning reports in Australia mentioned no deaths linked to eating.\n\nOne caution: drowning records usually don't document the last meal. So the fair statement is that no evidence of the danger has been found, which falls short of proof that there is none.",
+      "origin": "The usual explanation sounds tidy: blood rushes to the stomach to digest the meal, the limbs run short, they cramp, and a cramp in the water is dangerous. Parents have long told children to wait half an hour or an hour.",
+      "instead": "After a snack there's no need to watch the clock. After a big meal, waiting a while before swimming hard will feel better, and if you get pain, cramp or unusual fatigue, get out. The bigger safeguards: no alcohol before swimming, lifejackets for weak swimmers, swim where someone is watching, and never take your eyes off children in the water.",
+      "sources": [
+        {
+          "label": "Harvard Health — The truth about eating and swimming, 2023",
+          "url": "https://www.harvardhealth.org/column/the-truth-about-eating-and-swimming"
+        },
+        {
+          "label": "Peter Milburn, The Conversation 2012 — Wait 30 minutes after eating before you swim",
+          "url": "https://theconversation.com/mondays-medical-myth-wait-30-minutes-after-eating-before-you-swim-10653"
+        }
+      ]
+    },
+    "scene": "floating swim goggles, a plain bread roll and one tiny red cherry",
+    "verification": "1) Harvard Health (curl, Shmerling, May 4, 2023): \"research provides no compelling support for a prolonged waiting period before swimming after eating. On the other hand, no studies clearly refute the recommendation either.\" / \"if drownings or near-drownings have occurred because a person did not wait long enough after eating, these events are rare.\" / \"documentation of the specifics of recent meals ... is simply unavailable\"。2) The Conversation (curl, 19 Nov 2012, Peter Milburn): \"we have enough blood to keep all our body parts functioning after a big meal\" / \"Royal Lifesaving Association's Australian reports on drowning over the past few years gives no mention of lives being lost after eating\" / \"unlikely to put you at greater risk of drowning\"。美国红十字会 2011 年综述 (IJARE 5(4):12) 全文与官网文章均 403，只在搜索摘要里见过，未引用。"
+  }
+]
