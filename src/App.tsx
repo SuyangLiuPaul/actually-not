@@ -1,6 +1,7 @@
 import { Subscribe } from './components/Subscribe'
 import { WhereToWatch } from './components/WhereToWatch'
 import { GetTheApp } from './components/GetTheApp'
+import { LittleDepot } from './components/LittleDepot'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { CATEGORIES, type CategoryId, type Stakes } from './types'
 import {
@@ -570,6 +571,7 @@ export default function App() {
           <Subscribe locale={locale} />
           <WhereToWatch locale={locale} />
           <GetTheApp locale={locale} />
+          {!aboutOpen && <LittleDepot locale={locale} />}
           <p className="max-w-[62ch]">
             <strong style={{ color: 'var(--ink-soft)' }}>{t.footerAboutTitle}</strong>
             {t.footerAbout}
