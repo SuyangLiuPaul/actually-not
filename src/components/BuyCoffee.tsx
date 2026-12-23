@@ -3,10 +3,10 @@ import type { Locale } from '../i18n'
 /**
  * 「请我们喝杯咖啡」（Paul 2026-12-23）：只放网站页脚和关于页的一行文字链接，不弹窗、不放按钮图。
  * App 和视频简介里都不放。App 用的是 NativeApp，不会渲染这里。
- * 收款（Stripe）接通之前，页面上付不了款，所以先不显示：接通并亲眼看到付款框后，把 COFFEE_LIVE 改成 true。
+ * 2026-12-23 收款（Stripe）已接通，付款框亲眼确认过。要临时收起链接，把 COFFEE_LIVE 改成 false。
  */
 export const COFFEE_URL = 'https://buymeacoffee.com/notsofastshow'
-export const COFFEE_LIVE: boolean = false
+export const COFFEE_LIVE: boolean = true
 
 const COPY = {
   zh: {
