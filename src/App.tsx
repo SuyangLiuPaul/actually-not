@@ -2,6 +2,7 @@ import { Subscribe } from './components/Subscribe'
 import { WhereToWatch } from './components/WhereToWatch'
 import { GetTheApp } from './components/GetTheApp'
 import { LittleDepot } from './components/LittleDepot'
+import { BuyCoffee } from './components/BuyCoffee'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { CATEGORIES, type CategoryId, type Stakes } from './types'
 import {
@@ -584,6 +585,7 @@ export default function App() {
             <strong style={{ color: 'var(--ink-soft)' }}>{t.disclaimerTitle}</strong>
             {t.disclaimer}
           </p>
+          {!aboutOpen && <BuyCoffee locale={locale} />}
           <p className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-1">
             <span>{t.footerCorrection}</span>
             <a

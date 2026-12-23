@@ -2,6 +2,7 @@ import type { Locale } from '../i18n'
 import { CONTACT_EMAIL, STRINGS } from '../i18n'
 import { GetTheApp } from './GetTheApp'
 import { LittleDepot } from './LittleDepot'
+import { BuyCoffee } from './BuyCoffee'
 
 /** 信封图标（内联 SVG，不引入图标库）。跟随当前文字颜色。 */
 export function MailIcon({ size = 15 }: { size?: number }) {
@@ -154,6 +155,8 @@ export function About({ locale, onBack }: { locale: Locale; onBack: () => void }
         </p>
         <MailLink className="text-[15px]" />
       </section>
+
+      <BuyCoffee locale={locale} className="mt-6 text-[15px] leading-[1.9]" />
     </article>
   )
 }
