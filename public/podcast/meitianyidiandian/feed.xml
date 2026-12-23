@@ -7,7 +7,7 @@
 <description>每天一点点，世界不遥远。周一到周五，每天早上一期：几分钟聊聊科技、生活和身边的好消息，查一个正在流传的说法，最后送你一个冷知识。周五晚上再加一期「先别急着信」：挑一个流行说法，对着证据从头查一遍。信不信，查过再说。</description>
 <language>zh-cn</language>
 <copyright>© 2026 先别急着信</copyright>
-<lastBuildDate>Wed, 23 Dec 2026 11:38:00 +1100</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 05:00:00 +1100</lastBuildDate>
 <itunes:author>先别急着信</itunes:author>
 <itunes:summary>每天一点点，世界不遥远。周一到周五，每天早上一期：几分钟聊聊科技、生活和身边的好消息，查一个正在流传的说法，最后送你一个冷知识。周五晚上再加一期「先别急着信」：挑一个流行说法，对着证据从头查一遍。信不信，查过再说。</itunes:summary>
 <itunes:subtitle>每天一点点，世界不遥远。</itunes:subtitle>
@@ -23,6 +23,123 @@
 <itunes:type>episodic</itunes:type>
 <podcast:guid>bb04d56e-8ce1-52ad-a864-b9699ceff3b6</podcast:guid>
 <podcast:locked>no</podcast:locked>
+<item>
+  <title>旅行者1号又开口了，帮忙的是45年前的文档｜每天一点点</title>
+  <description>&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-24/01.jpg&quot; alt=&quot;图1&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;每天一点点，世界不遥远。这一期：一九七七年出发的旅行者1号，停了一个多月之后重新开始往地球传科学数据，帮工程师找到办法的是四十五年前一次类似故障留下的文档；青岛胶州湾海平面下一百零七米，中间那条「探路」的服务隧道贯通了；杭州一台口径八十厘米的望远镜启用，面向中小学生免费开放；克林特·伊斯特伍德去世，九十六岁；温州博物馆留着的那个空展位，被一位「零零后」藏家补上了。再看一条很多人这两天在问的事：充电宝还能不能带上飞机——那份规定目前还是征求意见稿，日期那一栏写的是「某月某日」。最后一条冷知识：一八八二年，有人在自家圣诞树上挂了八十个灯泡，那棵树还会转。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-24/02.jpg&quot; alt=&quot;图2&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-24/03.jpg&quot; alt=&quot;图3&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;旅行者1号又开口了（NASA Voyager 任务博客 12 月 22 日）：“For the first time in more than a month, NASA’s Voyager 1 is returning science data to ground controllers on Earth. The mission team commanded the spacecraft to begin transmitting data from its science instruments on Dec. 17, and the first of that data reached NASA’s Deep Space Network on Dec. 19.” 11 月 14 日科学与工程数据中断，但载波信号仍在；“Engineering data, or telemetry, resumed on Dec. 8, after the team restored the normal settings in the flight data subsystem, the onboard computer that packages the spacecraft’s data for transmission. Documentation from a similar episode 45 years ago helped guide the fix.” 又：“Voyager 1 sent full memory readouts from two of its three onboard computers … A readout from the third computer, the computer command subsystem, will follow.” “engineers expect the clock in the computer command subsystem to be out of sync with the flight data subsystem, but a fix is planned for early 2027.” 一光日 = “about 16.1 billion miles, or 25.9 billion kilometers”。&lt;/p&gt;
+&lt;p&gt;口径提醒：四十五年前那份文档是「helped guide the fix」，帮着找到办法，不是照它修好的；时钟不同步是「expect」（预计），修复「planned for early 2027」。本期没有说它已经完全修好。第 4 期（12 月 3 日）冷知识讲过「一光日」，本期只作一句回扣。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-24/04.jpg&quot; alt=&quot;图4&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;海平面下 107 米，服务隧道贯通（科技日报 12 月 23 日 12:37；中新网同日 13:57）：「12月23日，在胶州湾海平面下107米深处，随着西岸钻爆段与东岸盾构段在海底精准对接……作为全线“探路通道”的服务隧道顺利贯通，为主线隧道全面贯通奠定了坚实基础。」「其主线全长17.48公里，其中主隧道长14.37公里（海域段9.95公里）」「最深处位于海平面下115米，且项目需穿过22条断层破碎带。」「作为整条隧道施工期的“先行通道”，服务隧道宽8.7米、高8.6米，承担超前地质探察、通风、排水、出渣和物料运输任务，相当于为主线隧道“探路”。」中新网补充：「由5855米盾构段和4626米钻爆段组成。」&lt;/p&gt;
+&lt;p&gt;口径提醒：贯通的只是中间那条服务隧道，主线没有贯通，更没有通车。107 米是这次对接的深度，115 米是全线最深处，两个数不能混。两家写法不同：一家写「建设规模最大、长度最长、综合难度最高」，另一家写「规模较大、综合难度较高」——节目按后一种稳的写法，没有说「最」。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-24/05.jpg&quot; alt=&quot;图5&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;80 厘米望远镜，向中小学生免费开放（中新网 12 月 23 日 09:23）：「12月22日晚，西湖大学天文台在浙江杭州正式启用。圆顶之下，是一台口径80厘米的反射式光学望远镜。该天文台将成为浙江省内望远镜口径最大的高校天文台。」西湖大学理学院天文系助理教授孙凤梧：「望远镜口径越大，聚光能力越强，有助于我们在城市灯光和有限观测条件下观测到更暗、更远的天体，并实现更精细的测量。」「这台设备今后主要承担教学功能」「面向社会公众尤其是中小学生免费开放」。&lt;/p&gt;
+&lt;p&gt;口径提醒：事件发生在 12 月 22 日（冬至）晚上，稿子是 23 日的。「最大」限定在浙江省内的高校天文台，原文写的是「将成为」。原页没有写预约办法或开放时间，节目里也没有加。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-24/06.jpg&quot; alt=&quot;图6&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;克林特·伊斯特伍德去世，96 岁（ABC News 12 月 23 日；去世日期另据中新网引 CNN 等美媒 12 月 23 日 10:56「当地时间22日」，BBC、澎湃、新浪同日报道一致）：“Clint Eastwood, the US actor and director known for tackling genres with versatility and balance, has died aged 96.” “His death was confirmed by family spokesperson Susie Arons. She said he died of ‘natural causes’ on his ranch in Carmel, California…” “Emerging as a star of the western film genre as the Man With No Name in Sergio Leone’s hit movies, then building his name as an embattled cop in the Dirty Harry films, Eastwood’s later career would lean into directing, with him helming 40 films.” “Eastwood won his first Oscar at 62 for revisionist western Unforgiven (1992), before scoring another best director/picture win with 2004 boxing drama Million Dollar Baby.”&lt;/p&gt;
+&lt;p&gt;口径提醒：ABC 那一页只有发布日期、没有写去世日期，去世日期取自中新网引 CNN 等美媒的「当地时间22日」（https://www.chinanews.com.cn/gj/2026/12-23/10753357.shtml ），口播说的是「当地时间十二月二十二号」。死因「自然原因」是家属发言人的说法，节目里保留了归属。颁奖礼在影片次年举行，口播只说「六十二岁那年」。节目没有讲他的政治活动，也没有讲任何一部作品引起过的争论。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-24/07.jpg&quot; alt=&quot;图7&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-24/08.jpg&quot; alt=&quot;图8&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;「我们没有，您有吗？」空展位补上了（中新网述评 12 月 23 日 09:25）：「一句“我们没有，您有吗？欢迎捐赠”，让温州博物馆“永兴当簿——大宋钱币体验展”意外走红。」「这场全网关注的“寻币计划”迎来新进展——近日，一枚靖康通宝完成鉴定与入馆流程，正式进驻此前空置的展位。」「彼时，策展团队梳理展品时，宋钱序列基本齐备，唯独缺少靖康通宝、靖康元宝。」「网友纷纷留言调侃“已打卡，我没有”」「这枚钱币由安徽“00后”民间藏家捐赠，系楷书靖康通宝小钱」。策展人的考量：「钱币铸量少、流通范围有限，空展位本身就是一种直观的历史注解」。&lt;/p&gt;
+&lt;p&gt;口径提醒：原文只写「近日」，没有确切日期。补上的是靖康通宝一种，靖康元宝仍然空着。页内图片说明写的是「北宋靖康通宝铁钱」，与捐赠的那枚楷书小钱是否同一枚，原文没有写，所以节目里没有提材质。配图是同名钱币的示例，不是馆藏那一枚。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-24/09.jpg&quot; alt=&quot;图9&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-24/10.jpg&quot; alt=&quot;图10&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;先别急着信：还在征求意见的草案，和已经生效的规定，是两回事（经济日报／中新网 12 月 23 日 10:42）：「《中国民航局关于旅客携带充电宝乘机的规定(征求意见稿)》近期公开征求意见」；草案「禁止携带没有3C标识、3C标识不清晰、已被召回型号批次或3C认证证书全被撤销品牌的充电宝乘坐境内航班或境内始发的国际(地区)航班，且自2027年某月某日起，所有旅客携带境内购买的充电宝均须符合新国标，即《移动电源安全技术规范》(GB 47372—2026)」；并「明确充电宝在机上全程不得使用且在机上应始终关闭」「明确每名旅客携带充电宝数量不超过2个」。民航局有关负责人表示，会「广泛听取各方意见，为生产制造企业和广大旅客预留合理的过渡期」。报道写明：「在正式规定发布生效前，机场安检仍按现行规定执行。充电宝3C标识清晰、不属于被召回型号或批次、额定能量等符合现行要求，目前乘坐境内航班仍可正常随身携带。」&lt;/p&gt;
+&lt;p&gt;口径提醒：「自2027年某月某日起」是这篇报道转述草案时的写法，日期尚未确定。2025 年 6 月那次是另一份旧通知，节目里没有讲，免得两次规定混在一起。节目没有采用文中专家转述的「短路后约15秒升至400摄氏度以上」（只有一处转述、没有具体出处），也没有给任何选购建议。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-24/11.jpg&quot; alt=&quot;图11&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-24/12.jpg&quot; alt=&quot;图12&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-24/13.jpg&quot; alt=&quot;图13&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;冷知识：一八八二年的八十个灯泡（美国国会图书馆 Timeless 博客，2017 年 12 月 19 日）：“Before electric Christmas lights, families used candles to light their Christmas trees. This practice was dangerous, and led to many home fires. In 1882, Edward H. Johnson, Edison’s friend and partner, put together the very first string of electric lights meant for a Christmas tree. He hand-wired 80 red, white and blue light bulbs and wound them around his Christmas tree. Not only was the tree illuminated with electricity, but it also revolved.” 同页：“At the time, the wiring of electric lights was very expensive, requiring the services of a wireman, the equivalent of our modern-day electrician.” 以及 1903 年起开始有成套灯串出售。&lt;/p&gt;
+&lt;p&gt;口径提醒：同一页后面写的是 “Thomas Edison and Edward H. Johnson may have been the first to create electric strands of lights.”，所以节目从第一次提到起就说「很可能是最早的一串」。1903 年那家公司的名字节目里没有念。这一条只讲物品、数字和年份，不涉及节日的由来。配图里那两棵树都不是约翰逊家那一棵，是同时代的照片。&lt;/p&gt;
+&lt;p&gt;今天：12 月 24 日（周四），平安夜。节目里说了一句祝福、一句提醒（「出门之前，看一眼当地最新的天气」），另外提到：「平安夜是怎么来的」这一期视频在北京时间今天晚上七点（墨尔本 22:00）发，想看的可以在微信里搜「先别急着信」。&lt;/p&gt;
+&lt;p&gt;说明：本期新闻覆盖 12 月 22 日晚到 12 月 23 日傍晚。核过但没有采用的消息，或者发布日期落在窗口之外、或者只有单一来源、或者关键数字无法从原始页面核实；另有一些是按节目自己的规矩停用（同一件事最多连提两期）。本期不含任何健康、理财或消费建议。&lt;/p&gt;
+&lt;p&gt;内容依据：NASA（Voyager 任务博客）；科技日报；中国新闻网 / 中新社；经济日报（经中新网转载）；ABC News；美国国会图书馆。细节以原始来源为准。&lt;/p&gt;
+&lt;p&gt;资料截至 2026 年 12 月 23 日；有新的研究或证据，欢迎指出，我们会核实更新。&lt;/p&gt;
+&lt;p&gt;配图：标题卡自制；新闻与文章原页面截图（高亮为本节目所加）；其余为 Wikimedia Commons 上 CC 许可或公有领域的照片，以及 NASA 公开发布的图像，均在图上标明作者、许可与出处。未使用任何通讯社照片。&lt;/p&gt;
+&lt;p&gt;音乐：吉他「Calm Fireplace Guitar Song」ShggothSlave（CC0）；莫扎特 K.525 浪漫曲（Musopen，公有领域）；巴赫《哥德堡变奏曲》咏叹调（Musopen，CC0）；维瓦尔第《春》快板（Musopen，公有领域）&lt;/p&gt;</description>
+  <content:encoded>&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-24/01.jpg&quot; alt=&quot;图1&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;每天一点点，世界不遥远。这一期：一九七七年出发的旅行者1号，停了一个多月之后重新开始往地球传科学数据，帮工程师找到办法的是四十五年前一次类似故障留下的文档；青岛胶州湾海平面下一百零七米，中间那条「探路」的服务隧道贯通了；杭州一台口径八十厘米的望远镜启用，面向中小学生免费开放；克林特·伊斯特伍德去世，九十六岁；温州博物馆留着的那个空展位，被一位「零零后」藏家补上了。再看一条很多人这两天在问的事：充电宝还能不能带上飞机——那份规定目前还是征求意见稿，日期那一栏写的是「某月某日」。最后一条冷知识：一八八二年，有人在自家圣诞树上挂了八十个灯泡，那棵树还会转。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-24/02.jpg&quot; alt=&quot;图2&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-24/03.jpg&quot; alt=&quot;图3&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;旅行者1号又开口了（NASA Voyager 任务博客 12 月 22 日）：“For the first time in more than a month, NASA’s Voyager 1 is returning science data to ground controllers on Earth. The mission team commanded the spacecraft to begin transmitting data from its science instruments on Dec. 17, and the first of that data reached NASA’s Deep Space Network on Dec. 19.” 11 月 14 日科学与工程数据中断，但载波信号仍在；“Engineering data, or telemetry, resumed on Dec. 8, after the team restored the normal settings in the flight data subsystem, the onboard computer that packages the spacecraft’s data for transmission. Documentation from a similar episode 45 years ago helped guide the fix.” 又：“Voyager 1 sent full memory readouts from two of its three onboard computers … A readout from the third computer, the computer command subsystem, will follow.” “engineers expect the clock in the computer command subsystem to be out of sync with the flight data subsystem, but a fix is planned for early 2027.” 一光日 = “about 16.1 billion miles, or 25.9 billion kilometers”。&lt;/p&gt;
+&lt;p&gt;口径提醒：四十五年前那份文档是「helped guide the fix」，帮着找到办法，不是照它修好的；时钟不同步是「expect」（预计），修复「planned for early 2027」。本期没有说它已经完全修好。第 4 期（12 月 3 日）冷知识讲过「一光日」，本期只作一句回扣。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-24/04.jpg&quot; alt=&quot;图4&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;海平面下 107 米，服务隧道贯通（科技日报 12 月 23 日 12:37；中新网同日 13:57）：「12月23日，在胶州湾海平面下107米深处，随着西岸钻爆段与东岸盾构段在海底精准对接……作为全线“探路通道”的服务隧道顺利贯通，为主线隧道全面贯通奠定了坚实基础。」「其主线全长17.48公里，其中主隧道长14.37公里（海域段9.95公里）」「最深处位于海平面下115米，且项目需穿过22条断层破碎带。」「作为整条隧道施工期的“先行通道”，服务隧道宽8.7米、高8.6米，承担超前地质探察、通风、排水、出渣和物料运输任务，相当于为主线隧道“探路”。」中新网补充：「由5855米盾构段和4626米钻爆段组成。」&lt;/p&gt;
+&lt;p&gt;口径提醒：贯通的只是中间那条服务隧道，主线没有贯通，更没有通车。107 米是这次对接的深度，115 米是全线最深处，两个数不能混。两家写法不同：一家写「建设规模最大、长度最长、综合难度最高」，另一家写「规模较大、综合难度较高」——节目按后一种稳的写法，没有说「最」。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-24/05.jpg&quot; alt=&quot;图5&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;80 厘米望远镜，向中小学生免费开放（中新网 12 月 23 日 09:23）：「12月22日晚，西湖大学天文台在浙江杭州正式启用。圆顶之下，是一台口径80厘米的反射式光学望远镜。该天文台将成为浙江省内望远镜口径最大的高校天文台。」西湖大学理学院天文系助理教授孙凤梧：「望远镜口径越大，聚光能力越强，有助于我们在城市灯光和有限观测条件下观测到更暗、更远的天体，并实现更精细的测量。」「这台设备今后主要承担教学功能」「面向社会公众尤其是中小学生免费开放」。&lt;/p&gt;
+&lt;p&gt;口径提醒：事件发生在 12 月 22 日（冬至）晚上，稿子是 23 日的。「最大」限定在浙江省内的高校天文台，原文写的是「将成为」。原页没有写预约办法或开放时间，节目里也没有加。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-24/06.jpg&quot; alt=&quot;图6&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;克林特·伊斯特伍德去世，96 岁（ABC News 12 月 23 日；去世日期另据中新网引 CNN 等美媒 12 月 23 日 10:56「当地时间22日」，BBC、澎湃、新浪同日报道一致）：“Clint Eastwood, the US actor and director known for tackling genres with versatility and balance, has died aged 96.” “His death was confirmed by family spokesperson Susie Arons. She said he died of ‘natural causes’ on his ranch in Carmel, California…” “Emerging as a star of the western film genre as the Man With No Name in Sergio Leone’s hit movies, then building his name as an embattled cop in the Dirty Harry films, Eastwood’s later career would lean into directing, with him helming 40 films.” “Eastwood won his first Oscar at 62 for revisionist western Unforgiven (1992), before scoring another best director/picture win with 2004 boxing drama Million Dollar Baby.”&lt;/p&gt;
+&lt;p&gt;口径提醒：ABC 那一页只有发布日期、没有写去世日期，去世日期取自中新网引 CNN 等美媒的「当地时间22日」（https://www.chinanews.com.cn/gj/2026/12-23/10753357.shtml ），口播说的是「当地时间十二月二十二号」。死因「自然原因」是家属发言人的说法，节目里保留了归属。颁奖礼在影片次年举行，口播只说「六十二岁那年」。节目没有讲他的政治活动，也没有讲任何一部作品引起过的争论。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-24/07.jpg&quot; alt=&quot;图7&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-24/08.jpg&quot; alt=&quot;图8&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;「我们没有，您有吗？」空展位补上了（中新网述评 12 月 23 日 09:25）：「一句“我们没有，您有吗？欢迎捐赠”，让温州博物馆“永兴当簿——大宋钱币体验展”意外走红。」「这场全网关注的“寻币计划”迎来新进展——近日，一枚靖康通宝完成鉴定与入馆流程，正式进驻此前空置的展位。」「彼时，策展团队梳理展品时，宋钱序列基本齐备，唯独缺少靖康通宝、靖康元宝。」「网友纷纷留言调侃“已打卡，我没有”」「这枚钱币由安徽“00后”民间藏家捐赠，系楷书靖康通宝小钱」。策展人的考量：「钱币铸量少、流通范围有限，空展位本身就是一种直观的历史注解」。&lt;/p&gt;
+&lt;p&gt;口径提醒：原文只写「近日」，没有确切日期。补上的是靖康通宝一种，靖康元宝仍然空着。页内图片说明写的是「北宋靖康通宝铁钱」，与捐赠的那枚楷书小钱是否同一枚，原文没有写，所以节目里没有提材质。配图是同名钱币的示例，不是馆藏那一枚。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-24/09.jpg&quot; alt=&quot;图9&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-24/10.jpg&quot; alt=&quot;图10&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;先别急着信：还在征求意见的草案，和已经生效的规定，是两回事（经济日报／中新网 12 月 23 日 10:42）：「《中国民航局关于旅客携带充电宝乘机的规定(征求意见稿)》近期公开征求意见」；草案「禁止携带没有3C标识、3C标识不清晰、已被召回型号批次或3C认证证书全被撤销品牌的充电宝乘坐境内航班或境内始发的国际(地区)航班，且自2027年某月某日起，所有旅客携带境内购买的充电宝均须符合新国标，即《移动电源安全技术规范》(GB 47372—2026)」；并「明确充电宝在机上全程不得使用且在机上应始终关闭」「明确每名旅客携带充电宝数量不超过2个」。民航局有关负责人表示，会「广泛听取各方意见，为生产制造企业和广大旅客预留合理的过渡期」。报道写明：「在正式规定发布生效前，机场安检仍按现行规定执行。充电宝3C标识清晰、不属于被召回型号或批次、额定能量等符合现行要求，目前乘坐境内航班仍可正常随身携带。」&lt;/p&gt;
+&lt;p&gt;口径提醒：「自2027年某月某日起」是这篇报道转述草案时的写法，日期尚未确定。2025 年 6 月那次是另一份旧通知，节目里没有讲，免得两次规定混在一起。节目没有采用文中专家转述的「短路后约15秒升至400摄氏度以上」（只有一处转述、没有具体出处），也没有给任何选购建议。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-24/11.jpg&quot; alt=&quot;图11&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-24/12.jpg&quot; alt=&quot;图12&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-24/13.jpg&quot; alt=&quot;图13&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;冷知识：一八八二年的八十个灯泡（美国国会图书馆 Timeless 博客，2017 年 12 月 19 日）：“Before electric Christmas lights, families used candles to light their Christmas trees. This practice was dangerous, and led to many home fires. In 1882, Edward H. Johnson, Edison’s friend and partner, put together the very first string of electric lights meant for a Christmas tree. He hand-wired 80 red, white and blue light bulbs and wound them around his Christmas tree. Not only was the tree illuminated with electricity, but it also revolved.” 同页：“At the time, the wiring of electric lights was very expensive, requiring the services of a wireman, the equivalent of our modern-day electrician.” 以及 1903 年起开始有成套灯串出售。&lt;/p&gt;
+&lt;p&gt;口径提醒：同一页后面写的是 “Thomas Edison and Edward H. Johnson may have been the first to create electric strands of lights.”，所以节目从第一次提到起就说「很可能是最早的一串」。1903 年那家公司的名字节目里没有念。这一条只讲物品、数字和年份，不涉及节日的由来。配图里那两棵树都不是约翰逊家那一棵，是同时代的照片。&lt;/p&gt;
+&lt;p&gt;今天：12 月 24 日（周四），平安夜。节目里说了一句祝福、一句提醒（「出门之前，看一眼当地最新的天气」），另外提到：「平安夜是怎么来的」这一期视频在北京时间今天晚上七点（墨尔本 22:00）发，想看的可以在微信里搜「先别急着信」。&lt;/p&gt;
+&lt;p&gt;说明：本期新闻覆盖 12 月 22 日晚到 12 月 23 日傍晚。核过但没有采用的消息，或者发布日期落在窗口之外、或者只有单一来源、或者关键数字无法从原始页面核实；另有一些是按节目自己的规矩停用（同一件事最多连提两期）。本期不含任何健康、理财或消费建议。&lt;/p&gt;
+&lt;p&gt;内容依据：NASA（Voyager 任务博客）；科技日报；中国新闻网 / 中新社；经济日报（经中新网转载）；ABC News；美国国会图书馆。细节以原始来源为准。&lt;/p&gt;
+&lt;p&gt;资料截至 2026 年 12 月 23 日；有新的研究或证据，欢迎指出，我们会核实更新。&lt;/p&gt;
+&lt;p&gt;配图：标题卡自制；新闻与文章原页面截图（高亮为本节目所加）；其余为 Wikimedia Commons 上 CC 许可或公有领域的照片，以及 NASA 公开发布的图像，均在图上标明作者、许可与出处。未使用任何通讯社照片。&lt;/p&gt;
+&lt;p&gt;音乐：吉他「Calm Fireplace Guitar Song」ShggothSlave（CC0）；莫扎特 K.525 浪漫曲（Musopen，公有领域）；巴赫《哥德堡变奏曲》咏叹调（Musopen，CC0）；维瓦尔第《春》快板（Musopen，公有领域）&lt;/p&gt;</content:encoded>
+  <itunes:summary>每天一点点，世界不遥远。2026年12月24日（周四，平安夜）这一期：
+
+00:00 开场
+00:19 旅行者1号又开口了
+01:39 海平面下107米，服务隧道贯通
+02:34 80厘米望远镜，向中小学生免费开放
+03:26 克林特·伊斯特伍德去世，96岁
+04:05 「我们没有，您有吗」：空展位补上了
+05:03 先别急着信：还在征求意见的草案
+06:38 冷知识：一八八二年的八十个灯泡
+07:38 今天：十二月二十四号
+
+要点：
+- 旅行者1号又开口了，帮上忙的是四十五年前的文档：NASA Voyager 任务博客 12 月 22 日。“For the first time in more than a month, NASA’s Voyager 1 is returning science data to ground controllers on Earth. The mission team commanded the spacecraft to begin transmitting data from its science instruments on Dec. 17, and the first of that data reached NASA’s Deep Space Network on Dec. 19.” 11 月 14 日科学与工程数据中断、但载波信号仍在；“Engineering data, or telemetry, resumed on Dec. 8, after the team restored the normal settings in the flight data subsystem, the onboard computer that packages the spacecraft’s data for transmission. Documentation from a similar episode 45 years ago helped guide the fix.” 另：“Voyager 1 sent full memory readouts from two of its three onboard computers … A readout from the third computer, the computer command subsystem, will follow.” “engineers expect the clock in the computer command subsystem to be out of sync with the flight data subsystem, but a fix is planned for early 2027.” 一光日 = “about 16.1 billion miles, or 25.9 billion kilometers”。
+  口径提醒：那份四十五年前的文档是「helped guide the fix」，帮着找到办法，不是照它修好的；时钟不同步是「expect」（预计），修复「planned for early 2027」；本期没有说它已经完全修好。第 4 期（12 月 3 日）冷知识讲过「一光日」，本期只作一句回扣。
+- 海平面下 107 米，服务隧道贯通：科技日报 12 月 23 日 12:37。「12月23日，在胶州湾海平面下107米深处，随着西岸钻爆段与东岸盾构段在海底精准对接……作为全线“探路通道”的服务隧道顺利贯通，为主线隧道全面贯通奠定了坚实基础。」「其主线全长17.48公里，其中主隧道长14.37公里（海域段9.95公里）」「最深处位于海平面下115米，且项目需穿过22条断层破碎带。」「作为整条隧道施工期的“先行通道”，服务隧道宽8.7米、高8.6米，承担超前地质探察、通风、排水、出渣和物料运输任务，相当于为主线隧道“探路”。」中新网 12 月 23 日 13:57 补充：「由5855米盾构段和4626米钻爆段组成。」
+  口径提醒：贯通的只是中间那条服务隧道，主线没有贯通，更没有通车。107 米是这次对接的深度，115 米是全线最深处。两家写法不同：一家写「建设规模最大、长度最长、综合难度最高」，另一家写「规模较大、综合难度较高」——口播按后一种稳的写法，没有说「最」。
+- 80 厘米望远镜，向中小学生免费开放：中新网 12 月 23 日 09:23。「12月22日晚，西湖大学天文台在浙江杭州正式启用。圆顶之下，是一台口径80厘米的反射式光学望远镜。该天文台将成为浙江省内望远镜口径最大的高校天文台。」西湖大学理学院天文系助理教授孙凤梧：「望远镜口径越大，聚光能力越强，有助于我们在城市灯光和有限观测条件下观测到更暗、更远的天体，并实现更精细的测量。」「这台设备今后主要承担教学功能」「面向社会公众尤其是中小学生免费开放」。
+  口径提醒：事件在 12 月 22 日（冬至）晚；「最大」限定在浙江省内的高校天文台，原文写的是「将成为」；原页没有写预约办法，节目里也没有加。
+- 克林特·伊斯特伍德去世，96 岁：ABC News（澳大利亚）12 月 23 日；去世日期另据中新网引 CNN 等美媒 12 月 23 日 10:56「当地时间22日」，BBC、澎湃、新浪同日报道一致。“Clint Eastwood, the US actor and director known for tackling genres with versatility and balance, has died aged 96.” “His death was confirmed by family spokesperson Susie Arons. She said he died of ‘natural causes’ on his ranch in Carmel, California…” “Emerging as a star of the western film genre as the Man With No Name in Sergio Leone’s hit movies, then building his name as an embattled cop in the Dirty Harry films, Eastwood’s later career would lean into directing, with him helming 40 films.” “Eastwood won his first Oscar at 62 for revisionist western Unforgiven (1992), before scoring another best director/picture win with 2004 boxing drama Million Dollar Baby.”
+  口径提醒：ABC 那一页只有发布日期、没有写去世日期，去世日期取自中新网引 CNN 等美媒的「当地时间22日」（https://www.chinanews.com.cn/gj/2026/12-23/10753357.shtml ），口播说的是「当地时间十二月二十二号」。死因「自然原因」是家属发言人的说法，节目里保留了归属；颁奖礼在影片次年举行，口播只说「六十二岁那年」。节目没有讲他的政治活动，也没有讲任何一部作品引起过的争论。
+- 「我们没有，您有吗」：空展位补上了：中新网述评 12 月 23 日 09:25。「一句“我们没有，您有吗？欢迎捐赠”，让温州博物馆“永兴当簿——大宋钱币体验展”意外走红。」「近日，一枚靖康通宝完成鉴定与入馆流程，正式进驻此前空置的展位。」「策展团队梳理展品时，宋钱序列基本齐备，唯独缺少靖康通宝、靖康元宝。」「网友纷纷留言调侃“已打卡，我没有”」「这枚钱币由安徽“00后”民间藏家捐赠，系楷书靖康通宝小钱」。策展人的考量：「钱币铸量少、流通范围有限，空展位本身就是一种直观的历史注解」。
+  口径提醒：原文只写「近日」，没有确切日期；补上的是靖康通宝一种，靖康元宝仍然空着；页内图片说明写的是「北宋靖康通宝铁钱」，与捐赠的那枚楷书小钱是否同一枚，原文没有写，所以节目里没有提材质。
+- 先别急着信：还在征求意见的草案，和已经生效的规定，是两回事。经济日报／中新网 12 月 23 日 10:42。「《中国民航局关于旅客携带充电宝乘机的规定(征求意见稿)》近期公开征求意见」；草案「禁止携带没有3C标识、3C标识不清晰、已被召回型号批次或3C认证证书全被撤销品牌的充电宝乘坐境内航班或境内始发的国际(地区)航班，且自2027年某月某日起，所有旅客携带境内购买的充电宝均须符合新国标，即《移动电源安全技术规范》(GB 47372—2026)」；并「明确充电宝在机上全程不得使用且在机上应始终关闭」「明确每名旅客携带充电宝数量不超过2个」。民航局有关负责人：会「广泛听取各方意见，为生产制造企业和广大旅客预留合理的过渡期」。报道写明：「在正式规定发布生效前，机场安检仍按现行规定执行。充电宝3C标识清晰、不属于被召回型号或批次、额定能量等符合现行要求，目前乘坐境内航班仍可正常随身携带。」
+  口径提醒：「自2027年某月某日起」是这篇报道转述草案时的写法，日期尚未确定。2025 年 6 月那次是另一份旧通知，节目里没有讲，免得两次规定混在一起。节目没有采用文中专家转述的「短路后约15秒升至400摄氏度以上」（只有一处转述、无具体出处），也没有给任何选购建议。
+- 冷知识：一八八二年的八十个灯泡。美国国会图书馆 Timeless 博客（2017 年 12 月 19 日）：“Before electric Christmas lights, families used candles to light their Christmas trees. This practice was dangerous, and led to many home fires. In 1882, Edward H. Johnson, Edison’s friend and partner, put together the very first string of electric lights meant for a Christmas tree. He hand-wired 80 red, white and blue light bulbs and wound them around his Christmas tree. Not only was the tree illuminated with electricity, but it also revolved.” 同页：“At the time, the wiring of electric lights was very expensive, requiring the services of a wireman, the equivalent of our modern-day electrician.” 以及 1903 年起开始有成套灯串出售。
+  口径提醒：同一页后面写的是 “Thomas Edison and Edward H. Johnson **may have been** the first to create electric strands of lights.”，所以节目从第一次提到起就说「很可能是最早的一串」。1903 年那家公司的名字节目里没有念。这一条只讲物品、数字和年份，不涉及节日的宗教由来。
+
+今天：12 月 24 日（周四），平安夜。节目里说了一句祝福、一句提醒（「出门之前，看一眼当地最新的天气」），另外提到：「平安夜是怎么来的」这一期视频在北京时间今天晚上七点（墨尔本 22:00）发，想看的可以在微信里搜「先别急着信」。
+
+说明：本期新闻覆盖 12 月 22 日晚到 12 月 23 日傍晚。核过但没有采用的消息，或者发布日期落在窗口之外、或者只有单一来源、或者关键数字无法从原始页面核实，另有一些是按节目自己的规矩停用（同一件事最多连提两期）。本期不含任何健康、理财或消费建议。
+
+内容依据：NASA（Voyager 任务博客）；科技日报；中国新闻网 / 中新社；经济日报（经中新网转载）；ABC News；美国国会图书馆。细节以原始来源为准。
+
+资料截至 2026 年 12 月 23 日；有新的研究或证据，欢迎指出，我们会核实更新。
+
+配图：标题卡自制；其余为新闻原页面截图，以及 Wikimedia Commons 上 CC 许可的照片和 NASA 公开发布的图像，均标明作者、许可与出处。未使用任何通讯社照片。
+音乐：吉他「Calm Fireplace Guitar Song」ShggothSlave（CC0）；莫扎特 K.525 浪漫曲（Musopen，公有领域）；巴赫《哥德堡变奏曲》咏叹调（Musopen，CC0）；维瓦尔第《春》快板（Musopen，公有领域）</itunes:summary>
+  <guid isPermaLink="false">meitianyidiandian-2026-12-24</guid>
+  <pubDate>Thu, 24 Dec 2026 05:00:00 +1100</pubDate>
+  <enclosure url="https://actually-not.com/podcast/meitianyidiandian/episodes/2026-12-24.mp3" length="7980138" type="audio/mpeg"/>
+  <itunes:duration>08:19</itunes:duration>
+  <itunes:episode>21</itunes:episode>
+  <itunes:episodeType>full</itunes:episodeType>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:image href="https://actually-not.com/podcast/meitianyidiandian/cover.jpg"/>
+</item>
 <item>
   <title>第两千亿件快递，寄的是算力服务器｜每天一点点</title>
   <description>&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-23/01.jpg&quot; alt=&quot;图1&quot;/&gt;&lt;/p&gt;
