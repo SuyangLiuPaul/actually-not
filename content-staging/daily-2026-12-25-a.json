@@ -1,0 +1,174 @@
+[
+  {
+    "id": "film-pirates-walk-the-plank",
+    "category": "film",
+    "belief": "海盗抓到俘虏，最爱逼人蒙着眼走跳板掉进海里",
+    "truth": "海盗的黄金时代（到 1730 年前后）里找不到走跳板的记录，这一幕主要是小说、戏剧和电影带火的。",
+    "detail": "英国皇家格林尼治博物馆的说法很干脆：海盗没有让受害者走过跳板，他们要处置人，就直接扔下海，或者丢在荒岛上。把人放逐到无人小岛，也是船长维持纪律的一种惩罚。\n\n翻历史记录，能找到的走跳板事例很少，而且都发生在黄金时代结束很久以后，比如 1822 年和 1829 年的几桩记载。所以更稳妥的说法是：偶尔有人这么干过的记载，但它从来算不上海盗的招牌手段。",
+    "origin": "英语里「走跳板」这个说法，18 世纪下半叶已经见于文字。后来史蒂文森的小说《金银岛》几次提到它，巴里的《彼得·潘》又让铁钩船长把它演成了重头戏，再往后的海盗片一部接一部地照着拍。",
+    "instead": "看海盗片时尽管享受这场戏，把它当作故事里的经典桥段。想知道真实的海盗怎么惩罚人，可以去查「放逐荒岛」的记载，1704 年被留在孤岛上的水手塞尔柯克就是《鲁滨逊漂流记》的灵感来源（他当时是私掠船船员）。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "英国皇家格林尼治博物馆 —— Pirates: fact or fiction?",
+        "url": "https://www.rmg.co.uk/stories/topics/pirates-fact-or-fiction"
+      },
+      {
+        "label": "维基百科（英文）—— Walking the plank",
+        "url": "https://en.wikipedia.org/wiki/Walking_the_plank"
+      }
+    ],
+    "en": {
+      "belief": "Pirates loved making their captives walk the plank",
+      "truth": "There's no record of plank-walking in the Golden Age of Piracy, which ended around 1730. Novels, plays and films made it famous.",
+      "detail": "Royal Museums Greenwich is blunt about it: pirates never made their victims walk the plank. They threw them overboard or left them on desert islands. Marooning was also a punishment a captain could use to keep discipline among the crew.\n\nThe documented cases of plank-walking are few, and all come well after the Golden Age, including reports from 1822 and 1829. So it did get recorded now and then, but it was never a pirate trademark.",
+      "origin": "The phrase was in print by the second half of the 18th century. Stevenson's Treasure Island mentions the practice several times, J. M. Barrie's Peter Pan made it a set piece for Captain Hook, and pirate films kept repeating it.",
+      "instead": "Enjoy the scene as a classic bit of storytelling. For what really happened, look up marooning: Alexander Selkirk, a privateer's sailor left on a lonely island in 1704, helped inspire Robinson Crusoe.",
+      "sources": [
+        {
+          "label": "Royal Museums Greenwich — Pirates: fact or fiction?",
+          "url": "https://www.rmg.co.uk/stories/topics/pirates-fact-or-fiction"
+        },
+        {
+          "label": "Wikipedia — Walking the plank",
+          "url": "https://en.wikipedia.org/wiki/Walking_the_plank"
+        }
+      ]
+    },
+    "scene": "a small wooden sailing ship, plain sails, one tiny red pennant",
+    "verification": "RMG https://www.rmg.co.uk/stories/topics/pirates-fact-or-fiction（curl 200）：「Pirates never made their victims walk the plank. They just threw them overboard or abandoned them on desert islands.」「Walking the plank and its association with pirates seem to be due to its key role in J.M. Barrie’s Peter Pan and its subsequent appearance in several pirate films.」\nWikipedia https://en.wikipedia.org/wiki/Walking_the_plank（200）：「few instances are documented, all of which took place well after the classical \"Golden Age of Piracy\" which ended by 1730」；列有 1822 年 William Smith 船长、1829 年两例；文学部分提到《金银岛》《彼得·潘》。\n两处说法有出入（博物馆说从来没有，百科列了几桩后世记录），正文两边都写，结论只限定到黄金时代。"
+  },
+  {
+    "id": "film-gladiator-thumbs-down",
+    "category": "film",
+    "belief": "古罗马角斗场上，观众拇指朝下，就是要处死输掉的角斗士",
+    "truth": "古罗马人到底怎么比这个手势，史料没讲清楚；「朝下处死、朝上饶命」这套主要是被一幅 19 世纪油画带红的。",
+    "detail": "拉丁文里留下的说法是「pollice verso」，字面意思只是「转动拇指」，往哪边转、怎么转，并没有交代。后人从文献和文物里推测，拇指朝上、朝下、横放、握进拳头里，几种可能都有人提。\n\n一种解读是情况和今天的印象相反：拇指按在握拳的食指上表示饶命，竖起拇指才是要命。古典学者科贝尔持这种看法，1880 年的一部拉丁语词典也这样释义，但学界仍无定论。老普林尼还记过一句俗语：表示赞许时要「按下拇指」。古罗马诗人马提亚尔还提到过，观众为角斗士求情时会挥手帕或大声呼喊。",
+    "origin": "1872 年，法国画家热罗姆画了《Pollice Verso》（常译《拇指朝下》），画中观众席上的女祭司把拇指向下一指。画作广为流传，这个手势也跟着定型。2000 年的电影《角斗士》受这幅画启发，片中皇帝用拇指朝上表示饶命。",
+    "instead": "看到影视里的拇指手势，可以当作现代人通用的视觉语言。要向人介绍古罗马，说「他们用拇指表态，具体手势至今有争议」就够准确。",
+    "stakes": "harmless",
+    "confidence": "debated",
+    "sources": [
+      {
+        "label": "James Grout, Encyclopaedia Romana（芝加哥大学网站）—— The Gladiator and the Thumb",
+        "url": "https://penelope.uchicago.edu/~grout/encyclopaedia_romana/gladiators/polliceverso.html"
+      },
+      {
+        "label": "维基百科（英文）—— Pollice verso",
+        "url": "https://en.wikipedia.org/wiki/Pollice_verso"
+      }
+    ],
+    "en": {
+      "belief": "In the Roman arena, thumbs down from the crowd meant the fallen gladiator should die",
+      "truth": "The sources don't say which way the thumb went. The familiar down-for-death, up-for-mercy version owes a lot to a 19th-century painting.",
+      "detail": "The Latin phrase that survives, pollice verso, only means 'with a turned thumb'. It doesn't say which way or how. Thumb up, thumb down, sideways and tucked into the fist have all been proposed.\n\nOne reading is that it was the other way round from what we picture: a thumb pressed onto the closed fist meant mercy, and a raised thumb meant death. The classicist Anthony Corbeill argues this, and an 1880 Latin dictionary defines the words the same way, but the question is still open. Pliny the Elder also records a saying that bids people turn their thumbs down to show approval. The poet Martial also mentions crowds waving handkerchiefs or shouting to ask for mercy.",
+      "origin": "In 1872 the French painter Jean-Léon Gérôme painted Pollice Verso, usually called Thumbs Down, with Vestal Virgins in the stands pointing their thumbs downwards. The picture spread widely and fixed the gesture in people's minds. It later inspired the 2000 film Gladiator, in which the emperor spares the hero with a thumbs up.",
+      "instead": "Treat the thumbs in films as a modern visual shorthand. If you're explaining Rome to someone, 'they signalled with the thumb, and the exact gesture is still debated' is accurate.",
+      "sources": [
+        {
+          "label": "James Grout, Encyclopaedia Romana (University of Chicago site) — The Gladiator and the Thumb",
+          "url": "https://penelope.uchicago.edu/~grout/encyclopaedia_romana/gladiators/polliceverso.html"
+        },
+        {
+          "label": "Wikipedia — Pollice verso",
+          "url": "https://en.wikipedia.org/wiki/Pollice_verso"
+        }
+      ]
+    },
+    "scene": "a plain bronze gladiator helmet with one small red feather",
+    "verification": "James Grout, Encyclopaedia Romana https://penelope.uchicago.edu/~grout/encyclopaedia_romana/gladiators/polliceverso.html（curl 200）：「there is no indication how the crowd demonstrated its verdict」「Pollice verso translates simply as \"turned thumb,\" but the manner or direction is not known.」Corbeill：「the thumb pressed down on the index finger of the closed fist signified mercy. The opposite gesture was the erect thumb pointing upward」「Pollice Verso (1872) … the picture perpetuated that mistaken notion. It also inspired Gladiator (2000), where Ridley Scott was obliged to have Commodus indicate \"thumbs up\" in sparing Maximus.」Martial：群众挥手帕或喊叫求情。Pliny 俗语原话（Grout 引）：「bids us turn down our thumbs to show approval」。\nWikipedia https://en.wikipedia.org/wiki/Pollice_verso（200）：「uncertain whether the thumb was turned up, turned down, held horizontally, or concealed」「Gérôme's painting greatly popularized the idea…」。"
+  },
+  {
+    "id": "why-moths-circle-lights",
+    "category": "why",
+    "belief": "飞蛾扑火，是因为它喜欢光，看见亮处就直冲过去",
+    "truth": "拍摄发现，飞虫在灯边主要是把后背转向亮处，结果绕着灯打转，脱不了身。",
+    "detail": "2024 年，一个研究团队在实验室用动作捕捉、在哥斯达黎加野外用立体摄像，记录了蛾、蜻蜓等昆虫在灯光周围的三维飞行轨迹。它们并没有对准灯直飞，常见的动作是侧身绕圈、向上爬到失速，或者飞到灯上方时翻个身栽下来。共同点是后背总朝着灯。\n\n这和昆虫认方向的老办法有关：自然环境里最亮的一面通常是天空，让后背对着亮处，就能分清上下。一盏近处的灯冒充了天空，身体跟着它校正，飞行路线就乱了。\n\n研究者认为这是目前最说得通的解释。仍有没弄清的地方，比如有一种夹竹桃天蛾在实验室里几乎不受影响；灯在远处能起多大作用，也还需要更多数据。",
+    "origin": "「飞蛾扑火」是流传很久的成语。关于原因，过去常见的猜想有：飞虫把灯当月亮导航、想从亮处逃出去、被灯的热量吸引，或被强光晃瞎。过去很难在暗处追踪小虫的飞行姿态，这些说法一直缺少直接检验。",
+    "instead": "想少招飞虫、也少困住它们，可以关掉不必要的灯，给灯加罩让光只照向下方，避免朝天打光，也少让地面反光。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Fabian et al., Nature Communications 2024 —— Why flying insects gather at artificial light（NSF 公共存档全文）",
+        "url": "https://par.nsf.gov/servlets/purl/10503365"
+      },
+      {
+        "label": "帝国理工学院新闻 2024 —— Flying insects become disorientated and trapped by artificial light",
+        "url": "https://www.imperial.ac.uk/news/251217/"
+      }
+    ],
+    "en": {
+      "belief": "Moths fly into flames because they love light and head straight for it",
+      "truth": "Filming shows that insects near a lamp mostly turn their backs to it, which sends them circling and unable to get away.",
+      "detail": "In a 2024 study, researchers used motion capture in the lab and stereo video in Costa Rica to reconstruct the 3D flight of moths, dragonflies and other insects around lights. The insects did not steer straight at the lamp. They commonly circled it side-on, climbed until they stalled, or flipped over and dived when they passed above it. Through all of this they kept their backs to the light.\n\nThis comes from an old way of staying upright. In nature the brightest part of the view is usually the sky, so keeping your back to it tells you which way is up. A nearby lamp passes itself off as the sky, the insect corrects its posture to match, and its flight path goes wrong.\n\nThe authors call this the most plausible explanation so far. Some questions remain: oleander hawkmoths were barely affected in the lab, and how much lamps matter from far away still needs more data.",
+      "origin": "'Like a moth to a flame' is a very old saying. Suggested causes have included insects navigating by the moon, trying to escape towards brightness, being drawn by heat, or being blinded. Tracking the posture of small insects in the dark was very hard, so these ideas went largely untested.",
+      "instead": "To draw and trap fewer insects, switch off lights you don't need, shield lamps so they shine downwards, avoid pointing light at the sky and cut down ground glare.",
+      "sources": [
+        {
+          "label": "Fabian et al., Nature Communications 2024 — Why flying insects gather at artificial light (NSF public access copy)",
+          "url": "https://par.nsf.gov/servlets/purl/10503365"
+        },
+        {
+          "label": "Imperial College London news, 2024 — Flying insects become disorientated and trapped by artificial light",
+          "url": "https://www.imperial.ac.uk/news/251217/"
+        }
+      ]
+    },
+    "scene": "a pale moth circling a floating glass lantern with red tassel",
+    "verification": "PMID 38291028（efetch，无 Update in）：「insects do not steer directly toward the light. Instead, insects turn their dorsum toward the light」「most plausible model」。\n全文 PDF https://par.nsf.gov/servlets/purl/10503365（200，pdftotext；同文 PMC10827719 经 efetch db=pmc）：用了 Noctua 与 Attacus 蛾；「none of the three Oleander Hawkmoths … demonstrated light-orienting behaviour」但野外灯光能诱到；85 m 放飞 50 只仅 2 只最后到灯下。\n帝国理工新闻 https://www.imperial.ac.uk/news/251217/（200）：「flying insects are not attracted to light, but become disorientated by it as they think it is the sky」「insects are not attracted to light from far away, but become trapped if they fly close」。\nnature.com 原文页 503，未列入出处。单项研究，故 confidence=limited。"
+  },
+  {
+    "id": "why-chameleons-change-colour",
+    "category": "why",
+    "belief": "变色龙练出大幅变色的本事，是为了跟着背景换颜色、藏起来",
+    "truth": "比较研究发现，这身大幅变色的本事，主要是为了给同类发信号演化出来的。",
+    "detail": "雄性之间对峙、向雌性求偶时，变色龙常换上很扎眼的颜色。一项针对南非侏儒变色龙的比较研究发现，变色本领越强的种类，亮出来的信号在同类眼里跟环境反差越大；研究者没有找到证据说明这种本领是为了适应各种背景而演化出来的。\n\n体温也有份：变成深色可以多吸收光和热，变浅则多反射一些。\n\n伪装当然也有。有一种侏儒变色龙面对鸟和蛇时会做出不同的颜色反应。只是大幅度换色的主要用途，通常在交流上。\n\n至于怎么变，日内瓦大学团队在豹变色龙身上发现，皮肤里有一层排列整齐的微小晶体，调整晶体间距，反射出的颜色就跟着变。",
+    "origin": "变色龙和章鱼这类动物的变色本领，从亚里士多德的《动物志》起就常出现在传说和大众文化里。2008 年那项研究的作者也写明，大家普遍以为这种本领是为伪装而来的。",
+    "instead": "看到一只变色龙突然变得鲜艳，可以猜它多半在跟同类打交道，比如示威或求偶；也可能跟体温有关。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Stuart-Fox & Moussalli, PLoS Biology 2008 —— Selection for social signalling drives the evolution of chameleon colour change",
+        "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060025"
+      },
+      {
+        "label": "Teyssier et al., Nature Communications 2015 —— Photonic crystals cause active colour change in chameleons（PMID 25757068）"
+      },
+      {
+        "label": "Stuart-Fox et al., Biology Letters 2008 —— Predator-specific camouflage in chameleons（PMID 18492645）"
+      },
+      {
+        "label": "维基百科（英文）—— Chameleon",
+        "url": "https://en.wikipedia.org/wiki/Chameleon"
+      }
+    ],
+    "en": {
+      "belief": "Chameleons evolved their dramatic colour change so they could match the background and hide",
+      "truth": "A comparative study found that this talent for dramatic change evolved mainly for signalling to other chameleons.",
+      "detail": "Males facing off, or courting a female, often switch to very showy colours. A comparative study of southern African dwarf chameleons found that species with the greatest ability to change colour display signals that stand out most to other chameleons. The researchers found no evidence that the ability evolved to match a range of backgrounds.\n\nTemperature plays a part too: turning dark soaks up more light and heat, and turning pale reflects more.\n\nCamouflage does happen. One dwarf chameleon responds with different colours to birds and to snakes. Still, the dramatic changes are usually about communication.\n\nAs for how they do it, a University of Geneva team found that panther chameleons have a layer of tiny, neatly arranged crystals in the skin. Changing the spacing between the crystals changes the colour reflected.",
+      "origin": "The colour change of chameleons and animals such as octopuses has featured in legend and popular culture since Aristotle described it in his History of Animals. The authors of the 2008 study note that the popular belief is that the ability evolved for camouflage.",
+      "instead": "If a chameleon suddenly turns bright, it's probably dealing with another chameleon, squaring up or courting, though body temperature can also play a part.",
+      "sources": [
+        {
+          "label": "Stuart-Fox & Moussalli, PLoS Biology 2008 — Selection for social signalling drives the evolution of chameleon colour change",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060025"
+        },
+        {
+          "label": "Teyssier et al., Nature Communications 2015 — Photonic crystals cause active colour change in chameleons (PMID 25757068)"
+        },
+        {
+          "label": "Stuart-Fox et al., Biology Letters 2008 — Predator-specific camouflage in chameleons (PMID 18492645)"
+        },
+        {
+          "label": "Wikipedia — Chameleon",
+          "url": "https://en.wikipedia.org/wiki/Chameleon"
+        }
+      ]
+    },
+    "scene": "two small chameleons on a floating twig, one tiny red spot",
+    "verification": "PMID 18232740 efetch + PLOS Biology 页面（200）：「evolutionary shifts in capacity for colour change … associated with increasingly conspicuous signals used in male contests and courtship」「We found no evidence for the crypsis hypothesis」（研究对象：南非侏儒变色龙 Bradypodion）。\nPMID 18492645 efetch：「Bradypodion taeniabronchum exhibits different colour responses to two predators」，确有伪装。\nPMID 25757068 efetch：「chameleons shift colour through active tuning of a lattice of guanine nanocrystals」「during social interactions such as male contests or courtship」。\nPLOS 页面原话：「evolved as a strategy to facilitate social signalling and not, as popularly believed, camouflage」；引言：「has featured in popular culture, myth and legend since first described in Aristotle's Historia Animalium」。均无 Update in。\nWikipedia https://en.wikipedia.org/wiki/Chameleon（200）：「functions in camouflage, but most commonly in social signalling and reactions to temperature and other conditions」，并写深色吸热、浅色反光。"
+  }
+]

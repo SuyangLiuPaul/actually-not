@@ -1,0 +1,535 @@
+[
+  {
+    "id": "film-pirates-walk-the-plank",
+    "category": "film",
+    "belief": "海盗抓到俘虏，最爱逼人蒙着眼走跳板掉进海里",
+    "truth": "海盗的黄金时代（到 1730 年前后）里找不到走跳板的记录，这一幕主要是小说、戏剧和电影带火的。",
+    "detail": "英国皇家格林尼治博物馆的说法很干脆：海盗没有让受害者走过跳板，他们要处置人，就直接扔下海，或者丢在荒岛上。把人放逐到无人小岛，也是船长维持纪律的一种惩罚。\n\n翻历史记录，能找到的走跳板事例很少，而且都发生在黄金时代结束很久以后，比如 1822 年和 1829 年的几桩记载。所以更稳妥的说法是：偶尔有人这么干过的记载，但它从来算不上海盗的招牌手段。",
+    "origin": "英语里「走跳板」这个说法，18 世纪下半叶已经见于文字。后来史蒂文森的小说《金银岛》几次提到它，巴里的《彼得·潘》又让铁钩船长把它演成了重头戏，再往后的海盗片一部接一部地照着拍。",
+    "instead": "看海盗片时尽管享受这场戏，把它当作故事里的经典桥段。想知道真实的海盗怎么惩罚人，可以去查「放逐荒岛」的记载，1704 年被留在孤岛上的水手塞尔柯克就是《鲁滨逊漂流记》的灵感来源（他当时是私掠船船员）。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "英国皇家格林尼治博物馆 —— Pirates: fact or fiction?",
+        "url": "https://www.rmg.co.uk/stories/topics/pirates-fact-or-fiction"
+      },
+      {
+        "label": "维基百科（英文）—— Walking the plank",
+        "url": "https://en.wikipedia.org/wiki/Walking_the_plank"
+      }
+    ],
+    "en": {
+      "belief": "Pirates loved making their captives walk the plank",
+      "truth": "There's no record of plank-walking in the Golden Age of Piracy, which ended around 1730. Novels, plays and films made it famous.",
+      "detail": "Royal Museums Greenwich is blunt about it: pirates never made their victims walk the plank. They threw them overboard or left them on desert islands. Marooning was also a punishment a captain could use to keep discipline among the crew.\n\nThe documented cases of plank-walking are few, and all come well after the Golden Age, including reports from 1822 and 1829. So it did get recorded now and then, but it was never a pirate trademark.",
+      "origin": "The phrase was in print by the second half of the 18th century. Stevenson's Treasure Island mentions the practice several times, J. M. Barrie's Peter Pan made it a set piece for Captain Hook, and pirate films kept repeating it.",
+      "instead": "Enjoy the scene as a classic bit of storytelling. For what really happened, look up marooning: Alexander Selkirk, a privateer's sailor left on a lonely island in 1704, helped inspire Robinson Crusoe.",
+      "sources": [
+        {
+          "label": "Royal Museums Greenwich — Pirates: fact or fiction?",
+          "url": "https://www.rmg.co.uk/stories/topics/pirates-fact-or-fiction"
+        },
+        {
+          "label": "Wikipedia — Walking the plank",
+          "url": "https://en.wikipedia.org/wiki/Walking_the_plank"
+        }
+      ]
+    },
+    "scene": "a small wooden sailing ship, plain sails, one tiny red pennant"
+  },
+  {
+    "id": "film-gladiator-thumbs-down",
+    "category": "film",
+    "belief": "古罗马角斗场上，观众拇指朝下，就是要处死输掉的角斗士",
+    "truth": "古罗马人到底怎么比这个手势，史料没讲清楚；「朝下处死、朝上饶命」这套主要是被一幅 19 世纪油画带红的。",
+    "detail": "拉丁文里留下的说法是「pollice verso」，字面意思只是「转动拇指」，往哪边转、怎么转，并没有交代。后人从文献和文物里推测，拇指朝上、朝下、横放、握进拳头里，几种可能都有人提。\n\n一种解读是情况和今天的印象相反：拇指按在握拳的食指上表示饶命，竖起拇指才是要命。古典学者科贝尔持这种看法，1880 年的一部拉丁语词典也这样释义，但学界仍无定论。老普林尼还记过一句俗语：表示赞许时要「按下拇指」。古罗马诗人马提亚尔还提到过，观众为角斗士求情时会挥手帕或大声呼喊。",
+    "origin": "1872 年，法国画家热罗姆画了《Pollice Verso》（常译《拇指朝下》），画中观众席上的女祭司把拇指向下一指。画作广为流传，这个手势也跟着定型。2000 年的电影《角斗士》受这幅画启发，片中皇帝用拇指朝上表示饶命。",
+    "instead": "看到影视里的拇指手势，可以当作现代人通用的视觉语言。要向人介绍古罗马，说「他们用拇指表态，具体手势至今有争议」就够准确。",
+    "stakes": "harmless",
+    "confidence": "debated",
+    "sources": [
+      {
+        "label": "James Grout, Encyclopaedia Romana（芝加哥大学网站）—— The Gladiator and the Thumb",
+        "url": "https://penelope.uchicago.edu/~grout/encyclopaedia_romana/gladiators/polliceverso.html"
+      },
+      {
+        "label": "维基百科（英文）—— Pollice verso",
+        "url": "https://en.wikipedia.org/wiki/Pollice_verso"
+      }
+    ],
+    "en": {
+      "belief": "In the Roman arena, thumbs down from the crowd meant the fallen gladiator should die",
+      "truth": "The sources don't say which way the thumb went. The familiar down-for-death, up-for-mercy version owes a lot to a 19th-century painting.",
+      "detail": "The Latin phrase that survives, pollice verso, only means 'with a turned thumb'. It doesn't say which way or how. Thumb up, thumb down, sideways and tucked into the fist have all been proposed.\n\nOne reading is that it was the other way round from what we picture: a thumb pressed onto the closed fist meant mercy, and a raised thumb meant death. The classicist Anthony Corbeill argues this, and an 1880 Latin dictionary defines the words the same way, but the question is still open. Pliny the Elder also records a saying that bids people turn their thumbs down to show approval. The poet Martial also mentions crowds waving handkerchiefs or shouting to ask for mercy.",
+      "origin": "In 1872 the French painter Jean-Léon Gérôme painted Pollice Verso, usually called Thumbs Down, with Vestal Virgins in the stands pointing their thumbs downwards. The picture spread widely and fixed the gesture in people's minds. It later inspired the 2000 film Gladiator, in which the emperor spares the hero with a thumbs up.",
+      "instead": "Treat the thumbs in films as a modern visual shorthand. If you're explaining Rome to someone, 'they signalled with the thumb, and the exact gesture is still debated' is accurate.",
+      "sources": [
+        {
+          "label": "James Grout, Encyclopaedia Romana (University of Chicago site) — The Gladiator and the Thumb",
+          "url": "https://penelope.uchicago.edu/~grout/encyclopaedia_romana/gladiators/polliceverso.html"
+        },
+        {
+          "label": "Wikipedia — Pollice verso",
+          "url": "https://en.wikipedia.org/wiki/Pollice_verso"
+        }
+      ]
+    },
+    "scene": "a plain bronze gladiator helmet with one small red feather"
+  },
+  {
+    "id": "why-moths-circle-lights",
+    "category": "why",
+    "belief": "飞蛾扑火，是因为它喜欢光，看见亮处就直冲过去",
+    "truth": "拍摄发现，飞虫在灯边主要是把后背转向亮处，结果绕着灯打转，脱不了身。",
+    "detail": "2024 年，一个研究团队在实验室用动作捕捉、在哥斯达黎加野外用立体摄像，记录了蛾、蜻蜓等昆虫在灯光周围的三维飞行轨迹。它们并没有对准灯直飞，常见的动作是侧身绕圈、向上爬到失速，或者飞到灯上方时翻个身栽下来。共同点是后背总朝着灯。\n\n这和昆虫认方向的老办法有关：自然环境里最亮的一面通常是天空，让后背对着亮处，就能分清上下。一盏近处的灯冒充了天空，身体跟着它校正，飞行路线就乱了。\n\n研究者认为这是目前最说得通的解释。仍有没弄清的地方，比如有一种夹竹桃天蛾在实验室里几乎不受影响；灯在远处能起多大作用，也还需要更多数据。",
+    "origin": "「飞蛾扑火」是流传很久的成语。关于原因，过去常见的猜想有：飞虫把灯当月亮导航、想从亮处逃出去、被灯的热量吸引，或被强光晃瞎。过去很难在暗处追踪小虫的飞行姿态，这些说法一直缺少直接检验。",
+    "instead": "想少招飞虫、也少困住它们，可以关掉不必要的灯，给灯加罩让光只照向下方，避免朝天打光，也少让地面反光。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Fabian et al., Nature Communications 2024 —— Why flying insects gather at artificial light（NSF 公共存档全文）",
+        "url": "https://par.nsf.gov/servlets/purl/10503365"
+      },
+      {
+        "label": "帝国理工学院新闻 2024 —— Flying insects become disorientated and trapped by artificial light",
+        "url": "https://www.imperial.ac.uk/news/251217/"
+      }
+    ],
+    "en": {
+      "belief": "Moths fly into flames because they love light and head straight for it",
+      "truth": "Filming shows that insects near a lamp mostly turn their backs to it, which sends them circling and unable to get away.",
+      "detail": "In a 2024 study, researchers used motion capture in the lab and stereo video in Costa Rica to reconstruct the 3D flight of moths, dragonflies and other insects around lights. The insects did not steer straight at the lamp. They commonly circled it side-on, climbed until they stalled, or flipped over and dived when they passed above it. Through all of this they kept their backs to the light.\n\nThis comes from an old way of staying upright. In nature the brightest part of the view is usually the sky, so keeping your back to it tells you which way is up. A nearby lamp passes itself off as the sky, the insect corrects its posture to match, and its flight path goes wrong.\n\nThe authors call this the most plausible explanation so far. Some questions remain: oleander hawkmoths were barely affected in the lab, and how much lamps matter from far away still needs more data.",
+      "origin": "'Like a moth to a flame' is a very old saying. Suggested causes have included insects navigating by the moon, trying to escape towards brightness, being drawn by heat, or being blinded. Tracking the posture of small insects in the dark was very hard, so these ideas went largely untested.",
+      "instead": "To draw and trap fewer insects, switch off lights you don't need, shield lamps so they shine downwards, avoid pointing light at the sky and cut down ground glare.",
+      "sources": [
+        {
+          "label": "Fabian et al., Nature Communications 2024 — Why flying insects gather at artificial light (NSF public access copy)",
+          "url": "https://par.nsf.gov/servlets/purl/10503365"
+        },
+        {
+          "label": "Imperial College London news, 2024 — Flying insects become disorientated and trapped by artificial light",
+          "url": "https://www.imperial.ac.uk/news/251217/"
+        }
+      ]
+    },
+    "scene": "a pale moth circling a floating glass lantern with red tassel"
+  },
+  {
+    "id": "why-chameleons-change-colour",
+    "category": "why",
+    "belief": "变色龙练出大幅变色的本事，是为了跟着背景换颜色、藏起来",
+    "truth": "比较研究发现，这身大幅变色的本事，主要是为了给同类发信号演化出来的。",
+    "detail": "雄性之间对峙、向雌性求偶时，变色龙常换上很扎眼的颜色。一项针对南非侏儒变色龙的比较研究发现，变色本领越强的种类，亮出来的信号在同类眼里跟环境反差越大；研究者没有找到证据说明这种本领是为了适应各种背景而演化出来的。\n\n体温也有份：变成深色可以多吸收光和热，变浅则多反射一些。\n\n伪装当然也有。有一种侏儒变色龙面对鸟和蛇时会做出不同的颜色反应。只是大幅度换色的主要用途，通常在交流上。\n\n至于怎么变，日内瓦大学团队在豹变色龙身上发现，皮肤里有一层排列整齐的微小晶体，调整晶体间距，反射出的颜色就跟着变。",
+    "origin": "变色龙和章鱼这类动物的变色本领，从亚里士多德的《动物志》起就常出现在传说和大众文化里。2008 年那项研究的作者也写明，大家普遍以为这种本领是为伪装而来的。",
+    "instead": "看到一只变色龙突然变得鲜艳，可以猜它多半在跟同类打交道，比如示威或求偶；也可能跟体温有关。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Stuart-Fox & Moussalli, PLoS Biology 2008 —— Selection for social signalling drives the evolution of chameleon colour change",
+        "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060025"
+      },
+      {
+        "label": "Teyssier et al., Nature Communications 2015 —— Photonic crystals cause active colour change in chameleons（PMID 25757068）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25757068/"
+      },
+      {
+        "label": "Stuart-Fox et al., Biology Letters 2008 —— Predator-specific camouflage in chameleons（PMID 18492645）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18492645/"
+      },
+      {
+        "label": "维基百科（英文）—— Chameleon",
+        "url": "https://en.wikipedia.org/wiki/Chameleon"
+      }
+    ],
+    "en": {
+      "belief": "Chameleons evolved their dramatic colour change so they could match the background and hide",
+      "truth": "A comparative study found that this talent for dramatic change evolved mainly for signalling to other chameleons.",
+      "detail": "Males facing off, or courting a female, often switch to very showy colours. A comparative study of southern African dwarf chameleons found that species with the greatest ability to change colour display signals that stand out most to other chameleons. The researchers found no evidence that the ability evolved to match a range of backgrounds.\n\nTemperature plays a part too: turning dark soaks up more light and heat, and turning pale reflects more.\n\nCamouflage does happen. One dwarf chameleon responds with different colours to birds and to snakes. Still, the dramatic changes are usually about communication.\n\nAs for how they do it, a University of Geneva team found that panther chameleons have a layer of tiny, neatly arranged crystals in the skin. Changing the spacing between the crystals changes the colour reflected.",
+      "origin": "The colour change of chameleons and animals such as octopuses has featured in legend and popular culture since Aristotle described it in his History of Animals. The authors of the 2008 study note that the popular belief is that the ability evolved for camouflage.",
+      "instead": "If a chameleon suddenly turns bright, it's probably dealing with another chameleon, squaring up or courting, though body temperature can also play a part.",
+      "sources": [
+        {
+          "label": "Stuart-Fox & Moussalli, PLoS Biology 2008 — Selection for social signalling drives the evolution of chameleon colour change",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060025"
+        },
+        {
+          "label": "Teyssier et al., Nature Communications 2015 — Photonic crystals cause active colour change in chameleons (PMID 25757068)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25757068/"
+        },
+        {
+          "label": "Stuart-Fox et al., Biology Letters 2008 — Predator-specific camouflage in chameleons (PMID 18492645)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18492645/"
+        },
+        {
+          "label": "Wikipedia — Chameleon",
+          "url": "https://en.wikipedia.org/wiki/Chameleon"
+        }
+      ]
+    },
+    "scene": "two small chameleons on a floating twig, one tiny red spot"
+  },
+  {
+    "id": "origin-salary-salt-soldiers",
+    "category": "origin",
+    "belief": "古罗马士兵的军饷是用盐发的，英文 salary（薪水）就是这么来的",
+    "truth": "古代文献里找不到罗马军队用盐发饷的记载。salary 确实跟拉丁语的「盐」沾亲，两者怎么连上的，至今没有定论。",
+    "detail": "先说对的一半：英文 salary 来自拉丁语 salarium，意思是按期发给人的一笔钱；这个词又和「盐」（sal）有关。\n\n常被搬出来作证的是老普林尼《博物志》第 31 卷。他说盐也牵连到官职和军务，salarium 一词由此得名。关于薪水，他只交代了这一点，没有说士兵领到手的是盐，也没有说这笔钱是拿去买盐的。\n\n「买盐钱」是后来的词典编者给出的推测，拉丁文里设想中的 salarium argentum（盐银）这个说法，在古代文献中并没有出现过。推测可以成立，只是还缺证据；「直接发盐」就走得更远了。",
+    "origin": "古典学者 Peter Gainsford 梳理过这条线：18、19 世纪的拉丁语词典为了解释词源，推想 salarium 原本是给士兵买盐的钱；据他用 Google Books 做的检索，「士兵拿盐当工资」的讲法大约从 1860 年代开始见于书刊，之后越传越具体。",
+    "instead": "可以这样讲：「salary 来自拉丁语 salarium，和盐有关，具体缘由已经说不清了。」听到「罗马人发盐当工资」，当作一个流传很广的故事就好。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Peter Gainsford (Kiwi Hellenist), 2017 —— 罗马士兵领盐当工资吗",
+        "url": "https://kiwihellenist.blogspot.com/2017/01/salt-and-salary.html"
+      },
+      {
+        "label": "老普林尼《博物志》第 31 卷第 89 节（拉丁原文，维基文库）",
+        "url": "https://la.wikisource.org/wiki/Naturalis_Historia/Liber_XXXI"
+      },
+      {
+        "label": "Wiktionary —— salary 词源",
+        "url": "https://en.wiktionary.org/wiki/salary"
+      }
+    ],
+    "en": {
+      "belief": "Roman soldiers were paid in salt, and that is where the word 'salary' comes from.",
+      "truth": "No ancient text says the Roman army paid its soldiers in salt. 'Salary' is related to the Latin word for salt, and how the two came to be linked is still unsettled.",
+      "detail": "Half of it holds up. 'Salary' comes from the Latin salarium, a regular payment of money, and that word is related to sal, salt.\n\nThe passage usually offered as proof is in Book 31 of Pliny the Elder's Natural History. He says salt plays a part in public office and military service, and that the word salarium comes from it. That is all he says about pay, with nothing about soldiers being handed salt, or about money meant for buying it.\n\n'Salt money' is a guess made by later dictionary writers. The phrase they had in mind, salarium argentum, does not turn up in any ancient text. The guess is reasonable but unproven, and payment in actual salt goes further still.",
+      "origin": "The classicist Peter Gainsford has traced the trail: Latin dictionaries of the 18th and 19th centuries, trying to explain the word, supposed that salarium first meant money given to soldiers to buy salt. His Google Books searches suggest that writers began saying soldiers were paid in salt around the 1860s, and the story grew more detailed from there.",
+      "instead": "Try: 'Salary comes from the Latin salarium, which has something to do with salt, though nobody knows exactly what.' Treat the salt wages as a popular story.",
+      "sources": [
+        {
+          "label": "Peter Gainsford (Kiwi Hellenist), 2017 — Salt and salary: were Roman soldiers paid in salt?",
+          "url": "https://kiwihellenist.blogspot.com/2017/01/salt-and-salary.html"
+        },
+        {
+          "label": "Pliny the Elder, Natural History 31.89 (Latin text, Wikisource)",
+          "url": "https://la.wikisource.org/wiki/Naturalis_Historia/Liber_XXXI"
+        },
+        {
+          "label": "Wiktionary — salary, etymology",
+          "url": "https://en.wiktionary.org/wiki/salary"
+        }
+      ]
+    },
+    "scene": "a cloth pouch of coarse salt beside a plain bronze helmet, red drawstring"
+  },
+  {
+    "id": "origin-kangaroo-i-dont-understand",
+    "category": "origin",
+    "belief": "袋鼠的英文 kangaroo，在原住民语言里的意思是「我听不懂」",
+    "truth": "kangaroo 就是当地 Guugu Yimidhirr 语里一种大袋鼠的名字，库克一行记下来的词没有记错。",
+    "detail": "流传的版本很生动：1770 年库克船长的队伍在澳大利亚东北部靠岸，指着一只蹦跳的动物问当地人那叫什么，对方回答「kangaroo」，意思是「我听不懂你说什么」，英国人就当成了名字。\n\n库克的日记里写着，当地人把这种动物叫 Kangooroo 或 Kanguru。语言学家后来在当地做调查，确认 Guugu Yimidhirr 语里的 gangurru 指一种体型大的袋鼠。《麦考瑞词典》的文章也说，这个词指某一类黑色或灰色大袋鼠的雄性，当地语言对不同的袋鼠分得很细。",
+    "origin": "疑问起于 1820 年前后。航海家菲利普·金到同一地区记录词汇，别的词都和库克的记录对得上，唯独袋鼠他记到的是另一个词 menuah，可能是泛指「能吃的动物」的 minha。两份记录对不上，人们就开始猜库克当年是不是听岔了，「我听不懂」的故事由此有了生长的空间。这个说法到 1970 年代被语言研究推翻，至今仍在流传。",
+    "instead": "讲词源时可以说：「kangaroo 来自澳大利亚东北部 Guugu Yimidhirr 语的 gangurru。」也值得记住这个词的主人：当地的原住民和他们的语言。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "《麦考瑞词典》博客 2019 —— kangaroo 词源辨误",
+        "url": "https://www.macquariedictionary.com.au/the-origin-of-kangaroo-getting-to-the-bottom-of-an-australian-furphy/"
+      },
+      {
+        "label": "《库克船长第一次环球航行日记》（古登堡计划全文）",
+        "url": "https://www.gutenberg.org/cache/epub/8106/pg8106.txt"
+      },
+      {
+        "label": "Wikipedia —— Kangaroo（词源一节）",
+        "url": "https://en.wikipedia.org/wiki/Kangaroo"
+      }
+    ],
+    "en": {
+      "belief": "'Kangaroo' is what an Aboriginal man said when he meant 'I don't understand you'.",
+      "truth": "'Kangaroo' is the Guugu Yimidhirr name for a kind of large kangaroo. Cook's party wrote down the right word.",
+      "detail": "The popular version is vivid. In 1770 Captain Cook's party, ashore in north-east Australia, pointed at a hopping animal and asked a local man what it was called. He answered 'kangaroo', meaning 'I don't understand you', and the English took that for its name.\n\nCook's journal records that the local people called the animal Kangooroo or Kanguru. A linguist working in the region much later confirmed that gangurru in Guugu Yimidhirr means a large kind of kangaroo. A Macquarie Dictionary article likewise says it refers to the male of a large black or grey species, one of several kinds the language tells apart.",
+      "origin": "The doubt began around 1820. The navigator Phillip King collected words in the same area. His list agreed with Cook's except for the kangaroo, which he recorded as menuah, possibly minha, a general word for an edible animal. The mismatch set people wondering whether Cook had misheard, and the 'I don't understand' story had room to grow. Language research in the 1970s overturned it, yet it is still told.",
+      "instead": "Say: 'Kangaroo comes from gangurru in Guugu Yimidhirr, a language of north-east Australia.' It is worth remembering whose word it is.",
+      "sources": [
+        {
+          "label": "Macquarie Dictionary, 2019 — The origin of kangaroo: getting to the bottom of an Australian furphy",
+          "url": "https://www.macquariedictionary.com.au/the-origin-of-kangaroo-getting-to-the-bottom-of-an-australian-furphy/"
+        },
+        {
+          "label": "Captain Cook's Journal During His First Voyage Round the World (Project Gutenberg)",
+          "url": "https://www.gutenberg.org/cache/epub/8106/pg8106.txt"
+        },
+        {
+          "label": "Wikipedia — Kangaroo (terminology)",
+          "url": "https://en.wikipedia.org/wiki/Kangaroo"
+        }
+      ]
+    },
+    "scene": "a small grey kangaroo beside a brass spyglass with one red cord"
+  },
+  {
+    "id": "world-lincoln-sharpen-the-axe",
+    "category": "quote",
+    "belief": "「给我六个小时砍树，我会用前四个小时磨斧头。」——林肯",
+    "truth": "迄今查不到林肯说过这话的可靠出处；最早能查到的是 1944 年一位牧师引用的无名伐木工的话。",
+    "detail": "林肯 1865 年去世。目前能查到的最早版本出现在 1944 年 12 月：美国俄克拉何马城的牧师 W. H. Alexander 讲「准备」的重要，引了一位无名伐木工的话，时间单位还是分钟。此后一些年里，它仍以无名樵夫、伐木人的名义流传。\n\n「磨斧头花的时间值得」这个意思更早就有。1901 年 Josiah Strong 在一本写给青年的书里说过：花在磨斧头上的时间，大可以从挥斧头的时间里省出来。那里同样没有提到林肯。",
+    "origin": "现在查到的第一次署名林肯，是 1960 年一份行业刊物上的钻探设备广告，说的是几分钟。后来分钟变成了小时，1983 年的励志书里已经是「小时」版本，林肯的名字也就一路跟着。",
+    "instead": "想用就用这个道理：「有句老话说，动手前先把斧头磨快。」不必署名。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Quote Investigator, 2014 —— 磨斧头名言考",
+        "url": "https://quoteinvestigator.com/2014/03/29/sharp-axe/"
+      },
+      {
+        "label": "Abraham Lincoln Research Site（Roger J. Norton）—— 未经证实的林肯语录",
+        "url": "https://rogerjnorton.com/Lincoln56.html"
+      },
+      {
+        "label": "Josiah Strong《The Times and Young Men》1901（Internet Archive 全文）",
+        "url": "https://archive.org/download/timesyoungmen00stroiala/timesyoungmen00stroiala_djvu.txt"
+      }
+    ],
+    "en": {
+      "belief": "'Give me six hours to chop down a tree and I will spend the first four sharpening the axe.' — Abraham Lincoln",
+      "truth": "No reliable source shows Lincoln said this. The earliest version found so far is a 1944 speech in which a minister quoted an unnamed lumberjack.",
+      "detail": "Lincoln died in 1865. The earliest version found so far is from December 1944, when the Reverend W. H. Alexander of Oklahoma City, speaking about preparation, quoted an unnamed lumberjack. The time was counted in minutes, and for some years the line still went round as the wisdom of an anonymous woodsman.\n\nThe idea is older. In 1901 Josiah Strong wrote in a book for young men that time spent sharpening the axe may well be spared from swinging it. Lincoln is not mentioned there either.",
+      "origin": "The first credit to Lincoln found so far is a 1960 advertisement for drilling equipment in a trade journal, still speaking of minutes. Minutes later grew into hours, the form printed in a self-help book in 1983, and Lincoln's name travelled with it.",
+      "instead": "Use the idea freely: 'As the old saying goes, sharpen the axe before you start.' No name needed.",
+      "sources": [
+        {
+          "label": "Quote Investigator, 2014 — the sharpen-the-axe quotation",
+          "url": "https://quoteinvestigator.com/2014/03/29/sharp-axe/"
+        },
+        {
+          "label": "Abraham Lincoln Research Site (Roger J. Norton) — Unproven quotations attributed to Abraham Lincoln",
+          "url": "https://rogerjnorton.com/Lincoln56.html"
+        },
+        {
+          "label": "Josiah Strong, The Times and Young Men, 1901 (Internet Archive full text)",
+          "url": "https://archive.org/download/timesyoungmen00stroiala/timesyoungmen00stroiala_djvu.txt"
+        }
+      ]
+    },
+    "scene": "a plain woodcutter's axe beside a grey whetstone with one red thread"
+  },
+  {
+    "id": "world-churchill-going-through-hell",
+    "category": "quote",
+    "belief": "「如果你正在穿越地狱，那就继续走。」——丘吉尔",
+    "truth": "迄今查不到丘吉尔说过或写过这句话；目前最早能查到的版本出现在 1943 年，没有署任何名人。",
+    "detail": "研究丘吉尔的机构态度很清楚。国际丘吉尔学会把它列在误传名言里，指出丘吉尔的著述和讲话中找不到这句话；《Finest Hour》丘吉尔研究刊物 2009 年也写道，在他本人以及关于他的约五千万词出版文字里无法核实。\n\n目前能查到的最早版本，是 1943 年 10 月《基督教科学箴言》周刊（Christian Science Sentinel）上的一段对话，说话的是没有姓名的人。1969 年同一刊物又出现过一次，仍然没有署名。",
+    "origin": "1990 年代它以「别停下」「继续走」几种样子在报刊和书里流传。现在查到的第一次和丘吉尔挂钩，是 1995 年美国一家报纸对某公司股东会的报道，那时丘吉尔已去世三十年。",
+    "instead": "喜欢这句话可以照用，说「有句话讲」就好。要引丘吉尔，请引能在他讲话或著作里查到篇目的句子。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "国际丘吉尔学会 —— 误归于丘吉尔的名言",
+        "url": "https://winstonchurchill.org/resources/quotes/quotes-falsely-attributed/"
+      },
+      {
+        "label": "Quote Investigator, 2014 —— 「继续走」名言考",
+        "url": "https://quoteinvestigator.com/2014/09/14/keep-going/"
+      }
+    ],
+    "en": {
+      "belief": "'If you're going through hell, keep going.' — Winston Churchill",
+      "truth": "No one has found this in anything Churchill said or wrote. The earliest version known so far dates from 1943 and names no famous author.",
+      "detail": "Churchill specialists are clear. The International Churchill Society lists it among false quotations and says it appears nowhere in his writings or speeches. The journal Finest Hour wrote in 2009 that it could not be verified in the roughly 50 million published words by and about him.\n\nThe earliest version found so far is in a dialogue printed in October 1943 in the Christian Science Sentinel, between people who are not named. It turned up in the same magazine in 1969, again with no famous name.",
+      "origin": "In the 1990s it circulated in newspapers and books with endings such as 'keep going' and 'don't stop'. The first link to Churchill found so far is a 1995 American newspaper report of a company's shareholder meeting, thirty years after his death.",
+      "instead": "Keep the line if it helps you, and introduce it with 'as the saying goes'. To quote Churchill, pick a sentence you can trace to a named speech or book.",
+      "sources": [
+        {
+          "label": "International Churchill Society — Quotes falsely attributed to Winston Churchill",
+          "url": "https://winstonchurchill.org/resources/quotes/quotes-falsely-attributed/"
+        },
+        {
+          "label": "Quote Investigator, 2014 — If you're going through hell, keep going",
+          "url": "https://quoteinvestigator.com/2014/09/14/keep-going/"
+        }
+      ]
+    },
+    "scene": "a worn walking boot beside a brass lantern with small red flame"
+  },
+  {
+    "id": "spinach-tofu-stones",
+    "category": "eat",
+    "belief": "菠菜和豆腐不能一起吃，会长结石",
+    "truth": "钙和草酸在肠道里先结合，身体吸收的草酸反而变少。含钙的豆腐配菠菜，这道菜可以放心做。",
+    "detail": "菠菜的草酸确实多，豆腐常常含钙，两样碰在一起会结合成草酸钙。担心的人想到的是这一步，关键在于它发生在哪里：在肠道里结合的草酸钙不容易被吸收，大部分随粪便排出去。\n\n人体试验支持这一点。1997 年一项研究让受试者喝下草酸，同时补钙，草酸的吸收率从单喝草酸时的约 18% 降到 7%～8%。2003 年另一项 10 人的试验里，菠菜配上酸奶油和加钙牛奶吃，尿里排出的草酸比单吃菠菜少。这些试验用的是钙剂和奶制品，直接拿豆腐做的人体试验迄今没有找到，对豆腐的判断是按钙的作用推出来的。2004 年一项德国研究还测到，每天吃进的钙在 200 到 1200 毫克之间时，钙越多，草酸吸收得越少。\n\n代价在钙这一头：和草酸结合掉的那部分钙，身体也很难吸收。所以别把这道菜当成补钙的主力。\n\n菠菜本身倒值得留意。一项跟踪二十多万人的研究发现，经常吃菠菜的男性和年长女性，肾结石风险高一些，年轻女性没有看到这种关联；该研究的作者同时写明，这些数据并不足以把膳食草酸认定为肾结石的主要风险因素。豆制品自身也带草酸，不同产品差别很大。得过结石的人，吃多少要听医生或营养师的。",
+    "origin": "菠菜涩口，涩味和草酸有关；草酸遇钙生成草酸钙，而草酸钙正是常见肾结石的主要成分。几步一连，就成了「这两样同吃会长结石」。",
+    "instead": "照常吃。菠菜可以先下开水煮一下、把水倒掉：对多种蔬菜的测定显示，水煮能减少可溶性草酸。补钙另靠牛奶、酸奶这类食物。得过草酸钙结石的人，菠菜本身就要少吃，具体问医生。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Liebman & Chai, Am J Clin Nutr 1997 —— 同时摄入钙对草酸吸收的影响",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9129476/"
+      },
+      {
+        "label": "Brogren & Savage, Asia Pac J Clin Nutr 2003 —— 菠菜配奶制品时草酸的吸收",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12810415/"
+      },
+      {
+        "label": "Taylor & Curhan, J Am Soc Nephrol 2007 —— 草酸摄入与肾结石风险",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17538185/"
+      },
+      {
+        "label": "von Unruh et al., J Am Soc Nephrol 2004 —— 草酸吸收与每日钙摄入量的关系",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15153567/"
+      },
+      {
+        "label": "Chai & Liebman, J Agric Food Chem 2005 —— 烹调方式与蔬菜草酸含量",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15826055/"
+      },
+      {
+        "label": "Massey et al., J Agric Food Chem 2001 —— 大豆与豆制品的草酸含量",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11559120/"
+      },
+      {
+        "label": "美国国家糖尿病、消化与肾病研究所（NIDDK）—— 肾结石的饮食",
+        "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/eating-diet-nutrition"
+      },
+      {
+        "label": "英国国民保健署（NHS）—— 纯素饮食中的钙来源",
+        "url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/"
+      }
+    ],
+    "en": {
+      "belief": "Spinach and tofu shouldn't be eaten together, or you'll get kidney stones",
+      "truth": "Calcium binds oxalate in the gut first, so your body absorbs less of it. Spinach with calcium-containing tofu is fine to cook.",
+      "detail": "Spinach is high in oxalate and tofu often contains calcium, and the two do join up as calcium oxalate. What matters is where that happens. Calcium oxalate formed in the gut is poorly absorbed, and most of it leaves in your stools.\n\nHuman trials back this up. In a 1997 study, people swallowed a dose of oxalate with calcium, and absorption fell from about 18% with oxalate alone to 7–8%. In a 2003 trial with 10 people, spinach eaten with sour cream and calcium-enriched milk led to less oxalate in the urine than spinach on its own. These trials used calcium supplements and dairy. We have found no direct human trial with tofu so far, so the verdict on tofu rests on what calcium does. A German study in 2004 also showed that, between 200 and 1,200 mg of calcium a day, the more calcium people took in, the less oxalate they absorbed.\n\nThe cost falls on the calcium side: the calcium tied up with oxalate is hard for your body to absorb too. So don't count on this dish as a main source of calcium.\n\nSpinach itself is worth a thought. A study following more than 200,000 people found a somewhat higher risk of kidney stones in men and older women who ate it often, with no such link in younger women. The authors also state that their data do not implicate dietary oxalate as a major risk factor for stones. Soy foods also carry some oxalate, and the amount varies a lot between products. If you've had stones, ask your doctor or dietitian how much is right for you.",
+      "origin": "Spinach leaves a chalky, puckery feeling in the mouth, which is linked to oxalic acid. Oxalate plus calcium makes calcium oxalate, the main ingredient of the most common kidney stones. Join those steps and you get the warning.",
+      "instead": "Eat it as usual. You can boil the spinach briefly and tip the water out: tests on a range of vegetables show that boiling lowers soluble oxalate. Get your calcium mainly from foods such as milk and yoghurt. If you've had calcium oxalate stones, go easy on spinach itself and check with your doctor.",
+      "sources": [
+        {
+          "label": "Liebman & Chai, Am J Clin Nutr 1997: effect of dietary calcium on oxalate absorption",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9129476/"
+        },
+        {
+          "label": "Brogren & Savage, Asia Pac J Clin Nutr 2003: oxalate from spinach eaten with and without milk products",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12810415/"
+        },
+        {
+          "label": "Taylor & Curhan, J Am Soc Nephrol 2007: oxalate intake and the risk for kidney stones",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17538185/"
+        },
+        {
+          "label": "von Unruh et al., J Am Soc Nephrol 2004: dependence of oxalate absorption on daily calcium intake",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15153567/"
+        },
+        {
+          "label": "Chai & Liebman, J Agric Food Chem 2005: cooking methods and vegetable oxalate content",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15826055/"
+        },
+        {
+          "label": "Massey et al., J Agric Food Chem 2001: oxalate content of soybeans and soyfoods",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11559120/"
+        },
+        {
+          "label": "US National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK): eating, diet and nutrition for kidney stones",
+          "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/eating-diet-nutrition"
+        },
+        {
+          "label": "UK National Health Service (NHS): calcium sources in a vegan diet",
+          "url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/"
+        }
+      ]
+    },
+    "scene": "a floating spinach plant with red root beside a white tofu cube"
+  },
+  {
+    "id": "strength-training-makes-stiff",
+    "category": "move",
+    "belief": "练力量会把人练僵硬，肌肉越练柔韧性越差",
+    "truth": "对照研究里，做力量训练的人关节活动范围平均变大了。",
+    "detail": "2023 年一项汇总了 55 项研究的分析发现，长期做力量训练能增加关节活动范围，平时不运动的人进步更明显。和专门做拉伸相比，两者没有看出差别。\n\n2025 年另一项汇总 36 项研究、约 1500 名健康成年人的分析，方向一致。它同时提醒：纳入的研究质量普遍不理想，结果差异也大，还不能把话说死。\n\n还有两个限定。只用自身体重做动作的训练，在 2023 年那项分析里没有带来明显改善，加了器械或重量的才有。这些研究考察的是一段时间的普通训练，健美选手那种极大的肌肉量不在结论范围里。",
+    "origin": "大块头看上去动作受限，刚练完的酸胀和发紧也很像「变僵了」。两种印象叠在一起，力量和柔韧就被当成了此消彼长的两头。",
+    "instead": "想练力量就练，动作在舒服可控的范围内尽量做完整。舞蹈、体操这类需要很大柔韧度的项目，照常保留专门的拉伸。关节有伤或做某个动作会痛，先找医生或物理治疗师看看。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Alizadeh et al., Sports Medicine 2023 —— 力量训练与关节活动范围的系统综述和荟萃分析",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36622555/"
+      },
+      {
+        "label": "Favro et al., Journal of Strength and Conditioning Research 2025 —— 力量训练对健康成年人柔韧性的影响",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39787531/"
+      },
+      {
+        "label": "Afonso et al., Healthcare 2021 —— 力量训练与拉伸改善活动范围的比较",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33917036/"
+      }
+    ],
+    "en": {
+      "belief": "Lifting weights makes you stiff and less flexible",
+      "truth": "In controlled studies, people who did strength training gained range of motion on average.",
+      "detail": "A 2023 analysis pooling 55 studies found that ongoing strength training increased joint range of motion, with bigger gains in people who had not been exercising. Compared with stretching programmes, no difference showed up.\n\nAnother analysis in 2025, covering 36 studies and about 1,500 healthy adults, pointed the same way. It also cautioned that the studies were generally of limited quality and varied widely, so the matter isn't settled.\n\nThere are two limits. Training with body weight alone brought no clear improvement in the 2023 analysis; the gains came with external loads. And these studies looked at ordinary training over a period of time, so the very large muscle mass of competitive bodybuilders falls outside the finding.",
+      "origin": "Very muscular people can look restricted, and the soreness and tightness after a session feel a lot like stiffening up. Together they make strength and flexibility seem like a trade-off.",
+      "instead": "Lift if you want to, moving through as full a range as feels comfortable and controlled. If your activity needs a lot of flexibility, such as dance or gymnastics, keep your dedicated stretching. If a joint is injured or a movement hurts, see a doctor or physiotherapist first.",
+      "sources": [
+        {
+          "label": "Alizadeh et al., Sports Medicine 2023: resistance training improves range of motion, systematic review and meta-analysis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36622555/"
+        },
+        {
+          "label": "Favro et al., Journal of Strength and Conditioning Research 2025: resistance training and joint flexibility in healthy adults",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39787531/"
+        },
+        {
+          "label": "Afonso et al., Healthcare 2021: strength training versus stretching for range of motion",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33917036/"
+        }
+      ]
+    },
+    "scene": "a plain dumbbell floating inside a loop of thin red ribbon"
+  },
+  {
+    "id": "coffee-stunts-growth",
+    "category": "eat",
+    "belief": "小孩子喝咖啡会长不高",
+    "truth": "没有可靠证据说咖啡让人长不高。孩子少碰咖啡因仍然有道理，理由在别处。",
+    "detail": "哈佛医学院旗下的健康网站写得很直接：没有科学上站得住的证据表明咖啡会妨碍长个子。身高主要取决于父母的身高，以及成长期间的饮食和整体健康。\n\n这个说法多半绕道骨质疏松而来。早年有研究发现喝咖啡的人骨质疏松风险偏高，后来看，更可能的原因是这些人牛奶和钙摄入得少。一项跟踪 81 名少女从 12 岁到 18 岁的研究也发现，咖啡因摄入量和骨量增长没有关联。这项研究里的人喝得都不多，大量饮用的情况它回答不了。MedlinePlus 也提醒，大量咖啡因可能妨碍钙吸收、让骨头变薄。这关系到骨头健康，身高方面仍然没有证据。\n\n给孩子控制咖啡因另有原因。美国国家医学图书馆的 MedlinePlus 写到：美国儿科学会不鼓励儿童和青少年摄入咖啡因，尤其是能量饮料；含咖啡因的饮料如果顶掉了牛奶这类饮品，会影响营养；咖啡因还会压低食欲。",
+    "origin": "「咖啡伤骨头」的早年印象，加上大人想让孩子少喝咖啡时需要一个孩子听得进去的理由，「会长不高」就很好用。",
+    "instead": "孩子想喝提神饮料，可以直接说实话：影响睡眠和胃口，还容易挤掉牛奶。奶茶、可乐、能量饮料里也有咖啡因，一起算上。大人如果小时候喝过几口咖啡，也不必担心自己因此矮了一截。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "哈佛健康出版社（Harvard Health Publishing）—— 咖啡真的会妨碍长高吗？（2020）",
+        "url": "https://www.harvardhealth.org/healthy-aging-and-longevity/can-coffee-really-stunt-your-growth"
+      },
+      {
+        "label": "Lloyd et al., Journal of the American College of Nutrition 1998 —— 咖啡因摄入与青春期骨量增长",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9791842/"
+      },
+      {
+        "label": "MedlinePlus（美国国家医学图书馆）—— 饮食中的咖啡因",
+        "url": "https://medlineplus.gov/ency/article/002445.htm"
+      }
+    ],
+    "en": {
+      "belief": "Coffee stunts children's growth",
+      "truth": "There is no sound evidence that coffee makes anyone shorter. Limiting caffeine for children still makes sense, for other reasons.",
+      "detail": "Harvard Medical School's health publisher puts it plainly: there is no scientifically valid evidence that coffee stunts growth. Height depends largely on your parents' height and on diet and general health while you're growing.\n\nThe idea seems to have come by way of osteoporosis. Early studies found a higher risk in coffee drinkers, and the likelier explanation turned out to be that they got less milk and calcium. A study that followed 81 girls from age 12 to 18 also found no link between caffeine intake and the bone they gained. None of them had much caffeine, so it says nothing about heavy use. MedlinePlus also cautions that large amounts of caffeine may hinder calcium absorption and lead to thinning bones. That is a matter of bone health; there is still no evidence about height.\n\nThere are other reasons to limit it. MedlinePlus, from the US National Library of Medicine, notes that the American Academy of Pediatrics discourages caffeine for children and teenagers, especially energy drinks. Caffeinated drinks can harm nutrition if they replace drinks such as milk, and caffeine dampens appetite.",
+      "origin": "An old impression that coffee is bad for bones met a parent's need for a reason a child would take seriously, and \"you won't grow\" did the job.",
+      "instead": "If a child wants a pick-me-up, give the real reasons: it can upset sleep and appetite, and it can crowd out milk. Milk tea, cola and energy drinks contain caffeine too, so count them. Adults who sipped coffee as children needn't wonder whether it cost them any height.",
+      "sources": [
+        {
+          "label": "Harvard Health Publishing: Can coffee really stunt your growth? (2020)",
+          "url": "https://www.harvardhealth.org/healthy-aging-and-longevity/can-coffee-really-stunt-your-growth"
+        },
+        {
+          "label": "Lloyd et al., Journal of the American College of Nutrition 1998: caffeine intake and adolescent bone gain",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9791842/"
+        },
+        {
+          "label": "MedlinePlus (US National Library of Medicine): Caffeine in the diet",
+          "url": "https://medlineplus.gov/ency/article/002445.htm"
+        }
+      ]
+    },
+    "scene": "a plain ceramic mug floating beside a green sprout with red bud"
+  }
+]

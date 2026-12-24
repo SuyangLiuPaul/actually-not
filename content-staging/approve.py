@@ -307,6 +307,7 @@ SKIP = {'film-drowning-loud-splash',  # 与现有 drowning-silent 重复
 URL_FIX = {'https://www.hsph.harvard.edu/nutritionsource/salt-and-sodium/': 'https://nutritionsource.hsph.harvard.edu/salt-and-sodium/',
            'http://www.diffordsguide.com/encyclopedia/2292/cocktails/origins-of-the-word-cocktail': 'https://www.diffordsguide.com/encyclopedia/2292/cocktails/origins-of-the-word-cocktail'}
 LABEL_FIX = {}  # id -> {url: (zh_label, en_label)}，2026-12-23 加
+ADD_URL = {}   # id -> {label 开头: url}，2026-12-25 加：给只有 label、没有 url 的出处补上链接
 DROP_SOURCES = {'luxun-coffee-genius': 'http://taozhi.cn/a/96.htm', 'word-qiyue-liuhuo': 'https://dict.revised.moe.edu.tw/search.jsp?md=1&word=%E4%B8%83%E6%9C%88%E6%B5%81%E7%81%AB',
                 # 2026-12-18：pub4 已被 2020 年的 pub5 取代，换成最新一版（见 PATCHES 里的说明）。
                 'omega3-fish-oil-heart': 'https://pubmed.ncbi.nlm.nih.gov/30521670/'}
@@ -526,6 +527,14 @@ def apply(e):
             for x in lst:
                 if x.get('url') in LABEL_FIX[e['id']]:
                     x['label'] = LABEL_FIX[e['id']][x['url']][idx]
+    if e['id'] in ADD_URL:
+        for lst in (e['sources'], e['en']['sources']):
+            for x in lst:
+                if x.get('url'):
+                    continue
+                for pre, u in ADD_URL[e['id']].items():
+                    if pre in x['label']:
+                        x['url'] = u
     if e['id'] in DROP_SOURCES:
         u = DROP_SOURCES[e['id']]
         e['sources'] = [x for x in e['sources'] if x.get('url') != u]; e['en']['sources'] = [x for x in e['en']['sources'] if x.get('url') != u]
@@ -571,6 +580,28 @@ LABEL_FIX.update({
      'China National Radio, 2021 — Remember: don\'t wait 24 hours for this (reposted on The Paper by Duocai Guizhou, in Chinese)'),
  },
 })
+
+# ============ 2026-12-25 审稿改动 ============
+# 1) why-chameleons-change-colour：原稿有两条出处只写了 label 和 PMID，没有 url。两篇都用 NCBI E-utilities
+#    取过摘要核对（25757068「chameleons shift colour through active tuning of a lattice of guanine nanocrystals」、
+#    18492645「Bradypodion taeniabronchum exhibits different colour responses to two predators」，均无 "Update in"），
+#    所以把 PubMed 链接补上，和本站其它健康条目的做法一致，读者可以自己查。
+# 2) spinach-tofu-stones：正文写了 Taylor & Curhan 2007 里「常吃菠菜的男性和年长女性结石风险略高」，
+#    但没写这篇作者自己的总结句。按「有争议要留余地、两边都写」的规矩补上一句，中英同改。
+ADD_URL.update({
+ 'why-chameleons-change-colour': {
+   'Teyssier': 'https://pubmed.ncbi.nlm.nih.gov/25757068/',
+   'Stuart-Fox et al., Biology Letters': 'https://pubmed.ncbi.nlm.nih.gov/18492645/',
+ },
+})
+PATCHES.setdefault('spinach-tofu-stones', {})[('zh','detail')] = [
+  ('年轻女性没有看到这种关联。',
+   '年轻女性没有看到这种关联；该研究的作者同时写明，这些数据并不足以把膳食草酸认定为肾结石的主要风险因素。'),
+]
+PATCHES.setdefault('spinach-tofu-stones', {})[('en','detail')] = [
+  ('with no such link in younger women.',
+   'with no such link in younger women. The authors also state that their data do not implicate dietary oxalate as a major risk factor for stones.'),
+]
 
 for name in sys.argv[1:]:
     data = [apply(e) for e in json.load(open(f'{name}.json')) if e['id'] not in SKIP]

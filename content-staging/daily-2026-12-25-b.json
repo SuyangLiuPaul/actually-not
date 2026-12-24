@@ -1,0 +1,186 @@
+[
+  {
+    "id": "origin-salary-salt-soldiers",
+    "category": "origin",
+    "belief": "古罗马士兵的军饷是用盐发的，英文 salary（薪水）就是这么来的",
+    "truth": "古代文献里找不到罗马军队用盐发饷的记载。salary 确实跟拉丁语的「盐」沾亲，两者怎么连上的，至今没有定论。",
+    "detail": "先说对的一半：英文 salary 来自拉丁语 salarium，意思是按期发给人的一笔钱；这个词又和「盐」（sal）有关。\n\n常被搬出来作证的是老普林尼《博物志》第 31 卷。他说盐也牵连到官职和军务，salarium 一词由此得名。关于薪水，他只交代了这一点，没有说士兵领到手的是盐，也没有说这笔钱是拿去买盐的。\n\n「买盐钱」是后来的词典编者给出的推测，拉丁文里设想中的 salarium argentum（盐银）这个说法，在古代文献中并没有出现过。推测可以成立，只是还缺证据；「直接发盐」就走得更远了。",
+    "origin": "古典学者 Peter Gainsford 梳理过这条线：18、19 世纪的拉丁语词典为了解释词源，推想 salarium 原本是给士兵买盐的钱；据他用 Google Books 做的检索，「士兵拿盐当工资」的讲法大约从 1860 年代开始见于书刊，之后越传越具体。",
+    "instead": "可以这样讲：「salary 来自拉丁语 salarium，和盐有关，具体缘由已经说不清了。」听到「罗马人发盐当工资」，当作一个流传很广的故事就好。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Peter Gainsford (Kiwi Hellenist), 2017 —— 罗马士兵领盐当工资吗",
+        "url": "https://kiwihellenist.blogspot.com/2017/01/salt-and-salary.html"
+      },
+      {
+        "label": "老普林尼《博物志》第 31 卷第 89 节（拉丁原文，维基文库）",
+        "url": "https://la.wikisource.org/wiki/Naturalis_Historia/Liber_XXXI"
+      },
+      {
+        "label": "Wiktionary —— salary 词源",
+        "url": "https://en.wiktionary.org/wiki/salary"
+      }
+    ],
+    "en": {
+      "belief": "Roman soldiers were paid in salt, and that is where the word 'salary' comes from.",
+      "truth": "No ancient text says the Roman army paid its soldiers in salt. 'Salary' is related to the Latin word for salt, and how the two came to be linked is still unsettled.",
+      "detail": "Half of it holds up. 'Salary' comes from the Latin salarium, a regular payment of money, and that word is related to sal, salt.\n\nThe passage usually offered as proof is in Book 31 of Pliny the Elder's Natural History. He says salt plays a part in public office and military service, and that the word salarium comes from it. That is all he says about pay, with nothing about soldiers being handed salt, or about money meant for buying it.\n\n'Salt money' is a guess made by later dictionary writers. The phrase they had in mind, salarium argentum, does not turn up in any ancient text. The guess is reasonable but unproven, and payment in actual salt goes further still.",
+      "origin": "The classicist Peter Gainsford has traced the trail: Latin dictionaries of the 18th and 19th centuries, trying to explain the word, supposed that salarium first meant money given to soldiers to buy salt. His Google Books searches suggest that writers began saying soldiers were paid in salt around the 1860s, and the story grew more detailed from there.",
+      "instead": "Try: 'Salary comes from the Latin salarium, which has something to do with salt, though nobody knows exactly what.' Treat the salt wages as a popular story.",
+      "sources": [
+        {
+          "label": "Peter Gainsford (Kiwi Hellenist), 2017 — Salt and salary: were Roman soldiers paid in salt?",
+          "url": "https://kiwihellenist.blogspot.com/2017/01/salt-and-salary.html"
+        },
+        {
+          "label": "Pliny the Elder, Natural History 31.89 (Latin text, Wikisource)",
+          "url": "https://la.wikisource.org/wiki/Naturalis_Historia/Liber_XXXI"
+        },
+        {
+          "label": "Wiktionary — salary, etymology",
+          "url": "https://en.wiktionary.org/wiki/salary"
+        }
+      ]
+    },
+    "scene": "a cloth pouch of coarse salt beside a plain bronze helmet, red drawstring",
+    "verification": "打开 (1) https://kiwihellenist.blogspot.com/2017/01/salt-and-salary.html：'Pure fantasy. There isn’t the tiniest scrap of evidence to suggest this.'；'The phrase ‘salt money’, or in Latin salarium argentum, is an invention of 18th and 19th century Latin dictionaries.'；'people first started writing about the idea around the 1860s'（指士兵直接领盐这一形式，作者用 Google Books 检索）。(2) https://la.wikisource.org/wiki/Naturalis_Historia/Liber_XXXI [89]：'honoribus etiam militaeque interponitur salariis inde dictis, magna apud antiquos et auctoritate'。(3) https://en.wiktionary.org/wiki/salary：'that phrase is not attested'；'Roman soldiers were sometimes paid in salt, but there is no evidence for either of these claims from ancient sources.'"
+  },
+  {
+    "id": "origin-kangaroo-i-dont-understand",
+    "category": "origin",
+    "belief": "袋鼠的英文 kangaroo，在原住民语言里的意思是「我听不懂」",
+    "truth": "kangaroo 就是当地 Guugu Yimidhirr 语里一种大袋鼠的名字，库克一行记下来的词没有记错。",
+    "detail": "流传的版本很生动：1770 年库克船长的队伍在澳大利亚东北部靠岸，指着一只蹦跳的动物问当地人那叫什么，对方回答「kangaroo」，意思是「我听不懂你说什么」，英国人就当成了名字。\n\n库克的日记里写着，当地人把这种动物叫 Kangooroo 或 Kanguru。语言学家后来在当地做调查，确认 Guugu Yimidhirr 语里的 gangurru 指一种体型大的袋鼠。《麦考瑞词典》的文章也说，这个词指某一类黑色或灰色大袋鼠的雄性，当地语言对不同的袋鼠分得很细。",
+    "origin": "疑问起于 1820 年前后。航海家菲利普·金到同一地区记录词汇，别的词都和库克的记录对得上，唯独袋鼠他记到的是另一个词 menuah，可能是泛指「能吃的动物」的 minha。两份记录对不上，人们就开始猜库克当年是不是听岔了，「我听不懂」的故事由此有了生长的空间。这个说法到 1970 年代被语言研究推翻，至今仍在流传。",
+    "instead": "讲词源时可以说：「kangaroo 来自澳大利亚东北部 Guugu Yimidhirr 语的 gangurru。」也值得记住这个词的主人：当地的原住民和他们的语言。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "《麦考瑞词典》博客 2019 —— kangaroo 词源辨误",
+        "url": "https://www.macquariedictionary.com.au/the-origin-of-kangaroo-getting-to-the-bottom-of-an-australian-furphy/"
+      },
+      {
+        "label": "《库克船长第一次环球航行日记》（古登堡计划全文）",
+        "url": "https://www.gutenberg.org/cache/epub/8106/pg8106.txt"
+      },
+      {
+        "label": "Wikipedia —— Kangaroo（词源一节）",
+        "url": "https://en.wikipedia.org/wiki/Kangaroo"
+      }
+    ],
+    "en": {
+      "belief": "'Kangaroo' is what an Aboriginal man said when he meant 'I don't understand you'.",
+      "truth": "'Kangaroo' is the Guugu Yimidhirr name for a kind of large kangaroo. Cook's party wrote down the right word.",
+      "detail": "The popular version is vivid. In 1770 Captain Cook's party, ashore in north-east Australia, pointed at a hopping animal and asked a local man what it was called. He answered 'kangaroo', meaning 'I don't understand you', and the English took that for its name.\n\nCook's journal records that the local people called the animal Kangooroo or Kanguru. A linguist working in the region much later confirmed that gangurru in Guugu Yimidhirr means a large kind of kangaroo. A Macquarie Dictionary article likewise says it refers to the male of a large black or grey species, one of several kinds the language tells apart.",
+      "origin": "The doubt began around 1820. The navigator Phillip King collected words in the same area. His list agreed with Cook's except for the kangaroo, which he recorded as menuah, possibly minha, a general word for an edible animal. The mismatch set people wondering whether Cook had misheard, and the 'I don't understand' story had room to grow. Language research in the 1970s overturned it, yet it is still told.",
+      "instead": "Say: 'Kangaroo comes from gangurru in Guugu Yimidhirr, a language of north-east Australia.' It is worth remembering whose word it is.",
+      "sources": [
+        {
+          "label": "Macquarie Dictionary, 2019 — The origin of kangaroo: getting to the bottom of an Australian furphy",
+          "url": "https://www.macquariedictionary.com.au/the-origin-of-kangaroo-getting-to-the-bottom-of-an-australian-furphy/"
+        },
+        {
+          "label": "Captain Cook's Journal During His First Voyage Round the World (Project Gutenberg)",
+          "url": "https://www.gutenberg.org/cache/epub/8106/pg8106.txt"
+        },
+        {
+          "label": "Wikipedia — Kangaroo (terminology)",
+          "url": "https://en.wikipedia.org/wiki/Kangaroo"
+        }
+      ]
+    },
+    "scene": "a small grey kangaroo beside a brass spyglass with one red cord",
+    "verification": "打开 (1) Macquarie 页面：'In reality, kanguru … or ganguru … refers to the male of a large black or grey kangaroo species – one of at least eight varieties of kangaroo distinguished in the language'；'The myth can be traced back to Captain Phillip King, who visited the area in 1820' 及 menuah/minha；'debunked in the 1970s'。(2) Gutenberg 8106：'The sort which is in the greatest Plenty is the Kangooroo or Kanguru, so called by the Natives'。(3) https://en.wikipedia.org/wiki/Kangaroo：'linguist John B. Haviland … was able to confirm that gangurru referred to a rare large dark-coloured species of kangaroo'。"
+  },
+  {
+    "id": "world-lincoln-sharpen-the-axe",
+    "category": "quote",
+    "belief": "「给我六个小时砍树，我会用前四个小时磨斧头。」——林肯",
+    "truth": "迄今查不到林肯说过这话的可靠出处；最早能查到的是 1944 年一位牧师引用的无名伐木工的话。",
+    "detail": "林肯 1865 年去世。目前能查到的最早版本出现在 1944 年 12 月：美国俄克拉何马城的牧师 W. H. Alexander 讲「准备」的重要，引了一位无名伐木工的话，时间单位还是分钟。此后一些年里，它仍以无名樵夫、伐木人的名义流传。\n\n「磨斧头花的时间值得」这个意思更早就有。1901 年 Josiah Strong 在一本写给青年的书里说过：花在磨斧头上的时间，大可以从挥斧头的时间里省出来。那里同样没有提到林肯。",
+    "origin": "现在查到的第一次署名林肯，是 1960 年一份行业刊物上的钻探设备广告，说的是几分钟。后来分钟变成了小时，1983 年的励志书里已经是「小时」版本，林肯的名字也就一路跟着。",
+    "instead": "想用就用这个道理：「有句老话说，动手前先把斧头磨快。」不必署名。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Quote Investigator, 2014 —— 磨斧头名言考",
+        "url": "https://quoteinvestigator.com/2014/03/29/sharp-axe/"
+      },
+      {
+        "label": "Abraham Lincoln Research Site（Roger J. Norton）—— 未经证实的林肯语录",
+        "url": "https://rogerjnorton.com/Lincoln56.html"
+      },
+      {
+        "label": "Josiah Strong《The Times and Young Men》1901（Internet Archive 全文）",
+        "url": "https://archive.org/download/timesyoungmen00stroiala/timesyoungmen00stroiala_djvu.txt"
+      }
+    ],
+    "en": {
+      "belief": "'Give me six hours to chop down a tree and I will spend the first four sharpening the axe.' — Abraham Lincoln",
+      "truth": "No reliable source shows Lincoln said this. The earliest version found so far is a 1944 speech in which a minister quoted an unnamed lumberjack.",
+      "detail": "Lincoln died in 1865. The earliest version found so far is from December 1944, when the Reverend W. H. Alexander of Oklahoma City, speaking about preparation, quoted an unnamed lumberjack. The time was counted in minutes, and for some years the line still went round as the wisdom of an anonymous woodsman.\n\nThe idea is older. In 1901 Josiah Strong wrote in a book for young men that time spent sharpening the axe may well be spared from swinging it. Lincoln is not mentioned there either.",
+      "origin": "The first credit to Lincoln found so far is a 1960 advertisement for drilling equipment in a trade journal, still speaking of minutes. Minutes later grew into hours, the form printed in a self-help book in 1983, and Lincoln's name travelled with it.",
+      "instead": "Use the idea freely: 'As the old saying goes, sharpen the axe before you start.' No name needed.",
+      "sources": [
+        {
+          "label": "Quote Investigator, 2014 — the sharpen-the-axe quotation",
+          "url": "https://quoteinvestigator.com/2014/03/29/sharp-axe/"
+        },
+        {
+          "label": "Abraham Lincoln Research Site (Roger J. Norton) — Unproven quotations attributed to Abraham Lincoln",
+          "url": "https://rogerjnorton.com/Lincoln56.html"
+        },
+        {
+          "label": "Josiah Strong, The Times and Young Men, 1901 (Internet Archive full text)",
+          "url": "https://archive.org/download/timesyoungmen00stroiala/timesyoungmen00stroiala_djvu.txt"
+        }
+      ]
+    },
+    "scene": "a plain woodcutter's axe beside a grey whetstone with one red thread",
+    "verification": "打开 (1) https://quoteinvestigator.com/2014/03/29/sharp-axe/：'There is no substantive evidence that Abraham Lincoln who died in 1865 made a remark of this type.'；'The earliest match known to QI occurred in a 1944 speech by Reverend W. H. Alexander'；'The first ascription to Lincoln found by QI was printed in 1960'（Roads and Streets 钻探设备广告）；1983 年 Creating Wealth 为小时版。(2) archive.org 1901 原书 OCR 全文（https://archive.org/download/timesyoungmen00stroiala/timesyoungmen00stroiala_djvu.txt）：'Time spent in sharpening the axe may well be spared from swinging it.'(3) https://rogerjnorton.com/Lincoln56.html（Unproven Quotations Attributed to Abraham Lincoln）：列有 'If I knew that I had eight hours to chop a tree down, I would spend the first six sharpening my axe.'，页首称这些话 'cannot be verified'。"
+  },
+  {
+    "id": "world-churchill-going-through-hell",
+    "category": "quote",
+    "belief": "「如果你正在穿越地狱，那就继续走。」——丘吉尔",
+    "truth": "迄今查不到丘吉尔说过或写过这句话；目前最早能查到的版本出现在 1943 年，没有署任何名人。",
+    "detail": "研究丘吉尔的机构态度很清楚。国际丘吉尔学会把它列在误传名言里，指出丘吉尔的著述和讲话中找不到这句话；《Finest Hour》丘吉尔研究刊物 2009 年也写道，在他本人以及关于他的约五千万词出版文字里无法核实。\n\n目前能查到的最早版本，是 1943 年 10 月《基督教科学箴言》周刊（Christian Science Sentinel）上的一段对话，说话的是没有姓名的人。1969 年同一刊物又出现过一次，仍然没有署名。",
+    "origin": "1990 年代它以「别停下」「继续走」几种样子在报刊和书里流传。现在查到的第一次和丘吉尔挂钩，是 1995 年美国一家报纸对某公司股东会的报道，那时丘吉尔已去世三十年。",
+    "instead": "喜欢这句话可以照用，说「有句话讲」就好。要引丘吉尔，请引能在他讲话或著作里查到篇目的句子。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "国际丘吉尔学会 —— 误归于丘吉尔的名言",
+        "url": "https://winstonchurchill.org/resources/quotes/quotes-falsely-attributed/"
+      },
+      {
+        "label": "Quote Investigator, 2014 —— 「继续走」名言考",
+        "url": "https://quoteinvestigator.com/2014/09/14/keep-going/"
+      }
+    ],
+    "en": {
+      "belief": "'If you're going through hell, keep going.' — Winston Churchill",
+      "truth": "No one has found this in anything Churchill said or wrote. The earliest version known so far dates from 1943 and names no famous author.",
+      "detail": "Churchill specialists are clear. The International Churchill Society lists it among false quotations and says it appears nowhere in his writings or speeches. The journal Finest Hour wrote in 2009 that it could not be verified in the roughly 50 million published words by and about him.\n\nThe earliest version found so far is in a dialogue printed in October 1943 in the Christian Science Sentinel, between people who are not named. It turned up in the same magazine in 1969, again with no famous name.",
+      "origin": "In the 1990s it circulated in newspapers and books with endings such as 'keep going' and 'don't stop'. The first link to Churchill found so far is a 1995 American newspaper report of a company's shareholder meeting, thirty years after his death.",
+      "instead": "Keep the line if it helps you, and introduce it with 'as the saying goes'. To quote Churchill, pick a sentence you can trace to a named speech or book.",
+      "sources": [
+        {
+          "label": "International Churchill Society — Quotes falsely attributed to Winston Churchill",
+          "url": "https://winstonchurchill.org/resources/quotes/quotes-falsely-attributed/"
+        },
+        {
+          "label": "Quote Investigator, 2014 — If you're going through hell, keep going",
+          "url": "https://quoteinvestigator.com/2014/09/14/keep-going/"
+        }
+      ]
+    },
+    "scene": "a worn walking boot beside a brass lantern with small red flame",
+    "verification": "打开 (1) https://winstonchurchill.org/resources/quotes/quotes-falsely-attributed/：'We have yet to see any correct attribution of this quote … This fake quote is not a phrase that is contained anywhere in the canon of Winston Churchill’s written or spoken words.' (2) https://quoteinvestigator.com/2014/09/14/keep-going/：Finest Hour 2009 'not verifiable in any of the 50 million published words by and about him'；'the saying was in circulation by 1943'（Christian Science Sentinel，匿名对话）；1969 同刊；1995 年 Decatur Herald & Review 为 QI 找到的最早丘吉尔署名。"
+  }
+]

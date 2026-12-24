@@ -1,0 +1,186 @@
+[
+  {
+    "id": "spinach-tofu-stones",
+    "category": "eat",
+    "belief": "菠菜和豆腐不能一起吃，会长结石",
+    "truth": "钙和草酸在肠道里先结合，身体吸收的草酸反而变少。含钙的豆腐配菠菜，这道菜可以放心做。",
+    "detail": "菠菜的草酸确实多，豆腐常常含钙，两样碰在一起会结合成草酸钙。担心的人想到的是这一步，关键在于它发生在哪里：在肠道里结合的草酸钙不容易被吸收，大部分随粪便排出去。\n\n人体试验支持这一点。1997 年一项研究让受试者喝下草酸，同时补钙，草酸的吸收率从单喝草酸时的约 18% 降到 7%～8%。2003 年另一项 10 人的试验里，菠菜配上酸奶油和加钙牛奶吃，尿里排出的草酸比单吃菠菜少。这些试验用的是钙剂和奶制品，直接拿豆腐做的人体试验迄今没有找到，对豆腐的判断是按钙的作用推出来的。2004 年一项德国研究还测到，每天吃进的钙在 200 到 1200 毫克之间时，钙越多，草酸吸收得越少。\n\n代价在钙这一头：和草酸结合掉的那部分钙，身体也很难吸收。所以别把这道菜当成补钙的主力。\n\n菠菜本身倒值得留意。一项跟踪二十多万人的研究发现，经常吃菠菜的男性和年长女性，肾结石风险高一些，年轻女性没有看到这种关联。豆制品自身也带草酸，不同产品差别很大。得过结石的人，吃多少要听医生或营养师的。",
+    "origin": "菠菜涩口，涩味和草酸有关；草酸遇钙生成草酸钙，而草酸钙正是常见肾结石的主要成分。几步一连，就成了「这两样同吃会长结石」。",
+    "instead": "照常吃。菠菜可以先下开水煮一下、把水倒掉：对多种蔬菜的测定显示，水煮能减少可溶性草酸。补钙另靠牛奶、酸奶这类食物。得过草酸钙结石的人，菠菜本身就要少吃，具体问医生。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Liebman & Chai, Am J Clin Nutr 1997 —— 同时摄入钙对草酸吸收的影响",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9129476/"
+      },
+      {
+        "label": "Brogren & Savage, Asia Pac J Clin Nutr 2003 —— 菠菜配奶制品时草酸的吸收",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12810415/"
+      },
+      {
+        "label": "Taylor & Curhan, J Am Soc Nephrol 2007 —— 草酸摄入与肾结石风险",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17538185/"
+      },
+      {
+        "label": "von Unruh et al., J Am Soc Nephrol 2004 —— 草酸吸收与每日钙摄入量的关系",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15153567/"
+      },
+      {
+        "label": "Chai & Liebman, J Agric Food Chem 2005 —— 烹调方式与蔬菜草酸含量",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15826055/"
+      },
+      {
+        "label": "Massey et al., J Agric Food Chem 2001 —— 大豆与豆制品的草酸含量",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11559120/"
+      },
+      {
+        "label": "美国国家糖尿病、消化与肾病研究所（NIDDK）—— 肾结石的饮食",
+        "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/eating-diet-nutrition"
+      },
+      {
+        "label": "英国国民保健署（NHS）—— 纯素饮食中的钙来源",
+        "url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/"
+      }
+    ],
+    "en": {
+      "belief": "Spinach and tofu shouldn't be eaten together, or you'll get kidney stones",
+      "truth": "Calcium binds oxalate in the gut first, so your body absorbs less of it. Spinach with calcium-containing tofu is fine to cook.",
+      "detail": "Spinach is high in oxalate and tofu often contains calcium, and the two do join up as calcium oxalate. What matters is where that happens. Calcium oxalate formed in the gut is poorly absorbed, and most of it leaves in your stools.\n\nHuman trials back this up. In a 1997 study, people swallowed a dose of oxalate with calcium, and absorption fell from about 18% with oxalate alone to 7–8%. In a 2003 trial with 10 people, spinach eaten with sour cream and calcium-enriched milk led to less oxalate in the urine than spinach on its own. These trials used calcium supplements and dairy. We have found no direct human trial with tofu so far, so the verdict on tofu rests on what calcium does. A German study in 2004 also showed that, between 200 and 1,200 mg of calcium a day, the more calcium people took in, the less oxalate they absorbed.\n\nThe cost falls on the calcium side: the calcium tied up with oxalate is hard for your body to absorb too. So don't count on this dish as a main source of calcium.\n\nSpinach itself is worth a thought. A study following more than 200,000 people found a somewhat higher risk of kidney stones in men and older women who ate it often, with no such link in younger women. Soy foods also carry some oxalate, and the amount varies a lot between products. If you've had stones, ask your doctor or dietitian how much is right for you.",
+      "origin": "Spinach leaves a chalky, puckery feeling in the mouth, which is linked to oxalic acid. Oxalate plus calcium makes calcium oxalate, the main ingredient of the most common kidney stones. Join those steps and you get the warning.",
+      "instead": "Eat it as usual. You can boil the spinach briefly and tip the water out: tests on a range of vegetables show that boiling lowers soluble oxalate. Get your calcium mainly from foods such as milk and yoghurt. If you've had calcium oxalate stones, go easy on spinach itself and check with your doctor.",
+      "sources": [
+        {
+          "label": "Liebman & Chai, Am J Clin Nutr 1997: effect of dietary calcium on oxalate absorption",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9129476/"
+        },
+        {
+          "label": "Brogren & Savage, Asia Pac J Clin Nutr 2003: oxalate from spinach eaten with and without milk products",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12810415/"
+        },
+        {
+          "label": "Taylor & Curhan, J Am Soc Nephrol 2007: oxalate intake and the risk for kidney stones",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17538185/"
+        },
+        {
+          "label": "von Unruh et al., J Am Soc Nephrol 2004: dependence of oxalate absorption on daily calcium intake",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15153567/"
+        },
+        {
+          "label": "Chai & Liebman, J Agric Food Chem 2005: cooking methods and vegetable oxalate content",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15826055/"
+        },
+        {
+          "label": "Massey et al., J Agric Food Chem 2001: oxalate content of soybeans and soyfoods",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11559120/"
+        },
+        {
+          "label": "US National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK): eating, diet and nutrition for kidney stones",
+          "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/eating-diet-nutrition"
+        },
+        {
+          "label": "UK National Health Service (NHS): calcium sources in a vegan diet",
+          "url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/"
+        }
+      ]
+    },
+    "scene": "a floating spinach plant with red root beside a white tofu cube",
+    "verification": "PubMed 均用 NCBI E-utilities 取摘要。(1) PMID 9129476：'Mean 24-h oxalate absorption decreased significantly from that at the time of the baseline treatment (18.3%) after both calcium carbonate (8.1%) and CCM (7.2%) treatments.' 'dietary calcium can reduce oxalate absorption and excretion'。(2) PMID 12810415：10 volunteers；'Addition of sour cream and Calci-Trim milk reduced the availability of the oxalate in the spinach significantly (P<0.05)'。同一试验加 cottage cheese 的一组摘要未报告显著下降。(3) PMID 17538185：'relative risks for participants who ate eight or more servings of spinach per month ... 1.30 ... for men and 1.34 ... for older women'；'not associated with risk in younger women'；'Risk was higher in men with lower dietary calcium (P = 0.08)'；三个队列 45,985+92,872+101,824 人。(4) PMID 15826055：'Boiling markedly reduced soluble oxalate content by 30-87%'。(5) PMID 11559120：'Thirteen tested commercial soyfoods contained between 16 and 638 mg of total oxalate per serving'。(6) NIDDK（curl，200）：'In the right amounts, calcium can block other substances in the digestive tract that may cause stones.'；草酸钙结石者 'you may want to avoid ... spinach'。页面 Last Reviewed May 2017。(7) NHS（curl，200）：列 'calcium-set tofu' 为钙来源。(8) PMID 15153567：'Two to 20% of ingested oxalate is absorbed'；'Within the range of 200 to 1200 mg calcium per day, oxalate absorption depended linearly on the calcium intake'（17%→2.6%）。「大部分随粪便排出」据此吸收率推出。钙被结合：PMID 12810415 'Soluble oxalates, when consumed, have the ability to bind to calcium in the spinach and any calcium in foods consumed with the spinach'；NHS 'spinach does contain high levels of calcium but the body cannot digest it all'。水煮一句依据 PMID 15826055（九种蔬菜，摘要未点名菠菜）。PubMed 9129476、12810415、17538185、15826055、11559120、15153567 的 XML 均无 CommentsCorrections。「涩口与草酸有关」、传播链条是解释，无单独出处。"
+  },
+  {
+    "id": "strength-training-makes-stiff",
+    "category": "move",
+    "belief": "练力量会把人练僵硬，肌肉越练柔韧性越差",
+    "truth": "对照研究里，做力量训练的人关节活动范围平均变大了。",
+    "detail": "2023 年一项汇总了 55 项研究的分析发现，长期做力量训练能增加关节活动范围，平时不运动的人进步更明显。和专门做拉伸相比，两者没有看出差别。\n\n2025 年另一项汇总 36 项研究、约 1500 名健康成年人的分析，方向一致。它同时提醒：纳入的研究质量普遍不理想，结果差异也大，还不能把话说死。\n\n还有两个限定。只用自身体重做动作的训练，在 2023 年那项分析里没有带来明显改善，加了器械或重量的才有。这些研究考察的是一段时间的普通训练，健美选手那种极大的肌肉量不在结论范围里。",
+    "origin": "大块头看上去动作受限，刚练完的酸胀和发紧也很像「变僵了」。两种印象叠在一起，力量和柔韧就被当成了此消彼长的两头。",
+    "instead": "想练力量就练，动作在舒服可控的范围内尽量做完整。舞蹈、体操这类需要很大柔韧度的项目，照常保留专门的拉伸。关节有伤或做某个动作会痛，先找医生或物理治疗师看看。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Alizadeh et al., Sports Medicine 2023 —— 力量训练与关节活动范围的系统综述和荟萃分析",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36622555/"
+      },
+      {
+        "label": "Favro et al., Journal of Strength and Conditioning Research 2025 —— 力量训练对健康成年人柔韧性的影响",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39787531/"
+      },
+      {
+        "label": "Afonso et al., Healthcare 2021 —— 力量训练与拉伸改善活动范围的比较",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33917036/"
+      }
+    ],
+    "en": {
+      "belief": "Lifting weights makes you stiff and less flexible",
+      "truth": "In controlled studies, people who did strength training gained range of motion on average.",
+      "detail": "A 2023 analysis pooling 55 studies found that ongoing strength training increased joint range of motion, with bigger gains in people who had not been exercising. Compared with stretching programmes, no difference showed up.\n\nAnother analysis in 2025, covering 36 studies and about 1,500 healthy adults, pointed the same way. It also cautioned that the studies were generally of limited quality and varied widely, so the matter isn't settled.\n\nThere are two limits. Training with body weight alone brought no clear improvement in the 2023 analysis; the gains came with external loads. And these studies looked at ordinary training over a period of time, so the very large muscle mass of competitive bodybuilders falls outside the finding.",
+      "origin": "Very muscular people can look restricted, and the soreness and tightness after a session feel a lot like stiffening up. Together they make strength and flexibility seem like a trade-off.",
+      "instead": "Lift if you want to, moving through as full a range as feels comfortable and controlled. If your activity needs a lot of flexibility, such as dance or gymnastics, keep your dedicated stretching. If a joint is injured or a movement hurts, see a doctor or physiotherapist first.",
+      "sources": [
+        {
+          "label": "Alizadeh et al., Sports Medicine 2023: resistance training improves range of motion, systematic review and meta-analysis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36622555/"
+        },
+        {
+          "label": "Favro et al., Journal of Strength and Conditioning Research 2025: resistance training and joint flexibility in healthy adults",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39787531/"
+        },
+        {
+          "label": "Afonso et al., Healthcare 2021: strength training versus stretching for range of motion",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33917036/"
+        }
+      ]
+    },
+    "scene": "a plain dumbbell floating inside a loop of thin red ribbon",
+    "verification": "E-utilities 取摘要，XML 中三篇均无 CommentsCorrections。(1) PMID 36622555：55 studies；'Resistance training increased range of motion (effect size [ES] = 0.73; p < 0.001) with the exception of no significant range of motion improvement with resistance training using only body mass.'；'no significant differences between resistance training versus stretch training'；'untrained and sedentary individuals had significantly higher magnitude'。(2) PMID 39787531：36 studies (1,469 participants)；g = 0.6325；'None of the included papers resulted at a low risk of bias'；'limit our ability to draw definitive conclusions'。(3) PMID 33917036：11 项 RCT，452 人，'ST and stretching were not different in their effects on ROM'，异质性高。传播解释与健美选手的限定为编者判断，无单独出处。"
+  },
+  {
+    "id": "coffee-stunts-growth",
+    "category": "eat",
+    "belief": "小孩子喝咖啡会长不高",
+    "truth": "没有可靠证据说咖啡让人长不高。孩子少碰咖啡因仍然有道理，理由在别处。",
+    "detail": "哈佛医学院旗下的健康网站写得很直接：没有科学上站得住的证据表明咖啡会妨碍长个子。身高主要取决于父母的身高，以及成长期间的饮食和整体健康。\n\n这个说法多半绕道骨质疏松而来。早年有研究发现喝咖啡的人骨质疏松风险偏高，后来看，更可能的原因是这些人牛奶和钙摄入得少。一项跟踪 81 名少女从 12 岁到 18 岁的研究也发现，咖啡因摄入量和骨量增长没有关联。这项研究里的人喝得都不多，大量饮用的情况它回答不了。MedlinePlus 也提醒，大量咖啡因可能妨碍钙吸收、让骨头变薄。这关系到骨头健康，身高方面仍然没有证据。\n\n给孩子控制咖啡因另有原因。美国国家医学图书馆的 MedlinePlus 写到：美国儿科学会不鼓励儿童和青少年摄入咖啡因，尤其是能量饮料；含咖啡因的饮料如果顶掉了牛奶这类饮品，会影响营养；咖啡因还会压低食欲。",
+    "origin": "「咖啡伤骨头」的早年印象，加上大人想让孩子少喝咖啡时需要一个孩子听得进去的理由，「会长不高」就很好用。",
+    "instead": "孩子想喝提神饮料，可以直接说实话：影响睡眠和胃口，还容易挤掉牛奶。奶茶、可乐、能量饮料里也有咖啡因，一起算上。大人如果小时候喝过几口咖啡，也不必担心自己因此矮了一截。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "哈佛健康出版社（Harvard Health Publishing）—— 咖啡真的会妨碍长高吗？（2020）",
+        "url": "https://www.harvardhealth.org/healthy-aging-and-longevity/can-coffee-really-stunt-your-growth"
+      },
+      {
+        "label": "Lloyd et al., Journal of the American College of Nutrition 1998 —— 咖啡因摄入与青春期骨量增长",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9791842/"
+      },
+      {
+        "label": "MedlinePlus（美国国家医学图书馆）—— 饮食中的咖啡因",
+        "url": "https://medlineplus.gov/ency/article/002445.htm"
+      }
+    ],
+    "en": {
+      "belief": "Coffee stunts children's growth",
+      "truth": "There is no sound evidence that coffee makes anyone shorter. Limiting caffeine for children still makes sense, for other reasons.",
+      "detail": "Harvard Medical School's health publisher puts it plainly: there is no scientifically valid evidence that coffee stunts growth. Height depends largely on your parents' height and on diet and general health while you're growing.\n\nThe idea seems to have come by way of osteoporosis. Early studies found a higher risk in coffee drinkers, and the likelier explanation turned out to be that they got less milk and calcium. A study that followed 81 girls from age 12 to 18 also found no link between caffeine intake and the bone they gained. None of them had much caffeine, so it says nothing about heavy use. MedlinePlus also cautions that large amounts of caffeine may hinder calcium absorption and lead to thinning bones. That is a matter of bone health; there is still no evidence about height.\n\nThere are other reasons to limit it. MedlinePlus, from the US National Library of Medicine, notes that the American Academy of Pediatrics discourages caffeine for children and teenagers, especially energy drinks. Caffeinated drinks can harm nutrition if they replace drinks such as milk, and caffeine dampens appetite.",
+      "origin": "An old impression that coffee is bad for bones met a parent's need for a reason a child would take seriously, and \"you won't grow\" did the job.",
+      "instead": "If a child wants a pick-me-up, give the real reasons: it can upset sleep and appetite, and it can crowd out milk. Milk tea, cola and energy drinks contain caffeine too, so count them. Adults who sipped coffee as children needn't wonder whether it cost them any height.",
+      "sources": [
+        {
+          "label": "Harvard Health Publishing: Can coffee really stunt your growth? (2020)",
+          "url": "https://www.harvardhealth.org/healthy-aging-and-longevity/can-coffee-really-stunt-your-growth"
+        },
+        {
+          "label": "Lloyd et al., Journal of the American College of Nutrition 1998: caffeine intake and adolescent bone gain",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9791842/"
+        },
+        {
+          "label": "MedlinePlus (US National Library of Medicine): Caffeine in the diet",
+          "url": "https://medlineplus.gov/ency/article/002445.htm"
+        }
+      ]
+    },
+    "scene": "a plain ceramic mug floating beside a green sprout with red bud",
+    "verification": "(1) Harvard Health（curl，200；页面 datePublished 2020-01-07）：'There is no scientifically valid evidence to suggest that coffee can stunt a person's growth.'；'So it was probably the dietary intake of calcium and vitamin D among coffee drinkers, not the coffee, that increased the risk of osteoporosis.'；'Your height is largely determined by the height of your parents and the quality of your diet and overall health while growing.' 页面另称十几岁时多数人已接近成年身高，这句不够严谨，正文未采用。(2) PMID 9791842（E-utilities；XML 无 CommentsCorrections）：n=81，12-18 岁；'no significant differences among the three caffeine intake groups for total body bone mineral gain'；最高组平均 77 mg/日。研究对象为美国白人少女。(3) MedlinePlus 002445（curl，200；Review Date 4/1/2025）：'The American Academy of Pediatrics discourages its use, especially energy drinks.'；'Caffeine may harm a child's nutrition if drinks with caffeine replace healthy drinks such as milk.'；'Caffeine cuts down on appetite'。同页 Side Effects 列 'Difficulty sleeping'（instead 里「影响睡眠」的依据）；含量表列有 tea、soft drinks、energy drinks、chocolate。同页另有 'Large amounts of caffeine may stop the absorption of calcium and lead to thinning bones (osteoporosis).'（detail 已写入）。health.harvard.edu 的链接会跳转到 harvardhealth.org，引用的是跳转后的地址。传播解释为编者判断。"
+  }
+]
