@@ -29,6 +29,12 @@
   status = 301
   force = true
 
+# /MyHouse：独立的 3D 页面，不属于 SPA，不收录
+[[redirects]]
+  from = "/MyHouse"
+  to = "/MyHouse/index.html"
+  status = 200
+
 # 单页应用：所有路径都回到 index.html
 # /boss = Paul HQ: password-gated (netlify/edge-functions/boss-gate.ts), API at /boss/api/* (netlify/functions/boss-api.mts).
 # Not part of the SPA: unknown files under it 404. Real files (index.html, manifest, icons) win over the 404 rule.
@@ -137,6 +143,12 @@
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 # END ACTUALLY_NOT_TOWN_HEADERS
+
+[[headers]]
+  for = "/MyHouse/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow, noarchive"
+    Cache-Control = "public, max-age=0, must-revalidate"
 
 # Paul HQ: never indexed, never cached by shared caches (keep in sync with public/_headers)
 [[headers]]

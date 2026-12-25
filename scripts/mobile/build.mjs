@@ -50,4 +50,4 @@ const html=readFileSync('dist-app/index.html','utf8').replace(/<script>[^]*?<\/s
 writeFileSync('dist-app/index.html',html)
 // 分享预览图和独立网页小镇不参与应用功能，不随离线包重复分发。
 for (const id of excludedIds) rmSync(`dist-app/illu/${id}.webp`,{force:true})
-for (const path of ['og','town','_headers','_redirects']) rmSync(`dist-app/${path}`,{recursive:true,force:true})
+for (const path of ['og','town','MyHouse','_headers','_redirects']) rmSync(`dist-app/${path}`,{recursive:true,force:true})
