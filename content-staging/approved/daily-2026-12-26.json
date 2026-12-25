@@ -1,0 +1,488 @@
+[
+  {
+    "id": "why-porcupine-cannot-shoot-quills",
+    "category": "why",
+    "belief": "豪猪遇到危险，会把身上的刺像箭一样射出去",
+    "truth": "豪猪射不出刺。刺长得很松，别的动物一碰就可能扎在身上、从豪猪身上脱落。",
+    "detail": "豪猪的刺其实是特化的毛发，主要成分是角蛋白，和我们的头发、指甲一样。每根刺的根部有肌肉，受惊时能让刺竖起来，整只动物一下子显得大了许多。美国圣迭戈动物园和纽约州立大学环境科学与林业学院的资料说得一致：它能竖刺，但不能把刺发射或抛出去。\n\n它的厉害之处在于「松」。刺和皮肤连得不牢，别的动物一碰上去，刺就留在对方身上；生活在美洲的豪猪还会甩动带刺的尾巴主动拍打。刺像毛发一样会自然脱落，抖身子的时候，松动的刺也可能飞出来一些，只是不具杀伤力。",
+    "origin": "这个说法很古老。古罗马的老普林尼在《博物志》里写道，豪猪绷紧皮肤就能让刺飞出，猎犬扑上来会被扎到嘴，离得远的也射得到。纽约州立大学的资料推测了一个可能的来由：豪猪的尾巴甩到石头之类的硬物上时，刺会脱落飞起来，旁人看着就像是它在投射。",
+    "instead": "把豪猪的刺理解成「一碰就掉的防身盔甲」，它需要对方靠近才起作用。在野外或动物园看到豪猪竖起刺，就是它在说「别过来」，保持距离、安静观看就好。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国圣迭戈动物园 —— Porcupine",
+        "url": "https://animals.sandiegozoo.org/animals/porcupine"
+      },
+      {
+        "label": "纽约州立大学环境科学与林业学院 —— Porcupine",
+        "url": "https://www.esf.edu/aec/adks/mammals/porcupine.php"
+      },
+      {
+        "label": "老普林尼《博物志》第 8 卷第 125 节（Rackham 等英译，维基文库）",
+        "url": "https://en.wikisource.org/wiki/Natural_History_(Rackham,_Jones,_%26_Eichholz)/Book_8"
+      }
+    ],
+    "en": {
+      "belief": "A frightened porcupine shoots its quills like arrows",
+      "truth": "Porcupines can't shoot their quills. The quills are loosely attached and come away when another animal touches them.",
+      "detail": "Quills are modified hairs made of keratin, the same material as our hair and fingernails. Muscles at the base of each one let the animal raise them when alarmed, so it suddenly looks much bigger. San Diego Zoo and the State University of New York's College of Environmental Science and Forestry agree: a porcupine can erect its quills, and it has no way to fire or throw them.\n\nThe clever part is how loosely they're attached. When another animal touches them, the quills stay behind in its skin, and New World porcupines also lash out with their quill-covered tails. Like other hair, quills are shed naturally, and a good shake can send a few loose ones flying, though not with any deadly force.",
+      "origin": "The idea is very old. In his Natural History, the Roman writer Pliny the Elder said a porcupine could send its spines flying by drawing its skin tight, striking the mouths of hounds that closed in and reaching those further off. The New York college suggests one likely source: when the tail hits something hard such as a rock, quills can break free and fly through the air.",
+      "instead": "Think of the quills as armour that comes away on contact: the other animal has to get close for it to work. If you see a porcupine raise its quills, it's asking for space, so stay back and watch quietly.",
+      "sources": [
+        {
+          "label": "San Diego Zoo Wildlife Alliance — Porcupine",
+          "url": "https://animals.sandiegozoo.org/animals/porcupine"
+        },
+        {
+          "label": "SUNY College of Environmental Science and Forestry — Porcupine",
+          "url": "https://www.esf.edu/aec/adks/mammals/porcupine.php"
+        },
+        {
+          "label": "Pliny the Elder, Natural History 8.125 (Rackham et al. translation, Wikisource)",
+          "url": "https://en.wikisource.org/wiki/Natural_History_(Rackham,_Jones,_%26_Eichholz)/Book_8"
+        }
+      ]
+    },
+    "scene": "a small porcupine figurine beside loose quills on a flat stone"
+  },
+  {
+    "id": "why-ostrich-head-in-sand",
+    "category": "why",
+    "belief": "鸵鸟遇到危险，会把头埋进沙子里，以为这样就安全了",
+    "truth": "鸵鸟不会靠埋头躲危险。它会跑；躲藏时则趴下，把头颈平贴在地上。",
+    "detail": "鸵鸟腿长善跑，是跑得最快的两足动物之一，时速可以超过 70 公里。需要躲藏时，它会伏在地上，把头和脖子放平，远远看去像一个土堆；栖息地又热又干，地面蒸腾的热浪让这层伪装更难看破。头颈贴着地，也就容易让人以为脑袋钻进了土里。\n\n还有一个容易看错的场景。鸵鸟的巢是在地上刨出的浅坑，孵蛋期间亲鸟要低下头去翻蛋。美国史密森尼国家动物园认为，这个动作可能正是传言的由来。另外，鸵鸟会吞沙子和小石子帮助磨碎食物，低头啄食时也可能让人误会。",
+    "origin": "古罗马的老普林尼在《博物志》里写过，鸵鸟把头颈伸进灌木丛，就以为全身都藏好了。注意他说的是灌木丛；一般认为传言很可能由此开始，而今天流传最广的版本说的是沙子。英语里的「ostrich effect」（鸵鸟效应）也由这个误会而来，指回避不想面对的信息。",
+    "instead": "「鸵鸟心态」当比喻用没有问题，大家都听得懂。讲到真实的鸵鸟时，可以换一个画面：它趴低身子悄悄隐蔽，该跑的时候跑得飞快。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国史密森尼国家动物园 —— Ostrich",
+        "url": "https://nationalzoo.si.edu/animals/ostrich"
+      },
+      {
+        "label": "维基百科（英文）—— Common ostrich",
+        "url": "https://en.wikipedia.org/wiki/Common_ostrich"
+      },
+      {
+        "label": "老普林尼《博物志》第 10 卷第 1 章（Bostock 与 Riley 英译，Perseus）",
+        "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0137%3Abook%3D10%3Achapter%3D1"
+      }
+    ],
+    "en": {
+      "belief": "When an ostrich is in danger it buries its head in the sand and thinks it's safe",
+      "truth": "Ostriches don't dodge danger by burying their heads. They run, or they lie down with head and neck flat on the ground.",
+      "detail": "With long, powerful legs, the ostrich is among the fastest animals on two feet and can top 70 km/h. When it needs to hide, it drops down and stretches its head and neck along the ground, so from a distance it looks like a mound of earth. Heat haze over its hot, dry habitat adds to the effect, and with head and neck pressed to the ground, the head can seem to have gone under.\n\nAnother sight is easy to misread. An ostrich nest is a shallow pit scraped in the ground, and the parents lower their heads into it to turn the eggs. The Smithsonian's National Zoo says this behaviour may account for the myth. Ostriches also swallow sand and pebbles to help grind their food, another head-down moment.",
+      "origin": "The Roman writer Pliny the Elder wrote that ostriches thrust their head and neck into a bush and imagine their whole body is hidden. His version has a bush, while the one most people know today has sand; the idea is thought to have likely begun with him. The misconception also gave us the term \"ostrich effect\", for avoiding unwelcome information.",
+      "instead": "The saying still works as a metaphor. When you're talking about the real bird, picture it keeping low and still, or sprinting away.",
+      "sources": [
+        {
+          "label": "Smithsonian's National Zoo — Ostrich",
+          "url": "https://nationalzoo.si.edu/animals/ostrich"
+        },
+        {
+          "label": "Wikipedia — Common ostrich",
+          "url": "https://en.wikipedia.org/wiki/Common_ostrich"
+        },
+        {
+          "label": "Pliny the Elder, Natural History 10.1 (Bostock and Riley translation, Perseus)",
+          "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0137%3Abook%3D10%3Achapter%3D1"
+        }
+      ]
+    },
+    "scene": "an ostrich egg resting in a shallow sandy nest beside pebbles"
+  },
+  {
+    "id": "film-hollywood-frog-ribbit",
+    "category": "film",
+    "belief": "电影里夜晚响起的那片蛙声，就是故事发生地的青蛙在叫",
+    "truth": "未必。那声「ribbit」来自北美西海岸的几种合唱蛙，好莱坞把它配进了世界各地的夜色里。",
+    "detail": "世界上的蛙叫声五花八门。英语里拟作「ribbit」的叫声，属于北美西海岸的太平洋合唱蛙和它的近亲。研究西部爬行和两栖动物的网站 California Herps 说，下加利福尼亚树蛙有一种两段式叫声，常被描述成「rib-it」；它的叫声被好莱坞电影广泛用作夜晚背景音，连故事发生地远在它分布区之外的片子也照用；另有两种近亲的叫声和它一模一样。\n\n于是银幕上常有「串场」。《高地新闻》刊登的一封读者来信举过例子：2000 年的影片《逃狱三王》中，密西西比的一只豹蛙也发出了「ribbit」。",
+    "origin": "原因很实在：这些蛙在好莱坞一带很常见，录音师就近就能录到。普吉特湾大学的博物馆资料认为，电影拍得多了，这声叫唤就成了许多人心目中的标准蛙叫。据上述读者来信，斯坦福大学教授 George Myers 早在 1951 年就撰文谈过电影业怎样把这种蛙声传遍各地。",
+    "instead": "看电影时可以玩个小游戏：故事发生在非洲、亚洲或美国南方，背景里却响起「ribbit」，很可能是美国西海岸的合唱蛙在客串。想认识身边的青蛙，晚上到水边听一听，本地的蛙有自己的唱法。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "California Herps —— 下加利福尼亚树蛙的叫声",
+        "url": "https://www.californiaherps.com/frogs/pages/p.hypochondriaca.sounds.html"
+      },
+      {
+        "label": "普吉特湾大学自然历史博物馆 —— Pacific Treefrog",
+        "url": "https://www.pugetsound.edu/puget-sound-museum-natural-history/exhibits/terrestrial-panel/pacific-treefrog"
+      },
+      {
+        "label": "《高地新闻》读者来信，Richard G. Zwiefel 2011 —— The “ribbit” heard ’round the world",
+        "url": "https://www.hcn.org/issues/43-7/the-ribbit-heard-round-the-world/"
+      },
+      {
+        "label": "KQED —— Michael Ellis, Hollywood Frogs",
+        "url": "https://www.kqed.org/perspectives/201601135544/hollywood-frogs"
+      }
+    ],
+    "en": {
+      "belief": "The frogs you hear in a film's night scene are the ones that live where the story is set",
+      "truth": "Not necessarily. That 'ribbit' belongs to a few chorus frogs from North America's west coast, and Hollywood has dubbed it onto night scenes set all over the world.",
+      "detail": "Frogs around the world make a huge range of sounds. The call that English writes as 'ribbit' belongs to the Pacific chorus frog of North America's west coast and its close relatives. California Herps, a site on western reptiles and amphibians, says one of the Baja California treefrog's calls is a two-part one, often described as \"rib-it\", and that the frog's call has been widely used as night-time background sound in Hollywood films, including ones set far outside its range. Two close relatives sound identical.\n\nSo the frog turns up in odd places. A reader's letter in High Country News gives an example: in O Brother, Where Art Thou? (2000), a leopard frog in Mississippi goes 'ribbit'.",
+      "origin": "The reason is practical: these frogs are common around Hollywood, so sound recordists could capture them close to home. A University of Puget Sound museum page notes that because so many films were made there, this became what many people think of as the typical frog call. According to the same letter, Stanford professor George Myers was writing about how the film industry had spread the call as early as 1951.",
+      "instead": "Try it as a film-night game: if a story set in Africa, Asia or the American South has 'ribbit' in the background, a West Coast chorus frog may well be making a guest appearance. To meet your own local frogs, listen near water after dark.",
+      "sources": [
+        {
+          "label": "California Herps — Sounds of the Baja California Treefrog",
+          "url": "https://www.californiaherps.com/frogs/pages/p.hypochondriaca.sounds.html"
+        },
+        {
+          "label": "Puget Sound Museum of Natural History — Pacific Treefrog",
+          "url": "https://www.pugetsound.edu/puget-sound-museum-natural-history/exhibits/terrestrial-panel/pacific-treefrog"
+        },
+        {
+          "label": "High Country News, letter from Richard G. Zwiefel, 2011 — The “ribbit” heard ’round the world",
+          "url": "https://www.hcn.org/issues/43-7/the-ribbit-heard-round-the-world/"
+        },
+        {
+          "label": "KQED — Michael Ellis, Hollywood Frogs",
+          "url": "https://www.kqed.org/perspectives/201601135544/hollywood-frogs"
+        }
+      ]
+    },
+    "scene": "a small green frog on a lily pad beside a studio microphone"
+  },
+  {
+    "id": "film-cavemen-with-dinosaurs",
+    "category": "film",
+    "belief": "远古时候，原始人和恐龙生活在一起，还常常和恐龙搏斗",
+    "truth": "人和非鸟类恐龙从未同时生活过。它们在大约 6600 万年前就消失了，比人类出现早得多。",
+    "detail": "英国自然历史博物馆的资料说，非鸟类恐龙生活在大约 2.45 亿到 6600 万年前，比最早的现代人早了许多百万年。美国地质调查局回答「人和恐龙是否同时生活过」时，第一个词就是「No」。\n\n有两点补充很有意思。恐龙时代确实已经有哺乳动物，包括个头像鼩鼱的早期灵长类，所以我们的远亲见过恐龙。另外，许多古生物学家认为鸟类是恐龙的直系后代，从这个意义上说，今天的人每天都在和恐龙的后代做邻居。",
+    "origin": "让原始人和恐龙同框是电影里的老套路。1966 年的英国影片《公元前一百万年》就是代表：它翻拍自 1940 年的同类影片，恐龙由特效大师雷·哈里豪森用定格动画制作。这类影片本来就是奇幻冒险，并没有按地质年代来编排。",
+    "instead": "把这类电影当奇幻故事欣赏就好。给孩子讲的时候，可以画一条时间线：恐龙在很远的一头退场，人类在最靠近今天的一小段才登场。想在现实里看恐龙的亲戚，抬头看看鸟。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国地质调查局 —— Did People and Dinosaurs Live at the Same Time?",
+        "url": "https://pubs.usgs.gov/gip/dinosaurs/people.html"
+      },
+      {
+        "label": "英国自然历史博物馆 —— When did dinosaurs live?",
+        "url": "https://www.nhm.ac.uk/discover/when-did-dinosaurs-live.html"
+      },
+      {
+        "label": "维基百科（英文）—— One Million Years B.C.",
+        "url": "https://en.wikipedia.org/wiki/One_Million_Years_B.C."
+      }
+    ],
+    "en": {
+      "belief": "Cave people lived alongside dinosaurs and often had to fight them",
+      "truth": "Humans and non-bird dinosaurs never lived at the same time. Those dinosaurs disappeared about 66 million years ago, long before people appeared.",
+      "detail": "London's Natural History Museum says non-bird dinosaurs lived between about 245 and 66 million years ago, many millions of years before the first modern humans. When the US Geological Survey answers whether people and dinosaurs lived at the same time, its first word is 'No'.\n\nTwo footnotes are rather lovely. Mammals were already around in the age of dinosaurs, including shrew-sized early primates, so our distant relatives did see them. And many palaeontologists think birds are the direct descendants of dinosaurs, which makes dinosaur descendants our everyday neighbours.",
+      "origin": "Putting cave people and dinosaurs in the same shot is an old film habit. The 1966 British picture One Million Years B.C. is the classic case: a remake of a 1940 film, with stop-motion dinosaurs by the effects master Ray Harryhausen. It was made as a fantasy adventure and doesn't follow the geological timeline.",
+      "instead": "Enjoy these films as fantasy. To explain it to children, draw a timeline: the dinosaurs leave the stage far back at one end, and humans walk on in the last little stretch near today. For a living relative of the dinosaurs, look up at a bird.",
+      "sources": [
+        {
+          "label": "US Geological Survey — Did People and Dinosaurs Live at the Same Time?",
+          "url": "https://pubs.usgs.gov/gip/dinosaurs/people.html"
+        },
+        {
+          "label": "Natural History Museum, London — When did dinosaurs live?",
+          "url": "https://www.nhm.ac.uk/discover/when-did-dinosaurs-live.html"
+        },
+        {
+          "label": "Wikipedia — One Million Years B.C.",
+          "url": "https://en.wikipedia.org/wiki/One_Million_Years_B.C."
+        }
+      ]
+    },
+    "scene": "a toy dinosaur and a stone axe at opposite table ends"
+  },
+  {
+    "id": "origin-nylon-new-york-london",
+    "category": "origin",
+    "belief": "尼龙（nylon）这个名字，是纽约（NY）和伦敦（LON）两个地名拼起来的",
+    "truth": "这种纤维是美国杜邦公司研发的，伦敦的机构没有参与；名字是公司内部从几百个候选里反复改出来的。",
+    "detail": "尼龙出自美国杜邦公司的实验室。化学史专栏作者延森（William B. Jensen）2005 年在《化学教育杂志》上写道，新材料的候选名字超过 350 个，最后由公司的管理层拍板选出；「纽约加伦敦」是外界后来给它安上的解读之一。\n\n名字具体怎么改出来的，有一条杜邦方面的线索：据 1941 年时任尼龙部门经理格拉丁（Ernest Gladding）的说法，名字起初是 Nuron，倒过来拼正是 no run（不脱丝）。因为和已有商标太接近，改成 Nilon，再把 i 换成 y，免得读音含糊。\n\n细节上还有另一种说法：1940 年杜邦的一位员工解释，nyl 三个字母是随意定的，on 则仿照棉（cotton）、人造丝（rayon）的词尾。两种说法都和纽约、伦敦无关。",
+    "origin": "1939 年纽约世界博览会前后，尼龙走到公众面前。据延森记述，有博览会观众以为名字来自地标尖塔 Trylon，也有人把它拆成 New York 和 London。后一种拆法字母对得上、两座城市又够有名，于是一直传到今天。",
+    "instead": "介绍尼龙时可以说：「这是杜邦公司造出来的商品名，词本身没有特定含义，起名时考虑过 no run（不脱丝）这个意思。」",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "William B. Jensen, J. Chem. Educ. 82 (2005) 676 ——「尼龙」名称的由来",
+        "url": "https://homepages.uc.edu/~jensenwb/reprints/112.%20Nylon.pdf"
+      },
+      {
+        "label": "美国科学史研究所《Distillations》—— Nylon: A Revolution in Textiles",
+        "url": "https://www.sciencehistory.org/stories/magazine/nylon-a-revolution-in-textiles/"
+      },
+      {
+        "label": "维基百科（英文）—— Nylon（词源一节）",
+        "url": "https://en.wikipedia.org/wiki/Nylon"
+      }
+    ],
+    "en": {
+      "belief": "The word “nylon” joins New York (NY) and London (LON)",
+      "truth": "DuPont, an American company, developed the fibre with no London organisation involved, and reworked the name in-house from hundreds of candidates.",
+      "detail": "Nylon came out of DuPont's laboratories in the United States. Writing in the Journal of Chemical Education in 2005, William B. Jensen noted that there were more than 350 candidate names and that company managers and executives made the choice. “New York plus London” is one of the meanings outsiders later read into it.\n\nOne account from inside DuPont traces the steps. According to Ernest Gladding, who managed the Nylon Division in 1941, the name began as Nuron, which is “no run” spelled backwards. It sat too close to existing trademarks, so it became Nilon, and the i was then swapped for a y to settle the pronunciation.\n\nThere is a second version of the details: in 1940 a DuPont employee explained that the letters “nyl” were arbitrary and that “on” was borrowed from the endings of cotton and rayon. Neither version involves New York or London.",
+      "origin": "Nylon reached the public around the time of the 1939 New York World's Fair. Jensen records that some visitors thought it was named after the fair's Trylon tower, while others read it as New York and London. The second reading fits the letters and uses two famous cities, so it has stuck.",
+      "instead": "Try: “Nylon is a name DuPont made up. The word has no particular meaning, though the idea of ‘no run’ was in the mix while they were choosing it.”",
+      "sources": [
+        {
+          "label": "William B. Jensen, J. Chem. Educ. 82 (2005) 676 — The origin of the name “nylon”",
+          "url": "https://homepages.uc.edu/~jensenwb/reprints/112.%20Nylon.pdf"
+        },
+        {
+          "label": "Science History Institute, Distillations — Nylon: A Revolution in Textiles",
+          "url": "https://www.sciencehistory.org/stories/magazine/nylon-a-revolution-in-textiles/"
+        },
+        {
+          "label": "Wikipedia — Nylon (etymology section)",
+          "url": "https://en.wikipedia.org/wiki/Nylon"
+        }
+      ]
+    },
+    "scene": "two nylon stockings draped over a spool of fine white thread"
+  },
+  {
+    "id": "origin-chop-suey-li-hongzhang",
+    "category": "origin",
+    "belief": "美式中餐「杂碎」（chop suey），是 1896 年李鸿章访美时发明出来的",
+    "truth": "李鸿章踏上美国之前，「炒杂碎」早已出现在美国的英文报刊上。",
+    "detail": "旅美华人王清福 1884 年在《布鲁克林鹰报》介绍中餐时就提到杂碎，称它可算中国的「国菜」。1888 年他又撰文说，「炒杂碎」是中国食客的一道主菜，用鸡杂、蘑菇、笋尖、豆芽等烹成。这比李鸿章 1896 年访美早了八到十二年。\n\n历史学者于仁秋专门考证过这件事：李鸿章随行带着自己的厨师；纽约华人商会设宴那天，他因手指被车门夹伤没有出席；于仁秋查遍《纽约时报》对他访美的报道，没见到一个字提到杂碎。\n\n至于这道菜的老家，一些研究者认为它和广东台山一带的「杂碎」有渊源。李鸿章访美确实让它声名大噪，出名和发明是两回事。",
+    "origin": "李鸿章 1896 年访美轰动一时。于仁秋推测，一些华人餐馆老板借这股热度，把杂碎宣传成李鸿章爱吃的菜。梁启超 1903 年游美时记下，杂碎馆的菜单上往往大书「李鸿章杂碎」。后来的讲述越添越细，连宴会地点和老厨师的急智都有了。",
+    "instead": "可以这样讲这段故事：「杂碎是早期华人移民带到美国、又不断改良的菜，李鸿章访美帮它打响了名气。」",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "于仁秋《杂碎考》（文学城博客转载）",
+        "url": "https://www.wenxuecity.com/blog/201109/7358/31006.html"
+      },
+      {
+        "label": "维基百科（英文）—— Chop suey",
+        "url": "https://en.wikipedia.org/wiki/Chop_suey"
+      }
+    ],
+    "en": {
+      "belief": "Chop suey was invented during Li Hongzhang's 1896 visit to the United States",
+      "truth": "“Chow chop suey” was already being written about in American print before Li Hongzhang ever set foot in America.",
+      "detail": "The Chinese American writer Wong Chin Foo mentioned chop suey in the Brooklyn Eagle in 1884, saying it might justly be called China's national dish. In 1888 he described “chow chop suey” as a staple for Chinese diners, made with chicken giblets, mushrooms, bamboo shoots and bean sprouts among other things. That is eight to twelve years before Li's 1896 visit.\n\nThe historian Renqiu Yu looked into the story. Li travelled with his own cooks. He missed the banquet hosted by New York's Chinese merchants because his finger had been caught in a carriage door. Yu went through the New York Times coverage of the tour and found no mention of chop suey at all.\n\nAs for where the dish came from, some researchers link it to tsap seui from the Taishan area of Guangdong. Li's visit did make it far better known, which is a separate matter from inventing it.",
+      "origin": "Li's 1896 tour caused a sensation. Yu suggests that restaurant owners made the most of the publicity by promoting chop suey as Li's favourite. Liang Qichao, touring the United States in 1903, noted that menus often advertised “Li Hongzhang chop suey”. Later retellings added banquets, venues and a quick-thinking old chef.",
+      "instead": "Try: “Chop suey is a dish early Chinese migrants brought to America and kept adapting, and Li Hongzhang's visit helped make it famous.”",
+      "sources": [
+        {
+          "label": "Renqiu Yu, A study of chop suey (in Chinese; reposted on Wenxuecity)",
+          "url": "https://www.wenxuecity.com/blog/201109/7358/31006.html"
+        },
+        {
+          "label": "Wikipedia — Chop suey",
+          "url": "https://en.wikipedia.org/wiki/Chop_suey"
+        }
+      ]
+    },
+    "scene": "a bowl of stir-fried bean sprouts beside folded old newspapers and chopsticks"
+  },
+  {
+    "id": "world-yeats-filling-of-a-pail",
+    "category": "quote",
+    "belief": "「教育不是注满一桶水，而是点燃一把火。」——叶芝",
+    "truth": "在叶芝那里查不到这句话；这个比喻的源头是约一千九百年前普鲁塔克的文章。",
+    "detail": "名言考据网站 Quote Investigator 没有找到叶芝说过或写过这句话的实质证据。\n\n这个意思在普鲁塔克的《论听讲》里写得很清楚。1927 年洛布古典丛书的英译大意是：心智并不像瓶子那样需要灌满，它像木柴，只需要引火，激起独立思考的冲动和求真的热望。原文说的是「瓶」和「木柴」，今天流行的「桶」和「火」是后人压缩、换词的版本。\n\n普鲁塔克是公元 1 至 2 世纪的希腊语作家。这段话本是劝年轻人听课时别光等着老师喂，要自己动脑把道理接着想下去。",
+    "origin": "Quote Investigator 追到一条线索：1968 年斯威尼（James Johnson Sweeney）的一本书里，一句叶芝的话和一句「桶与火」（署名普鲁塔克）紧挨着出现；1987 年《巴诺名言集》收录同样措辞时，署名变成了叶芝。相邻引文串了名字，是名言张冠李戴的常见路径。",
+    "instead": "引用时写：「普鲁塔克说过类似的意思：心智不像等着灌满的瓶子，倒像等着点燃的木柴。」",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Quote Investigator, 2013 —— Quote Origin: The Mind Is Not a Vessel That Needs Filling, But Wood That Needs Igniting",
+        "url": "https://quoteinvestigator.com/2013/03/28/mind-fire/"
+      },
+      {
+        "label": "普鲁塔克《论听讲》英译（Loeb 1927），芝加哥大学 LacusCurtius",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/De_auditu*.html"
+      }
+    ],
+    "en": {
+      "belief": "“Education is not the filling of a pail, but the lighting of a fire.” — W. B. Yeats",
+      "truth": "There is no good evidence Yeats said it; the image goes back about 1,900 years to an essay by Plutarch.",
+      "detail": "Quote Investigator found no substantive evidence that Yeats ever said or wrote the line.\n\nThe idea is clearly set out in Plutarch's essay On Listening. In the 1927 Loeb Classical Library translation, the mind does not require filling like a bottle; like wood, it only requires kindling, which stirs an urge to think for oneself and a longing for the truth. So the original image is a bottle and firewood. The popular “pail” and “fire” version is a later, tighter rewording.\n\nPlutarch wrote in Greek in the first and second centuries. The passage encourages young people not to sit waiting to be fed at lectures, and to carry the thinking further themselves.",
+      "origin": "Quote Investigator traced a likely path. In a 1968 book by James Johnson Sweeney, a remark by Yeats sits right beside the pail-and-fire sentence, which is credited to Plutarch. In 1987 the Barnes & Noble Book of Quotations printed the same wording under Yeats's name. Names slipping between neighbouring quotations is a common way for attributions to go astray.",
+      "instead": "Try: “As Plutarch put it, the mind is less like a bottle waiting to be filled and more like wood waiting to be kindled.”",
+      "sources": [
+        {
+          "label": "Quote Investigator, 2013 — Quote Origin: The Mind Is Not a Vessel That Needs Filling, But Wood That Needs Igniting",
+          "url": "https://quoteinvestigator.com/2013/03/28/mind-fire/"
+        },
+        {
+          "label": "Plutarch, On Listening to Lectures (Loeb, 1927), LacusCurtius, University of Chicago",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/De_auditu*.html"
+        }
+      ]
+    },
+    "scene": "a wooden pail beside a small campfire of stacked kindling"
+  },
+  {
+    "id": "zh-zhaopu-half-analects",
+    "category": "quote",
+    "belief": "「半部《论语》治天下。」——北宋宰相赵普",
+    "truth": "赵普生前及北宋的记载里查不到这句话；目前所知较早的版本，出现在他去世一百八十多年后的南宋。",
+    "detail": "赵普 992 年去世。据史学家洪业考证，目前可知最早记下赵普「半部《论语》」故事的，是 1178 年成书的《乐庵语录》：有人说赵普只读《论语》，赵普回答，自己用半部辅佐太祖定天下，还有半部可以辅佐太宗。南宋罗大经的《鹤林玉露》（1252 年编成）也有大致相同的记载。另有一种看法把林駧《古今源流至论》列为最早出处，两书同属南宋。\n\n两处原话都是「用了半部，还剩半部」，「半部《论语》治天下」是后人压缩成的句子。\n\n元代官修的《宋史·赵普传》里确有赵普与《论语》的故事：他回家常关门读书，去世后家人打开书箱，里面是《论语》二十篇。传中没有「半部治天下」的话。北京大学学者蒋非非进一步认为，这个说法是南宋理学一派在论争中编出来的；这一层属于学者的推断。",
+    "origin": "南宋学者推重《论语》，赵普「靠一本《论语》当好宰相」的故事随之流传。元代杂剧《遇上皇》里也出现了这个典故，后来辞书引《鹤林玉露》作出处，这句话就以赵普名言的面貌固定下来。",
+    "instead": "可以说：「相传赵普有『半部《论语》治天下』之说，这个故事最早见于南宋人的记述。」想劝人读《论语》，直接引《论语》原文就很好。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "南开大学新闻网 2007—— 流传千载的一句谎言：半部《论语》治天下",
+        "url": "https://news.nankai.edu.cn/rwsd/system/2007/12/05/000012685.shtml"
+      },
+      {
+        "label": "中央纪委网站 ——「半部《论语》治天下」这句话是怎么来的？",
+        "url": "http://m.ccdi.gov.cn/content/9d/c2/2585.html"
+      },
+      {
+        "label": "《宋史》卷二百五十六·赵普传（维基文库）",
+        "url": "https://zh.wikisource.org/wiki/%E5%AE%8B%E5%8F%B2/%E5%8D%B7256"
+      }
+    ],
+    "en": {
+      "belief": "“With half of the Analects one can govern the world.” — Zhao Pu, Song dynasty chancellor",
+      "truth": "Nothing from Zhao Pu's lifetime or the Northern Song records it; the early versions we know appear more than 180 years after he died.",
+      "detail": "Zhao Pu died in 992. According to the historian William Hung, the earliest known book to tell the “half the Analects” story is the Le'an Yulu of 1178. In it, Zhao is mocked for reading only the Analects and replies that he used half of it to help the first Song emperor win the empire, and has the other half to help the second. Luo Dajing's Helin Yulu, compiled in 1252, tells much the same story. Another account names Lin Jiong's Gujin Yuanliu Zhilun, also from the Southern Song, as the earliest source.\n\nBoth have him say he had used half and had half left. The neat line about governing the world with half a book is a later condensation.\n\nThe official History of Song, compiled under the Yuan dynasty, does connect Zhao with the Analects: he often read behind closed doors, and after his death his family opened his book box and found the twenty chapters of the Analects. It says nothing about governing with half of it. Jiang Feifei of Peking University goes further and argues that Southern Song Neo-Confucians made the saying up during their political disputes; that step is a scholar's inference.",
+      "origin": "Southern Song scholars held the Analects in high regard, and the tale of a great chancellor relying on that one book travelled well. A Yuan dynasty play also refers to it, and later dictionaries cited the Helin Yulu as its source, which fixed it as Zhao Pu's own saying.",
+      "instead": "Try: “Tradition has Zhao Pu governing with half the Analects, a story first recorded in the Southern Song.” To encourage someone to read the Analects, quoting the book itself works well.",
+      "sources": [
+        {
+          "label": "Nankai University News, 2007 (in Chinese) — on the “half the Analects” story, summarising William Hung and Jiang Feifei",
+          "url": "https://news.nankai.edu.cn/rwsd/system/2007/12/05/000012685.shtml"
+        },
+        {
+          "label": "Central Commission for Discipline Inspection website (in Chinese) — Where does the saying come from?",
+          "url": "http://m.ccdi.gov.cn/content/9d/c2/2585.html"
+        },
+        {
+          "label": "History of Song, chapter 256, biography of Zhao Pu (Chinese Wikisource)",
+          "url": "https://zh.wikisource.org/wiki/%E5%AE%8B%E5%8F%B2/%E5%8D%B7256"
+        }
+      ]
+    },
+    "scene": "a thread-bound old book resting half out of a wooden box"
+  },
+  {
+    "id": "blood-type-diet",
+    "category": "eat",
+    "belief": "不同血型要吃不同的东西：O 型多吃肉，A 型适合吃素",
+    "truth": "现有研究不支持按血型挑食物：吃法的效果好坏，看不出和血型有什么关系。",
+    "detail": "2013 年《美国临床营养学杂志》的一篇系统综述检索了 1400 多条文献，没有找到任何一项研究能证明按 ABO 血型饮食对健康有好处。当时的问题是「没有人好好检验过」。\n\n后来有人做了检验。加拿大一项研究分析了 1455 人，发现饮食接近「A 型食谱」的人，体重指数、血压、血脂等指标确实更好看，可这种关联在各种血型的人身上都一样。同一团队又分析了 973 名超重成年人半年的饮食干预数据，血型和食谱「对上号」同样没有带来额外好处。另一项低脂纯素饮食试验的二次分析（68 人）也显示，各血型在体重和血脂上的变化没有显著差别。\n\n要说清楚分寸：这些多是观察性研究和二次分析，还缺少专门按血型分组、随机分配食谱的试验。所以准确的说法是，血型饮食法的核心主张至今没有证据支持，已有的检验结果也都对它不利。",
+    "origin": "1996 年，P. J. D'Adamo 在《Eat Right 4 Your Type》一书中让这套说法广为流传，认为血型反映了祖先的饮食：O 型最古老，应当像猎人那样多吃肉；A 型出现在农耕时代，适合吃素。这本书后来卖出数百万册。也有遗传学研究认为 A 型才是更古老的血型。",
+    "instead": "挑食物看自己的口味、身体状况和整体搭配，蔬菜、水果、全谷物多一些，对哪种血型都合适。如果照着某套血型食谱吃下来感觉不错，多半是因为它本身让人吃得更清淡均衡。有慢性病或要大幅忌口，先问医生或营养师。",
+    "stakes": "wasteful",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Cusack 等，Am J Clin Nutr 2013 —— 血型饮食缺乏证据支持（系统综述）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23697707/"
+      },
+      {
+        "label": "Wang 等，PLoS One 2014 —— ABO 基因型、「血型饮食」与心血管代谢指标",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0084749"
+      },
+      {
+        "label": "Wang 等，J Nutr 2018 —— 超重成年人中 ABO 基因型不改变血型饮食与指标的关联",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29659952/"
+      },
+      {
+        "label": "Barnard 等，J Acad Nutr Diet 2021 —— 血型与植物性饮食干预效果无关",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33288495/"
+      }
+    ],
+    "en": {
+      "belief": "You should eat for your blood type: type O needs meat, type A should go vegetarian",
+      "truth": "Research so far does not support choosing food by blood type. How well a diet works shows no clear link to your blood group.",
+      "detail": "A 2013 systematic review in the American Journal of Clinical Nutrition screened more than 1,400 references and found no study showing that eating by ABO blood type improves health. At that point the idea had simply not been properly tested.\n\nTests came later. A Canadian study of 1,455 people found that those whose eating resembled the 'type A diet' did have better BMI, blood pressure and blood fats, but this held across blood groups. The same team then analysed six months of dietary intervention data from 973 overweight adults, and matching the diet to the blood group again added no benefit. A secondary analysis of a low-fat vegan diet trial (68 people) also found no significant differences between blood types in weight or cholesterol changes.\n\nThe limits matter: these are mostly observational studies and secondary analyses, and trials that group people by blood type and randomly assign diets are still lacking. The fair summary is that the central claim of the blood type diet has no supporting evidence, and the checks made so far have gone against it.",
+      "origin": "P. J. D'Adamo popularised the method with the 1996 book Eat Right 4 Your Type, arguing that blood groups reflect ancestral diets: O is the oldest, so those people should eat meat like hunters, while A arose with farming and suits a vegetarian diet. The book went on to sell millions of copies. Some genetic research suggests A is in fact the older group.",
+      "instead": "Choose food by your taste, your health and the overall balance. Plenty of vegetables, fruit and whole grains suits every blood group. If a blood type menu made you feel good, the likely reason is that it nudged you towards a more balanced way of eating. With a chronic condition, or before cutting out whole food groups, ask a doctor or dietitian.",
+      "sources": [
+        {
+          "label": "Cusack et al., Am J Clin Nutr 2013 — Blood type diets lack supporting evidence: a systematic review",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23697707/"
+        },
+        {
+          "label": "Wang et al., PLoS One 2014 — ABO genotype, 'blood-type' diet and cardiometabolic risk factors",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0084749"
+        },
+        {
+          "label": "Wang et al., J Nutr 2018 — ABO genotype does not modify the association between the 'blood-type' diet and cardiometabolic biomarkers",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29659952/"
+        },
+        {
+          "label": "Barnard et al., J Acad Nutr Diet 2021 — Blood type is not associated with changes in response to a plant-based diet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33288495/"
+        }
+      ]
+    },
+    "scene": "four small bowls of different foods around a red ceramic spoon"
+  },
+  {
+    "id": "charcoal-toothpaste-whitening",
+    "category": "life",
+    "belief": "竹炭、活性炭牙膏能把牙齿刷白",
+    "truth": "目前的证据显示，炭类牙膏、牙粉的美白效果很有限，磨得太狠还可能伤牙。",
+    "detail": "2024 年一项随机对照试验让 56 人分组使用两周：活性炭牙膏和活性炭牙粉带来的牙色变化，与普通含氟牙膏差不多；含过氧化脲的美白剂效果明显好得多（使用一周后牙齿敏感的风险也升高）。\n\n安全方面，2023 年一篇汇总体外实验（用离体牙等）的系统综述认为，活性炭牙膏的美白效果不如其他方案，多数研究显示它的磨损性偏高。更早的 2017 年文献综述结论是：临床和实验室数据都不足以支持炭类牙膏宣称的功效与安全性。美国牙科协会也持相同看法。\n\n这里属于「证据不足」：炭能蹭掉一些表面色渍并非完全不可能，长期使用的临床研究也还少。可以确定的是，广告里的美白承诺远远走在了证据前面。",
+    "origin": "直接用木炭或烟灰擦牙的做法在一些人群里确实存在，2017 年一篇综述就收录到 13 项相关研究。后来炭类牙膏和牙粉在网上迅速热卖，一些广告还打出抗菌、「排毒」之类缺乏依据的说法。",
+    "instead": "日常选含氟牙膏，配合牙线或牙缝刷，少让咖啡、茶、红酒和烟长时间染色。想明显变白，先请牙医检查，再选经过验证的美白方式。磨料太粗、刷得太狠，反而可能让牙齿看起来更黄，因为牙釉质磨薄后会透出里面偏黄的牙本质。",
+    "stakes": "wasteful",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Ribeiro 等，J Dent 2024 —— 活性炭产品美白效果的随机对照试验",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38316199/"
+      },
+      {
+        "label": "Tomás 等，Ann Anat 2023 —— 活性炭美白效果与磨损性的体外研究系统综述",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36183933/"
+      },
+      {
+        "label": "Brooks 等，J Am Dent Assoc 2017 —— 炭与炭类牙膏文献综述",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28599961/"
+      },
+      {
+        "label": "美国牙科协会 —— Whitening（口腔健康专题）",
+        "url": "https://www.ada.org/resources/ada-library/oral-health-topics/whitening"
+      },
+      {
+        "label": "美国牙科协会 MouthHealthy —— 天然美白：传言与事实",
+        "url": "https://www.mouthhealthy.org/all-topics-a-z/natural-teeth-whitening"
+      }
+    ],
+    "en": {
+      "belief": "Charcoal toothpaste will whiten your teeth",
+      "truth": "The evidence so far shows charcoal toothpastes and powders do little for whitening, and scrubbing with something too abrasive can harm teeth.",
+      "detail": "A 2024 randomised controlled trial had 56 people use their assigned product for two weeks. Activated charcoal toothpaste and powder changed tooth colour about as much as ordinary fluoride toothpaste did. A carbamide peroxide whitener worked far better, though the risk of sensitivity also rose after the first week.\n\nOn safety, a 2023 systematic review of laboratory studies (using extracted teeth and the like) concluded that activated charcoal toothpastes whiten less than other options, and most studies found them more abrasive. An earlier 2017 literature review found the clinical and laboratory data too thin to back the claims of either effectiveness or safety. The American Dental Association takes the same view.\n\nThis is a case of insufficient evidence. Charcoal may well rub off some surface stain, and long-term clinical studies are scarce. What is clear is that the whitening promises in the ads run well ahead of the research.",
+      "origin": "Some people do brush with raw charcoal or soot, and a 2017 review collected 13 studies reporting the practice. Charcoal toothpastes and powders later surged onto the online market, with some advertising adding unsupported claims such as antibacterial or 'detox' effects.",
+      "instead": "Use a fluoride toothpaste day to day, clean between your teeth, and limit the time coffee, tea, red wine and tobacco have to stain. For a real change in shade, see a dentist first and then pick a tested whitening method. Harsh scrubbing can even make teeth look yellower, because thinner enamel lets the yellowish dentine underneath show through.",
+      "sources": [
+        {
+          "label": "Ribeiro et al., J Dent 2024 — Whitening efficacy of activated charcoal-based products: a randomised controlled clinical trial",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38316199/"
+        },
+        {
+          "label": "Tomás et al., Ann Anat 2023 — Effectiveness and abrasiveness of activated charcoal as a whitening agent: a systematic review of in vitro studies",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36183933/"
+        },
+        {
+          "label": "Brooks et al., J Am Dent Assoc 2017 — Charcoal and charcoal-based dentifrices: a literature review",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28599961/"
+        },
+        {
+          "label": "American Dental Association — Whitening (oral health topic page)",
+          "url": "https://www.ada.org/resources/ada-library/oral-health-topics/whitening"
+        },
+        {
+          "label": "ADA MouthHealthy — Natural teeth whitening: fact vs. fiction",
+          "url": "https://www.mouthhealthy.org/all-topics-a-z/natural-teeth-whitening"
+        }
+      ]
+    },
+    "scene": "a black-bristled toothbrush beside a small jar of charcoal powder"
+  }
+]

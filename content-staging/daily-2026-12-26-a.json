@@ -1,0 +1,202 @@
+[
+  {
+    "id": "why-porcupine-cannot-shoot-quills",
+    "category": "why",
+    "belief": "豪猪遇到危险，会把身上的刺像箭一样射出去",
+    "truth": "豪猪射不出刺。刺长得很松，别的动物一碰就可能扎在身上、从豪猪身上脱落。",
+    "detail": "豪猪的刺其实是特化的毛发，主要成分是角蛋白，和我们的头发、指甲一样。每根刺的根部有肌肉，受惊时能让刺竖起来，整只动物一下子显得大了许多。美国圣迭戈动物园和纽约州立大学环境科学与林业学院的资料说得一致：它能竖刺，但不能把刺发射或抛出去。\n\n它的厉害之处在于「松」。刺和皮肤连得不牢，别的动物一碰上去，刺就留在对方身上；生活在美洲的豪猪还会甩动带刺的尾巴主动拍打。刺像毛发一样会自然脱落，抖身子的时候，松动的刺也可能飞出来一些，只是不具杀伤力。",
+    "origin": "这个说法很古老。古罗马的老普林尼在《博物志》里写道，豪猪绷紧皮肤就能让刺飞出，猎犬扑上来会被扎到嘴，离得远的也射得到。纽约州立大学的资料推测了一个可能的来由：豪猪的尾巴甩到石头之类的硬物上时，刺会脱落飞起来，旁人看着就像是它在投射。",
+    "instead": "把豪猪的刺理解成「一碰就掉的防身盔甲」，它需要对方靠近才起作用。在野外或动物园看到豪猪竖起刺，就是它在说「别过来」，保持距离、安静观看就好。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国圣迭戈动物园 —— Porcupine",
+        "url": "https://animals.sandiegozoo.org/animals/porcupine"
+      },
+      {
+        "label": "纽约州立大学环境科学与林业学院 —— Porcupine",
+        "url": "https://www.esf.edu/aec/adks/mammals/porcupine.php"
+      },
+      {
+        "label": "老普林尼《博物志》第 8 卷第 125 节（Rackham 等英译，维基文库）",
+        "url": "https://en.wikisource.org/wiki/Natural_History_(Rackham,_Jones,_%26_Eichholz)/Book_8"
+      }
+    ],
+    "en": {
+      "belief": "A frightened porcupine shoots its quills like arrows",
+      "truth": "Porcupines can't shoot their quills. The quills are loosely attached and come away when another animal touches them.",
+      "detail": "Quills are modified hairs made of keratin, the same material as our hair and fingernails. Muscles at the base of each one let the animal raise them when alarmed, so it suddenly looks much bigger. San Diego Zoo and the State University of New York's College of Environmental Science and Forestry agree: a porcupine can erect its quills, and it has no way to fire or throw them.\n\nThe clever part is how loosely they're attached. When another animal touches them, the quills stay behind in its skin, and New World porcupines also lash out with their quill-covered tails. Like other hair, quills are shed naturally, and a good shake can send a few loose ones flying, though not with any deadly force.",
+      "origin": "The idea is very old. In his Natural History, the Roman writer Pliny the Elder said a porcupine could send its spines flying by drawing its skin tight, striking the mouths of hounds that closed in and reaching those further off. The New York college suggests one likely source: when the tail hits something hard such as a rock, quills can break free and fly through the air.",
+      "instead": "Think of the quills as armour that comes away on contact: the other animal has to get close for it to work. If you see a porcupine raise its quills, it's asking for space, so stay back and watch quietly.",
+      "sources": [
+        {
+          "label": "San Diego Zoo Wildlife Alliance — Porcupine",
+          "url": "https://animals.sandiegozoo.org/animals/porcupine"
+        },
+        {
+          "label": "SUNY College of Environmental Science and Forestry — Porcupine",
+          "url": "https://www.esf.edu/aec/adks/mammals/porcupine.php"
+        },
+        {
+          "label": "Pliny the Elder, Natural History 8.125 (Rackham et al. translation, Wikisource)",
+          "url": "https://en.wikisource.org/wiki/Natural_History_(Rackham,_Jones,_%26_Eichholz)/Book_8"
+        }
+      ]
+    },
+    "scene": "a small porcupine figurine beside loose quills on a flat stone",
+    "verification": "San Diego Zoo（curl 200）：「Porcupines cannot shoot their quills!」「Quills are just modified hairs made out of keratin」「when the porcupine shakes, loose quills can fly off (but without deadly force)」；根部肌肉、New World 尾巴拍打同页。\nSUNY ESF（200）：「A porcupine cannot throw its quills, but can erect them, and the quills detach easily」「If the tail strikes a hard object such as a rock, quills may be dislodged and fly through the air, one likely origin of the quill throwing myth.」\nWikisource（200）第 125 节：「the spines ... dart out when it draws the skin tight: it pierces the mouths of hounds when they close with it, and shoots out at them when further off.」"
+  },
+  {
+    "id": "why-ostrich-head-in-sand",
+    "category": "why",
+    "belief": "鸵鸟遇到危险，会把头埋进沙子里，以为这样就安全了",
+    "truth": "鸵鸟不会靠埋头躲危险。它会跑；躲藏时则趴下，把头颈平贴在地上。",
+    "detail": "鸵鸟腿长善跑，是跑得最快的两足动物之一，时速可以超过 70 公里。需要躲藏时，它会伏在地上，把头和脖子放平，远远看去像一个土堆；栖息地又热又干，地面蒸腾的热浪让这层伪装更难看破。头颈贴着地，也就容易让人以为脑袋钻进了土里。\n\n还有一个容易看错的场景。鸵鸟的巢是在地上刨出的浅坑，孵蛋期间亲鸟要低下头去翻蛋。美国史密森尼国家动物园认为，这个动作可能正是传言的由来。另外，鸵鸟会吞沙子和小石子帮助磨碎食物，低头啄食时也可能让人误会。",
+    "origin": "古罗马的老普林尼在《博物志》里写过，鸵鸟把头颈伸进灌木丛，就以为全身都藏好了。注意他说的是灌木丛；一般认为传言很可能由此开始，而今天流传最广的版本说的是沙子。英语里的「ostrich effect」（鸵鸟效应）也由这个误会而来，指回避不想面对的信息。",
+    "instead": "「鸵鸟心态」当比喻用没有问题，大家都听得懂。讲到真实的鸵鸟时，可以换一个画面：它趴低身子悄悄隐蔽，该跑的时候跑得飞快。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国史密森尼国家动物园 —— Ostrich",
+        "url": "https://nationalzoo.si.edu/animals/ostrich"
+      },
+      {
+        "label": "维基百科（英文）—— Common ostrich",
+        "url": "https://en.wikipedia.org/wiki/Common_ostrich"
+      },
+      {
+        "label": "老普林尼《博物志》第 10 卷第 1 章（Bostock 与 Riley 英译，Perseus）",
+        "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0137%3Abook%3D10%3Achapter%3D1"
+      }
+    ],
+    "en": {
+      "belief": "When an ostrich is in danger it buries its head in the sand and thinks it's safe",
+      "truth": "Ostriches don't dodge danger by burying their heads. They run, or they lie down with head and neck flat on the ground.",
+      "detail": "With long, powerful legs, the ostrich is among the fastest animals on two feet and can top 70 km/h. When it needs to hide, it drops down and stretches its head and neck along the ground, so from a distance it looks like a mound of earth. Heat haze over its hot, dry habitat adds to the effect, and with head and neck pressed to the ground, the head can seem to have gone under.\n\nAnother sight is easy to misread. An ostrich nest is a shallow pit scraped in the ground, and the parents lower their heads into it to turn the eggs. The Smithsonian's National Zoo says this behaviour may account for the myth. Ostriches also swallow sand and pebbles to help grind their food, another head-down moment.",
+      "origin": "The Roman writer Pliny the Elder wrote that ostriches thrust their head and neck into a bush and imagine their whole body is hidden. His version has a bush, while the one most people know today has sand; the idea is thought to have likely begun with him. The misconception also gave us the term \"ostrich effect\", for avoiding unwelcome information.",
+      "instead": "The saying still works as a metaphor. When you're talking about the real bird, picture it keeping low and still, or sprinting away.",
+      "sources": [
+        {
+          "label": "Smithsonian's National Zoo — Ostrich",
+          "url": "https://nationalzoo.si.edu/animals/ostrich"
+        },
+        {
+          "label": "Wikipedia — Common ostrich",
+          "url": "https://en.wikipedia.org/wiki/Common_ostrich"
+        },
+        {
+          "label": "Pliny the Elder, Natural History 10.1 (Bostock and Riley translation, Perseus)",
+          "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0137%3Abook%3D10%3Achapter%3D1"
+        }
+      ]
+    },
+    "scene": "an ostrich egg resting in a shallow sandy nest beside pebbles",
+    "verification": "National Zoo（200）：「ostriches stick their heads low to the ground when turning over their eggs—this behavior may account for the popular myth」。\nWikipedia（200）：「When lying down and hiding from predators, the birds lay their heads and necks flat on the ground, making them appear like a mound of earth」；速度超过 70 km/h；巢为刨出的浅坑；吞沙石。\nPerseus 10.1（200）：「they imagine, when they have thrust their head and neck into a bush, that the whole of the body is concealed.」"
+  },
+  {
+    "id": "film-hollywood-frog-ribbit",
+    "category": "film",
+    "belief": "电影里夜晚响起的那片蛙声，就是故事发生地的青蛙在叫",
+    "truth": "未必。那声「ribbit」来自北美西海岸的几种合唱蛙，好莱坞把它配进了世界各地的夜色里。",
+    "detail": "世界上的蛙叫声五花八门。英语里拟作「ribbit」的叫声，属于北美西海岸的太平洋合唱蛙和它的近亲。研究西部爬行和两栖动物的网站 California Herps 说，下加利福尼亚树蛙有一种两段式叫声，常被描述成「rib-it」；它的叫声被好莱坞电影广泛用作夜晚背景音，连故事发生地远在它分布区之外的片子也照用；另有两种近亲的叫声和它一模一样。\n\n于是银幕上常有「串场」。《高地新闻》刊登的一封读者来信举过例子：2000 年的影片《逃狱三王》中，密西西比的一只豹蛙也发出了「ribbit」。",
+    "origin": "原因很实在：这些蛙在好莱坞一带很常见，录音师就近就能录到。普吉特湾大学的博物馆资料认为，电影拍得多了，这声叫唤就成了许多人心目中的标准蛙叫。据上述读者来信，斯坦福大学教授 George Myers 早在 1951 年就撰文谈过电影业怎样把这种蛙声传遍各地。",
+    "instead": "看电影时可以玩个小游戏：故事发生在非洲、亚洲或美国南方，背景里却响起「ribbit」，很可能是美国西海岸的合唱蛙在客串。想认识身边的青蛙，晚上到水边听一听，本地的蛙有自己的唱法。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "California Herps —— 下加利福尼亚树蛙的叫声",
+        "url": "https://www.californiaherps.com/frogs/pages/p.hypochondriaca.sounds.html"
+      },
+      {
+        "label": "普吉特湾大学自然历史博物馆 —— Pacific Treefrog",
+        "url": "https://www.pugetsound.edu/puget-sound-museum-natural-history/exhibits/terrestrial-panel/pacific-treefrog"
+      },
+      {
+        "label": "《高地新闻》读者来信，Richard G. Zwiefel 2011 —— The “ribbit” heard ’round the world",
+        "url": "https://www.hcn.org/issues/43-7/the-ribbit-heard-round-the-world/"
+      },
+      {
+        "label": "KQED —— Michael Ellis, Hollywood Frogs",
+        "url": "https://www.kqed.org/perspectives/201601135544/hollywood-frogs"
+      }
+    ],
+    "en": {
+      "belief": "The frogs you hear in a film's night scene are the ones that live where the story is set",
+      "truth": "Not necessarily. That 'ribbit' belongs to a few chorus frogs from North America's west coast, and Hollywood has dubbed it onto night scenes set all over the world.",
+      "detail": "Frogs around the world make a huge range of sounds. The call that English writes as 'ribbit' belongs to the Pacific chorus frog of North America's west coast and its close relatives. California Herps, a site on western reptiles and amphibians, says one of the Baja California treefrog's calls is a two-part one, often described as \"rib-it\", and that the frog's call has been widely used as night-time background sound in Hollywood films, including ones set far outside its range. Two close relatives sound identical.\n\nSo the frog turns up in odd places. A reader's letter in High Country News gives an example: in O Brother, Where Art Thou? (2000), a leopard frog in Mississippi goes 'ribbit'.",
+      "origin": "The reason is practical: these frogs are common around Hollywood, so sound recordists could capture them close to home. A University of Puget Sound museum page notes that because so many films were made there, this became what many people think of as the typical frog call. According to the same letter, Stanford professor George Myers was writing about how the film industry had spread the call as early as 1951.",
+      "instead": "Try it as a film-night game: if a story set in Africa, Asia or the American South has 'ribbit' in the background, a West Coast chorus frog may well be making a guest appearance. To meet your own local frogs, listen near water after dark.",
+      "sources": [
+        {
+          "label": "California Herps — Sounds of the Baja California Treefrog",
+          "url": "https://www.californiaherps.com/frogs/pages/p.hypochondriaca.sounds.html"
+        },
+        {
+          "label": "Puget Sound Museum of Natural History — Pacific Treefrog",
+          "url": "https://www.pugetsound.edu/puget-sound-museum-natural-history/exhibits/terrestrial-panel/pacific-treefrog"
+        },
+        {
+          "label": "High Country News, letter from Richard G. Zwiefel, 2011 — The “ribbit” heard ’round the world",
+          "url": "https://www.hcn.org/issues/43-7/the-ribbit-heard-round-the-world/"
+        },
+        {
+          "label": "KQED — Michael Ellis, Hollywood Frogs",
+          "url": "https://www.kqed.org/perspectives/201601135544/hollywood-frogs"
+        }
+      ]
+    },
+    "scene": "a small green frog on a lily pad beside a studio microphone",
+    "verification": "California Herps（200）：叫声段落先写两段式「rib-it」与单段式两种广告鸣叫，紧接着写「The call of the Baja California Treefrog ... wide use as a nighttime background sound in many Hollywood movies, even those which are set in areas well outside the range」，并称与另两种叫声相同。\nPuget Sound（200）：「familiar to many because so many movies were made in Hollywood, where Pacific Tree Frogs are common」。\nKQED（200）：录音师就近取材，「whether the scene takes place in Britain, New Guinea, Texas or the Serengeti」。\nHCN（200）：Zwiefel 来信举《O Brother》(2000) 密西西比豹蛙例，并提到 Myers 1951；均为来信转述，未看片、未读 Myers 原文。影片背景地密西西比另见维基百科该片页分类。"
+  },
+  {
+    "id": "film-cavemen-with-dinosaurs",
+    "category": "film",
+    "belief": "远古时候，原始人和恐龙生活在一起，还常常和恐龙搏斗",
+    "truth": "人和非鸟类恐龙从未同时生活过。它们在大约 6600 万年前就消失了，比人类出现早得多。",
+    "detail": "英国自然历史博物馆的资料说，非鸟类恐龙生活在大约 2.45 亿到 6600 万年前，比最早的现代人早了许多百万年。美国地质调查局回答「人和恐龙是否同时生活过」时，第一个词就是「No」。\n\n有两点补充很有意思。恐龙时代确实已经有哺乳动物，包括个头像鼩鼱的早期灵长类，所以我们的远亲见过恐龙。另外，许多古生物学家认为鸟类是恐龙的直系后代，从这个意义上说，今天的人每天都在和恐龙的后代做邻居。",
+    "origin": "让原始人和恐龙同框是电影里的老套路。1966 年的英国影片《公元前一百万年》就是代表：它翻拍自 1940 年的同类影片，恐龙由特效大师雷·哈里豪森用定格动画制作。这类影片本来就是奇幻冒险，并没有按地质年代来编排。",
+    "instead": "把这类电影当奇幻故事欣赏就好。给孩子讲的时候，可以画一条时间线：恐龙在很远的一头退场，人类在最靠近今天的一小段才登场。想在现实里看恐龙的亲戚，抬头看看鸟。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国地质调查局 —— Did People and Dinosaurs Live at the Same Time?",
+        "url": "https://pubs.usgs.gov/gip/dinosaurs/people.html"
+      },
+      {
+        "label": "英国自然历史博物馆 —— When did dinosaurs live?",
+        "url": "https://www.nhm.ac.uk/discover/when-did-dinosaurs-live.html"
+      },
+      {
+        "label": "维基百科（英文）—— One Million Years B.C.",
+        "url": "https://en.wikipedia.org/wiki/One_Million_Years_B.C."
+      }
+    ],
+    "en": {
+      "belief": "Cave people lived alongside dinosaurs and often had to fight them",
+      "truth": "Humans and non-bird dinosaurs never lived at the same time. Those dinosaurs disappeared about 66 million years ago, long before people appeared.",
+      "detail": "London's Natural History Museum says non-bird dinosaurs lived between about 245 and 66 million years ago, many millions of years before the first modern humans. When the US Geological Survey answers whether people and dinosaurs lived at the same time, its first word is 'No'.\n\nTwo footnotes are rather lovely. Mammals were already around in the age of dinosaurs, including shrew-sized early primates, so our distant relatives did see them. And many palaeontologists think birds are the direct descendants of dinosaurs, which makes dinosaur descendants our everyday neighbours.",
+      "origin": "Putting cave people and dinosaurs in the same shot is an old film habit. The 1966 British picture One Million Years B.C. is the classic case: a remake of a 1940 film, with stop-motion dinosaurs by the effects master Ray Harryhausen. It was made as a fantasy adventure and doesn't follow the geological timeline.",
+      "instead": "Enjoy these films as fantasy. To explain it to children, draw a timeline: the dinosaurs leave the stage far back at one end, and humans walk on in the last little stretch near today. For a living relative of the dinosaurs, look up at a bird.",
+      "sources": [
+        {
+          "label": "US Geological Survey — Did People and Dinosaurs Live at the Same Time?",
+          "url": "https://pubs.usgs.gov/gip/dinosaurs/people.html"
+        },
+        {
+          "label": "Natural History Museum, London — When did dinosaurs live?",
+          "url": "https://www.nhm.ac.uk/discover/when-did-dinosaurs-live.html"
+        },
+        {
+          "label": "Wikipedia — One Million Years B.C.",
+          "url": "https://en.wikipedia.org/wiki/One_Million_Years_B.C."
+        }
+      ]
+    },
+    "scene": "a toy dinosaur and a stone axe at opposite table ends",
+    "verification": "USGS（200）：「No! After the dinosaurs died out, nearly 65 million years passed before people appeared on Earth.」并提到 shrew-sized primates、鸟类后代。\nNHM（200）：「Non-bird dinosaurs lived between about 245 and 66 million years ago ... many millions of years before the first modern humans, Homo sapiens, appeared.」\nWikipedia（200）：1966 年影片，翻拍 One Million B.C. (1940)，Harryhausen 定格动画；USGS 页面写「近 6500 万年」，正文按 NHM 用 6600 万年。"
+  }
+]

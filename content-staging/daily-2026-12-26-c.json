@@ -1,0 +1,122 @@
+[
+  {
+    "id": "blood-type-diet",
+    "category": "eat",
+    "belief": "不同血型要吃不同的东西：O 型多吃肉，A 型适合吃素",
+    "truth": "现有研究不支持按血型挑食物：吃法的效果好坏，看不出和血型有什么关系。",
+    "detail": "2013 年《美国临床营养学杂志》的一篇系统综述检索了 1400 多条文献，没有找到任何一项研究能证明按 ABO 血型饮食对健康有好处。当时的问题是「没有人好好检验过」。\n\n后来有人做了检验。加拿大一项研究分析了 1455 人，发现饮食接近「A 型食谱」的人，体重指数、血压、血脂等指标确实更好看，可这种关联在各种血型的人身上都一样。同一团队又分析了 973 名超重成年人半年的饮食干预数据，血型和食谱「对上号」同样没有带来额外好处。另一项低脂纯素饮食试验的二次分析（68 人）也显示，各血型在体重和血脂上的变化没有显著差别。\n\n要说清楚分寸：这些多是观察性研究和二次分析，还缺少专门按血型分组、随机分配食谱的试验。所以准确的说法是，血型饮食法的核心主张至今没有证据支持，已有的检验结果也都对它不利。",
+    "origin": "1996 年，P. J. D'Adamo 在《Eat Right 4 Your Type》一书中让这套说法广为流传，认为血型反映了祖先的饮食：O 型最古老，应当像猎人那样多吃肉；A 型出现在农耕时代，适合吃素。这本书后来卖出数百万册。也有遗传学研究认为 A 型才是更古老的血型。",
+    "instead": "挑食物看自己的口味、身体状况和整体搭配，蔬菜、水果、全谷物多一些，对哪种血型都合适。如果照着某套血型食谱吃下来感觉不错，多半是因为它本身让人吃得更清淡均衡。有慢性病或要大幅忌口，先问医生或营养师。",
+    "stakes": "wasteful",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Cusack 等, Am J Clin Nutr 2013 —— 血型饮食缺乏证据支持（系统综述）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23697707/"
+      },
+      {
+        "label": "Wang 等, PLoS One 2014 —— ABO 基因型、「血型饮食」与心血管代谢指标",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0084749"
+      },
+      {
+        "label": "Wang 等, J Nutr 2018 —— 超重成年人中 ABO 基因型不改变血型饮食与指标的关联",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29659952/"
+      },
+      {
+        "label": "Barnard 等, J Acad Nutr Diet 2021 —— 血型与植物性饮食干预效果无关",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33288495/"
+      }
+    ],
+    "en": {
+      "belief": "You should eat for your blood type: type O needs meat, type A should go vegetarian",
+      "truth": "Research so far does not support choosing food by blood type. How well a diet works shows no clear link to your blood group.",
+      "detail": "A 2013 systematic review in the American Journal of Clinical Nutrition screened more than 1,400 references and found no study showing that eating by ABO blood type improves health. At that point the idea had simply not been properly tested.\n\nTests came later. A Canadian study of 1,455 people found that those whose eating resembled the 'type A diet' did have better BMI, blood pressure and blood fats, but this held across blood groups. The same team then analysed six months of dietary intervention data from 973 overweight adults, and matching the diet to the blood group again added no benefit. A secondary analysis of a low-fat vegan diet trial (68 people) also found no significant differences between blood types in weight or cholesterol changes.\n\nThe limits matter: these are mostly observational studies and secondary analyses, and trials that group people by blood type and randomly assign diets are still lacking. The fair summary is that the central claim of the blood type diet has no supporting evidence, and the checks made so far have gone against it.",
+      "origin": "P. J. D'Adamo popularised the method with the 1996 book Eat Right 4 Your Type, arguing that blood groups reflect ancestral diets: O is the oldest, so those people should eat meat like hunters, while A arose with farming and suits a vegetarian diet. The book went on to sell millions of copies. Some genetic research suggests A is in fact the older group.",
+      "instead": "Choose food by your taste, your health and the overall balance. Plenty of vegetables, fruit and whole grains suits every blood group. If a blood type menu made you feel good, the likely reason is that it nudged you towards a more balanced way of eating. With a chronic condition, or before cutting out whole food groups, ask a doctor or dietitian.",
+      "sources": [
+        {
+          "label": "Cusack et al., Am J Clin Nutr 2013 — Blood type diets lack supporting evidence: a systematic review",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23697707/"
+        },
+        {
+          "label": "Wang et al., PLoS One 2014 — ABO genotype, 'blood-type' diet and cardiometabolic risk factors",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0084749"
+        },
+        {
+          "label": "Wang et al., J Nutr 2018 — ABO genotype does not modify the association between the 'blood-type' diet and cardiometabolic biomarkers",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29659952/"
+        },
+        {
+          "label": "Barnard et al., J Acad Nutr Diet 2021 — Blood type is not associated with changes in response to a plant-based diet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33288495/"
+        }
+      ]
+    },
+    "scene": "four small bowls of different foods around a red ceramic spoon",
+    "verification": "E-utilities efetch 读摘要，CommentsCorrections 均为空（无 Update in / 撤稿）。23697707：\"Sixteen articles were identified from a total of 1415 screened references\"，\"No evidence currently exists to validate the purported health benefits of blood type diets\"。PLoS 全文页 curl 200：n=1455；\"these associations were independent of an individual's ABO genotype\"；引言有 D'Adamo 1996、700 万册、O/A 型祖先说法，以及 \"blood group A has been suggested to be the ancestral human blood group\"。讨论部分：个别交互作用（空腹血糖、胰岛素）显著但不支持配型更好，作者认为可能偶然。29659952：973 人，\"matching the diets with the corresponding ABO genotype ... did not change the effect size\"。33288495：68 名干预组成员，各血型结局无显著差异；XML AffiliationInfo 含 Physicians Committee for Responsible Medicine。"
+  },
+  {
+    "id": "charcoal-toothpaste-whitening",
+    "category": "life",
+    "belief": "竹炭、活性炭牙膏能把牙齿刷白",
+    "truth": "目前的证据显示，炭类牙膏、牙粉的美白效果很有限，磨得太狠还可能伤牙。",
+    "detail": "2024 年一项随机对照试验让 56 人分组使用两周：活性炭牙膏和活性炭牙粉带来的牙色变化，与普通含氟牙膏差不多；含过氧化脲的美白剂效果明显好得多（使用一周后牙齿敏感的风险也升高）。\n\n安全方面，2023 年一篇汇总体外实验（用离体牙等）的系统综述认为，活性炭牙膏的美白效果不如其他方案，多数研究显示它的磨损性偏高。更早的 2017 年文献综述结论是：临床和实验室数据都不足以支持炭类牙膏宣称的功效与安全性。美国牙科协会也持相同看法。\n\n这里属于「证据不足」：炭能蹭掉一些表面色渍并非完全不可能，长期使用的临床研究也还少。可以确定的是，广告里的美白承诺远远走在了证据前面。",
+    "origin": "直接用木炭或烟灰擦牙的做法在一些人群里确实存在，2017 年一篇综述就收录到 13 项相关研究。后来炭类牙膏和牙粉在网上迅速热卖，一些广告还打出抗菌、「排毒」之类缺乏依据的说法。",
+    "instead": "日常选含氟牙膏，配合牙线或牙缝刷，少让咖啡、茶、红酒和烟长时间染色。想明显变白，先请牙医检查，再选经过验证的美白方式。磨料太粗、刷得太狠，反而可能让牙齿看起来更黄，因为牙釉质磨薄后会透出里面偏黄的牙本质。",
+    "stakes": "wasteful",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Ribeiro 等, J Dent 2024 —— 活性炭产品美白效果的随机对照试验",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38316199/"
+      },
+      {
+        "label": "Tomás 等, Ann Anat 2023 —— 活性炭美白效果与磨损性的体外研究系统综述",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36183933/"
+      },
+      {
+        "label": "Brooks 等, J Am Dent Assoc 2017 —— 炭与炭类牙膏文献综述",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28599961/"
+      },
+      {
+        "label": "美国牙科协会 —— Whitening（口腔健康专题）",
+        "url": "https://www.ada.org/resources/ada-library/oral-health-topics/whitening"
+      },
+      {
+        "label": "美国牙科协会 MouthHealthy —— 天然美白：传言与事实",
+        "url": "https://www.mouthhealthy.org/all-topics-a-z/natural-teeth-whitening"
+      }
+    ],
+    "en": {
+      "belief": "Charcoal toothpaste will whiten your teeth",
+      "truth": "The evidence so far shows charcoal toothpastes and powders do little for whitening, and scrubbing with something too abrasive can harm teeth.",
+      "detail": "A 2024 randomised controlled trial had 56 people use their assigned product for two weeks. Activated charcoal toothpaste and powder changed tooth colour about as much as ordinary fluoride toothpaste did. A carbamide peroxide whitener worked far better, though the risk of sensitivity also rose after the first week.\n\nOn safety, a 2023 systematic review of laboratory studies (using extracted teeth and the like) concluded that activated charcoal toothpastes whiten less than other options, and most studies found them more abrasive. An earlier 2017 literature review found the clinical and laboratory data too thin to back the claims of either effectiveness or safety. The American Dental Association takes the same view.\n\nThis is a case of insufficient evidence. Charcoal may well rub off some surface stain, and long-term clinical studies are scarce. What is clear is that the whitening promises in the ads run well ahead of the research.",
+      "origin": "Some people do brush with raw charcoal or soot, and a 2017 review collected 13 studies reporting the practice. Charcoal toothpastes and powders later surged onto the online market, with some advertising adding unsupported claims such as antibacterial or 'detox' effects.",
+      "instead": "Use a fluoride toothpaste day to day, clean between your teeth, and limit the time coffee, tea, red wine and tobacco have to stain. For a real change in shade, see a dentist first and then pick a tested whitening method. Harsh scrubbing can even make teeth look yellower, because thinner enamel lets the yellowish dentine underneath show through.",
+      "sources": [
+        {
+          "label": "Ribeiro et al., J Dent 2024 — Whitening efficacy of activated charcoal-based products: a randomised controlled clinical trial",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38316199/"
+        },
+        {
+          "label": "Tomás et al., Ann Anat 2023 — Effectiveness and abrasiveness of activated charcoal as a whitening agent: a systematic review of in vitro studies",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36183933/"
+        },
+        {
+          "label": "Brooks et al., J Am Dent Assoc 2017 — Charcoal and charcoal-based dentifrices: a literature review",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28599961/"
+        },
+        {
+          "label": "American Dental Association — Whitening (oral health topic page)",
+          "url": "https://www.ada.org/resources/ada-library/oral-health-topics/whitening"
+        },
+        {
+          "label": "ADA MouthHealthy — Natural teeth whitening: fact vs. fiction",
+          "url": "https://www.mouthhealthy.org/all-topics-a-z/natural-teeth-whitening"
+        }
+      ]
+    },
+    "scene": "a black-bristled toothbrush beside a small jar of charcoal powder",
+    "verification": "PubMed 三条用 E-utilities 读摘要，无 Update in/撤稿（28599961 仅有 CommentIn）。38316199：56 人分 4 组、14 天；ACPW/ACT \"similar effects ... to that observed for RT\"（RT=普通含氟牙膏）；\"Risk was higher from 7 days onwards and was more pronounced in the CP\"。36183933：\"lower whitening effect than other alternatives ... high abrasive potential\"，偏倚风险中到高。28599961：\"insufficient clinical and laboratory data\"；提到用生炭/烟灰刷牙的研究及网络广告的抗菌、解毒宣称。ADA 页 curl 200（页面标注 2026-11-11 更新）：\"insufficient evidence demonstrating that charcoal-based oral care products ... provide measurable benefit\"。MouthHealthy 页 200：\"no evidence that shows dental products with charcoal are safe or effective\"；过度磨擦会露出偏黄的牙本质。"
+  }
+]

@@ -1,0 +1,178 @@
+[
+  {
+    "id": "origin-nylon-new-york-london",
+    "category": "origin",
+    "belief": "尼龙（nylon）这个名字，是纽约（NY）和伦敦（LON）两个地名拼起来的",
+    "truth": "这种纤维是美国杜邦公司研发的，伦敦的机构没有参与；名字是公司内部从几百个候选里反复改出来的。",
+    "detail": "尼龙出自美国杜邦公司的实验室。化学史专栏作者延森（William B. Jensen）2005 年在《化学教育杂志》上写道，新材料的候选名字超过 350 个，最后由公司的管理层拍板选出；「纽约加伦敦」是外界后来给它安上的解读之一。\n\n名字具体怎么改出来的，有一条杜邦方面的线索：据 1941 年时任尼龙部门经理格拉丁（Ernest Gladding）的说法，名字起初是 Nuron，倒过来拼正是 no run（不脱丝）。因为和已有商标太接近，改成 Nilon，再把 i 换成 y，免得读音含糊。\n\n细节上还有另一种说法：1940 年杜邦的一位员工解释，nyl 三个字母是随意定的，on 则仿照棉（cotton）、人造丝（rayon）的词尾。两种说法都和纽约、伦敦无关。",
+    "origin": "1939 年纽约世界博览会前后，尼龙走到公众面前。据延森记述，有博览会观众以为名字来自地标尖塔 Trylon，也有人把它拆成 New York 和 London。后一种拆法字母对得上、两座城市又够有名，于是一直传到今天。",
+    "instead": "介绍尼龙时可以说：「这是杜邦公司造出来的商品名，词本身没有特定含义，起名时考虑过 no run（不脱丝）这个意思。」",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "William B. Jensen, J. Chem. Educ. 82 (2005) 676 ——「尼龙」名称的由来",
+        "url": "https://homepages.uc.edu/~jensenwb/reprints/112.%20Nylon.pdf"
+      },
+      {
+        "label": "美国科学史研究所《Distillations》—— Nylon: A Revolution in Textiles",
+        "url": "https://www.sciencehistory.org/stories/magazine/nylon-a-revolution-in-textiles/"
+      },
+      {
+        "label": "维基百科（英文）—— Nylon（词源一节）",
+        "url": "https://en.wikipedia.org/wiki/Nylon"
+      }
+    ],
+    "en": {
+      "belief": "The word “nylon” joins New York (NY) and London (LON)",
+      "truth": "DuPont, an American company, developed the fibre with no London organisation involved, and reworked the name in-house from hundreds of candidates.",
+      "detail": "Nylon came out of DuPont's laboratories in the United States. Writing in the Journal of Chemical Education in 2005, William B. Jensen noted that there were more than 350 candidate names and that company managers and executives made the choice. “New York plus London” is one of the meanings outsiders later read into it.\n\nOne account from inside DuPont traces the steps. According to Ernest Gladding, who managed the Nylon Division in 1941, the name began as Nuron, which is “no run” spelled backwards. It sat too close to existing trademarks, so it became Nilon, and the i was then swapped for a y to settle the pronunciation.\n\nThere is a second version of the details: in 1940 a DuPont employee explained that the letters “nyl” were arbitrary and that “on” was borrowed from the endings of cotton and rayon. Neither version involves New York or London.",
+      "origin": "Nylon reached the public around the time of the 1939 New York World's Fair. Jensen records that some visitors thought it was named after the fair's Trylon tower, while others read it as New York and London. The second reading fits the letters and uses two famous cities, so it has stuck.",
+      "instead": "Try: “Nylon is a name DuPont made up. The word has no particular meaning, though the idea of ‘no run’ was in the mix while they were choosing it.”",
+      "sources": [
+        {
+          "label": "William B. Jensen, J. Chem. Educ. 82 (2005) 676 — The origin of the name “nylon”",
+          "url": "https://homepages.uc.edu/~jensenwb/reprints/112.%20Nylon.pdf"
+        },
+        {
+          "label": "Science History Institute, Distillations — Nylon: A Revolution in Textiles",
+          "url": "https://www.sciencehistory.org/stories/magazine/nylon-a-revolution-in-textiles/"
+        },
+        {
+          "label": "Wikipedia — Nylon (etymology section)",
+          "url": "https://en.wikipedia.org/wiki/Nylon"
+        }
+      ]
+    },
+    "scene": "two nylon stockings draped over a spool of fine white thread",
+    "verification": "Jensen PDF（curl 200，pdftotext 全文读过）：350 多个候选名、由管理层选定、博览会观众猜 Trylon 或 NY+LON。\nSHI 页（200）：1941 年时任经理 Gladding 的说法（页面未给出其陈述日期） Nuron / no run 倒拼，商标冲突 → Nilon → nylon，定名过程 somewhat obscure。\nWikipedia Nylon（200）：Eckelberry 1940 说法（nyl 任意、on 仿 cotton/rayon）、DuPont Context 1978 的 no-run 解释、「伦敦没有任何机构参与研发生产」。"
+  },
+  {
+    "id": "origin-chop-suey-li-hongzhang",
+    "category": "origin",
+    "belief": "美式中餐「杂碎」（chop suey），是 1896 年李鸿章访美时发明出来的",
+    "truth": "李鸿章踏上美国之前，「炒杂碎」早已出现在美国的英文报刊上。",
+    "detail": "旅美华人王清福 1884 年在《布鲁克林鹰报》介绍中餐时就提到杂碎，称它可算中国的「国菜」。1888 年他又撰文说，「炒杂碎」是中国食客的一道主菜，用鸡杂、蘑菇、笋尖、豆芽等烹成。这比李鸿章 1896 年访美早了八到十二年。\n\n历史学者于仁秋专门考证过这件事：李鸿章随行带着自己的厨师；纽约华人商会设宴那天，他因手指被车门夹伤没有出席；于仁秋查遍《纽约时报》对他访美的报道，没见到一个字提到杂碎。\n\n至于这道菜的老家，一些研究者认为它和广东台山一带的「杂碎」有渊源。李鸿章访美确实让它声名大噪，出名和发明是两回事。",
+    "origin": "李鸿章 1896 年访美轰动一时。于仁秋推测，一些华人餐馆老板借这股热度，把杂碎宣传成李鸿章爱吃的菜。梁启超 1903 年游美时记下，杂碎馆的菜单上往往大书「李鸿章杂碎」。后来的讲述越添越细，连宴会地点和老厨师的急智都有了。",
+    "instead": "可以这样讲这段故事：「杂碎是早期华人移民带到美国、又不断改良的菜，李鸿章访美帮它打响了名气。」",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "于仁秋《杂碎考》（文学城博客转载）",
+        "url": "https://www.wenxuecity.com/blog/201109/7358/31006.html"
+      },
+      {
+        "label": "维基百科（英文）—— Chop suey",
+        "url": "https://en.wikipedia.org/wiki/Chop_suey"
+      }
+    ],
+    "en": {
+      "belief": "Chop suey was invented during Li Hongzhang's 1896 visit to the United States",
+      "truth": "“Chow chop suey” was already being written about in American print before Li Hongzhang ever set foot in America.",
+      "detail": "The Chinese American writer Wong Chin Foo mentioned chop suey in the Brooklyn Eagle in 1884, saying it might justly be called China's national dish. In 1888 he described “chow chop suey” as a staple for Chinese diners, made with chicken giblets, mushrooms, bamboo shoots and bean sprouts among other things. That is eight to twelve years before Li's 1896 visit.\n\nThe historian Renqiu Yu looked into the story. Li travelled with his own cooks. He missed the banquet hosted by New York's Chinese merchants because his finger had been caught in a carriage door. Yu went through the New York Times coverage of the tour and found no mention of chop suey at all.\n\nAs for where the dish came from, some researchers link it to tsap seui from the Taishan area of Guangdong. Li's visit did make it far better known, which is a separate matter from inventing it.",
+      "origin": "Li's 1896 tour caused a sensation. Yu suggests that restaurant owners made the most of the publicity by promoting chop suey as Li's favourite. Liang Qichao, touring the United States in 1903, noted that menus often advertised “Li Hongzhang chop suey”. Later retellings added banquets, venues and a quick-thinking old chef.",
+      "instead": "Try: “Chop suey is a dish early Chinese migrants brought to America and kept adapting, and Li Hongzhang's visit helped make it famous.”",
+      "sources": [
+        {
+          "label": "Renqiu Yu, A study of chop suey (in Chinese; reposted on Wenxuecity)",
+          "url": "https://www.wenxuecity.com/blog/201109/7358/31006.html"
+        },
+        {
+          "label": "Wikipedia — Chop suey",
+          "url": "https://en.wikipedia.org/wiki/Chop_suey"
+        }
+      ]
+    },
+    "scene": "a bowl of stir-fried bean sprouts beside folded old newspapers and chopsticks",
+    "verification": "于仁秋《杂碎考》（curl 200，转载页）：引梁启超《新大陆游记》；王清福 1888《Cosmopolitan》文章的「炒杂碎」配料；李未赴 9 月 1 日华埠宴（手指被车门夹伤）；自带三名厨子；《纽约时报》报道无一字提杂碎。注意是博客转载，原刊物未核。\nWikipedia Chop suey（200）：1884-07-06 Brooklyn Daily Eagle 王清福文；Renqiu Yu「无史料支持李在美吃过杂碎」、餐馆借势宣传；台山 tsap seui 渊源。History Today、Smithsonian 为 403，未引。"
+  },
+  {
+    "id": "world-yeats-filling-of-a-pail",
+    "category": "quote",
+    "belief": "「教育不是注满一桶水，而是点燃一把火。」——叶芝",
+    "truth": "在叶芝那里查不到这句话；这个比喻的源头是约一千九百年前普鲁塔克的文章。",
+    "detail": "名言考据网站 Quote Investigator 没有找到叶芝说过或写过这句话的实质证据。\n\n这个意思在普鲁塔克的《论听讲》里写得很清楚。1927 年洛布古典丛书的英译大意是：心智并不像瓶子那样需要灌满，它像木柴，只需要引火，激起独立思考的冲动和求真的热望。原文说的是「瓶」和「木柴」，今天流行的「桶」和「火」是后人压缩、换词的版本。\n\n普鲁塔克是公元 1 至 2 世纪的希腊语作家。这段话本是劝年轻人听课时别光等着老师喂，要自己动脑把道理接着想下去。",
+    "origin": "Quote Investigator 追到一条线索：1968 年斯威尼（James Johnson Sweeney）的一本书里，一句叶芝的话和一句「桶与火」（署名普鲁塔克）紧挨着出现；1987 年《巴诺名言集》收录同样措辞时，署名变成了叶芝。相邻引文串了名字，是名言张冠李戴的常见路径。",
+    "instead": "引用时写：「普鲁塔克说过类似的意思：心智不像等着灌满的瓶子，倒像等着点燃的木柴。」",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Quote Investigator, 2013 —— Quote Origin: The Mind Is Not a Vessel That Needs Filling, But Wood That Needs Igniting",
+        "url": "https://quoteinvestigator.com/2013/03/28/mind-fire/"
+      },
+      {
+        "label": "普鲁塔克《论听讲》英译（Loeb 1927），芝加哥大学 LacusCurtius",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/De_auditu*.html"
+      }
+    ],
+    "en": {
+      "belief": "“Education is not the filling of a pail, but the lighting of a fire.” — W. B. Yeats",
+      "truth": "There is no good evidence Yeats said it; the image goes back about 1,900 years to an essay by Plutarch.",
+      "detail": "Quote Investigator found no substantive evidence that Yeats ever said or wrote the line.\n\nThe idea is clearly set out in Plutarch's essay On Listening. In the 1927 Loeb Classical Library translation, the mind does not require filling like a bottle; like wood, it only requires kindling, which stirs an urge to think for oneself and a longing for the truth. So the original image is a bottle and firewood. The popular “pail” and “fire” version is a later, tighter rewording.\n\nPlutarch wrote in Greek in the first and second centuries. The passage encourages young people not to sit waiting to be fed at lectures, and to carry the thinking further themselves.",
+      "origin": "Quote Investigator traced a likely path. In a 1968 book by James Johnson Sweeney, a remark by Yeats sits right beside the pail-and-fire sentence, which is credited to Plutarch. In 1987 the Barnes & Noble Book of Quotations printed the same wording under Yeats's name. Names slipping between neighbouring quotations is a common way for attributions to go astray.",
+      "instead": "Try: “As Plutarch put it, the mind is less like a bottle waiting to be filled and more like wood waiting to be kindled.”",
+      "sources": [
+        {
+          "label": "Quote Investigator, 2013 — Quote Origin: The Mind Is Not a Vessel That Needs Filling, But Wood That Needs Igniting",
+          "url": "https://quoteinvestigator.com/2013/03/28/mind-fire/"
+        },
+        {
+          "label": "Plutarch, On Listening to Lectures (Loeb, 1927), LacusCurtius, University of Chicago",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/De_auditu*.html"
+        }
+      ]
+    },
+    "scene": "a wooden pail beside a small campfire of stacked kindling",
+    "verification": "QI（curl 200）：无叶芝说过的实质证据；普鲁塔克为源头；1968 Sweeney《Vision and Image》p.119 叶芝引文与该句（署普鲁塔克）相邻；1987 Barnes & Noble Book of Quotations p.112 改署叶芝。\nLacusCurtius 原页（200）：grep 到 “For the mind does not require filling like a bottle, but rather, like wood, it only requires kindling…”。1927 年份据 QI。"
+  },
+  {
+    "id": "zh-zhaopu-half-analects",
+    "category": "quote",
+    "belief": "「半部《论语》治天下。」——北宋宰相赵普",
+    "truth": "赵普生前及北宋的记载里查不到这句话；目前所知较早的版本，出现在他去世一百八十多年后的南宋。",
+    "detail": "赵普 992 年去世。据史学家洪业考证，目前可知最早记下赵普「半部《论语》」故事的，是 1178 年成书的《乐庵语录》：有人说赵普只读《论语》，赵普回答，自己用半部辅佐太祖定天下，还有半部可以辅佐太宗。南宋罗大经的《鹤林玉露》（1252 年编成）也有大致相同的记载。另有一种看法把林駧《古今源流至论》列为最早出处，两书同属南宋。\n\n两处原话都是「用了半部，还剩半部」，「半部《论语》治天下」是后人压缩成的句子。\n\n元代官修的《宋史·赵普传》里确有赵普与《论语》的故事：他回家常关门读书，去世后家人打开书箱，里面是《论语》二十篇。传中没有「半部治天下」的话。北京大学学者蒋非非进一步认为，这个说法是南宋理学一派在论争中编出来的；这一层属于学者的推断。",
+    "origin": "南宋学者推重《论语》，赵普「靠一本《论语》当好宰相」的故事随之流传。元代杂剧《遇上皇》里也出现了这个典故，后来辞书引《鹤林玉露》作出处，这句话就以赵普名言的面貌固定下来。",
+    "instead": "可以说：「相传赵普有『半部《论语》治天下』之说，这个故事最早见于南宋人的记述。」想劝人读《论语》，直接引《论语》原文就很好。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "南开大学新闻网 2007—— 流传千载的一句谎言：半部《论语》治天下",
+        "url": "https://news.nankai.edu.cn/rwsd/system/2007/12/05/000012685.shtml"
+      },
+      {
+        "label": "中央纪委网站 ——「半部《论语》治天下」这句话是怎么来的？",
+        "url": "http://m.ccdi.gov.cn/content/9d/c2/2585.html"
+      },
+      {
+        "label": "《宋史》卷二百五十六·赵普传（维基文库）",
+        "url": "https://zh.wikisource.org/wiki/%E5%AE%8B%E5%8F%B2/%E5%8D%B7256"
+      }
+    ],
+    "en": {
+      "belief": "“With half of the Analects one can govern the world.” — Zhao Pu, Song dynasty chancellor",
+      "truth": "Nothing from Zhao Pu's lifetime or the Northern Song records it; the early versions we know appear more than 180 years after he died.",
+      "detail": "Zhao Pu died in 992. According to the historian William Hung, the earliest known book to tell the “half the Analects” story is the Le'an Yulu of 1178. In it, Zhao is mocked for reading only the Analects and replies that he used half of it to help the first Song emperor win the empire, and has the other half to help the second. Luo Dajing's Helin Yulu, compiled in 1252, tells much the same story. Another account names Lin Jiong's Gujin Yuanliu Zhilun, also from the Southern Song, as the earliest source.\n\nBoth have him say he had used half and had half left. The neat line about governing the world with half a book is a later condensation.\n\nThe official History of Song, compiled under the Yuan dynasty, does connect Zhao with the Analects: he often read behind closed doors, and after his death his family opened his book box and found the twenty chapters of the Analects. It says nothing about governing with half of it. Jiang Feifei of Peking University goes further and argues that Southern Song Neo-Confucians made the saying up during their political disputes; that step is a scholar's inference.",
+      "origin": "Southern Song scholars held the Analects in high regard, and the tale of a great chancellor relying on that one book travelled well. A Yuan dynasty play also refers to it, and later dictionaries cited the Helin Yulu as its source, which fixed it as Zhao Pu's own saying.",
+      "instead": "Try: “Tradition has Zhao Pu governing with half the Analects, a story first recorded in the Southern Song.” To encourage someone to read the Analects, quoting the book itself works well.",
+      "sources": [
+        {
+          "label": "Nankai University News, 2007 (in Chinese) — on the “half the Analects” story, summarising William Hung and Jiang Feifei",
+          "url": "https://news.nankai.edu.cn/rwsd/system/2007/12/05/000012685.shtml"
+        },
+        {
+          "label": "Central Commission for Discipline Inspection website (in Chinese) — Where does the saying come from?",
+          "url": "http://m.ccdi.gov.cn/content/9d/c2/2585.html"
+        },
+        {
+          "label": "History of Song, chapter 256, biography of Zhao Pu (Chinese Wikisource)",
+          "url": "https://zh.wikisource.org/wiki/%E5%AE%8B%E5%8F%B2/%E5%8D%B7256"
+        }
+      ]
+    },
+    "scene": "a thread-bound old book resting half out of a wooden box",
+    "verification": "南开页（curl 200，转载光明日报相关文章）：洪业 1970 考证、《乐庵语录》1178 引文、《鹤林玉露》1252、朱熹/李焘书无载、蒋非非观点。\n中纪委页（200）：称原型「最早出于」林駧《古今源流至论》前集卷八，与洪业「最早为《乐庵语录》1178」有冲突（林书年份页面未给）；另记罗大经、元杂剧《遇上皇》。\n维基文库《宋史》卷256（200）：grep 到「既薨，家人发箧视之，则《论语》二十篇也」，无「半部」。\n赵普卒年 992：中文维基赵普条。未亲读《乐庵语录》《鹤林玉露》原书。\n审稿提示：中纪委链接为 http。"
+  }
+]
