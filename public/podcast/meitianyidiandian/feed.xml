@@ -7,7 +7,7 @@
 <description>每天一点点，世界不遥远。周一到周五，每天早上一期：几分钟聊聊科技、生活和身边的好消息，查一个正在流传的说法，最后送你一个冷知识。周五晚上再加一期「先别急着信」：挑一个流行说法，对着证据从头查一遍。信不信，查过再说。</description>
 <language>zh-cn</language>
 <copyright>© 2026 先别急着信</copyright>
-<lastBuildDate>Fri, 25 Dec 2026 05:00:00 +1100</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 21:02:00 +1100</lastBuildDate>
 <itunes:author>先别急着信</itunes:author>
 <itunes:summary>每天一点点，世界不遥远。周一到周五，每天早上一期：几分钟聊聊科技、生活和身边的好消息，查一个正在流传的说法，最后送你一个冷知识。周五晚上再加一期「先别急着信」：挑一个流行说法，对着证据从头查一遍。信不信，查过再说。</itunes:summary>
 <itunes:subtitle>每天一点点，世界不遥远。</itunes:subtitle>
@@ -23,6 +23,57 @@
 <itunes:type>episodic</itunes:type>
 <podcast:guid>bb04d56e-8ce1-52ad-a864-b9699ceff3b6</podcast:guid>
 <podcast:locked>no</podcast:locked>
+<item>
+  <title>先别急着信｜平安夜，我测出了甲流：试纸上那条线怎么来的</title>
+  <description>平安夜那天，我只是流鼻涕，一测，甲流。
+待在家里，顺便查清楚了几件事：试纸上那条线是怎么来的，没测出来能不能放心，大家说的「特效药」有多神，疫苗到底有没有用。
+
+祝大家平安，健康，圣诞快乐。
+
+一般性信息，不是医疗建议。喘不上气、胸口痛、人迷糊或叫不醒，马上打急救电话：中国 120，澳洲 000。奥司他韦是处方药，用不用听医生的。
+
+出处（资料截至 2026年12月）
+· 国家流感中心《流感监测周报》第 940 期（2026 年第 51 周）
+· 试纸原理：Koczula &amp; Gallotta 2016，doi.org/10.1042/EBC20150012
+· 快速试纸能测出多少：Bruning 等 2017，doi.org/10.1093/cid/cix461
+· 奥司他韦：Cochrane 2014；Dobson 等 2015（Lancet）；WHO 流感临床指南 2024；美国 CDC 2026 年 12 月
+· 疫苗：Cochrane 2018；Eurosurveillance 2026;31(50)；中国疾控中心流感疫苗指南 2026–2027；澳洲 NCIRS
+· 宁波下山走偏：南方都市报 2026-09-02
+· 看病问答研究：Bean 等 2026，Nature Medicine，doi.org/10.1038/s41591-025-04074-y
+· 1983 年看清「小剪刀」：Nature 303:35、303:41
+· 监测网络：WHO GISRS；澳洲 Communicable Diseases Intelligence 2026，doi.org/10.33321/cdi.2026.50.054
+· 「凡事谢恩」：帖撒罗尼迦前书 5:18
+
+音乐：You Do Wondrous Things；蜕变（伴奏版）</description>
+  <itunes:summary>平安夜那天，我只是流鼻涕，一测，甲流。
+待在家里，顺便查清楚了几件事：试纸上那条线是怎么来的，没测出来能不能放心，大家说的「特效药」有多神，疫苗到底有没有用。
+
+祝大家平安，健康，圣诞快乐。
+
+一般性信息，不是医疗建议。喘不上气、胸口痛、人迷糊或叫不醒，马上打急救电话：中国 120，澳洲 000。奥司他韦是处方药，用不用听医生的。
+
+出处（资料截至 2026年12月）
+· 国家流感中心《流感监测周报》第 940 期（2026 年第 51 周）
+· 试纸原理：Koczula &amp; Gallotta 2016，doi.org/10.1042/EBC20150012
+· 快速试纸能测出多少：Bruning 等 2017，doi.org/10.1093/cid/cix461
+· 奥司他韦：Cochrane 2014；Dobson 等 2015（Lancet）；WHO 流感临床指南 2024；美国 CDC 2026 年 12 月
+· 疫苗：Cochrane 2018；Eurosurveillance 2026;31(50)；中国疾控中心流感疫苗指南 2026–2027；澳洲 NCIRS
+· 宁波下山走偏：南方都市报 2026-09-02
+· 看病问答研究：Bean 等 2026，Nature Medicine，doi.org/10.1038/s41591-025-04074-y
+· 1983 年看清「小剪刀」：Nature 303:35、303:41
+· 监测网络：WHO GISRS；澳洲 Communicable Diseases Intelligence 2026，doi.org/10.33321/cdi.2026.50.054
+· 「凡事谢恩」：帖撒罗尼迦前书 5:18
+
+音乐：You Do Wondrous Things；蜕变（伴奏版）</itunes:summary>
+  <guid isPermaLink="false">meitianyidiandian-2026-12-25-b</guid>
+  <pubDate>Fri, 25 Dec 2026 21:02:00 +1100</pubDate>
+  <enclosure url="https://actually-not.com/podcast/meitianyidiandian/episodes/2026-12-25-b.mp3" length="6430449" type="audio/mpeg"/>
+  <itunes:duration>06:42</itunes:duration>
+  <itunes:episode>23</itunes:episode>
+  <itunes:episodeType>full</itunes:episodeType>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:image href="https://actually-not.com/podcast/meitianyidiandian/cover.jpg"/>
+</item>
 <item>
   <title>两百多年没拆的一袋信，找到了写信人的后代｜每天一点点</title>
   <description>&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2026-12-25/01.jpg&quot; alt=&quot;图1&quot;/&gt;&lt;/p&gt;
