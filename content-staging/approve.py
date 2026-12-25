@@ -292,6 +292,10 @@ EXTRA = {
 }
 EXTRA.update({k: {'scene': v} for k, v in EXTRA_SCENES.items()})
 SKIP = {'film-drowning-loud-splash',  # 与现有 drowning-silent 重复
+        # 2026-12-26：研究扎实（USGS、伦敦自然史博物馆均已核），但研究员主动提出要站主定夺：
+        # 「人与恐龙同时代」也是神创论主张。条目通篇只讲电影套路、未提宗教，审稿判断不触线，
+        # 但按「调性存疑就留稿、交 Paul」的规矩先不合并。Paul 点头即从 SKIP 移除重跑 approve。
+        'film-cavemen-with-dinosaurs',
         # 2026-12-18：研究扎实但本轮不合并，理由见 daily-2026-12-18.log.md，留稿等 Paul 定。
         'origin-rule-of-thumb-wife-beating',  # 词源考据本身可靠，但卡片正面要摆出「丈夫可以打老婆」的旧传闻，
                                               # 和频道「正面、不恶心、会被做成 Shorts」的调性不合，交 Paul 判断。

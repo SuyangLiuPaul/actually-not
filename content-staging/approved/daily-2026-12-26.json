@@ -149,53 +149,6 @@
     "scene": "a small green frog on a lily pad beside a studio microphone"
   },
   {
-    "id": "film-cavemen-with-dinosaurs",
-    "category": "film",
-    "belief": "远古时候，原始人和恐龙生活在一起，还常常和恐龙搏斗",
-    "truth": "人和非鸟类恐龙从未同时生活过。它们在大约 6600 万年前就消失了，比人类出现早得多。",
-    "detail": "英国自然历史博物馆的资料说，非鸟类恐龙生活在大约 2.45 亿到 6600 万年前，比最早的现代人早了许多百万年。美国地质调查局回答「人和恐龙是否同时生活过」时，第一个词就是「No」。\n\n有两点补充很有意思。恐龙时代确实已经有哺乳动物，包括个头像鼩鼱的早期灵长类，所以我们的远亲见过恐龙。另外，许多古生物学家认为鸟类是恐龙的直系后代，从这个意义上说，今天的人每天都在和恐龙的后代做邻居。",
-    "origin": "让原始人和恐龙同框是电影里的老套路。1966 年的英国影片《公元前一百万年》就是代表：它翻拍自 1940 年的同类影片，恐龙由特效大师雷·哈里豪森用定格动画制作。这类影片本来就是奇幻冒险，并没有按地质年代来编排。",
-    "instead": "把这类电影当奇幻故事欣赏就好。给孩子讲的时候，可以画一条时间线：恐龙在很远的一头退场，人类在最靠近今天的一小段才登场。想在现实里看恐龙的亲戚，抬头看看鸟。",
-    "stakes": "harmless",
-    "confidence": "strong",
-    "sources": [
-      {
-        "label": "美国地质调查局 —— Did People and Dinosaurs Live at the Same Time?",
-        "url": "https://pubs.usgs.gov/gip/dinosaurs/people.html"
-      },
-      {
-        "label": "英国自然历史博物馆 —— When did dinosaurs live?",
-        "url": "https://www.nhm.ac.uk/discover/when-did-dinosaurs-live.html"
-      },
-      {
-        "label": "维基百科（英文）—— One Million Years B.C.",
-        "url": "https://en.wikipedia.org/wiki/One_Million_Years_B.C."
-      }
-    ],
-    "en": {
-      "belief": "Cave people lived alongside dinosaurs and often had to fight them",
-      "truth": "Humans and non-bird dinosaurs never lived at the same time. Those dinosaurs disappeared about 66 million years ago, long before people appeared.",
-      "detail": "London's Natural History Museum says non-bird dinosaurs lived between about 245 and 66 million years ago, many millions of years before the first modern humans. When the US Geological Survey answers whether people and dinosaurs lived at the same time, its first word is 'No'.\n\nTwo footnotes are rather lovely. Mammals were already around in the age of dinosaurs, including shrew-sized early primates, so our distant relatives did see them. And many palaeontologists think birds are the direct descendants of dinosaurs, which makes dinosaur descendants our everyday neighbours.",
-      "origin": "Putting cave people and dinosaurs in the same shot is an old film habit. The 1966 British picture One Million Years B.C. is the classic case: a remake of a 1940 film, with stop-motion dinosaurs by the effects master Ray Harryhausen. It was made as a fantasy adventure and doesn't follow the geological timeline.",
-      "instead": "Enjoy these films as fantasy. To explain it to children, draw a timeline: the dinosaurs leave the stage far back at one end, and humans walk on in the last little stretch near today. For a living relative of the dinosaurs, look up at a bird.",
-      "sources": [
-        {
-          "label": "US Geological Survey — Did People and Dinosaurs Live at the Same Time?",
-          "url": "https://pubs.usgs.gov/gip/dinosaurs/people.html"
-        },
-        {
-          "label": "Natural History Museum, London — When did dinosaurs live?",
-          "url": "https://www.nhm.ac.uk/discover/when-did-dinosaurs-live.html"
-        },
-        {
-          "label": "Wikipedia — One Million Years B.C.",
-          "url": "https://en.wikipedia.org/wiki/One_Million_Years_B.C."
-        }
-      ]
-    },
-    "scene": "a toy dinosaur and a stone axe at opposite table ends"
-  },
-  {
     "id": "origin-nylon-new-york-london",
     "category": "origin",
     "belief": "尼龙（nylon）这个名字，是纽约（NY）和伦敦（LON）两个地名拼起来的",
