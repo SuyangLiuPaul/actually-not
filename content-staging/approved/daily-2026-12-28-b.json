@@ -1,5 +1,44 @@
 [
   {
+    "id": "film-pyramids-built-by-slaves",
+    "category": "film",
+    "belief": "像电影里演的那样，金字塔是成群的奴隶在皮鞭下建起来的",
+    "truth": "吉萨的考古发现指向另一幅画面：建造者分队协作、伙食不错，研究者认为他们并非今天意义上的奴隶。",
+    "detail": "考古学家马克·莱纳在吉萨金字塔附近发掘出建造者生活的「城」。据《哈佛杂志》2003 年的报道，遗址里有大量牛骨，很多来自两岁以下的小公牛，说明这里的许多人吃得到上好的牛肉；面包房也很多。\n\n金字塔内部还留着工人队伍的涂鸦，队名有「胡夫之友」「门卡乌拉的醉汉」之类。许多埃及学家认为，建造工作由轮班的劳动队伍分组完成。\n\n这里也要说得周全些：当时的埃及确实有奴隶；劳动也很艰苦，墓地遗骸显示建金字塔有危险。莱纳认为当时几乎人人都对上级负有劳役义务，参加的人未必能自由选择，但这和影视里的奴隶群像很不一样。",
+    "origin": "金字塔由奴隶建造的印象流传很广。《哈佛杂志》指出，好莱坞影片推广了这个画面，例如塞西尔·德米尔导演的《十诫》里，被掳的人群在监工的皮鞭下顶着烈日劳作。",
+    "instead": "看到这类场面，可以当作电影的戏剧表现。讲真实的金字塔时，可以说：它是有组织的劳动队伍建成的，他们有队名、有住处、有面包和肉。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "《哈佛杂志》，Jonathan Shaw 2003 —— Who Built the Pyramids?",
+        "url": "https://www.harvardmagazine.com/2003/07/who-built-the-pyramids-html"
+      },
+      {
+        "label": "PBS NOVA —— Who Built the Pyramids?（马克·莱纳访谈）",
+        "url": "https://www.pbs.org/wgbh/nova/article/who-built-the-pyramids/"
+      }
+    ],
+    "en": {
+      "belief": "Just like in the movies, the pyramids were built by crowds of slaves under the whip",
+      "truth": "The digs at Giza point to a different picture: builders who worked in teams and ate well, and who researchers say weren't slaves in today's sense.",
+      "detail": "Near the Giza pyramids, the archaeologist Mark Lehner uncovered the 'city' where the builders lived. Harvard Magazine reported in 2003 that the site held huge amounts of cattle bone, much of it from young males under two, a sign that many people there were eating prime beef. There were scores of bakeries too.\n\nInside the monuments, work gangs left graffiti with names such as 'Friends of Khufu' and 'Drunkards of Menkaure'. Many Egyptologists think the pyramids were built by a rotating labour force organised into teams.\n\nThe fuller picture matters. There were slaves in Egypt, and the work was hard: remains from a workers' cemetery show that pyramid building was hazardous. Lehner thinks almost everyone then owed labour to someone higher up, so people may not have had much choice. That is still a long way from the screen image of a slave horde.",
+      "origin": "The idea of slave builders is deeply rooted. Harvard Magazine notes that Hollywood helped popularise it, for instance in Cecil B. DeMille's The Ten Commandments, where captives labour in the scorching sun under the overseers' whips.",
+      "instead": "Treat those scenes as film drama. When talking about the real pyramids, you can say they were raised by organised work teams who had team names, places to sleep, bread and meat.",
+      "sources": [
+        {
+          "label": "Harvard Magazine, Jonathan Shaw 2003 — Who Built the Pyramids?",
+          "url": "https://www.harvardmagazine.com/2003/07/who-built-the-pyramids-html"
+        },
+        {
+          "label": "PBS NOVA — Who Built the Pyramids? (interview with Mark Lehner)",
+          "url": "https://www.pbs.org/wgbh/nova/article/who-built-the-pyramids/"
+        }
+      ]
+    },
+    "scene": "a small stone pyramid model beside round bread loaves and rope"
+  },
+  {
     "id": "film-frankenstein-is-the-monster-name",
     "category": "film",
     "belief": "弗兰肯斯坦，就是那个人造大怪物的名字",
