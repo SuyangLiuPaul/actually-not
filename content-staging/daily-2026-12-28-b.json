@@ -1,0 +1,258 @@
+[
+  {
+    "id": "film-pyramids-built-by-slaves",
+    "category": "film",
+    "belief": "像电影里演的那样，金字塔是成群的奴隶在皮鞭下建起来的",
+    "truth": "吉萨的考古发现指向另一幅画面：建造者分队协作、伙食不错，研究者认为他们并非今天意义上的奴隶。",
+    "detail": "考古学家马克·莱纳在吉萨金字塔附近发掘出建造者生活的「城」。据《哈佛杂志》2003 年的报道，遗址里有大量牛骨，很多来自两岁以下的小公牛，说明这里的许多人吃得到上好的牛肉；面包房也很多。\n\n金字塔内部还留着工人队伍的涂鸦，队名有「胡夫之友」「门卡乌拉的醉汉」之类。许多埃及学家认为，建造工作由轮班的劳动队伍分组完成。\n\n这里也要说得周全些：当时的埃及确实有奴隶；劳动也很艰苦，墓地遗骸显示建金字塔有危险。莱纳认为当时几乎人人都对上级负有劳役义务，参加的人未必能自由选择，但这和影视里的奴隶群像很不一样。",
+    "origin": "金字塔由奴隶建造的印象流传很广。《哈佛杂志》指出，好莱坞影片推广了这个画面，例如塞西尔·德米尔导演的《十诫》里，被掳的人群在监工的皮鞭下顶着烈日劳作。",
+    "instead": "看到这类场面，可以当作电影的戏剧表现。讲真实的金字塔时，可以说：它是有组织的劳动队伍建成的，他们有队名、有住处、有面包和肉。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "《哈佛杂志》, Jonathan Shaw 2003 —— Who Built the Pyramids?",
+        "url": "https://www.harvardmagazine.com/2003/07/who-built-the-pyramids-html"
+      },
+      {
+        "label": "PBS NOVA —— Who Built the Pyramids?（马克·莱纳访谈）",
+        "url": "https://www.pbs.org/wgbh/nova/article/who-built-the-pyramids/"
+      }
+    ],
+    "en": {
+      "belief": "Just like in the movies, the pyramids were built by crowds of slaves under the whip",
+      "truth": "The digs at Giza point to a different picture: builders who worked in teams and ate well, and who researchers say weren't slaves in today's sense.",
+      "detail": "Near the Giza pyramids, the archaeologist Mark Lehner uncovered the 'city' where the builders lived. Harvard Magazine reported in 2003 that the site held huge amounts of cattle bone, much of it from young males under two, a sign that many people there were eating prime beef. There were scores of bakeries too.\n\nInside the monuments, work gangs left graffiti with names such as 'Friends of Khufu' and 'Drunkards of Menkaure'. Many Egyptologists think the pyramids were built by a rotating labour force organised into teams.\n\nThe fuller picture matters. There were slaves in Egypt, and the work was hard: remains from a workers' cemetery show that pyramid building was hazardous. Lehner thinks almost everyone then owed labour to someone higher up, so people may not have had much choice. That is still a long way from the screen image of a slave horde.",
+      "origin": "The idea of slave builders is deeply rooted. Harvard Magazine notes that Hollywood helped popularise it, for instance in Cecil B. DeMille's The Ten Commandments, where captives labour in the scorching sun under the overseers' whips.",
+      "instead": "Treat those scenes as film drama. When talking about the real pyramids, you can say they were raised by organised work teams who had team names, places to sleep, bread and meat.",
+      "sources": [
+        {
+          "label": "Harvard Magazine, Jonathan Shaw 2003 — Who Built the Pyramids?",
+          "url": "https://www.harvardmagazine.com/2003/07/who-built-the-pyramids-html"
+        },
+        {
+          "label": "PBS NOVA — Who Built the Pyramids? (interview with Mark Lehner)",
+          "url": "https://www.pbs.org/wgbh/nova/article/who-built-the-pyramids/"
+        }
+      ]
+    },
+    "scene": "a small stone pyramid model beside round bread loaves and rope",
+    "verification": "Harvard Magazine（curl 200）：「popularized by Hollywood productions like Cecil B. De Mille's The Ten Commandments」「They were not slaves.」「There were slaves in Egypt, says Lehner, but ... they were not slaves at all, at least in the modern sense of the word.」牛骨「young, under two years of age, and it tended to be male」「scores of bakeries」队名、轮班假说、「pyramid building was hazardous business」、bak 劳役与「you may not have a choice」均在页面正文。NOVA（200）：「'the Friends of Khufu Gang.' This doesn't sound like slavery, does it?」"
+  },
+  {
+    "id": "film-frankenstein-is-the-monster-name",
+    "category": "film",
+    "belief": "弗兰肯斯坦，就是那个人造大怪物的名字",
+    "truth": "在原著小说里，弗兰肯斯坦是造出它的年轻人维克多；那个被造出来的生命没有名字。",
+    "detail": "玛丽·雪莱的小说《弗兰肯斯坦》1818 年问世。书里的弗兰肯斯坦是一位钻研科学的年轻人，他造出一个生命后，用「可怜虫」「怪物」等词称呼它，始终没给它起正式的名字。\n\n银幕上最有名的形象来自 1931 年环球影业的电影，由鲍里斯·卡洛夫扮演。影片同样没给它起名：片头演员表里只写「怪物」，连演员名字都用问号代替，到片尾才列出卡洛夫。\n\n语言是活的。有些研究用法的评论者认为，拿「弗兰肯斯坦」指怪物早已约定俗成，不算错。知道原著的分工，会多一层趣味。",
+    "origin": "名字移到造物身上很早就开始了：小说出版后十年内，就有人用「弗兰肯斯坦」称呼它。银幕也帮了忙，1935 年的续集《弗兰肯斯坦的新娘》里，叙述者这样叫它；2004 年的《范海辛》里，主角当面喊它「弗兰肯斯坦」。",
+    "instead": "想说得准确，可以叫它「弗兰肯斯坦的怪物」或「那个造物」，把「弗兰肯斯坦」留给造它的人。朋友随口叫错也无妨，正好聊聊这本书。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "玛丽·雪莱《弗兰肯斯坦》原文（古登堡计划）",
+        "url": "https://www.gutenberg.org/cache/epub/84/pg84.txt"
+      },
+      {
+        "label": "维基百科（英文）—— Frankenstein's monster",
+        "url": "https://en.wikipedia.org/wiki/Frankenstein%27s_monster"
+      }
+    ],
+    "en": {
+      "belief": "Frankenstein is the name of the big man-made monster",
+      "truth": "In the original novel, Frankenstein is Victor, the young man who makes it. The being he creates has no name.",
+      "detail": "Mary Shelley's Frankenstein appeared in 1818. Its Frankenstein is a young student of science. After bringing a being to life he calls it things like 'wretch' and 'monster', and never gives it a proper name.\n\nThe best-known screen version comes from Universal's 1931 film, with Boris Karloff. It doesn't name the creature either: the opening credits list it simply as 'The Monster', with a question mark in place of the actor's name, and Karloff is named in the closing credits.\n\nLanguage moves on, and some usage commentators say 'Frankenstein' for the monster is well established and fine. Knowing who's who in the novel just adds to the fun.",
+      "origin": "The name began drifting early: within ten years of the novel, people were using 'Frankenstein' for the creature. Films helped. In the 1935 sequel Bride of Frankenstein a narrator calls it that, and in Van Helsing (2004) the hero addresses it as 'Frankenstein' to its face.",
+      "instead": "For precision, say 'Frankenstein's monster' or 'the creature' and keep 'Frankenstein' for its maker. If a friend mixes them up, it's a nice excuse to talk about the book.",
+      "sources": [
+        {
+          "label": "Mary Shelley, Frankenstein, full text (Project Gutenberg)",
+          "url": "https://www.gutenberg.org/cache/epub/84/pg84.txt"
+        },
+        {
+          "label": "Wikipedia — Frankenstein's monster",
+          "url": "https://en.wikipedia.org/wiki/Frankenstein%27s_monster"
+        }
+      ]
+    },
+    "scene": "an old book beside a glass flask and two metal bolts",
+    "verification": "Gutenberg #84（200）：「the soul of Frankenstein」为造物者自述；「I beheld the wretch—the miserable monster whom I had created.」维基 Frankenstein's monster（200）Names 节：原著未给名字（1818、Victor、wretch 等称呼）；「Within a decade of publication, the name of the creator ... was used to refer to the creature」；1927 Webling 剧中给了名字；1931 片头「The Monster」、问号、片尾列 Karloff；1935 续集叙述者称其 Frankenstein；部分用法评论者认为该义已成立。 1935 叙述者用法与 2004《Van Helsing》当面称呼均见同页 Names 节。"
+  },
+  {
+    "id": "origin-potato-chips-angry-customer",
+    "category": "origin",
+    "belief": "薯片是一位厨师为了气挑剔的客人，故意把土豆切得飞薄才发明出来的",
+    "truth": "这个故事设定在 1853 年，可又脆又撒盐的炸土豆片，1817 年就印在伦敦出版的烹饪书里了。",
+    "detail": "英国人威廉·基奇纳的烹饪书《厨师的神谕》1817 年版里，有一道「切片炸土豆」：土豆削皮，切成两便士硬币那么厚的片，擦干、裹上面粉，下猪油炸到酥脆，沥油后撒一点盐。1822 年的版本还给了另一种切法：像削柠檬皮那样，一圈圈削下来。\n\n流行故事说，1853 年纽约州萨拉托加的一位厨师乔治·克拉姆（本名乔治·斯佩克）被客人反复退菜，一气之下切出超薄的土豆片，客人反而爱上了。史学者指出了对不上的地方，例如故事发生地那家湖畔餐馆的东家穆恩一家，到 1854 年才把它买下。\n\n斯佩克是当地一位成功的厨师，「萨拉托加薯片」也让这种吃法出了名。",
+    "origin": "把发明权归给克拉姆的说法，在他去世后出现于报纸和地方史。1970 年代的全国广告让这个故事更加流行，客人是铁路富豪范德比尔特的版本也在那时传开。",
+    "instead": "可以这样讲：炸土豆片早就有人做，「萨拉托加薯片」让它名声大噪。至于气客人的桥段，当传说听就好。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "William Kitchiner《厨师的神谕》1817 年伦敦版扫描本（Internet Archive）",
+        "url": "https://archive.org/details/b21533908"
+      },
+      {
+        "label": "《厨师的神谕》1822 年波士顿版扫描本（Internet Archive）",
+        "url": "https://archive.org/details/cooksoraclecont04kitcgoog"
+      },
+      {
+        "label": "维基百科（英文）—— Potato chip（History 节）",
+        "url": "https://en.wikipedia.org/wiki/Potato_chip"
+      },
+      {
+        "label": "维基百科（英文）—— George Speck (Crum)",
+        "url": "https://en.wikipedia.org/wiki/George_Crum"
+      }
+    ],
+    "en": {
+      "belief": "Potato chips were invented by a chef who sliced them paper-thin to spite a fussy customer",
+      "truth": "The story is set in 1853, but crisp, salted fried potato slices were already in a cookbook printed in London in 1817.",
+      "detail": "The 1817 edition of William Kitchiner's The Cook's Oracle has a recipe for potatoes fried in slices: peel them, cut them the thickness of a twopenny coin, dry and flour them, fry in lard until crisp, drain and add a little salt. An 1822 edition offers another cut, round and round in shavings, as you would peel a lemon.\n\nThe popular tale says that in 1853 a cook in Saratoga Springs, New York, George Crum (born George Speck), grew tired of a diner sending his potatoes back, sliced them extra thin, and the diner loved them. Historians point to problems: the Moons, who ran the lakeside restaurant in the story, didn't buy it until 1854.\n\nSpeck was a successful local cook, and 'Saratoga chips' did help make the snack famous.",
+      "origin": "The claim that Crum invented them appears in newspapers and local histories after his death. National advertising in the 1970s spread the story further, and the version with the railway tycoon Vanderbilt as the diner caught on around then.",
+      "instead": "Try it this way: people were already frying potato slices, and 'Saratoga chips' made them famous. Enjoy the spiteful-chef scene as a legend.",
+      "sources": [
+        {
+          "label": "William Kitchiner, The Cook's Oracle, London 1817, scan (Internet Archive)",
+          "url": "https://archive.org/details/b21533908"
+        },
+        {
+          "label": "The Cook's Oracle, Boston 1822, scan (Internet Archive)",
+          "url": "https://archive.org/details/cooksoraclecont04kitcgoog"
+        },
+        {
+          "label": "Wikipedia — Potato chip (History)",
+          "url": "https://en.wikipedia.org/wiki/Potato_chip"
+        },
+        {
+          "label": "Wikipedia — George Speck (Crum)",
+          "url": "https://en.wikipedia.org/wiki/George_Crum"
+        }
+      ]
+    },
+    "scene": "a bowl of golden potato chips beside an old open cookbook",
+    "verification": "archive.org 全文 OCR（curl 200）：b21533908（1817 伦敦，Samuel Bagster 版本系列）No. 104「Peel large potatoes, and slice them the thickness of a two penny piece; dry them well in a clean cloth, flour them, and fry them in lard ... till they are crisp ... a very little salt」；cooksoraclecont04kitcgoog（1822 Boston, Munroe and Francis）No. 104「slice them about a quarter of an inch thick, or cut them in shavings round and round as you would peel a lemon」。维基 Potato chip：「the Moons did not purchase the Lake House until 1854」「today known to be a myth」。维基 George Speck：死后报章与地方史称其为发明者。「比故事早」依据为年份对比。"
+  },
+  {
+    "id": "origin-adidas-all-day-i-dream",
+    "category": "origin",
+    "belief": "adidas 是「All Day I Dream About Sports」（整天梦想着运动）的首字母缩写",
+    "truth": "这个名字来自创始人阿迪·达斯勒（Adi Dassler），缩写的解释是后人倒推出来的。",
+    "detail": "阿迪·达斯勒本名阿道夫，「阿迪」是他的称呼。他和兄弟鲁道夫在 1924 年注册了做鞋的公司「达斯勒兄弟鞋厂」。\n\n后来兄弟分开经营。据公司官方历史，1949 年 8 月 18 日，阿迪以「Adolf Dassler adidas」的名号登记了新的运动鞋厂，在黑措根奥拉赫小镇带着 47 名员工起步。名字里的 Adi 和 das，正好对应 Adi Dassler。\n\n鲁道夫另立门户，品牌就是后来的彪马（Puma）。",
+    "origin": "英语世界流传过「首字母」解释，整天梦想运动是其中之一。这类先有名字、再凑出全称的缩写，英文叫 backronym（逆向缩写）。",
+    "instead": "记住「人名拼成的牌子」就好：Adi + Das。那句英文当作一句好记的口号玩笑来听。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "adidas 集团官网 —— History",
+        "url": "https://www.adidas-group.com/en/about/history"
+      },
+      {
+        "label": "维基百科（英文）—— Adidas",
+        "url": "https://en.wikipedia.org/wiki/Adidas"
+      }
+    ],
+    "en": {
+      "belief": "adidas stands for 'All Day I Dream About Sports'",
+      "truth": "The name comes from the founder, Adi Dassler. The acronym was fitted to it afterwards.",
+      "detail": "Adi was the name Adolf Dassler went by. He and his brother Rudolf registered a shoe company, the Dassler Brothers Shoe Factory, in 1924.\n\nThe brothers later went separate ways. According to the company's own history, on 18 August 1949 Adi registered a new sports-shoe factory under the name 'Adolf Dassler adidas' and set to work with 47 employees in the small town of Herzogenaurach. The Adi and das in the name match Adi Dassler.\n\nRudolf started his own firm, the brand we now know as Puma.",
+      "origin": "'What it stands for' versions have circulated in English, and the sporty daydream is one of them. An expansion invented after the name already exists is called a backronym.",
+      "instead": "Remember it as a name made from a name: Adi + Das. Enjoy the English sentence as a catchy joke.",
+      "sources": [
+        {
+          "label": "adidas Group — History",
+          "url": "https://www.adidas-group.com/en/about/history"
+        },
+        {
+          "label": "Wikipedia — Adidas",
+          "url": "https://en.wikipedia.org/wiki/Adidas"
+        }
+      ]
+    },
+    "scene": "a vintage running shoe with three stripes on a cobbler's bench",
+    "verification": "adidas-group History（200）：1924 兄弟注册「Gebrüder Dassler Schuhfabrik」；「On August 18, 1949, Adi Dassler starts a new chapter ... registering the 'Adolf Dassler adidas Sportschuhfabrik' ... 47 employees ... Herzogenaurach」。维基 Adidas（200）：「Adidas AG, from Adi Dassler」；「Urban myths have popularised two false backronyms ... All Day I Dream About Sports」；Rudolf 的 Ruda 后改名 Puma。"
+  },
+  {
+    "id": "why-ocean-blue-not-sky-mirror",
+    "category": "why",
+    "belief": "海水看起来是蓝的，是因为它倒映着蓝天",
+    "truth": "水面确实会映出天色，但海的蓝主要来自水本身：它把偏红的光吸收掉了。",
+    "detail": "阳光里混着从红到紫的各种颜色。光进入水里，波长长的颜色先被吸收，红、橙最先减弱，剩下更多蓝光。美国国家海洋和大气管理局把海洋比作一片滤光镜。\n\n伍兹霍尔海洋研究所给了一个好懂的检验：潜到水面以下，蓝色依然在，而那里并没有在照天空。\n\n倒影也有份。从岸上看，晴天的海显得深蓝，阴天发灰，日出日落时还会变粉。泥沙和藻类多的地方，海水又可能偏绿或偏红。杯子里的水看着透明，是因为量太少，那点蓝色看不出来。",
+    "origin": "站在岸边，常能看到海跟着天一起变色，晴天蓝、阴天灰，很自然就以为海只是一面大镜子。这个解释说对了水面上的一部分。",
+    "instead": "可以这样讲给孩子：海的蓝，一半故事在水面的倒影，更主要的一半在水自己身上。看潜水画面时留意一下，水面以下照样是蓝的。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国国家海洋和大气管理局 —— Why is the ocean blue?",
+        "url": "https://oceanservice.noaa.gov/facts/oceanblue.html"
+      },
+      {
+        "label": "伍兹霍尔海洋研究所 —— Why is the ocean blue?",
+        "url": "https://whoi.edu/ocean-learning-hub/ocean-facts/why-is-the-ocean-blue/"
+      },
+      {
+        "label": "西得州农工大学 Christopher S. Baird —— Science Questions with Surprising Answers, 2012",
+        "url": "https://wtamu.edu/~cbaird/sq/2012/12/20/what-is-it-about-the-ocean-that-makes-it-look-blue-when-it-reflects-the-sky"
+      }
+    ],
+    "en": {
+      "belief": "The sea looks blue because it reflects the blue sky",
+      "truth": "The surface does mirror the sky, but the sea's blue comes mainly from the water itself, which soaks up the reddish light.",
+      "detail": "Sunlight is a mix of colours from red to violet. In water, the longer wavelengths are absorbed first, so reds and oranges fade and more blue is left. The US National Oceanic and Atmospheric Administration likens the ocean to a filter.\n\nThe Woods Hole Oceanographic Institution offers an easy test: go below the surface and the blue is still there, where the water isn't mirroring any sky.\n\nReflection plays a part too. From the shore the sea can look deep blue on a sunny day, grey in a storm and pink at sunrise or sunset. Sediment and algae can tint it green or red. Water in a glass looks clear because there's too little of it to show the faint blue.",
+      "origin": "From the shore, the sea often changes colour along with the sky, so it's natural to think of it as one big mirror. That explanation gets part of the surface story right.",
+      "instead": "You could tell a child: part of the story is the sky mirrored on the surface, and the bigger part is the water itself. Watch some diving footage and notice that it's still blue below the surface.",
+      "sources": [
+        {
+          "label": "NOAA National Ocean Service — Why is the ocean blue?",
+          "url": "https://oceanservice.noaa.gov/facts/oceanblue.html"
+        },
+        {
+          "label": "Woods Hole Oceanographic Institution — Why is the ocean blue?",
+          "url": "https://whoi.edu/ocean-learning-hub/ocean-facts/why-is-the-ocean-blue/"
+        },
+        {
+          "label": "Christopher S. Baird, West Texas A&M University — Science Questions with Surprising Answers, 2012",
+          "url": "https://wtamu.edu/~cbaird/sq/2012/12/20/what-is-it-about-the-ocean-that-makes-it-look-blue-when-it-reflects-the-sky"
+        }
+      ]
+    },
+    "scene": "a clear glass tank of deep blue water under grey clouds",
+    "verification": "NOAA（200）：「The ocean is blue because water absorbs colors in the red part of the light spectrum. Like a filter...」及沉积物可呈绿、红。WHOI（200）：「it reflects the sky. And it does-on the surface ... deep blue on a sunny day. Or gray ... pink ... if we sink below the surface, the blue color remains」。Baird（200）：「The ocean is mostly blue because water itself is blue」；杯中水量少看不出；低角度看有天空反射。「泳池深水区看淡蓝」为据此的生活建议。"
+  },
+  {
+    "id": "world-gandhi-eye-for-eye-blind",
+    "category": "quote",
+    "belief": "「以眼还眼，只会让全世界都瞎掉。」——甘地",
+    "truth": "甘地也许说过类似的话，但迄今找不到他本人说过或写过这句的可靠记录。",
+    "detail": "引语考证网站 Quote Investigator 查过这句话。《耶鲁引语词典》指出，甘地非暴力研究所表示甘地家人认为这是他的话，可是一直没有发现他实际使用的例子。\n\n已知把这个说法和甘地连在一起的最早记载，是传记作家路易斯·费希尔 1947 年的书《甘地与斯大林》。费希尔是在用自己的话解释甘地对冲突的态度，并没有写成甘地说的。\n\n更早还有近似的表达：1914 年，加拿大政治人物乔治·佩里·格雷厄姆在议会辩论中说过，若回到以眼还眼、以牙还牙的做法，在座的人大多会又瞎又没牙。",
+    "origin": "Quote Investigator 推测，一些读者可能误读了费希尔的书，把他的阐释当成甘地原话。1982 年的传记电影《甘地》里，主角说出了意思相同的台词，让这个归属广为人知。",
+    "instead": "可以说「常被认为出自甘地的一句话」，或者引费希尔对甘地思想的概括。话里劝人放下报复的意思，依然值得记取。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Quote Investigator 2010（2025 更新格式）—— An Eye for an Eye Will Make the Whole World Blind",
+        "url": "https://quoteinvestigator.com/2010/12/27/eye-for-eye-blind/"
+      }
+    ],
+    "en": {
+      "belief": "\"An eye for an eye makes the whole world blind.\" — Gandhi",
+      "truth": "Gandhi may have said something like it, but no reliable record of him saying or writing it has been found.",
+      "detail": "The quotation-research site Quote Investigator has traced the line. The Yale Book of Quotations notes that, according to a Gandhi institute for nonviolence, the Gandhi family believes it is his, yet no example of him using it has ever been discovered.\n\nThe earliest known link to Gandhi is in Louis Fischer's 1947 book Gandhi and Stalin. Fischer was explaining Gandhi's approach to conflict in his own words and didn't present the line as a quotation from him.\n\nA close relative turns up even earlier. In 1914 the Canadian politician George Perry Graham told parliament that if they went back to an eye for an eye and a tooth for a tooth, few members would not, figuratively speaking, be blind and toothless.",
+      "origin": "Quote Investigator suggests some readers may have misread Fischer and taken his explanation for Gandhi's own words. The 1982 film Gandhi then gave its hero a line with the same meaning, which helped the attribution travel.",
+      "instead": "Say it's 'often attributed to Gandhi', or quote it as Fischer's summary of Gandhi's thinking. Its plea to let go of revenge is still worth holding on to.",
+      "sources": [
+        {
+          "label": "Quote Investigator 2010 (format updated 2025) — An Eye for an Eye Will Make the Whole World Blind",
+          "url": "https://quoteinvestigator.com/2010/12/27/eye-for-eye-blind/"
+        }
+      ]
+    },
+    "scene": "a pair of round spectacles resting beside a small spinning wheel",
+    "verification": "QI（200）：「The Gandhi family believes it is an authentic Gandhi quotation, but no example of its use by the Indian leader has ever been discovered」(YBQ)；Fischer 1947《Gandhi and Stalin》「the earliest cite located by QI that connects Gandhi with the saying」且「did not attribute the words to him」；1914 Graham 议会发言；QI 的误读推测；1982 电影台词「An eye for an eye only ends up making the whole world blind」；结论「may have used the expression, but no conclusive evidence」。耶鲁词典原书未打开，系 QI 转述。"
+  }
+]

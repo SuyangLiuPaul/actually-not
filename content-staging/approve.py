@@ -292,6 +292,9 @@ EXTRA = {
 }
 EXTRA.update({k: {'scene': v} for k, v in EXTRA_SCENES.items()})
 SKIP = {'film-drowning-loud-splash',  # 与现有 drowning-silent 重复
+        # 2026-12-28：出处扎实（《哈佛杂志》、PBS NOVA 已核），但条目以《十诫》的画面为例，挨着《出埃及记》，
+        # 调性交 Paul 定。点头即从 SKIP 移除重跑 approve daily-2026-12-28-b。
+        'film-pyramids-built-by-slaves',
         # 2026-12-26：研究扎实（USGS、伦敦自然史博物馆均已核），但研究员主动提出要站主定夺：
         # 「人与恐龙同时代」也是神创论主张。条目通篇只讲电影套路、未提宗教，审稿判断不触线，
         # 但按「调性存疑就留稿、交 Paul」的规矩先不合并。Paul 点头即从 SKIP 移除重跑 approve。

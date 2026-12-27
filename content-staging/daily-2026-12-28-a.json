@@ -1,0 +1,194 @@
+[
+  {
+    "id": "nuts-do-not-mean-weight-gain",
+    "category": "eat",
+    "belief": "坚果油多热量高，吃了一定长胖",
+    "truth": "汇总研究里，吃坚果的人体重并没有因此增加；坚果热量确实高，适量、替换别的零食更合适。",
+    "detail": "2021 年《肥胖综述》上的一篇荟萃分析纳入了 6 项长期随访队列（约 57 万人）和 86 项随机对照试验（5873 人）。在试验里，吃坚果组和对照组的体重相差约 0.09 公斤，可以说没有差别；在随访研究里，常吃坚果的人超重和肥胖的发生率还略低一些。前者的证据质量评为高，后者为中等。\n\n可能的原因有几个：坚果细胞壁结实，一部分脂肪没有被完全吸收；蛋白质和膳食纤维让人更有饱腹感，下一顿可能吃得少一点。\n\n也有两点要说明。这些结论来自研究里的吃法，坚果热量确实高，远超研究里的分量会怎样，要另当别论；这篇综述的部分作者接受过坚果行业机构的经费或费用，读结果时可以记着这一点。",
+    "origin": "坚果脂肪多、热量密度高，营养标签上的数字很醒目，于是很自然地推出「吃了会胖」。",
+    "instead": "一天一小把（约 30 克）原味坚果，用它换掉薯片、甜点这类零食，总量就不会越加越多。盐焗、糖衣、油炸的少选。对坚果过敏的人除外。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Nishi 等, Obesity Reviews 2021 —— 坚果与体重、肥胖的系统综述与荟萃分析",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34494363/"
+      },
+      {
+        "label": "Neale、Tan、Probst, 伍伦贡大学（转载自 The Conversation）2019 —— 吃坚果会长胖吗？",
+        "url": "https://www.uow.edu.au/media/2019/health-check-will-eating-nuts-make-you-gain-weight.php"
+      },
+      {
+        "label": "哈佛健康出版社 2020 —— 吃坚果：一种控制体重的办法？",
+        "url": "https://www.harvardhealth.org/staying-healthy/eating-nuts-a-strategy-for-weight-control"
+      }
+    ],
+    "en": {
+      "belief": "Nuts are fatty and full of kilojoules, so eating them will make you put on weight",
+      "truth": "Pooled studies show no weight gain from eating nuts. They are energy-dense, so a modest serve swapped for other snacks works best.",
+      "detail": "A 2021 meta-analysis in Obesity Reviews combined 6 long-term cohort studies (about 570,000 people) with 86 randomised controlled trials (5,873 people). In the trials, body weight differed by about 0.09 kg between the nut groups and the comparison groups, which is effectively nothing. In the cohorts, people who ate nuts were slightly less likely to become overweight or obese. The certainty of evidence was rated high for the first finding and moderate for the second.\n\nThere are some likely reasons. Nut cell walls are tough, so part of the fat is never fully absorbed, and the protein and fibre are filling, so you may eat a little less later.\n\nTwo cautions apply. The findings apply to the amounts eaten in these studies. Nuts are energy-dense, and eating far more than that is a separate question. Some of the review's authors have also received funding or fees from nut industry bodies, which is worth bearing in mind.",
+      "origin": "Nuts are high in fat and energy-dense, and the figures on the nutrition label stand out, so it seems to follow that they must be fattening.",
+      "instead": "Have a small handful (about 30 g) of plain nuts a day in place of snacks such as chips or sweets, so your overall intake does not keep climbing. Go easy on salted, candied or fried varieties. This does not apply to anyone with a nut allergy.",
+      "sources": [
+        {
+          "label": "Nishi et al., Obesity Reviews 2021 — Are fatty nuts a weighty concern? A systematic review and meta-analysis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34494363/"
+        },
+        {
+          "label": "Neale, Tan and Probst, University of Wollongong (republished from The Conversation) 2019 — Health check: will eating nuts make you gain weight?",
+          "url": "https://www.uow.edu.au/media/2019/health-check-will-eating-nuts-make-you-gain-weight.php"
+        },
+        {
+          "label": "Harvard Health Publishing 2020 — Eating nuts: a strategy for weight control?",
+          "url": "https://www.harvardhealth.org/staying-healthy/eating-nuts-a-strategy-for-weight-control"
+        }
+      ]
+    },
+    "scene": "a small ceramic bowl of walnuts and almonds with one red cherry",
+    "verification": "34494363（efetch 摘要）：\"Six prospective cohort studies (7 unique cohorts, n = 569,910) and 86 RCTs (114 comparisons, n = 5873)\"；\"RR 0.93 ... moderate certainty\"；\"MD 0.09 kg ... high certainty\"；利益声明列有 International Tree Nut Council、California Walnut Commission、Peanut Institute 等。XML 中未见 UpdateIn/撤稿/勘误。UOW 页（WebFetch）：列出脂肪吸收不全、饱腹感、蛋白质与纤维等原因，\"we eat 30g of nuts – a small handful – each day\"。Harvard 页（WebFetch）：\"Nuts are rich in healthy fat and calories, so you may not think of them as tools for weight control.\"；每天半份坚果替换红肉、薯条、甜点、薯片与体重增加较少相关。"
+  },
+  {
+    "id": "raw-vegetables-not-always-better",
+    "category": "eat",
+    "belief": "蔬菜生吃一定比煮熟更有营养",
+    "truth": "要看是哪种营养：有的煮熟会流失，有的煮熟后反而更容易被吸收。生熟搭着吃就好。",
+    "detail": "煮菜确实有损失。维生素 C、部分 B 族维生素溶于水，用大量水久煮，容易跑到汤里。\n\n另一些营养则相反。加热让植物细胞结构变软，胡萝卜里的 β-胡萝卜素、番茄里的番茄红素更容易被身体利用。一项 8 人的小型吸收研究中，煮熟打成泥的胡萝卜，β-胡萝卜素吸收约 65%，切碎生吃的约 41%（这里面煮和打泥两个因素叠在一起）。意大利一项实验比较了胡萝卜、西葫芦和西兰花的几种做法，发现水煮和蒸对类胡萝卜素的保留比油炸好，结论是每种菜各有适合的做法。\n\n2014 年一篇汇总了 100 多篇论文的综述认为，烹调同时带来两种作用：热会破坏一部分成分，组织变软又让另一部分更容易释放出来；结果如何，要看做法、蔬菜和成分。\n\n所以没有哪一种吃法样样占优。塔夫茨大学一位营养学专家的看法很实在：比起纠结生熟，先把蔬菜吃够更重要。",
+    "origin": "「加热会破坏营养」对维生素 C 这类成分是成立的，推广到所有营养，就变成了「生的一定更好」。一些生食饮食的主张也让这种印象更深。",
+    "instead": "想保住水溶性维生素，用少水、短时间的做法，比如蒸、快炒、焯一下或微波。胡萝卜、番茄这类熟吃很好，配一点油有助于吸收脂溶性营养。喜欢生吃的菜照样生吃，洗干净就好。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Palermo、Pellegrini、Fogliano, J Sci Food Agric 2014 —— 烹调对蔬菜植物化学成分的影响（综述）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24227349/"
+      },
+      {
+        "label": "塔夫茨大学 Tufts Now 2024 —— 生吃与熟吃蔬菜各有什么好处",
+        "url": "https://now.tufts.edu/2024/09/30/benefits-raw-versus-cooked-vegetables"
+      },
+      {
+        "label": "Miglio 等, J Agric Food Chem 2008 —— 不同烹调方式对蔬菜营养与质地的影响",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18069785/"
+      },
+      {
+        "label": "Livny 等, Eur J Nutr 2003 —— 不同加工胡萝卜的 β-胡萝卜素生物利用度",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/14673607/"
+      }
+    ],
+    "en": {
+      "belief": "Raw vegetables are always more nutritious than cooked ones",
+      "truth": "It depends on the nutrient. Some are lost in cooking, while others become easier to absorb. A mix of raw and cooked works well.",
+      "detail": "Cooking does cost something. Vitamin C and some B vitamins dissolve in water, so long boiling in plenty of water can leave much of them in the pot.\n\nOther nutrients go the other way. Heat softens plant cells, which makes the beta-carotene in carrots and the lycopene in tomatoes easier for the body to use. In a small absorption study of 8 people, about 65% of the beta-carotene was absorbed from cooked, puréed carrot and about 41% from raw, chopped carrot (cooking and puréeing were combined there). An Italian experiment compared cooking methods for carrots, zucchini and broccoli, and found that boiling and steaming kept carotenoids better than frying, concluding that each vegetable has methods that suit it.\n\nA 2014 review of more than 100 papers concluded that cooking works both ways: heat breaks down some compounds, while softened tissue releases more of others, and the result depends on the method, the vegetable and the compound.\n\nNo single way of eating wins on everything. A nutrition expert at Tufts University puts it practically: eating your vegetables matters more than whether they are raw or cooked.",
+      "origin": "'Heat destroys nutrients' holds for things like vitamin C. Stretched to cover every nutrient, it becomes 'raw is always better'. Raw food diets have reinforced the impression.",
+      "instead": "To keep water-soluble vitamins, use little water and short times: steam, stir-fry, blanch or microwave. Carrots and tomatoes are great cooked, and a little oil helps you absorb fat-soluble nutrients. Keep enjoying raw the vegetables you like that way, washed well.",
+      "sources": [
+        {
+          "label": "Palermo, Pellegrini and Fogliano, J Sci Food Agric 2014 — The effect of cooking on the phytochemical content of vegetables (review)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24227349/"
+        },
+        {
+          "label": "Tufts Now, Tufts University 2024 — The benefits of raw versus cooked vegetables",
+          "url": "https://now.tufts.edu/2024/09/30/benefits-raw-versus-cooked-vegetables"
+        },
+        {
+          "label": "Miglio et al., J Agric Food Chem 2008 — Effects of different cooking methods on nutritional and physicochemical characteristics of selected vegetables",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18069785/"
+        },
+        {
+          "label": "Livny et al., Eur J Nutr 2003 — Beta-carotene bioavailability from differently processed carrot meals",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14673607/"
+        }
+      ]
+    },
+    "scene": "a red tomato beside sliced carrots and a small steaming pot",
+    "verification": "Tufts Now 页（WebFetch）：\"Eating a raw diet to avoid losing nutrients to cooking is not the answer.\"、\"More important than raw versus cooked is to eat your veggies.\"、\"Vitamin C and B vitamins are water soluble\"、cooked tomato products \"higher levels of available lycopene\"、\"steaming preserves nutrients best\"。18069785（efetch 摘要）：胡萝卜、西葫芦、西兰花；\"Water-cooking treatments better preserved the antioxidant compounds, particularly carotenoids\"。14673607（efetch 摘要）：n = 8；\"65.1 +/- 7.4% ... cooked pureed carrot meals, vs. 41.4 +/- 7.4 % from raw, chopped\"。两条 PubMed XML 未见更新/撤稿标记。 24227349（efetch 摘要）：\"more than 100 articles\"；\"two opposite phenomena: thermal degradation ... matrix softening effect\"；\"steaming will ensure better preservation\"。"
+  },
+  {
+    "id": "antibacterial-soap-no-proven-edge",
+    "category": "life",
+    "belief": "抗菌香皂、抗菌洗手液比普通肥皂更能防病",
+    "truth": "对日常家用来说，没有足够证据显示抗菌皂比普通肥皂加清水更能预防生病。",
+    "detail": "美国食品药品监督管理局（FDA）的说法很直接：目前没有足够证据表明非处方抗菌皂在预防疾病上胜过普通肥皂和清水。2016 年它发布规定，三氯生、三氯卡班等 19 种成分不得再用于消费类抗菌洗涤产品，理由是厂家没有提供足够资料证明长期每天使用安全、而且更有效。\n\n2007 年一篇系统综述看了 27 项研究，社区常用浓度的含三氯生肥皂，在减少感染症状和手上细菌数量上都没有胜过普通肥皂。一些实验室研究还提示，三氯生可能让细菌对某些抗生素更耐受。\n\n要分清范围：FDA 的这项规定不包括免洗洗手液、湿巾，也不包括医院等医疗场所使用的抗菌皂；另有三种抗菌成分当时没有纳入规定。这里说的是家里洗手、洗澡。",
+    "origin": "包装上的「抗菌」两个字很让人安心。FDA 的科普页开头就描述了这种心理：人们挑这类产品，是盼着它让家人更安全。",
+    "instead": "家里用普通肥皂和流动清水就够了。关键在搓洗到位：手心、手背、指缝、指尖都搓到，大约 20 秒，再冲净擦干。医疗场所按那里的规定做。",
+    "stakes": "wasteful",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "美国 FDA —— 抗菌皂？可以不用，普通肥皂和水就好（2024 年 12 月版）",
+        "url": "https://www.fda.gov/consumers/consumer-updates/antibacterial-soap-you-can-skip-it-use-plain-soap-and-water"
+      },
+      {
+        "label": "Aiello、Larson、Levy, Clinical Infectious Diseases 2007 —— 消费类抗菌皂：有效，还是徒增风险？",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17683018/"
+      },
+      {
+        "label": "英国 NHS —— 怎样洗手",
+        "url": "https://www.nhs.uk/live-well/best-way-to-wash-your-hands/"
+      }
+    ],
+    "en": {
+      "belief": "Antibacterial soap protects you from getting sick better than ordinary soap",
+      "truth": "For everyday home use, there isn't enough evidence that antibacterial soap prevents illness any better than plain soap and water.",
+      "detail": "The US Food and Drug Administration (FDA) is direct about it: there currently isn't sufficient evidence that over-the-counter antibacterial soaps prevent illness better than plain soap and water. In 2016 it ruled that 19 ingredients, including triclosan and triclocarban, could no longer be sold in consumer antiseptic washes, because manufacturers had not provided the data to show they were both safe for long-term daily use and more effective.\n\nA 2007 systematic review of 27 studies found that soaps with triclosan, at the strengths used in the community, did no better than plain soap at preventing infection symptoms or reducing bacteria on hands. Some laboratory studies also suggested triclosan could make bacteria more tolerant of certain antibiotics.\n\nThe scope matters. The FDA rule does not cover hand sanitisers, hand wipes or antibacterial soaps used in hospitals and other health-care settings, and three other antibacterial ingredients were left out of it. This is about washing at home.",
+      "origin": "The word 'antibacterial' on a label is reassuring. The FDA's consumer page opens by describing exactly that: people reach for these products hoping to keep their family safer.",
+      "instead": "At home, plain soap and running water will do. What counts is washing thoroughly: palms, backs, between fingers and fingertips for about 20 seconds, then rinse and dry. In health-care settings, follow their rules.",
+      "sources": [
+        {
+          "label": "US FDA — Antibacterial soap? You can skip it, use plain soap and water (content current as of December 2024)",
+          "url": "https://www.fda.gov/consumers/consumer-updates/antibacterial-soap-you-can-skip-it-use-plain-soap-and-water"
+        },
+        {
+          "label": "Aiello, Larson and Levy, Clinical Infectious Diseases 2007 — Consumer antibacterial soaps: effective or just risky?",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17683018/"
+        },
+        {
+          "label": "NHS — How to wash your hands",
+          "url": "https://www.nhs.uk/live-well/best-way-to-wash-your-hands/"
+        }
+      ]
+    },
+    "scene": "a plain bar of soap with bubbles and a folded red towel",
+    "verification": "FDA 页（WebFetch，Content current as of 12/12/2024）：\"currently there isn’t sufficient evidence to show that over-the-counter (OTC) antibacterial soaps are better at preventing illness than washing with plain soap and water\"；2016 final rule \"19 active ingredients, including triclosan and triclocarban\"；\"does not apply to hand sanitizers, hand wipes or antibacterial soaps used in health-care settings\"；benzalkonium chloride 等三种不在规定内。17683018（efetch 摘要）：27 studies；\"no more effective than plain soap at preventing infectious illness symptoms and reducing bacterial levels on the hands\"；实验室研究提示交叉耐药。XML 未见更新/撤稿标记。NHS 洗手页（WebFetch）：\"around 20 seconds in total\"，并列出手背、指缝、拇指等步骤。"
+  },
+  {
+    "id": "base-tan-does-not-prevent-sunburn",
+    "category": "life",
+    "belief": "先晒黑打个底，以后就不容易晒伤了",
+    "truth": "晒黑能挡的紫外线很有限，大约只相当于防晒指数 3，打底的过程本身就在伤皮肤。",
+    "detail": "澳大利亚维多利亚州政府的健康网站 Better Health Channel 写道，很多人误以为晒黑能保护皮肤不被晒伤，实际上这层颜色提供的保护大约只相当于 SPF 3（因肤质而异），也挡不住紫外线今后对皮肤细胞 DNA 的伤害。\n\n澳大利亚癌症委员会的立场页还指出，只靠 UVA 晒出来的颜色没有光保护作用，UVB 晒出的也只有很少保护。更麻烦的是，以为自己「打过底」的人容易在太阳下待得更久，反而更可能晒伤。\n\n晒黑本身就是皮肤受到损伤的信号。无论来自阳光还是日光浴床，都没有所谓「安全的晒黑」。",
+    "origin": "皮肤晒过几次后颜色变深，看上去更「耐晒」了，于是很多人觉得先打个底就有了保护。",
+    "instead": "紫外线指数达到 3 或以上时，几样一起用：能遮住皮肤的衣服、宽檐帽、太阳镜、阴凉处，露出的地方涂广谱防水的高倍防晒霜并按时补涂。喜欢小麦色的外观，可以用美黑产品上色，但它基本不防晒，防晒照做。",
+    "stakes": "risky",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Better Health Channel（维多利亚州政府）—— 晒黑与皮肤癌",
+        "url": "https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/skin-cancer-tanning"
+      },
+      {
+        "label": "澳大利亚癌症委员会 —— Tanning（立场页）",
+        "url": "https://www.cancer.org.au/about-us/policy-and-advocacy/prevention/uv-radiation/related-resources/tanning"
+      }
+    ],
+    "en": {
+      "belief": "Get a base tan first and you won't burn so easily",
+      "truth": "A tan blocks very little UV, only about as much as SPF 3, and getting it already damages your skin.",
+      "detail": "Better Health Channel, run by the Victorian Government in Australia, says many people mistakenly believe a tan protects their skin against sunburn. In fact it offers only about the equivalent of SPF 3 (depending on skin type), and it will not protect your skin cells' DNA from later UV damage.\n\nCancer Council Australia's position page adds that tans produced by UVA give no photoprotection, and those produced by UVB give only minimal protection. Worse, a false sense of protection from a base tan encourages people to stay in the sun longer, which raises the risk of burning.\n\nThe tan itself is a sign of skin damage. Whether it comes from sunlight or a solarium, there is no such thing as a safe tan.",
+      "origin": "After a few outings the skin darkens and seems to cope with sun better, so it is easy to think a base coat gives protection.",
+      "instead": "When the UV index is 3 or higher, combine the lot: covering clothes, a broad-brimmed hat, sunglasses, shade, and a high-SPF, broad-spectrum, water-resistant sunscreen on exposed skin, reapplied on time. If you like the bronzed look, fake tan can colour your skin, but it gives little or no sun protection, so keep protecting it.",
+      "sources": [
+        {
+          "label": "Better Health Channel (Victorian Government) — Skin cancer and tanning",
+          "url": "https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/skin-cancer-tanning"
+        },
+        {
+          "label": "Cancer Council Australia — Tanning (position statement page)",
+          "url": "https://www.cancer.org.au/about-us/policy-and-advocacy/prevention/uv-radiation/related-resources/tanning"
+        }
+      ]
+    },
+    "scene": "a wide sun hat and blank sunscreen bottle beside a red towel",
+    "verification": "Better Health 页（WebFetch，Reviewed 21-02-2024）：\"Many people mistakenly believe that having a tan protects their skin against sunburn and UV damage.\"、\"a tan offers little protection against sunburn (equal to around SPF 3...)\"、\"There is no such thing as a 'safe' tan.\"、\"whenever UV levels are 3 or higher\"、\"Apply SPF50+ broad-spectrum, water-resistant sunscreen\"、fake tan \"little to no protection\"。癌症委员会页（WebFetch，2022-08-12 修改）：\"UVA tans confer no photo-protection, while UVB-induced tans are only minimally protective\"、\"a false sense of protection from a baseline tan encourages individuals to increase their time in the sun\"。"
+  }
+]
