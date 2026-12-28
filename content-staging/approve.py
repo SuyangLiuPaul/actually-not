@@ -603,6 +603,47 @@ PATCHES.setdefault('spinach-tofu-stones', {})[('en','detail')] = [
    'with no such link in younger women. The authors also state that their data do not implicate dietary oxalate as a major risk factor for stones.'),
 ]
 
+# ============ 2026-12-29 审稿改动 ============
+PATCHES.update({
+ 'origin-greek-statues-pure-white': {
+  ('zh','detail'): [('德国考古学家文岑茨·布林克曼', '考古学家文岑茨·布林克曼')],
+ },
+ 'film-piranha-instant-skeleton': {
+  ('zh','belief'): [('转眼啃得只剩骨头', '转眼就把人啃光')],
+  ('en','belief'): [('swarmed and stripped to a skeleton in moments', 'swarmed and eaten up in moments')],
+  # 「咬伤游泳者」在打开过的页面里没有依据；Scientific American 写的是摘鱼钩的渔民。
+  ('zh','detail'): [('现实中出现过咬伤游泳者的事件。胆小归胆小，下水仍要听当地人的提醒。', '被咬得最多的是从鱼钩上取鱼的渔民。胆小归胆小，下水仍要听当地人的提醒。')],
+  ('en','detail'): [('and there are real cases of swimmers being bitten, so local advice about swimming still matters.', 'and the people most often bitten are fishermen taking them off the hook. Local advice about swimming still matters.')],
+ },
+ 'zh-mencius-shiren-not-siren': {
+  # 张立敏同一篇文章由 1982 年教辅推断 1981 年教材用「斯人」，与人教社回应有出入，两边都写。
+  ('zh','detail'): [('历套教材都是「是人」。', '历套教材都是「是人」。学者张立敏则根据 1982 年的一本教辅推断，1981 年使用的初中课本里写的是「斯人」。两边说法不一，《孟子》原书的文字是清楚的。')],
+  ('en','detail'): [('in every series since the piece was first included in 1961.', 'in every series since the piece was first included in 1961. The scholar Zhang Limin, working from a 1982 study guide, infers that the junior-high textbook in use in 1981 did print 斯人. The two accounts differ; the text of Mencius itself is clear.')],
+ },
+ 'world-money-root-of-all-evil': {
+  ('zh','origin'): [('整句话在口口相传中缩短了，「贪爱」两个字掉了，剩下的主角就从人心变成了钱。', '常听到的版本少了「贪」字，主角就从人心变成了钱。这个缩短版从什么时候开始流传，上面几份出处没有交代。')],
+  ('en','origin'): [('As the line passed from mouth to mouth it got shorter. "The love of" dropped off, and the leading role moved from the human heart to money itself.', 'The popular version drops "the love of", so the leading role moves from the human heart to money itself. The sources here do not say when the shorter form began to circulate.')],
+ },
+})
+ADD_SOURCES.update({
+ 'world-money-root-of-all-evil': ('《圣经》英王钦定本（KJV）——《提摩太前书》6:10（作 the root of all evil）', 'King James Version — 1 Timothy 6:10 ("the root of all evil")', 'https://www.biblegateway.com/passage/?search=1+Timothy+6%3A10&version=KJV'),
+})
+EXTRA_SCENES.update({
+ 'origin-greek-statues-pure-white': 'a small carved marble column capital with faded blue paint beside a red-tipped paintbrush',
+ 'film-ninja-black-outfit': 'folded indigo and brown cotton clothes beside woven straw sandals with one red cord',
+ 'film-piranha-instant-skeleton': 'a small friendly-looking silver piranha beside two green water leaves and one red berry',
+ 'zh-mencius-shiren-not-siren': 'a closed thread-bound blue book with blank cover beside a brush with red tassel and inkstone',
+ 'world-money-root-of-all-evil': 'a small cloth pouch tied with red string beside a few plain blank round discs',
+ 'why-lightning-strikes-twice': 'a slender metal lightning rod floating under a small grey cloud with one small red bolt',
+ 'window-sun-vitamin-d': 'a small wooden window frame with clear glass beside a golden sun disc and red curtain tie',
+ 'older-adults-strength-training': 'two plain unmarked dumbbells beside a blue resistance band and a tiny red ribbon',
+ 'head-heat-loss-winter': 'a knitted wool beanie with red pompom beside two knitted mittens',
+ 'houseplants-remove-formaldehyde': 'a trailing green pothos in a plain white pot with one tiny red ladybird',
+})
+EXTRA.update({k: {'scene': v} for k, v in EXTRA_SCENES.items()})
+# 斗牛红布：事实扎实，但斗牛题材合不合「正能量」要 Paul 定，留稿。
+SKIP.add('why-matador-red-cape')
+
 for name in sys.argv[1:]:
     data = [apply(e) for e in json.load(open(f'{name}.json')) if e['id'] not in SKIP]
     drop = ('verification',)

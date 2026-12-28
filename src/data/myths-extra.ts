@@ -3075,6 +3075,292 @@ export const MYTHS_EXTRA: Myth[] = [
     ]
   },
   {
+    "id": "origin-greek-statues-pure-white",
+    "category": "origin",
+    "belief": "古希腊罗马的雕像本来就是洁白的大理石，素白就是古人的审美",
+    "truth": "很多古代大理石雕像原本上过颜色，有的还贴了金；千百年过去，颜料大多消失了。",
+    "detail": "研究者在不少古代雕像上找到过残留的颜料。即使颜料已经看不见，紫外光也能照出「颜料的影子」：不同的颜料让石头表面风化得不一样，常常可以看出原来的花纹。\n\n考古学家文岑茨·布林克曼（Vinzenz Brinkmann）等人据此做出彩色复原像，衣服上有图案，头发有颜色。《哈佛杂志》2007 年介绍这批复原像时，引用了哈佛大学艺术博物馆古代艺术策展人的话：如今一般认为，希腊大理石雕像几乎都上过色。\n\n复原也有分寸：颜色的种类有科学依据，但深浅、质感和一部分细节只能推测，看复原像时可以把它当作「尽力接近的版本」。",
+    "origin": "法兰克福利比格豪斯雕塑馆指出，古代文献里有大量雕像上色的记载，这件事在意大利文艺复兴时期被压了下去，19 世纪重新被想起，20 世纪又淡出视野。《哈佛杂志》也提到，素白被当作理想，是文艺复兴以后的事。",
+    "instead": "在博物馆看到白色的古代雕像，可以多问一句：它当年是什么颜色？再找找衣褶和头发上有没有残留的色痕。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "《哈佛杂志》2007 —— Dazzlers（古代彩绘雕塑展报道）",
+        "url": "https://www.harvardmagazine.com/2007/11/dazzlers-html"
+      },
+      {
+        "label": "利比格豪斯雕塑馆（法兰克福）—— Gods in Color 展览介绍",
+        "url": "https://www.liebieghaus.de/en/exhibitions/gods-color"
+      }
+    ]
+  },
+  {
+    "id": "film-ninja-black-outfit",
+    "category": "film",
+    "belief": "电影里的忍者出任务，一定是一身黑衣、蒙着脸",
+    "truth": "全身黑装的忍者形象主要来自江户时代的戏剧；真实的忍者讲究不显眼，穿当时常见的颜色，或者扮成普通人。",
+    "detail": "忍者最要紧的是别让人认出来。日本国立国会图书馆的专题介绍说，忍者原本并没有那种特征鲜明的黑装束：一身「我就是忍者」的打扮反而惹眼。\n\n那他们穿什么？忍术书《正忍记》列出的是茶色、柿色、黑色、紺色，都是当时很普通、不起眼的颜色。黑色也在其中，只是并非唯一的选择。\n\n三重大学从 2012 年开始研究忍者。据介绍这项研究的文章，忍者平时多是农民打扮，搜集情报时还会扮成旅行艺人或僧人。",
+    "origin": "舞台上没法像小说那样用文字注明「此人是忍者」，黑装束让观众一眼认出角色。国会图书馆认为它是从歌舞伎、净琉璃等戏剧传开的，后来又进入小说和绘本。三重大学广报介绍该校研究时说，黑装束配手里剑的忍者形象从 18 世纪中叶的戏剧中产生、定型。",
+    "instead": "把黑衣蒙面当作忍者的「戏服」就好。想象真实的忍者时，不妨想成一个混在人群里、你看过就忘的普通人。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "日本国立国会图书馆「本の万華鏡」第 33 回 —— 忍者",
+        "url": "https://www.ndl.go.jp/kaleido/entry/33/3.html"
+      },
+      {
+        "label": "三重大学广报 X46 —— 特集：忍者形象从何而来（吉丸雄哉）",
+        "url": "https://www.mie-u.ac.jp/about/pr/item/X46_5-6.pdf"
+      },
+      {
+        "label": "PRESIDENT Online —— 三重大学忍者研究（摘自五十嵐杏南《世界のヘンな研究》）",
+        "url": "https://president.jp/articles/-/65904"
+      },
+      {
+        "label": "nippon.com —— 忍者专题文章",
+        "url": "https://www.nippon.com/ja/articles/-/910"
+      }
+    ]
+  },
+  {
+    "id": "film-piranha-instant-skeleton",
+    "category": "film",
+    "belief": "电影里人一掉进有食人鱼的河，鱼群就扑上来，转眼就把人啃光",
+    "truth": "食人鱼多数时候胆子不大，吃鱼、虫和植物，也捡食腐物；成群游动很大程度上是为了自保。",
+    "detail": "英国圣安德鲁斯大学的安妮·马古兰（Anne Magurran）和合作者研究亚马孙的红腹食人鱼。他们发现，鱼群越小，鱼越紧张；面对模拟的鸬鹚袭击，8 条一群比 2 条一群更快平静下来。研究者的结论是：结群有寻找掩护的作用。凯门鳄、淡水豚和大型鱼类都会捕食它们。\n\n食性上，马古兰介绍说它们其实是杂食的食腐者，主要吃鱼、植物和昆虫。\n\n也要说清楚：食人鱼牙齿很锋利，被咬得最多的是从鱼钩上取鱼的渔民。胆小归胆小，下水仍要听当地人的提醒。",
+    "origin": "一个有名的推手是美国前总统西奥多·罗斯福。1913 年他到南美考察，1914 年出版的《穿越巴西荒野》里称食人鱼是世界上最凶猛的鱼，说受伤的动物一旦见血会被鱼群围攻；同一段也写到，牛下水通常并不会受到骚扰。前一半传得特别远。克利夫兰水族馆等处后来还讲过一个版本：当地人为了让贵客开眼界，事先在河里放了没喂过的食人鱼，再把一头牛扔进水里。",
+    "instead": "看到银幕上沸腾的河水，可以想起那场「事先饿过鱼」的表演。真实的食人鱼，更像一群抱团壮胆、时刻提防天敌的鱼。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Queiroz & Magurran, Biology Letters 2005 —— 红腹食人鱼的结群行为",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17148153/"
+      },
+      {
+        "label": "NBC News（路透社）2007 —— 食人鱼其实胆小",
+        "url": "https://www.nbcnews.com/id/wbna19569845"
+      },
+      {
+        "label": "大克利夫兰水族馆 —— 一位总统如何传开了食人鱼神话",
+        "url": "https://www.greaterclevelandaquarium.com/how-a-president-propagated-a-piranha-myth/"
+      },
+      {
+        "label": "西奥多·罗斯福《穿越巴西荒野》1914（古登堡计划全文）",
+        "url": "https://www.gutenberg.org/cache/epub/11746/pg11746.txt"
+      },
+      {
+        "label": "Scientific American 博客，Amy Deacon —— 食人鱼的真实行为",
+        "url": "https://www.scientificamerican.com/blog/not-bad-science/disproving-hollywood-stereotypes-the-bare-bones-of-piranha-behaviour/"
+      }
+    ]
+  },
+  {
+    "id": "zh-mencius-shiren-not-siren",
+    "category": "quote",
+    "belief": "「天将降大任于斯人也。」——孟子",
+    "truth": "《孟子》原文写的是「是人」：「故天将降大任于是人也」。",
+    "detail": "翻开《孟子·告子下》，这一句是「故天将降大任于是人也，必先苦其心志，劳其筋骨」。「是」在这里当「这」讲，「是人」就是这样的人。\n\n2022 年，这一个字引发过全网热议，许多人记得自己背的是「斯人」。人民教育出版社中学语文编辑部回应说，这篇课文自 1961 年收录以来，该社历套教材都是「是人」。学者张立敏则根据 1982 年的一本教辅推断，1981 年使用的初中课本里写的是「斯人」。两边说法不一，《孟子》原书的文字是清楚的。\n\n「斯」也有「这」的意思，两种写法读起来意思一样。连明代学者何孟春引这句时也写过「斯人」，记成这样很自然。引原文时，用「是人」就对了。",
+    "origin": "「斯人」流传很广。学者张立敏在《中华读书报》撰文指出，1982 年出版的一本初中古文教辅就用《天之将降大任于斯人也》作标题，蔡元培、邹韬奋、季羡林等人的著作里也出现过「斯人」。",
+    "instead": "引用时写「故天将降大任于是人也」。接下来那几句「苦其心志，劳其筋骨」照样给人打气。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "维基文库 ——《孟子·告子下》原文",
+        "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E5%91%8A%E5%AD%90%E4%B8%8B"
+      },
+      {
+        "label": "中国作家网（原载《中华读书报》）张立敏 2022 ——《漫谈「斯人」的出现》",
+        "url": "https://www.chinawriter.com.cn/n1/2022/1110/c442005-32563078.html"
+      },
+      {
+        "label": "中国新闻网 2022 ——《天将降大任于「啥」人，为何会有这么多人记错？》",
+        "url": "https://www.chinanews.com.cn/cul/2022/10-28/9882076.shtml"
+      }
+    ]
+  },
+  {
+    "id": "world-money-root-of-all-evil",
+    "category": "quote",
+    "belief": "「金钱是万恶之源。」——《圣经》",
+    "truth": "《圣经》原句说的是「贪财是万恶之根」，指向人对钱的贪恋。",
+    "detail": "出处是《提摩太前书》6 章 10 节。和合本写的是「贪财是万恶之根」，英文 World English Bible 写的是 \"the love of money is a root of all kinds of evil\"。\n\n希腊原文用的词是 φιλαργυρία（philargyria），意思就是「爱钱、贪财」。同一节接着说，有人因为贪恋钱财，用许多愁苦把自己刺透了。\n\n同一章后面（17–19 节）劝有钱的人行善、乐意与人分享。可见经文提醒的是心态，钱可以拿来做很多好事。",
+    "origin": "常听到的版本少了「贪」字，主角就从人心变成了钱。这个缩短版从什么时候开始流传，上面几份出处没有交代。",
+    "instead": "引用时说「贪财是万恶之根」。想想自己和钱的关系：是钱为我所用，还是我整天围着它转。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "《圣经》英王钦定本（KJV）——《提摩太前书》6:10（作 the root of all evil）",
+        "url": "https://www.biblegateway.com/passage/?search=1+Timothy+6%3A10&version=KJV"
+      },
+      {
+        "label": "《圣经》和合本 ——《提摩太前书》6:10",
+        "url": "https://www.biblegateway.com/passage/?search=%E6%8F%90%E6%91%A9%E5%A4%AA%E5%89%8D%E4%B9%A6+6%3A10&version=CUVMPS"
+      },
+      {
+        "label": "World English Bible —— 1 Timothy 6:10",
+        "url": "https://www.biblegateway.com/passage/?search=1+Timothy+6%3A10&version=WEB"
+      },
+      {
+        "label": "Bible Hub —— 1 Timothy 6:10 希腊原文逐字对照",
+        "url": "https://biblehub.com/text/1_timothy/6-10.htm"
+      },
+      {
+        "label": "Bible Hub —— Is money the root of all evil?（英文问答）",
+        "url": "https://biblehub.com/q/is_money_the_root_of_all_evil.htm"
+      },
+      {
+        "label": "World English Bible —— 1 Timothy 6:17–19",
+        "url": "https://www.biblegateway.com/passage/?search=1+Timothy+6%3A17-19&version=WEB"
+      }
+    ]
+  },
+  {
+    "id": "why-lightning-strikes-twice",
+    "category": "why",
+    "belief": "闪电不会两次劈中同一个地方。",
+    "truth": "闪电常常反复劈中同一个地方，高、尖、孤立的物体尤其容易。",
+    "detail": "美国国家气象局把这句话列为雷电误区：闪电经常反复击中同一处。纽约帝国大厦平均一年要被劈中 23 次。\n\n美国国家强风暴实验室解释，地面物体常会向上伸出一道微弱的放电通道，和云里下来的闪电接上头；越高的物体越容易伸出这道通道。地面的导电情况、地形也会让某些位置更「招雷」。\n\n所以一个地方挨过雷，下次照样可能再挨。",
+    "origin": "这也是一句英语习语。剑桥词典的解释是：坏事或稀奇事不大可能在同一个人身上发生两次。当作打气的比喻很好，当作躲雷的办法就靠不住了。",
+    "instead": "听到雷声，就赶快进结实的建筑或硬顶汽车里。刚被劈过的地方也一样要离开。",
+    "stakes": "risky",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国国家气象局（NWS）—— 雷电误区与事实",
+        "url": "https://www.weather.gov/safety/lightning-myths"
+      },
+      {
+        "label": "美国国家强风暴实验室（NOAA NSSL）—— 闪电常见问题",
+        "url": "https://www.nssl.noaa.gov/education/svrwx101/lightning/faq/"
+      },
+      {
+        "label": "剑桥词典 —— lightning never strikes twice",
+        "url": "https://dictionary.cambridge.org/dictionary/english/lightning-never-strikes-twice"
+      }
+    ]
+  },
+  {
+    "id": "window-sun-vitamin-d",
+    "category": "life",
+    "belief": "隔着玻璃窗晒太阳，也能补维生素 D",
+    "truth": "皮肤合成维生素 D 靠的是紫外线 B（UVB），普通窗玻璃会把它大部分挡住，隔窗晒太阳通常补不到。",
+    "detail": "阳光里帮皮肤合成维生素 D 的，是波长较短的紫外线 B（UVB）。研究维生素 D 的学者 Holick 在 1995 年的综述里指出，窗玻璃会吸收 UVB，隔着玻璃晒太阳不会合成维生素 D3。塔夫茨大学的营养通讯也提到，常见的汽车、住宅和办公室玻璃挡住了大部分 UVB。新西兰卫生部门（Health NZ）的说法同样明确：隔着玻璃晒不管用，因为需要的 UVB 被挡在外面。\n\n窗边照样明亮暖和，因为可见光和热量能进到屋里。身上晒得暖，和皮肤有没有在合成维生素 D，是两回事。",
+    "origin": "阳光穿过玻璃照在身上，看得见、也暖得着，很自然会以为该有的好处一样都没少。",
+    "instead": "想靠阳光补，就到户外去。澳大利亚癌症委员会的建议是：紫外线指数在 3 或以上时，多数人一周大部分日子在户外待几分钟就能维持水平；这样的天气也要注意防晒。担心自己缺维生素 D，请医生评估要不要验血或补充。",
+    "stakes": "wasteful",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Holick, Am J Clin Nutr 1995 —— 影响皮肤合成维生素 D 的环境因素",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7879731/"
+      },
+      {
+        "label": "塔夫茨大学 Health & Nutrition Letter —— 坐在窗前晒太阳能产生维生素 D 吗？",
+        "url": "https://www.nutritionletter.tufts.edu/gi-health/q-if-you-sit-in-front-of-a-window-with-sunlight-coming-through-will-your-body-produce-vitamin-d-or-do-you-have-to-be-outdoors-with-direct-sunlight/"
+      },
+      {
+        "label": "新西兰卫生部门 Health NZ —— 每日维生素 D",
+        "url": "https://www.healthnz.govt.nz/health-topics/keeping-healthy/eating-well/your-daily-vitamin-d"
+      },
+      {
+        "label": "澳大利亚癌症委员会 —— 维生素 D 与防晒",
+        "url": "https://www.cancer.org.au/cancer-information/causes-and-prevention/sun-safety/vitamin-d"
+      }
+    ]
+  },
+  {
+    "id": "older-adults-strength-training",
+    "category": "move",
+    "belief": "年纪大了就别练力量了，练也练不出什么",
+    "truth": "老年人做力量训练，力气照样能长，八十岁以上的研究对象也一样。",
+    "detail": "Cochrane 2009 年的一篇系统综述汇总了 121 项随机对照试验、约 6700 位老年人：渐进式抗阻训练让肌肉力量明显提高，走路速度、从椅子上站起来等日常动作也有改善。\n\n2020 年另一篇荟萃分析专看 75 岁以上的人，力量和肌肉量都有增加；只看 80 岁以上的那部分，力量同样提高。纳入的研究里，和训练有关的不良事件报告很少。\n\n需要留意的是，不少试验对不良事件记录得不够完整，常见的有关节不适和肌肉酸痛；有慢性病或受过伤的人，做法要因人调整。",
+    "origin": "担心摔着、闪着腰，又觉得力气随年龄减退是没办法的事，于是家里人常劝长辈少用力、多歇着。",
+    "instead": "英国 NHS 建议 65 岁以上的人每周至少 2 天做锻炼力量、平衡和柔韧的活动，例如提购物袋、弹力带、用自身体重的动作、打太极。从轻的开始，慢慢加。有心脏病、关节问题或跌倒过的，先问医生或理疗师。",
+    "stakes": "risky",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Liu & Latham, Cochrane 2009 —— 渐进式抗阻训练与老年人身体功能",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19588334/"
+      },
+      {
+        "label": "Grgic 等，Sports Medicine 2020 —— 抗阻训练对高龄老人肌肉与力量的影响",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32740889/"
+      },
+      {
+        "label": "英国 NHS —— 65 岁以上成年人的运动建议",
+        "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/"
+      }
+    ]
+  },
+  {
+    "id": "head-heat-loss-winter",
+    "category": "life",
+    "belief": "头是全身最大的散热口，同样露在外面，它跑掉的热比别处多得多",
+    "truth": "头只占体表面积的约 7%，实验里把整个头浸进冷水，总散热也只多了一成左右。",
+    "detail": "加拿大曼尼托巴大学的研究者让 8 名健康男性泡在 17°C 的水里，比较头露在外面和整个头浸没两种情况。头约占体表的 7%，浸没后总散热增加约 10% 到 11%，和它的面积大致相称。\n\n需要说明，实验是在 17°C 的水里做的，没有直接测量冬天的冷空气。\n\n同一组实验也看到一点：头浸在冷水里时，身体核心降温明显变快。所以在冷水里护住头很要紧。\n\n伍伦贡大学生理学者的科普文章也认为，给头保暖的效果，和给身体多数部位保暖差不多。这些实验人数少、对象是成年男性，结论看作大方向更稳妥。",
+    "origin": "这个说法常被追溯到美国陆军的一本野外手册，里面称不戴帽子时头部可占散热的四成以上。冬天穿得严实、只露着头脸时，一戴帽子就觉得暖了很多，这个印象也让说法更容易让人接受。",
+    "instead": "戴帽子照样有用，露在外面的地方都值得保暖，手套、袜子、围巾一起上。本条依据的实验对象是成年人，小宝宝的保暖请按儿科医护的建议。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Pretorius 等，J Appl Physiol 2006 —— 全头浸入冷水的热效应",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16614357/"
+      },
+      {
+        "label": "Pretorius 等，Aviat Space Environ Med 2008 —— 寒战状态下头部浸水与核心降温",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18500046/"
+      },
+      {
+        "label": "Nigel Taylor, The Conversation 2013 —— 大部分热量从头部散失吗？",
+        "url": "https://theconversation.com/mondays-medical-myth-you-lose-most-heat-through-your-head-10834"
+      },
+      {
+        "label": "BBC Science Focus 2025 —— 头部散热说法的来历",
+        "url": "https://www.sciencefocus.com/science/the-great-cold-head-myth-where-you-really-lose-your-body-heat-from"
+      }
+    ]
+  },
+  {
+    "id": "houseplants-remove-formaldehyde",
+    "category": "life",
+    "belief": "屋里摆几盆绿萝、吊兰，就能把甲醛吸干净",
+    "truth": "按房间里的实际换气情况来算，几盆盆栽清除污染物的速度微乎其微，除甲醛要靠控制来源和通风。",
+    "detail": "盆栽能吸污染物的说法，多来自密封小箱子实验：往箱里打入一种挥发性有机物，几小时到几天后浓度下降。真实的房子一直在和室外换气，条件很不一样。\n\n德雷塞尔大学研究者 2019 年发布的综述把 12 项实验里的 196 组结果换算成空气净化器常用的指标，发现要让盆栽的清除能力赶上普通建筑的自然换气，每平方米地面得摆 10 到 1000 盆。美国环保署也表示，目前没有证据显示数量合理的室内植物能在住宅和办公室里清除可观的污染物。\n\n上面这些数字针对的是挥发性有机物整体。专门谈甲醛的一篇 2023 年综述也指出，植物在实验室之外、有人活动的真实房间里效果如何，仍是个问题。\n\n这里说的是普通盆栽。带风机、让空气强制通过根部基质的植物过滤装置是另一类设备，要单独评价。",
+    "origin": "1989 年 NASA 为空间站寻找净化空气的办法，在密封舱实验里报告植物能去除一些有害化学物质，这个结果后来被直接搬到了自家客厅。",
+    "instead": "新装修或添了新家具，重点放在减少来源和加强通风：选低释放的材料，多开窗或开换气设备，室内别太热太潮。绿植可以照样养来看着舒心。担心超标，找正规机构检测。",
+    "stakes": "risky",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Cummings & Waring, J Expo Sci Environ Epidemiol 2020 —— 盆栽不能改善室内空气质量",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31695112/"
+      },
+      {
+        "label": "Khalifa 等，Int J Phytoremediation 2023 —— 植物修复室内甲醛（综述）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35771032/"
+      },
+      {
+        "label": "德雷塞尔大学 2019 —— 盆栽与室内空气（研究解读）",
+        "url": "https://drexel.edu/news/archive/2019/November/potted-plants-do-not-improve-air-quality"
+      },
+      {
+        "label": "美国环保署 —— 改善室内空气质量",
+        "url": "https://www.epa.gov/indoor-air-quality-iaq/improving-indoor-air-quality"
+      },
+      {
+        "label": "美国环保署 —— 甲醛与室内空气质量",
+        "url": "https://www.epa.gov/indoor-air-quality-iaq/what-should-i-know-about-formaldehyde-and-indoor-air-quality"
+      }
+    ]
+  },
+  {
     "id": "film-silencer",
     "category": "film",
     "belief": "枪装上消音器，开火就只剩一声轻轻的「噗」，旁人什么也听不见",

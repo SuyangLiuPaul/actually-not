@@ -1,0 +1,167 @@
+[
+  {
+    "id": "zh-mencius-shiren-not-siren",
+    "category": "quote",
+    "belief": "「天将降大任于斯人也。」——孟子",
+    "truth": "《孟子》原文写的是「是人」：「故天将降大任于是人也」。",
+    "detail": "翻开《孟子·告子下》，这一句是「故天将降大任于是人也，必先苦其心志，劳其筋骨」。「是」在这里当「这」讲，「是人」就是这样的人。\n\n2022 年，这一个字引发过全网热议，许多人记得自己背的是「斯人」。人民教育出版社中学语文编辑部回应说，这篇课文自 1961 年收录以来，该社历套教材都是「是人」。学者张立敏则根据 1982 年的一本教辅推断，1981 年使用的初中课本里写的是「斯人」。两边说法不一，《孟子》原书的文字是清楚的。\n\n「斯」也有「这」的意思，两种写法读起来意思一样。连明代学者何孟春引这句时也写过「斯人」，记成这样很自然。引原文时，用「是人」就对了。",
+    "origin": "「斯人」流传很广。学者张立敏在《中华读书报》撰文指出，1982 年出版的一本初中古文教辅就用《天之将降大任于斯人也》作标题，蔡元培、邹韬奋、季羡林等人的著作里也出现过「斯人」。",
+    "instead": "引用时写「故天将降大任于是人也」。接下来那几句「苦其心志，劳其筋骨」照样给人打气。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "维基文库 ——《孟子·告子下》原文",
+        "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E5%91%8A%E5%AD%90%E4%B8%8B"
+      },
+      {
+        "label": "中国作家网（原载《中华读书报》）张立敏 2022 ——《漫谈「斯人」的出现》",
+        "url": "https://www.chinawriter.com.cn/n1/2022/1110/c442005-32563078.html"
+      },
+      {
+        "label": "中国新闻网 2022 ——《天将降大任于「啥」人，为何会有这么多人记错？》",
+        "url": "https://www.chinanews.com.cn/cul/2022/10-28/9882076.shtml"
+      }
+    ],
+    "en": {
+      "belief": "\"Heaven, about to place a great task on si ren (斯人)…\" — the line as many Chinese speakers recite Mencius",
+      "truth": "The text of Mencius reads shi ren (是人), \"this person\".",
+      "detail": "In Mencius, Gaozi II, the line reads 故天将降大任于是人也: when Heaven is about to place a great task on this person, it first tests their resolve and works their body hard. Here 是 (shi) means \"this\".\n\nIn 2022 this single character became a national talking point, as many people remembered reciting 斯人 (si ren). The school Chinese editors at People's Education Press replied that their textbooks had printed 是人 in every series since the piece was first included in 1961. The scholar Zhang Limin, working from a 1982 study guide, infers that the junior-high textbook in use in 1981 did print 斯人. The two accounts differ; the text of Mencius itself is clear.\n\n斯 also means \"this\", so both versions carry the same sense. Even the Ming scholar He Mengchun wrote 斯人 when quoting the line, so it is an easy one to remember that way. When quoting the original, use 是人.",
+      "origin": "The 斯人 version has travelled widely. Writing in China Reading Weekly, the scholar Zhang Limin noted that a 1982 study guide for junior high used it in a chapter title, and that it also appears in works by Cai Yuanpei, Zou Taofen and Ji Xianlin.",
+      "instead": "Quote it as 故天将降大任于是人也. The lines that follow are as encouraging as ever.",
+      "sources": [
+        {
+          "label": "Chinese Wikisource — Mencius, Gaozi II (original text)",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E5%91%8A%E5%AD%90%E4%B8%8B"
+        },
+        {
+          "label": "China Writers Net (from China Reading Weekly), Zhang Limin 2022 — on how 'si ren' arose",
+          "url": "https://www.chinawriter.com.cn/n1/2022/1110/c442005-32563078.html"
+        },
+        {
+          "label": "China News Service 2022 — why so many people misremember the line",
+          "url": "https://www.chinanews.com.cn/cul/2022/10-28/9882076.shtml"
+        }
+      ]
+    },
+    "scene": "a closed thread-bound blue book with blank cover beside a brush with red tassel and inkstone"
+  },
+  {
+    "id": "world-money-root-of-all-evil",
+    "category": "quote",
+    "belief": "「金钱是万恶之源。」——《圣经》",
+    "truth": "《圣经》原句说的是「贪财是万恶之根」，指向人对钱的贪恋。",
+    "detail": "出处是《提摩太前书》6 章 10 节。和合本写的是「贪财是万恶之根」，英文 World English Bible 写的是 \"the love of money is a root of all kinds of evil\"。\n\n希腊原文用的词是 φιλαργυρία（philargyria），意思就是「爱钱、贪财」。同一节接着说，有人因为贪恋钱财，用许多愁苦把自己刺透了。\n\n同一章后面（17–19 节）劝有钱的人行善、乐意与人分享。可见经文提醒的是心态，钱可以拿来做很多好事。",
+    "origin": "常听到的版本少了「贪」字，主角就从人心变成了钱。这个缩短版从什么时候开始流传，上面几份出处没有交代。",
+    "instead": "引用时说「贪财是万恶之根」。想想自己和钱的关系：是钱为我所用，还是我整天围着它转。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "《圣经》英王钦定本（KJV）——《提摩太前书》6:10（作 the root of all evil）",
+        "url": "https://www.biblegateway.com/passage/?search=1+Timothy+6%3A10&version=KJV"
+      },
+      {
+        "label": "《圣经》和合本 ——《提摩太前书》6:10",
+        "url": "https://www.biblegateway.com/passage/?search=%E6%8F%90%E6%91%A9%E5%A4%AA%E5%89%8D%E4%B9%A6+6%3A10&version=CUVMPS"
+      },
+      {
+        "label": "World English Bible —— 1 Timothy 6:10",
+        "url": "https://www.biblegateway.com/passage/?search=1+Timothy+6%3A10&version=WEB"
+      },
+      {
+        "label": "Bible Hub —— 1 Timothy 6:10 希腊原文逐字对照",
+        "url": "https://biblehub.com/text/1_timothy/6-10.htm"
+      },
+      {
+        "label": "Bible Hub —— Is money the root of all evil?（英文问答）",
+        "url": "https://biblehub.com/q/is_money_the_root_of_all_evil.htm"
+      },
+      {
+        "label": "World English Bible —— 1 Timothy 6:17–19",
+        "url": "https://www.biblegateway.com/passage/?search=1+Timothy+6%3A17-19&version=WEB"
+      }
+    ],
+    "en": {
+      "belief": "\"Money is the root of all evil.\" — the Bible",
+      "truth": "The verse says \"the love of money\": it speaks about the craving for money.",
+      "detail": "The source is 1 Timothy 6:10. The World English Bible reads: \"For the love of money is a root of all kinds of evil.\" The King James Version has \"the root of all evil\", and both begin with the love of money.\n\nThe Greek word is philargyria, love of money. The same verse goes on to say that some who coveted it pierced themselves through with many sorrows.\n\nLater in the chapter (verses 17–19), people who are rich are encouraged to do good and be willing to share. The warning concerns the heart, and money can do a great deal of good.",
+      "origin": "The popular version drops \"the love of\", so the leading role moves from the human heart to money itself. The sources here do not say when the shorter form began to circulate.",
+      "instead": "Quote it as \"the love of money is a root of all kinds of evil\". It is a good prompt to ask whether money is serving you or you are circling around it.",
+      "sources": [
+        {
+          "label": "King James Version — 1 Timothy 6:10 (\"the root of all evil\")",
+          "url": "https://www.biblegateway.com/passage/?search=1+Timothy+6%3A10&version=KJV"
+        },
+        {
+          "label": "Chinese Union Version — 1 Timothy 6:10",
+          "url": "https://www.biblegateway.com/passage/?search=%E6%8F%90%E6%91%A9%E5%A4%AA%E5%89%8D%E4%B9%A6+6%3A10&version=CUVMPS"
+        },
+        {
+          "label": "World English Bible — 1 Timothy 6:10",
+          "url": "https://www.biblegateway.com/passage/?search=1+Timothy+6%3A10&version=WEB"
+        },
+        {
+          "label": "Bible Hub — 1 Timothy 6:10, Greek interlinear",
+          "url": "https://biblehub.com/text/1_timothy/6-10.htm"
+        },
+        {
+          "label": "Bible Hub — Is money the root of all evil?",
+          "url": "https://biblehub.com/q/is_money_the_root_of_all_evil.htm"
+        },
+        {
+          "label": "World English Bible — 1 Timothy 6:17–19",
+          "url": "https://www.biblegateway.com/passage/?search=1+Timothy+6%3A17-19&version=WEB"
+        }
+      ]
+    },
+    "scene": "a small cloth pouch tied with red string beside a few plain blank round discs"
+  },
+  {
+    "id": "why-lightning-strikes-twice",
+    "category": "why",
+    "belief": "闪电不会两次劈中同一个地方。",
+    "truth": "闪电常常反复劈中同一个地方，高、尖、孤立的物体尤其容易。",
+    "detail": "美国国家气象局把这句话列为雷电误区：闪电经常反复击中同一处。纽约帝国大厦平均一年要被劈中 23 次。\n\n美国国家强风暴实验室解释，地面物体常会向上伸出一道微弱的放电通道，和云里下来的闪电接上头；越高的物体越容易伸出这道通道。地面的导电情况、地形也会让某些位置更「招雷」。\n\n所以一个地方挨过雷，下次照样可能再挨。",
+    "origin": "这也是一句英语习语。剑桥词典的解释是：坏事或稀奇事不大可能在同一个人身上发生两次。当作打气的比喻很好，当作躲雷的办法就靠不住了。",
+    "instead": "听到雷声，就赶快进结实的建筑或硬顶汽车里。刚被劈过的地方也一样要离开。",
+    "stakes": "risky",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国国家气象局（NWS）—— 雷电误区与事实",
+        "url": "https://www.weather.gov/safety/lightning-myths"
+      },
+      {
+        "label": "美国国家强风暴实验室（NOAA NSSL）—— 闪电常见问题",
+        "url": "https://www.nssl.noaa.gov/education/svrwx101/lightning/faq/"
+      },
+      {
+        "label": "剑桥词典 —— lightning never strikes twice",
+        "url": "https://dictionary.cambridge.org/dictionary/english/lightning-never-strikes-twice"
+      }
+    ],
+    "en": {
+      "belief": "Lightning never strikes the same place twice.",
+      "truth": "Lightning often hits the same place again and again, especially tall, pointed, isolated objects.",
+      "detail": "The US National Weather Service lists this saying as a lightning myth: lightning often strikes the same place repeatedly. The Empire State Building is hit an average of 23 times a year.\n\nThe National Severe Storms Laboratory explains that an object on the ground typically sends a faint channel upward to meet the flash coming down, and taller objects are more likely to do so. Ground conductivity and terrain can also make one spot more likely to be struck.\n\nSo a place that has been hit can certainly be hit again.",
+      "origin": "It is also an English idiom. The Cambridge Dictionary says it is used to show that something bad or unusual is unlikely to happen to the same person twice. It works as a pep talk and fails as a way to avoid lightning.",
+      "instead": "When you hear thunder, get into a substantial building or a hard-topped vehicle. A spot that was just struck is no shelter.",
+      "sources": [
+        {
+          "label": "US National Weather Service — Lightning Myths and Facts",
+          "url": "https://www.weather.gov/safety/lightning-myths"
+        },
+        {
+          "label": "NOAA National Severe Storms Laboratory — Lightning FAQ",
+          "url": "https://www.nssl.noaa.gov/education/svrwx101/lightning/faq/"
+        },
+        {
+          "label": "Cambridge Dictionary — lightning never strikes twice",
+          "url": "https://dictionary.cambridge.org/dictionary/english/lightning-never-strikes-twice"
+        }
+      ]
+    },
+    "scene": "a slender metal lightning rod floating under a small grey cloud with one small red bolt"
+  }
+]

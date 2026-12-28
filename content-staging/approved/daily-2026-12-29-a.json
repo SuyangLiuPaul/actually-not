@@ -1,0 +1,159 @@
+[
+  {
+    "id": "origin-greek-statues-pure-white",
+    "category": "origin",
+    "belief": "古希腊罗马的雕像本来就是洁白的大理石，素白就是古人的审美",
+    "truth": "很多古代大理石雕像原本上过颜色，有的还贴了金；千百年过去，颜料大多消失了。",
+    "detail": "研究者在不少古代雕像上找到过残留的颜料。即使颜料已经看不见，紫外光也能照出「颜料的影子」：不同的颜料让石头表面风化得不一样，常常可以看出原来的花纹。\n\n考古学家文岑茨·布林克曼（Vinzenz Brinkmann）等人据此做出彩色复原像，衣服上有图案，头发有颜色。《哈佛杂志》2007 年介绍这批复原像时，引用了哈佛大学艺术博物馆古代艺术策展人的话：如今一般认为，希腊大理石雕像几乎都上过色。\n\n复原也有分寸：颜色的种类有科学依据，但深浅、质感和一部分细节只能推测，看复原像时可以把它当作「尽力接近的版本」。",
+    "origin": "法兰克福利比格豪斯雕塑馆指出，古代文献里有大量雕像上色的记载，这件事在意大利文艺复兴时期被压了下去，19 世纪重新被想起，20 世纪又淡出视野。《哈佛杂志》也提到，素白被当作理想，是文艺复兴以后的事。",
+    "instead": "在博物馆看到白色的古代雕像，可以多问一句：它当年是什么颜色？再找找衣褶和头发上有没有残留的色痕。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "《哈佛杂志》2007 —— Dazzlers（古代彩绘雕塑展报道）",
+        "url": "https://www.harvardmagazine.com/2007/11/dazzlers-html"
+      },
+      {
+        "label": "利比格豪斯雕塑馆（法兰克福）—— Gods in Color 展览介绍",
+        "url": "https://www.liebieghaus.de/en/exhibitions/gods-color"
+      }
+    ],
+    "en": {
+      "belief": "Ancient Greek and Roman statues were meant to be pure white marble; plain white was the classical taste",
+      "truth": "Many ancient marble statues were originally painted, some of them gilded, and most of the colour has since disappeared.",
+      "detail": "Traces of paint survive on many ancient works. Even where no pigment is visible, ultraviolet light can bring out 'paint ghosts': different paints left the stone weathered differently, which often reveals the old patterns.\n\nThe archaeologist Vinzenz Brinkmann and colleagues used such evidence to make colour reconstructions, with patterned clothes and coloured hair. When Harvard Magazine covered them in 2007, a curator of ancient art at the Harvard University Art Museums said it is now assumed that almost all Greek marble sculpture was painted.\n\nThe reconstructions have limits. The colorants can be identified scientifically, but finish, shading and some details are informed guesses, so treat each one as a best approximation.",
+      "origin": "The Liebieghaus sculpture museum in Frankfurt notes that ancient writers amply describe painted statues, that this fact was suppressed during the Italian Renaissance, recalled in the nineteenth century and faded from view again in the twentieth. Harvard Magazine likewise says plain white was not treated as the ideal until the Renaissance.",
+      "instead": "Next time you meet a white ancient statue in a museum, ask what colour it used to be, and look for traces in the folds of the clothing and in the hair.",
+      "sources": [
+        {
+          "label": "Harvard Magazine, 2007 — Dazzlers (on the Gods in Color exhibition)",
+          "url": "https://www.harvardmagazine.com/2007/11/dazzlers-html"
+        },
+        {
+          "label": "Liebieghaus Skulpturensammlung, Frankfurt — Gods in Color",
+          "url": "https://www.liebieghaus.de/en/exhibitions/gods-color"
+        }
+      ]
+    },
+    "scene": "a small carved marble column capital with faded blue paint beside a red-tipped paintbrush"
+  },
+  {
+    "id": "film-ninja-black-outfit",
+    "category": "film",
+    "belief": "电影里的忍者出任务，一定是一身黑衣、蒙着脸",
+    "truth": "全身黑装的忍者形象主要来自江户时代的戏剧；真实的忍者讲究不显眼，穿当时常见的颜色，或者扮成普通人。",
+    "detail": "忍者最要紧的是别让人认出来。日本国立国会图书馆的专题介绍说，忍者原本并没有那种特征鲜明的黑装束：一身「我就是忍者」的打扮反而惹眼。\n\n那他们穿什么？忍术书《正忍记》列出的是茶色、柿色、黑色、紺色，都是当时很普通、不起眼的颜色。黑色也在其中，只是并非唯一的选择。\n\n三重大学从 2012 年开始研究忍者。据介绍这项研究的文章，忍者平时多是农民打扮，搜集情报时还会扮成旅行艺人或僧人。",
+    "origin": "舞台上没法像小说那样用文字注明「此人是忍者」，黑装束让观众一眼认出角色。国会图书馆认为它是从歌舞伎、净琉璃等戏剧传开的，后来又进入小说和绘本。三重大学广报介绍该校研究时说，黑装束配手里剑的忍者形象从 18 世纪中叶的戏剧中产生、定型。",
+    "instead": "把黑衣蒙面当作忍者的「戏服」就好。想象真实的忍者时，不妨想成一个混在人群里、你看过就忘的普通人。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "日本国立国会图书馆「本の万華鏡」第 33 回 —— 忍者",
+        "url": "https://www.ndl.go.jp/kaleido/entry/33/3.html"
+      },
+      {
+        "label": "三重大学广报 X46 —— 特集：忍者形象从何而来（吉丸雄哉）",
+        "url": "https://www.mie-u.ac.jp/about/pr/item/X46_5-6.pdf"
+      },
+      {
+        "label": "PRESIDENT Online —— 三重大学忍者研究（摘自五十嵐杏南《世界のヘンな研究》）",
+        "url": "https://president.jp/articles/-/65904"
+      },
+      {
+        "label": "nippon.com —— 忍者专题文章",
+        "url": "https://www.nippon.com/ja/articles/-/910"
+      }
+    ],
+    "en": {
+      "belief": "In the movies, a ninja on a mission is always dressed head to toe in black with a masked face",
+      "truth": "The all-black ninja look comes largely from Edo-period theatre; real ninja aimed to go unnoticed, wearing ordinary colours or passing as ordinary people.",
+      "detail": "A ninja's first job was to avoid being recognised. A feature by Japan's National Diet Library says ninja originally had no such distinctive black costume: an outfit that announced 'I am a ninja' would only draw attention.\n\nSo what did they wear? The ninja manual Shoninki lists brown, persimmon, black and dark blue, all common, unremarkable colours at the time. Black is on the list, as one option among several.\n\nMie University began studying ninja in 2012. According to an account of that research, they usually dressed as farmers, and when gathering information they might pose as travelling entertainers or monks.",
+      "origin": "A stage play cannot label a character 'this man is a ninja' the way a novel can, so the black costume told the audience at a glance. The National Diet Library believes it spread from kabuki and puppet theatre into fiction and picture books. A Mie University publication on its research says the image of the black-clad, shuriken-throwing ninja arose from mid-eighteenth-century theatre and took hold from there.",
+      "instead": "Think of the black outfit and mask as the ninja's stage costume. To picture a real one, imagine someone in a crowd whom you would forget as soon as you had seen them.",
+      "sources": [
+        {
+          "label": "National Diet Library of Japan, Kaleidoscope of Books no. 33 — ninja (in Japanese)",
+          "url": "https://www.ndl.go.jp/kaleido/entry/33/3.html"
+        },
+        {
+          "label": "Mie University magazine X46 — how the fictional ninja image arose (in Japanese)",
+          "url": "https://www.mie-u.ac.jp/about/pr/item/X46_5-6.pdf"
+        },
+        {
+          "label": "PRESIDENT Online — on Mie University's ninja research (in Japanese)",
+          "url": "https://president.jp/articles/-/65904"
+        },
+        {
+          "label": "nippon.com — feature on ninja (in Japanese)",
+          "url": "https://www.nippon.com/ja/articles/-/910"
+        }
+      ]
+    },
+    "scene": "folded indigo and brown cotton clothes beside woven straw sandals with one red cord"
+  },
+  {
+    "id": "film-piranha-instant-skeleton",
+    "category": "film",
+    "belief": "电影里人一掉进有食人鱼的河，鱼群就扑上来，转眼就把人啃光",
+    "truth": "食人鱼多数时候胆子不大，吃鱼、虫和植物，也捡食腐物；成群游动很大程度上是为了自保。",
+    "detail": "英国圣安德鲁斯大学的安妮·马古兰（Anne Magurran）和合作者研究亚马孙的红腹食人鱼。他们发现，鱼群越小，鱼越紧张；面对模拟的鸬鹚袭击，8 条一群比 2 条一群更快平静下来。研究者的结论是：结群有寻找掩护的作用。凯门鳄、淡水豚和大型鱼类都会捕食它们。\n\n食性上，马古兰介绍说它们其实是杂食的食腐者，主要吃鱼、植物和昆虫。\n\n也要说清楚：食人鱼牙齿很锋利，被咬得最多的是从鱼钩上取鱼的渔民。胆小归胆小，下水仍要听当地人的提醒。",
+    "origin": "一个有名的推手是美国前总统西奥多·罗斯福。1913 年他到南美考察，1914 年出版的《穿越巴西荒野》里称食人鱼是世界上最凶猛的鱼，说受伤的动物一旦见血会被鱼群围攻；同一段也写到，牛下水通常并不会受到骚扰。前一半传得特别远。克利夫兰水族馆等处后来还讲过一个版本：当地人为了让贵客开眼界，事先在河里放了没喂过的食人鱼，再把一头牛扔进水里。",
+    "instead": "看到银幕上沸腾的河水，可以想起那场「事先饿过鱼」的表演。真实的食人鱼，更像一群抱团壮胆、时刻提防天敌的鱼。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Queiroz & Magurran, Biology Letters 2005 —— 红腹食人鱼的结群行为",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17148153/"
+      },
+      {
+        "label": "NBC News（路透社）2007 —— 食人鱼其实胆小",
+        "url": "https://www.nbcnews.com/id/wbna19569845"
+      },
+      {
+        "label": "大克利夫兰水族馆 —— 一位总统如何传开了食人鱼神话",
+        "url": "https://www.greaterclevelandaquarium.com/how-a-president-propagated-a-piranha-myth/"
+      },
+      {
+        "label": "西奥多·罗斯福《穿越巴西荒野》1914（古登堡计划全文）",
+        "url": "https://www.gutenberg.org/cache/epub/11746/pg11746.txt"
+      },
+      {
+        "label": "Scientific American 博客，Amy Deacon —— 食人鱼的真实行为",
+        "url": "https://www.scientificamerican.com/blog/not-bad-science/disproving-hollywood-stereotypes-the-bare-bones-of-piranha-behaviour/"
+      }
+    ],
+    "en": {
+      "belief": "In the movies, anyone who falls into a piranha river is swarmed and eaten up in moments",
+      "truth": "Piranhas are mostly rather timid: they eat fish, insects and plants, scavenge too, and group together largely for safety.",
+      "detail": "Anne Magurran of the University of St Andrews and colleagues studied red-bellied piranhas in the Amazon. Fish in small shoals showed more signs of stress, and after a mock cormorant attack, piranhas in groups of eight calmed down faster than those in pairs. The researchers concluded that shoaling serves to provide cover. Caiman, river dolphins and large fish all prey on piranhas.\n\nAs for diet, Magurran describes them as omnivorous scavengers that mostly eat fish, plants and insects.\n\nThey do have very sharp teeth, and the people most often bitten are fishermen taking them off the hook. Local advice about swimming still matters.",
+      "origin": "One famous push came from the former US president Theodore Roosevelt, who travelled in South America in 1913. His 1914 book Through the Brazilian Wilderness called the piranha the most ferocious fish in the world and said the shoal would attack a wounded animal once there was blood, though the same passage notes that cattle entering the water are commonly left alone. The first half travelled much further. Later tellings, including one from the Greater Cleveland Aquarium, add that locals wanted to impress their guest, stocked a stretch of river with unfed piranhas and then threw a cow in.",
+      "instead": "When the river boils on screen, remember the show with the hungry fish. A real piranha shoal is more like a group sticking together and watching out for predators.",
+      "sources": [
+        {
+          "label": "Queiroz & Magurran, Biology Letters 2005 — Safety in numbers? Shoaling behaviour of the Amazonian red-bellied piranha",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17148153/"
+        },
+        {
+          "label": "NBC News (Reuters) 2007 — Piranhas' secret is out: They're wimps!",
+          "url": "https://www.nbcnews.com/id/wbna19569845"
+        },
+        {
+          "label": "Greater Cleveland Aquarium — How a president propagated a piranha myth",
+          "url": "https://www.greaterclevelandaquarium.com/how-a-president-propagated-a-piranha-myth/"
+        },
+        {
+          "label": "Theodore Roosevelt, Through the Brazilian Wilderness, 1914 (Project Gutenberg)",
+          "url": "https://www.gutenberg.org/cache/epub/11746/pg11746.txt"
+        },
+        {
+          "label": "Scientific American blog, Amy Deacon — The bare bones of piranha behaviour",
+          "url": "https://www.scientificamerican.com/blog/not-bad-science/disproving-hollywood-stereotypes-the-bare-bones-of-piranha-behaviour/"
+        }
+      ]
+    },
+    "scene": "a small friendly-looking silver piranha beside two green water leaves and one red berry"
+  }
+]

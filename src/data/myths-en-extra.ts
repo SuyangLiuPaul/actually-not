@@ -2537,6 +2537,252 @@ export const MYTHS_EN_EXTRA: Record<string, MythText> = {
       }
     ]
   },
+  "origin-greek-statues-pure-white": {
+    "belief": "Ancient Greek and Roman statues were meant to be pure white marble; plain white was the classical taste",
+    "truth": "Many ancient marble statues were originally painted, some of them gilded, and most of the colour has since disappeared.",
+    "detail": "Traces of paint survive on many ancient works. Even where no pigment is visible, ultraviolet light can bring out 'paint ghosts': different paints left the stone weathered differently, which often reveals the old patterns.\n\nThe archaeologist Vinzenz Brinkmann and colleagues used such evidence to make colour reconstructions, with patterned clothes and coloured hair. When Harvard Magazine covered them in 2007, a curator of ancient art at the Harvard University Art Museums said it is now assumed that almost all Greek marble sculpture was painted.\n\nThe reconstructions have limits. The colorants can be identified scientifically, but finish, shading and some details are informed guesses, so treat each one as a best approximation.",
+    "origin": "The Liebieghaus sculpture museum in Frankfurt notes that ancient writers amply describe painted statues, that this fact was suppressed during the Italian Renaissance, recalled in the nineteenth century and faded from view again in the twentieth. Harvard Magazine likewise says plain white was not treated as the ideal until the Renaissance.",
+    "instead": "Next time you meet a white ancient statue in a museum, ask what colour it used to be, and look for traces in the folds of the clothing and in the hair.",
+    "sources": [
+      {
+        "label": "Harvard Magazine, 2007 — Dazzlers (on the Gods in Color exhibition)",
+        "url": "https://www.harvardmagazine.com/2007/11/dazzlers-html"
+      },
+      {
+        "label": "Liebieghaus Skulpturensammlung, Frankfurt — Gods in Color",
+        "url": "https://www.liebieghaus.de/en/exhibitions/gods-color"
+      }
+    ]
+  },
+  "film-ninja-black-outfit": {
+    "belief": "In the movies, a ninja on a mission is always dressed head to toe in black with a masked face",
+    "truth": "The all-black ninja look comes largely from Edo-period theatre; real ninja aimed to go unnoticed, wearing ordinary colours or passing as ordinary people.",
+    "detail": "A ninja's first job was to avoid being recognised. A feature by Japan's National Diet Library says ninja originally had no such distinctive black costume: an outfit that announced 'I am a ninja' would only draw attention.\n\nSo what did they wear? The ninja manual Shoninki lists brown, persimmon, black and dark blue, all common, unremarkable colours at the time. Black is on the list, as one option among several.\n\nMie University began studying ninja in 2012. According to an account of that research, they usually dressed as farmers, and when gathering information they might pose as travelling entertainers or monks.",
+    "origin": "A stage play cannot label a character 'this man is a ninja' the way a novel can, so the black costume told the audience at a glance. The National Diet Library believes it spread from kabuki and puppet theatre into fiction and picture books. A Mie University publication on its research says the image of the black-clad, shuriken-throwing ninja arose from mid-eighteenth-century theatre and took hold from there.",
+    "instead": "Think of the black outfit and mask as the ninja's stage costume. To picture a real one, imagine someone in a crowd whom you would forget as soon as you had seen them.",
+    "sources": [
+      {
+        "label": "National Diet Library of Japan, Kaleidoscope of Books no. 33 — ninja (in Japanese)",
+        "url": "https://www.ndl.go.jp/kaleido/entry/33/3.html"
+      },
+      {
+        "label": "Mie University magazine X46 — how the fictional ninja image arose (in Japanese)",
+        "url": "https://www.mie-u.ac.jp/about/pr/item/X46_5-6.pdf"
+      },
+      {
+        "label": "PRESIDENT Online — on Mie University's ninja research (in Japanese)",
+        "url": "https://president.jp/articles/-/65904"
+      },
+      {
+        "label": "nippon.com — feature on ninja (in Japanese)",
+        "url": "https://www.nippon.com/ja/articles/-/910"
+      }
+    ]
+  },
+  "film-piranha-instant-skeleton": {
+    "belief": "In the movies, anyone who falls into a piranha river is swarmed and eaten up in moments",
+    "truth": "Piranhas are mostly rather timid: they eat fish, insects and plants, scavenge too, and group together largely for safety.",
+    "detail": "Anne Magurran of the University of St Andrews and colleagues studied red-bellied piranhas in the Amazon. Fish in small shoals showed more signs of stress, and after a mock cormorant attack, piranhas in groups of eight calmed down faster than those in pairs. The researchers concluded that shoaling serves to provide cover. Caiman, river dolphins and large fish all prey on piranhas.\n\nAs for diet, Magurran describes them as omnivorous scavengers that mostly eat fish, plants and insects.\n\nThey do have very sharp teeth, and the people most often bitten are fishermen taking them off the hook. Local advice about swimming still matters.",
+    "origin": "One famous push came from the former US president Theodore Roosevelt, who travelled in South America in 1913. His 1914 book Through the Brazilian Wilderness called the piranha the most ferocious fish in the world and said the shoal would attack a wounded animal once there was blood, though the same passage notes that cattle entering the water are commonly left alone. The first half travelled much further. Later tellings, including one from the Greater Cleveland Aquarium, add that locals wanted to impress their guest, stocked a stretch of river with unfed piranhas and then threw a cow in.",
+    "instead": "When the river boils on screen, remember the show with the hungry fish. A real piranha shoal is more like a group sticking together and watching out for predators.",
+    "sources": [
+      {
+        "label": "Queiroz & Magurran, Biology Letters 2005 — Safety in numbers? Shoaling behaviour of the Amazonian red-bellied piranha",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17148153/"
+      },
+      {
+        "label": "NBC News (Reuters) 2007 — Piranhas' secret is out: They're wimps!",
+        "url": "https://www.nbcnews.com/id/wbna19569845"
+      },
+      {
+        "label": "Greater Cleveland Aquarium — How a president propagated a piranha myth",
+        "url": "https://www.greaterclevelandaquarium.com/how-a-president-propagated-a-piranha-myth/"
+      },
+      {
+        "label": "Theodore Roosevelt, Through the Brazilian Wilderness, 1914 (Project Gutenberg)",
+        "url": "https://www.gutenberg.org/cache/epub/11746/pg11746.txt"
+      },
+      {
+        "label": "Scientific American blog, Amy Deacon — The bare bones of piranha behaviour",
+        "url": "https://www.scientificamerican.com/blog/not-bad-science/disproving-hollywood-stereotypes-the-bare-bones-of-piranha-behaviour/"
+      }
+    ]
+  },
+  "zh-mencius-shiren-not-siren": {
+    "belief": "\"Heaven, about to place a great task on si ren (斯人)…\" — the line as many Chinese speakers recite Mencius",
+    "truth": "The text of Mencius reads shi ren (是人), \"this person\".",
+    "detail": "In Mencius, Gaozi II, the line reads 故天将降大任于是人也: when Heaven is about to place a great task on this person, it first tests their resolve and works their body hard. Here 是 (shi) means \"this\".\n\nIn 2022 this single character became a national talking point, as many people remembered reciting 斯人 (si ren). The school Chinese editors at People's Education Press replied that their textbooks had printed 是人 in every series since the piece was first included in 1961. The scholar Zhang Limin, working from a 1982 study guide, infers that the junior-high textbook in use in 1981 did print 斯人. The two accounts differ; the text of Mencius itself is clear.\n\n斯 also means \"this\", so both versions carry the same sense. Even the Ming scholar He Mengchun wrote 斯人 when quoting the line, so it is an easy one to remember that way. When quoting the original, use 是人.",
+    "origin": "The 斯人 version has travelled widely. Writing in China Reading Weekly, the scholar Zhang Limin noted that a 1982 study guide for junior high used it in a chapter title, and that it also appears in works by Cai Yuanpei, Zou Taofen and Ji Xianlin.",
+    "instead": "Quote it as 故天将降大任于是人也. The lines that follow are as encouraging as ever.",
+    "sources": [
+      {
+        "label": "Chinese Wikisource — Mencius, Gaozi II (original text)",
+        "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E5%91%8A%E5%AD%90%E4%B8%8B"
+      },
+      {
+        "label": "China Writers Net (from China Reading Weekly), Zhang Limin 2022 — on how 'si ren' arose",
+        "url": "https://www.chinawriter.com.cn/n1/2022/1110/c442005-32563078.html"
+      },
+      {
+        "label": "China News Service 2022 — why so many people misremember the line",
+        "url": "https://www.chinanews.com.cn/cul/2022/10-28/9882076.shtml"
+      }
+    ]
+  },
+  "world-money-root-of-all-evil": {
+    "belief": "\"Money is the root of all evil.\" — the Bible",
+    "truth": "The verse says \"the love of money\": it speaks about the craving for money.",
+    "detail": "The source is 1 Timothy 6:10. The World English Bible reads: \"For the love of money is a root of all kinds of evil.\" The King James Version has \"the root of all evil\", and both begin with the love of money.\n\nThe Greek word is philargyria, love of money. The same verse goes on to say that some who coveted it pierced themselves through with many sorrows.\n\nLater in the chapter (verses 17–19), people who are rich are encouraged to do good and be willing to share. The warning concerns the heart, and money can do a great deal of good.",
+    "origin": "The popular version drops \"the love of\", so the leading role moves from the human heart to money itself. The sources here do not say when the shorter form began to circulate.",
+    "instead": "Quote it as \"the love of money is a root of all kinds of evil\". It is a good prompt to ask whether money is serving you or you are circling around it.",
+    "sources": [
+      {
+        "label": "King James Version — 1 Timothy 6:10 (\"the root of all evil\")",
+        "url": "https://www.biblegateway.com/passage/?search=1+Timothy+6%3A10&version=KJV"
+      },
+      {
+        "label": "Chinese Union Version — 1 Timothy 6:10",
+        "url": "https://www.biblegateway.com/passage/?search=%E6%8F%90%E6%91%A9%E5%A4%AA%E5%89%8D%E4%B9%A6+6%3A10&version=CUVMPS"
+      },
+      {
+        "label": "World English Bible — 1 Timothy 6:10",
+        "url": "https://www.biblegateway.com/passage/?search=1+Timothy+6%3A10&version=WEB"
+      },
+      {
+        "label": "Bible Hub — 1 Timothy 6:10, Greek interlinear",
+        "url": "https://biblehub.com/text/1_timothy/6-10.htm"
+      },
+      {
+        "label": "Bible Hub — Is money the root of all evil?",
+        "url": "https://biblehub.com/q/is_money_the_root_of_all_evil.htm"
+      },
+      {
+        "label": "World English Bible — 1 Timothy 6:17–19",
+        "url": "https://www.biblegateway.com/passage/?search=1+Timothy+6%3A17-19&version=WEB"
+      }
+    ]
+  },
+  "why-lightning-strikes-twice": {
+    "belief": "Lightning never strikes the same place twice.",
+    "truth": "Lightning often hits the same place again and again, especially tall, pointed, isolated objects.",
+    "detail": "The US National Weather Service lists this saying as a lightning myth: lightning often strikes the same place repeatedly. The Empire State Building is hit an average of 23 times a year.\n\nThe National Severe Storms Laboratory explains that an object on the ground typically sends a faint channel upward to meet the flash coming down, and taller objects are more likely to do so. Ground conductivity and terrain can also make one spot more likely to be struck.\n\nSo a place that has been hit can certainly be hit again.",
+    "origin": "It is also an English idiom. The Cambridge Dictionary says it is used to show that something bad or unusual is unlikely to happen to the same person twice. It works as a pep talk and fails as a way to avoid lightning.",
+    "instead": "When you hear thunder, get into a substantial building or a hard-topped vehicle. A spot that was just struck is no shelter.",
+    "sources": [
+      {
+        "label": "US National Weather Service — Lightning Myths and Facts",
+        "url": "https://www.weather.gov/safety/lightning-myths"
+      },
+      {
+        "label": "NOAA National Severe Storms Laboratory — Lightning FAQ",
+        "url": "https://www.nssl.noaa.gov/education/svrwx101/lightning/faq/"
+      },
+      {
+        "label": "Cambridge Dictionary — lightning never strikes twice",
+        "url": "https://dictionary.cambridge.org/dictionary/english/lightning-never-strikes-twice"
+      }
+    ]
+  },
+  "window-sun-vitamin-d": {
+    "belief": "Sitting in the sun behind a window tops up your vitamin D",
+    "truth": "Your skin needs ultraviolet B (UVB) to make vitamin D, and ordinary window glass blocks most of it, so sunning yourself indoors usually does not help.",
+    "detail": "The part of sunlight that lets skin make vitamin D is short-wave ultraviolet B (UVB). In a 1995 review, the vitamin D researcher Michael Holick noted that window glass absorbs UVB, so sun coming through it produces no vitamin D3. Tufts University's nutrition newsletter likewise says typical car, home and office windows block most UVB. Health New Zealand is just as clear: sunlight through glass does not work, because the glass blocks the UVB you need.\n\nA sunny windowsill still feels bright and warm because visible light and heat get into the room. Feeling warm and making vitamin D are two separate things.",
+    "origin": "Sunlight through glass can be seen and felt, so it seems natural to assume all its benefits come through too.",
+    "instead": "For vitamin D from the sun, step outside. Cancer Council Australia advises that when the UV Index is 3 or above, most people keep adequate levels with a few minutes outdoors on most days of the week, and that sun protection is also recommended at those levels. If you are worried about being low, ask a doctor whether a blood test or supplement makes sense.",
+    "sources": [
+      {
+        "label": "Holick, Am J Clin Nutr 1995 — Environmental factors that influence the cutaneous production of vitamin D",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7879731/"
+      },
+      {
+        "label": "Tufts Health & Nutrition Letter — Does sun through a window make vitamin D?",
+        "url": "https://www.nutritionletter.tufts.edu/gi-health/q-if-you-sit-in-front-of-a-window-with-sunlight-coming-through-will-your-body-produce-vitamin-d-or-do-you-have-to-be-outdoors-with-direct-sunlight/"
+      },
+      {
+        "label": "Health New Zealand — Your daily vitamin D",
+        "url": "https://www.healthnz.govt.nz/health-topics/keeping-healthy/eating-well/your-daily-vitamin-d"
+      },
+      {
+        "label": "Cancer Council Australia — Vitamin D and sun safety",
+        "url": "https://www.cancer.org.au/cancer-information/causes-and-prevention/sun-safety/vitamin-d"
+      }
+    ]
+  },
+  "older-adults-strength-training": {
+    "belief": "Once you're older, strength training is best skipped, and you won't gain anything from it anyway",
+    "truth": "Older people who do strength training do get stronger, including study participants over 80.",
+    "detail": "A 2009 Cochrane review pooled 121 randomised controlled trials with about 6,700 older people. Progressive resistance training clearly improved muscle strength, and also helped everyday actions such as walking speed and getting up from a chair.\n\nA 2020 meta-analysis looked only at people aged 75 and over and found gains in both strength and muscle size. Among those aged 80 and over, strength rose too. The included studies reported very few adverse events from training.\n\nOne caution: many trials did not record adverse events thoroughly. Joint soreness and muscle aches were among those reported, and people with long-term conditions or injuries need a tailored approach.",
+    "origin": "Worry about falls or a strained back, plus the sense that fading strength is simply part of age, leads many families to tell older relatives to take it easy.",
+    "instead": "The UK's NHS advises people aged 65 and over to do activities that improve strength, balance and flexibility on at least 2 days a week, such as carrying shopping, using resistance bands, bodyweight exercises or tai chi. Start light and build up slowly. If you have heart disease, joint problems or have had a fall, check with a doctor or physiotherapist first.",
+    "sources": [
+      {
+        "label": "Liu & Latham, Cochrane 2009 — Progressive resistance strength training for improving physical function in older adults",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19588334/"
+      },
+      {
+        "label": "Grgic et al., Sports Medicine 2020 — Resistance training and muscle size and strength in very elderly adults",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32740889/"
+      },
+      {
+        "label": "NHS — Physical activity guidelines for older adults",
+        "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/"
+      }
+    ]
+  },
+  "head-heat-loss-winter": {
+    "belief": "Your head is the body's main heat leak and loses far more than other parts exposed to the same cold",
+    "truth": "The head is only about 7% of your skin surface, and even dunking the whole head in cold water raised total heat loss by only about a tenth.",
+    "detail": "Researchers at the University of Manitoba had 8 healthy men sit in 17°C water, comparing head out with the whole head submerged. The head is about 7% of body surface, and submerging it raised total heat loss by about 10 to 11%, roughly in line with its size.\n\nNote that these tests used 17°C water and did not measure winter air directly.\n\nThe same experiments also found that the body's core cooled noticeably faster with the head under cold water, so protecting your head in cold water matters.\n\nA physiologist writing for the University of Wollongong also concluded that covering your head keeps you about as warm as covering most other parts of the body. These experiments were small and involved adult men, so read them as a general guide.",
+    "origin": "The idea is often traced to a US Army field manual, which said an uncovered head could account for more than 40% of heat loss. In winter, when the rest of you is wrapped up, putting on a hat makes a noticeable difference, which helps the idea feel right.",
+    "instead": "A hat still helps. Any exposed skin is worth covering, so bring gloves, socks and a scarf too. The experiments here involved adults, so for babies follow the advice of your child health nurse or doctor.",
+    "sources": [
+      {
+        "label": "Pretorius et al., J Appl Physiol 2006 — Thermal effects of whole head submersion in cold water",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16614357/"
+      },
+      {
+        "label": "Pretorius et al., Aviat Space Environ Med 2008 — Shivering heat production and core cooling during head-in and head-out immersion",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18500046/"
+      },
+      {
+        "label": "Nigel Taylor, The Conversation 2013 — Monday's medical myth: you lose most heat through your head",
+        "url": "https://theconversation.com/mondays-medical-myth-you-lose-most-heat-through-your-head-10834"
+      },
+      {
+        "label": "BBC Science Focus 2025 — The great cold head myth",
+        "url": "https://www.sciencefocus.com/science/the-great-cold-head-myth-where-you-really-lose-your-body-heat-from"
+      }
+    ]
+  },
+  "houseplants-remove-formaldehyde": {
+    "belief": "A few pothos or spider plants will soak up the formaldehyde in your home",
+    "truth": "At real-life ventilation rates, a few pot plants remove pollutants far too slowly to matter, so tackle formaldehyde by controlling its sources and airing the place out.",
+    "detail": "The idea that pot plants clean the air comes largely from sealed-chamber tests: a volatile organic compound is put into a small box, and its level falls over hours or days. A real home is constantly exchanging air with outdoors, which is a very different situation.\n\nIn a review released in 2019, researchers at Drexel University converted 196 results from 12 studies into the measure used for air cleaners. To match the natural air exchange of a typical building, you would need 10 to 1,000 plants per square metre of floor. The US Environmental Protection Agency also says there is no evidence that a reasonable number of houseplants removes significant amounts of pollutants in homes and offices.\n\nThose figures cover volatile organic compounds in general. A 2023 review focused on formaldehyde also notes that how well plants work outside the laboratory, in real rooms with people in them, is still in question.\n\nThis is about ordinary pot plants. Fan-driven plant filters that push air through the root zone are a different kind of device and need to be judged separately.",
+    "origin": "In 1989 NASA, looking for ways to clean the air on space stations, reported from sealed-chamber tests that plants could remove some harmful chemicals. The finding was then carried straight into living rooms.",
+    "instead": "After renovating or buying new furniture, focus on sources and ventilation: choose low-emission materials, open windows or run ventilation, and keep rooms from getting hot and humid. Keep your plants because you enjoy them. If you are concerned about levels, have the air tested by a qualified service.",
+    "sources": [
+      {
+        "label": "Cummings & Waring, J Expo Sci Environ Epidemiol 2020 — Potted plants do not improve indoor air quality",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31695112/"
+      },
+      {
+        "label": "Khalifa et al., Int J Phytoremediation 2023 — Phytoremediation of indoor formaldehyde by plants and plant material",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35771032/"
+      },
+      {
+        "label": "Drexel University 2019 — Actually, potted plants don't improve air quality",
+        "url": "https://drexel.edu/news/archive/2019/November/potted-plants-do-not-improve-air-quality"
+      },
+      {
+        "label": "US EPA — Improving indoor air quality",
+        "url": "https://www.epa.gov/indoor-air-quality-iaq/improving-indoor-air-quality"
+      },
+      {
+        "label": "US EPA — Formaldehyde and indoor air quality",
+        "url": "https://www.epa.gov/indoor-air-quality-iaq/what-should-i-know-about-formaldehyde-and-indoor-air-quality"
+      }
+    ]
+  },
   "film-silencer": {
     "belief": "Put a silencer on a gun and all you hear is a soft 'pfft' — nobody nearby can hear a thing",
     "truth": "A suppressor makes a gunshot quieter, not quiet; the shooter's ears are still in a range that can damage hearing.",
