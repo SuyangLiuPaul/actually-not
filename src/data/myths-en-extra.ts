@@ -1539,6 +1539,27 @@ export const MYTHS_EN_EXTRA: Record<string, MythText> = {
       }
     ]
   },
+  "raw-chicken-washing": {
+    "belief": "You should rinse raw chicken before cooking to get it clean",
+    "truth": "Raw chicken doesn't need washing. Rinsing can splash germs around; thorough cooking is what kills them.",
+    "detail": "Raw chicken can carry Campylobacter, Salmonella and other germs. The US Centers for Disease Control and Prevention puts it plainly: it is ready to cook and doesn't need to be washed first. The UK Food Standards Agency warns that washing can splash Campylobacter onto hands, work surfaces, clothing and cooking equipment, and that only a small number of these bacteria can make someone ill.\n\nCleaning the sink afterwards doesn't always finish the job. The CDC cites a US Department of Agriculture study in which 1 in 7 people who cleaned their sink after washing chicken still had germs in it. A 2008 experiment by the Dutch public health institute (RIVM) also found that ordinary home-style washing of hands and chopping boards generally did not stop Campylobacter moving from raw chicken into a salad.\n\nHeat does the real work. Cooking kills these bacteria; a rinse under the tap does not.",
+    "origin": "Washing things before cooking is a deeply ingrained kitchen habit. The liquid on the surface of meat looks unappealing, and a rinse feels reassuring. The bacteria are invisible, and so is where the splashes carry them.",
+    "instead": "Take the chicken from the pack straight to the pan or tray. Wash hands, knives and boards with hot soapy water and keep raw and ready-to-eat food apart. Cook until no pink remains at the thickest part and the juices run clear, or to 74°C at the centre if you have a food thermometer. If you still choose to rinse it, run the water gently, then clean and sanitise the sink and surrounds at once.",
+    "sources": [
+      {
+        "label": "US CDC — Chicken and Food Poisoning",
+        "url": "https://www.cdc.gov/food-safety/foods/chicken.html"
+      },
+      {
+        "label": "UK Food Standards Agency — Campylobacter",
+        "url": "https://www.gov.uk/government/publications/campylobacter/campylobacter"
+      },
+      {
+        "label": "de Jong et al., Journal of Applied Microbiology 2008 — cross-contamination in the kitchen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18341559/"
+      }
+    ]
+  },
   "handwashing-hot-water": {
     "belief": "You need hot water to wash the germs off your hands",
     "truth": "Cold and warm water remove the same number of germs. Soap, rubbing and rinsing do the job.",
@@ -1882,6 +1903,23 @@ export const MYTHS_EN_EXTRA: Record<string, MythText> = {
       }
     ]
   },
+  "film-gladiator-thumbs-down": {
+    "belief": "In the Roman arena, thumbs down from the crowd meant the fallen gladiator should die",
+    "truth": "The sources don't say which way the thumb went. The familiar down-for-death, up-for-mercy version owes a lot to a 19th-century painting.",
+    "detail": "The Latin phrase that survives, pollice verso, only means 'with a turned thumb'. It doesn't say which way or how. Thumb up, thumb down, sideways and tucked into the fist have all been proposed.\n\nOne reading is that it was the other way round from what we picture: a thumb pressed onto the closed fist meant mercy, and a raised thumb meant death. The classicist Anthony Corbeill argues this, and an 1880 Latin dictionary defines the words the same way, but the question is still open. Pliny the Elder also records a saying that bids people turn their thumbs down to show approval. The poet Martial also mentions crowds waving handkerchiefs or shouting to ask for mercy.",
+    "origin": "In 1872 the French painter Jean-Léon Gérôme painted Pollice Verso, usually called Thumbs Down, with Vestal Virgins in the stands pointing their thumbs downwards. The picture spread widely and fixed the gesture in people's minds. It later inspired the 2000 film Gladiator, in which the emperor spares the hero with a thumbs up.",
+    "instead": "Treat the thumbs in films as a modern visual shorthand. If you're explaining Rome to someone, 'they signalled with the thumb, and the exact gesture is still debated' is accurate.",
+    "sources": [
+      {
+        "label": "James Grout, Encyclopaedia Romana (University of Chicago site) — The Gladiator and the Thumb",
+        "url": "https://penelope.uchicago.edu/~grout/encyclopaedia_romana/gladiators/polliceverso.html"
+      },
+      {
+        "label": "Wikipedia — Pollice verso",
+        "url": "https://en.wikipedia.org/wiki/Pollice_verso"
+      }
+    ]
+  },
   "why-moths-circle-lights": {
     "belief": "Moths fly into flames because they love light and head straight for it",
     "truth": "Filming shows that insects near a lamp mostly turn their backs to it, which sends them circling and unable to get away.",
@@ -1921,6 +1959,27 @@ export const MYTHS_EN_EXTRA: Record<string, MythText> = {
       {
         "label": "Wikipedia — Chameleon",
         "url": "https://en.wikipedia.org/wiki/Chameleon"
+      }
+    ]
+  },
+  "origin-salary-salt-soldiers": {
+    "belief": "Roman soldiers were paid in salt, and that is where the word 'salary' comes from.",
+    "truth": "No ancient text says the Roman army paid its soldiers in salt. 'Salary' is related to the Latin word for salt, and how the two came to be linked is still unsettled.",
+    "detail": "Half of it holds up. 'Salary' comes from the Latin salarium, a regular payment of money, and that word is related to sal, salt.\n\nThe passage usually offered as proof is in Book 31 of Pliny the Elder's Natural History. He says salt plays a part in public office and military service, and that the word salarium comes from it. That is all he says about pay, with nothing about soldiers being handed salt, or about money meant for buying it.\n\n'Salt money' is a guess made by later dictionary writers. The phrase they had in mind, salarium argentum, does not turn up in any ancient text. The guess is reasonable but unproven, and payment in actual salt goes further still.",
+    "origin": "The classicist Peter Gainsford has traced the trail: Latin dictionaries of the 18th and 19th centuries, trying to explain the word, supposed that salarium first meant money given to soldiers to buy salt. His Google Books searches suggest that writers began saying soldiers were paid in salt around the 1860s, and the story grew more detailed from there.",
+    "instead": "Try: 'Salary comes from the Latin salarium, which has something to do with salt, though nobody knows exactly what.' Treat the salt wages as a popular story.",
+    "sources": [
+      {
+        "label": "Peter Gainsford (Kiwi Hellenist), 2017 — Salt and salary: were Roman soldiers paid in salt?",
+        "url": "https://kiwihellenist.blogspot.com/2017/01/salt-and-salary.html"
+      },
+      {
+        "label": "Pliny the Elder, Natural History 31.89 (Latin text, Wikisource)",
+        "url": "https://la.wikisource.org/wiki/Naturalis_Historia/Liber_XXXI"
+      },
+      {
+        "label": "Wiktionary — salary, etymology",
+        "url": "https://en.wiktionary.org/wiki/salary"
       }
     ]
   },

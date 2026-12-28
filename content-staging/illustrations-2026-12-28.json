@@ -1,5 +1,5 @@
 {
-  "source": "Gemini web (gemini.google.com), paul95 and Work profiles, 2026-12-28; approved by Paul the same day",
+  "source": "Gemini web (gemini.google.com), paul95 and Work profiles, 2026-12-28; approved by Paul the same day; the last three redrawn with ChatGPT (Chat mode), margins added before import",
   "style": "Style: flat minimalist editorial illustration, warm cream paper background (#f7f4ee), no ground or horizon or border, objects floating with a faint soft shadow, muted earthy palette with exactly ONE small red accent (#c13024), flat vector look, no text, no letters, no numbers, no people, no faces, no hands, no logos, objects centred with generous empty cream space above and below, wide landscape 16:9.",
   "scenes": {
     "origin-kangaroo-i-dont-understand": "a small grey kangaroo beside a brass spyglass with one red cord",
@@ -54,6 +54,9 @@
     "yawn-brain-oxygen": "a plump pillow floating beside a smooth blank oxygen cylinder, red valve",
     "zh-hegel-existence-is-reasonable": "a smooth grey stone floating beside a dry leaf, one red bud",
     "zh-tianxia-xingwang-gu-yanwu": "an old thread-bound book with completely blank pages floating beside a small red seal stone",
-    "zh-zhaopu-half-analects": "a thread-bound old book resting half out of a wooden box"
+    "zh-zhaopu-half-analects": "a thread-bound old book resting half out of a wooden box",
+    "origin-salary-salt-soldiers": "a cloth pouch of coarse salt beside an ancient Roman legionary helmet, red drawstring",
+    "film-gladiator-thumbs-down": "an empty Roman gladiator murmillo helmet with one small red feather",
+    "raw-chicken-washing": "a pale uncooked chicken drumstick beside a chrome tap, water droplets and a tiny red chilli"
   }
 }

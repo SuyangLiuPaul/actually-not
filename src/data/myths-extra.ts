@@ -1893,6 +1893,31 @@ export const MYTHS_EXTRA: Myth[] = [
     ]
   },
   {
+    "id": "raw-chicken-washing",
+    "category": "eat",
+    "belief": "生鸡肉下锅前要先洗一洗才干净",
+    "truth": "生鸡肉不用洗。水一冲，细菌会跟着水花溅开；把肉彻底煮熟才能杀死它们。",
+    "detail": "生鸡肉上可能带有弯曲菌、沙门氏菌等致病菌。美国疾控中心的说法很直接：生鸡肉可以直接下锅，不需要先洗。英国食品标准局提醒，清洗生鸡肉会把弯曲菌溅到手上、台面、衣服和厨具上，而这种菌只要很少的数量就能让人生病。\n\n洗完把水槽擦一遍，也未必就干净了。美国疾控中心引用美国农业部的一项研究：洗过鸡肉又清洁了水槽的人里，每 7 个就有 1 个水槽里仍然有细菌。荷兰国家公共卫生与环境研究所 2008 年的实验也发现，家常的洗手、洗砧板方式一般挡不住弯曲菌从生鸡肉转移到沙拉里。\n\n真正起作用的是加热。高温能把这些细菌杀死，清水做不到。",
+    "origin": "洗菜、淘米、洗肉，是很多家庭下锅前的习惯动作。肉表面的血水和黏液看着不清爽，冲一冲感觉放心，可细菌用肉眼看不见，水冲过之后去了哪里也看不见。",
+    "instead": "生鸡肉从包装里拿出来直接下锅。碰过生肉的手、刀和砧板用热水加清洁剂洗干净，生熟分开。鸡肉要热透：最厚处切开没有粉红色、肉汁清亮；有食物温度计的话，中心达到 74°C。实在想洗，就把水开小、减少飞溅，洗完马上清洁并消毒水槽和周围。",
+    "stakes": "risky",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国疾控中心 (CDC) —— 鸡肉与食物中毒",
+        "url": "https://www.cdc.gov/food-safety/foods/chicken.html"
+      },
+      {
+        "label": "英国食品标准局 (FSA) —— Campylobacter",
+        "url": "https://www.gov.uk/government/publications/campylobacter/campylobacter"
+      },
+      {
+        "label": "de Jong 等，Journal of Applied Microbiology 2008 —— 厨房里的交叉污染",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18341559/"
+      }
+    ]
+  },
+  {
     "id": "handwashing-hot-water",
     "category": "life",
     "belief": "洗手要用热水，才能把细菌洗掉",
@@ -2296,6 +2321,27 @@ export const MYTHS_EXTRA: Myth[] = [
     ]
   },
   {
+    "id": "film-gladiator-thumbs-down",
+    "category": "film",
+    "belief": "古罗马角斗场上，观众拇指朝下，就是要处死输掉的角斗士",
+    "truth": "古罗马人到底怎么比这个手势，史料没讲清楚；「朝下处死、朝上饶命」这套主要是被一幅 19 世纪油画带红的。",
+    "detail": "拉丁文里留下的说法是「pollice verso」，字面意思只是「转动拇指」，往哪边转、怎么转，并没有交代。后人从文献和文物里推测，拇指朝上、朝下、横放、握进拳头里，几种可能都有人提。\n\n一种解读是情况和今天的印象相反：拇指按在握拳的食指上表示饶命，竖起拇指才是要命。古典学者科贝尔持这种看法，1880 年的一部拉丁语词典也这样释义，但学界仍无定论。老普林尼还记过一句俗语：表示赞许时要「按下拇指」。古罗马诗人马提亚尔还提到过，观众为角斗士求情时会挥手帕或大声呼喊。",
+    "origin": "1872 年，法国画家热罗姆画了《Pollice Verso》（常译《拇指朝下》），画中观众席上的女祭司把拇指向下一指。画作广为流传，这个手势也跟着定型。2000 年的电影《角斗士》受这幅画启发，片中皇帝用拇指朝上表示饶命。",
+    "instead": "看到影视里的拇指手势，可以当作现代人通用的视觉语言。要向人介绍古罗马，说「他们用拇指表态，具体手势至今有争议」就够准确。",
+    "stakes": "harmless",
+    "confidence": "debated",
+    "sources": [
+      {
+        "label": "James Grout, Encyclopaedia Romana（芝加哥大学网站）—— The Gladiator and the Thumb",
+        "url": "https://penelope.uchicago.edu/~grout/encyclopaedia_romana/gladiators/polliceverso.html"
+      },
+      {
+        "label": "维基百科（英文）—— Pollice verso",
+        "url": "https://en.wikipedia.org/wiki/Pollice_verso"
+      }
+    ]
+  },
+  {
     "id": "why-moths-circle-lights",
     "category": "why",
     "belief": "飞蛾扑火，是因为它喜欢光，看见亮处就直冲过去",
@@ -2342,6 +2388,31 @@ export const MYTHS_EXTRA: Myth[] = [
       {
         "label": "维基百科（英文）—— Chameleon",
         "url": "https://en.wikipedia.org/wiki/Chameleon"
+      }
+    ]
+  },
+  {
+    "id": "origin-salary-salt-soldiers",
+    "category": "origin",
+    "belief": "古罗马士兵的军饷是用盐发的，英文 salary（薪水）就是这么来的",
+    "truth": "古代文献里找不到罗马军队用盐发饷的记载。salary 确实跟拉丁语的「盐」沾亲，两者怎么连上的，至今没有定论。",
+    "detail": "先说对的一半：英文 salary 来自拉丁语 salarium，意思是按期发给人的一笔钱；这个词又和「盐」（sal）有关。\n\n常被搬出来作证的是老普林尼《博物志》第 31 卷。他说盐也牵连到官职和军务，salarium 一词由此得名。关于薪水，他只交代了这一点，没有说士兵领到手的是盐，也没有说这笔钱是拿去买盐的。\n\n「买盐钱」是后来的词典编者给出的推测，拉丁文里设想中的 salarium argentum（盐银）这个说法，在古代文献中并没有出现过。推测可以成立，只是还缺证据；「直接发盐」就走得更远了。",
+    "origin": "古典学者 Peter Gainsford 梳理过这条线：18、19 世纪的拉丁语词典为了解释词源，推想 salarium 原本是给士兵买盐的钱；据他用 Google Books 做的检索，「士兵拿盐当工资」的讲法大约从 1860 年代开始见于书刊，之后越传越具体。",
+    "instead": "可以这样讲：「salary 来自拉丁语 salarium，和盐有关，具体缘由已经说不清了。」听到「罗马人发盐当工资」，当作一个流传很广的故事就好。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Peter Gainsford (Kiwi Hellenist), 2017 —— 罗马士兵领盐当工资吗",
+        "url": "https://kiwihellenist.blogspot.com/2017/01/salt-and-salary.html"
+      },
+      {
+        "label": "老普林尼《博物志》第 31 卷第 89 节（拉丁原文，维基文库）",
+        "url": "https://la.wikisource.org/wiki/Naturalis_Historia/Liber_XXXI"
+      },
+      {
+        "label": "Wiktionary —— salary 词源",
+        "url": "https://en.wiktionary.org/wiki/salary"
       }
     ]
   },

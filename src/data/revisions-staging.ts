@@ -288,6 +288,10 @@ export const STAGING_REVISIONS: Record<string, { added: string; updated: string 
     "added": "2026-12-28",
     "updated": "2026-12-28"
   },
+  "raw-chicken-washing": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
   "handwashing-hot-water": {
     "added": "2026-12-28",
     "updated": "2026-12-28"
@@ -348,11 +352,19 @@ export const STAGING_REVISIONS: Record<string, { added: string; updated: string 
     "added": "2026-12-28",
     "updated": "2026-12-28"
   },
+  "film-gladiator-thumbs-down": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
   "why-moths-circle-lights": {
     "added": "2026-12-28",
     "updated": "2026-12-28"
   },
   "why-chameleons-change-colour": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "origin-salary-salt-soldiers": {
     "added": "2026-12-28",
     "updated": "2026-12-28"
   },
