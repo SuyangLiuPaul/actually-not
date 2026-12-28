@@ -406,6 +406,8 @@ ChatGPT 的下载按钮存到 ~/Downloads 再导入的。** 旧的 104 条是 po
 按同样流程逐步换掉。`scripts/illu-svg/` 是手绘 SVG 兜底库（25 个图元），ChatGPT 额度用完时用。
 卡片和详情页都是横幅裁切（object-cover），主体要放在画面中间。
 
+**图源二：Gemini 网页版**（Paul 2026-12-28 同意，和 ChatGPT 轮着用）。哪边有额度用哪边；ChatGPT 的 Chat 模式和 Work 模式额度分开算。Work 账号的 Gemini 当天已无额度时，用 paul95 的 gemini.google.com：每张开新对话，发「Create an image. Style: …（风格词见 `content-staging/illustrations-2026-12-28.json`）Scene: …」，约 60 秒出图；点图右上角「More options」→「Download」，文件名 `~/Downloads/Gemini_Generated_Image*.jpeg`（1344×756），生成一张、下载一张、立刻 `illu-import.mjs`。paul95 一个时段约 18 张，界面会写重置时间。
+
 **OG 图**：左上角红字现在是板块名，页脚统一为「先别急着信 · 每条附出处 · actually-not.com」。
 <!-- END CONTENT_PIPELINE -->
 
