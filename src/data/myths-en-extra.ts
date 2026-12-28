@@ -1330,6 +1330,371 @@ export const MYTHS_EN_EXTRA: Record<string, MythText> = {
       }
     ]
   },
+  "film-tumbleweed-russian-immigrant": {
+    "belief": "The tumbleweeds bouncing through Westerns are old natives of the American West",
+    "truth": "The best-known tumbleweed comes from the Eurasian steppes and only reached the United States in the 1870s, mixed in with flax seed.",
+    "detail": "An empty street before a showdown, a howling wind, a ball of dry brush rolling past: tumbleweed is standard issue in a Western. The one most of us picture is Russian thistle (Salsola tragus), a plant native to the dry steppes of Eurasia. It is generally thought to have arrived in South Dakota around 1873 in flax seed brought by immigrants from Russia, with its own seeds mixed in.\n\nIt spread remarkably fast. A mature plant dries out, snaps off at the base and rolls with the wind, scattering seed as it goes, around 250,000 per plant. By 1900 it had reached California.\n\nSome famous Western towns are older than its arrival. Dodge City was founded in 1872, and Laramie and Cheyenne date from the 1860s, when there was no Russian thistle to roll down their streets.",
+    "origin": "Westerns needed an instant sign for desolation, and tumbleweed moves and is easy to recognise. Film after film used it until it stood for the West as firmly as a cowboy hat. By then it really was everywhere out there, so few people wondered whether it had come from somewhere else.",
+    "instead": "Next time you watch a Western, check what year the story is set. For a plant that truly belongs to the old West, cactus and sagebrush are safer picks. Tumbleweed is a later migrant.",
+    "sources": [
+      {
+        "label": "Natural History Museum, London, Emily Osterloff — Tumbleweeds: the fastest plant invasion in the USA's history",
+        "url": "https://www.nhm.ac.uk/discover/tumbleweeds-fastest-plant-invasion-in-usa-history.html"
+      },
+      {
+        "label": "University of Colorado Boulder, Arts and Sciences Magazine, 2018 — Tumbleweeds, despised icons of the West",
+        "url": "https://www.colorado.edu/asmagazine/2018/02/09/tumbleweeds-despised-icons-west"
+      },
+      {
+        "label": "TodayIFoundOut, 2023 — So What Actually is a Tumbleweed?",
+        "url": "https://www.todayifoundout.com/index.php/2023/03/so-what-actually-is-a-tumbleweed-anyway-and-how-did-it-become-associated-with-the-american-west/"
+      }
+    ]
+  },
+  "film-t-rex-motion-vision": {
+    "belief": "If you meet a T. rex, stay perfectly still and it can't see you",
+    "truth": "Reconstructions from fossil skulls point to very good eyesight in T. rex, and the fossils offer no support for the stand-still trick.",
+    "detail": "Jurassic Park has a classic scene: a T. rex closes in on a jeep in a downpour and the palaeontologist hisses at everyone not to move, because it cannot see them if they stay still.\n\nKent Stevens of the University of Oregon built head reconstructions based on fossils and mapped how much several theropods could see with both eyes at once, publishing in the Journal of Vertebrate Paleontology in 2006. Tyrannosaurus and its relatives in the study had binocular fields about 45 to 60 degrees wide, similar to modern birds of prey, and in tyrannosaurids the overlap grew broader than that of a modern hawk. A wider binocular field helps with judging distance and picking out things that are not moving. The most generous estimate of its visual sharpness is 13 times a human's.\n\nThese figures come from models and from living relatives, since nobody can give a live T. rex an eye test. Still, the evidence points to excellent sight, and the fossils offer no support for an animal that loses track of anything motionless.",
+    "origin": "The idea travelled the world with the 1993 film. The rain-soaked scene is so tense and memorable that many people have taken one line of dialogue for a fact about dinosaurs.",
+    "instead": "Enjoy it as a great piece of film-making. If you are curious what a dinosaur could see, look at how palaeontologists work it out from skulls and eye sockets.",
+    "sources": [
+      {
+        "label": "Stevens KA. Journal of Vertebrate Paleontology 2006;26(2):321–330 — Binocular vision in theropod dinosaurs"
+      },
+      {
+        "label": "Kent Stevens, University of Oregon — project page on theropod binocular vision",
+        "url": "https://ix.cs.uoregon.edu/~kent/paleontology/binocularVision/index.html"
+      },
+      {
+        "label": "JSTOR Daily — Five things you probably have wrong about the T. rex",
+        "url": "https://daily.jstor.org/five-things-you-probably-have-wrong-about-the-t-rex/"
+      },
+      {
+        "label": "TodayIFoundOut, 2014 — Is it true that a T-Rex couldn't see you if you didn't move?",
+        "url": "https://www.todayifoundout.com/index.php/2014/05/true-t-rex-couldnt-see-didnt-move/"
+      }
+    ]
+  },
+  "why-marathon-distance-42195": {
+    "belief": "A marathon is 42.195 km because that is how far the Greek messenger ran",
+    "truth": "The odd figure comes from the 1908 London Olympics course, which started at Windsor Castle and finished in front of the royal box.",
+    "detail": "In the legend, a Greek messenger runs from Marathon to Athens, announces the victory and collapses. The first modern Olympics in 1896 created a long-distance race in honour of that story, over about 40 km. The length then varied from one Games to the next, roughly between 40 and a little over 42 km.\n\nToday's figure was set at London in 1908. Organisers put the start on the East Lawn of Windsor Castle and the finish at White City stadium, directly in front of the royal box. The distance came to 26 miles 385 yards, which is 42.195 km. A widely told detail is that the start let the royal children watch from the nursery.\n\nThe finish of that race was high drama: the Italian leader, Dorando Pietri, fell several times, was helped across the line and was disqualified. Rematches over the following years kept the same distance, and in the 1920s it was formally adopted as the standard.",
+    "origin": "The race is called a marathon and it honours the messenger, so it seems natural that the length was measured from his run. Historians have doubts about parts of the legend itself.",
+    "instead": "If you finish a full marathon, you can tell it this way: the story comes from ancient Greece, and the extra 2.195 km can be blamed on London in 1908.",
+    "sources": [
+      {
+        "label": "World Athletics — Marathon discipline page",
+        "url": "https://www.worldathletics.org/en/disciplines/road-running/marathon"
+      },
+      {
+        "label": "IOC Olympic Studies Centre newsletter — the 1908 marathon programme",
+        "url": "https://oscnewsletter.olympics.com/article/34/hidden-treasures_lang=en.html"
+      },
+      {
+        "label": "AIMS, Hugh Jones, 2008 — Going the distance",
+        "url": "https://aims-worldrunning.org/articles/678.html"
+      }
+    ]
+  },
+  "why-camel-hump-fat": {
+    "belief": "A camel's hump is a water tank",
+    "truth": "The hump is made of fat. No water is stored in it.",
+    "detail": "London's Natural History Museum is clear: camels don't store water in their humps, which are made of fat. Where food and water are scarce, that reserve can be turned into energy.\n\nWhy pile it on the back? Fat spread all over a body acts like a blanket. By keeping most of it in the hump, a camel can shed heat more easily from the rest of its body, which suits a hot climate.\n\nIts tolerance for thirst comes from other tricks: thick urine, very dry droppings, little sweating and a body temperature that rises and falls with the day. It can cope with losing water equal to 30% of its body weight. When it does drink, it drinks a lot, fast, and the water goes into the digestive and circulatory systems to replace what was lost.",
+    "origin": "Humps are often linked with the camel's ability to go long periods without drinking, so a tank of water sounds logical. A science article by an associate professor of physics at West Texas A&M University suggests the huge amounts camels drink in one go may also have fed the idea.",
+    "instead": "Think of the hump as a packed lunch carried on board. Dromedaries have one and Bactrian camels have two.",
+    "sources": [
+      {
+        "label": "Natural History Museum, London — How do camels survive in deserts?",
+        "url": "https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html"
+      },
+      {
+        "label": "Christopher S. Baird, West Texas A&M University — How much water can a camel store in its hump?",
+        "url": "https://www.wtamu.edu/~cbaird/sq/2013/09/18/how-much-water-can-a-camel-store-in-its-hump/"
+      }
+    ]
+  },
+  "origin-kangaroo-i-dont-understand": {
+    "belief": "'Kangaroo' is what an Aboriginal man said when he meant 'I don't understand you'.",
+    "truth": "'Kangaroo' is the Guugu Yimidhirr name for a kind of large kangaroo. Cook's party wrote down the right word.",
+    "detail": "The popular version is vivid. In 1770 Captain Cook's party, ashore in north-east Australia, pointed at a hopping animal and asked a local man what it was called. He answered 'kangaroo', meaning 'I don't understand you', and the English took that for its name.\n\nCook's journal records that the local people called the animal Kangooroo or Kanguru. A linguist working in the region much later confirmed that gangurru in Guugu Yimidhirr means a large kind of kangaroo. A Macquarie Dictionary article likewise says it refers to the male of a large black or grey species, one of several kinds the language tells apart.",
+    "origin": "The doubt began around 1820. The navigator Phillip King collected words in the same area. His list agreed with Cook's except for the kangaroo, which he recorded as menuah, possibly minha, a general word for an edible animal. The mismatch set people wondering whether Cook had misheard, and the 'I don't understand' story had room to grow. Language research in the 1970s overturned it, yet it is still told.",
+    "instead": "Say: 'Kangaroo comes from gangurru in Guugu Yimidhirr, a language of north-east Australia.' It is worth remembering whose word it is.",
+    "sources": [
+      {
+        "label": "Macquarie Dictionary, 2019 — The origin of kangaroo: getting to the bottom of an Australian furphy",
+        "url": "https://www.macquariedictionary.com.au/the-origin-of-kangaroo-getting-to-the-bottom-of-an-australian-furphy/"
+      },
+      {
+        "label": "Captain Cook's Journal During His First Voyage Round the World (Project Gutenberg)",
+        "url": "https://www.gutenberg.org/cache/epub/8106/pg8106.txt"
+      },
+      {
+        "label": "Wikipedia — Kangaroo (terminology)",
+        "url": "https://en.wikipedia.org/wiki/Kangaroo"
+      }
+    ]
+  },
+  "why-porcupine-cannot-shoot-quills": {
+    "belief": "A frightened porcupine shoots its quills like arrows",
+    "truth": "Porcupines can't shoot their quills. The quills are loosely attached and come away when another animal touches them.",
+    "detail": "Quills are modified hairs made of keratin, the same material as our hair and fingernails. Muscles at the base of each one let the animal raise them when alarmed, so it suddenly looks much bigger. San Diego Zoo and the State University of New York's College of Environmental Science and Forestry agree: a porcupine can erect its quills, and it has no way to fire or throw them.\n\nThe clever part is how loosely they're attached. When another animal touches them, the quills stay behind in its skin, and New World porcupines also lash out with their quill-covered tails. Like other hair, quills are shed naturally, and a good shake can send a few loose ones flying, though not with any deadly force.",
+    "origin": "The idea is very old. In his Natural History, the Roman writer Pliny the Elder said a porcupine could send its spines flying by drawing its skin tight, striking the mouths of hounds that closed in and reaching those further off. The New York college suggests one likely source: when the tail hits something hard such as a rock, quills can break free and fly through the air.",
+    "instead": "Think of the quills as armour that comes away on contact: the other animal has to get close for it to work. If you see a porcupine raise its quills, it's asking for space, so stay back and watch quietly.",
+    "sources": [
+      {
+        "label": "San Diego Zoo Wildlife Alliance — Porcupine",
+        "url": "https://animals.sandiegozoo.org/animals/porcupine"
+      },
+      {
+        "label": "SUNY College of Environmental Science and Forestry — Porcupine",
+        "url": "https://www.esf.edu/aec/adks/mammals/porcupine.php"
+      },
+      {
+        "label": "Pliny the Elder, Natural History 8.125 (Rackham et al. translation, Wikisource)",
+        "url": "https://en.wikisource.org/wiki/Natural_History_(Rackham,_Jones,_%26_Eichholz)/Book_8"
+      }
+    ]
+  },
+  "why-ostrich-head-in-sand": {
+    "belief": "When an ostrich is in danger it buries its head in the sand and thinks it's safe",
+    "truth": "Ostriches don't dodge danger by burying their heads. They run, or they lie down with head and neck flat on the ground.",
+    "detail": "With long, powerful legs, the ostrich is among the fastest animals on two feet and can top 70 km/h. When it needs to hide, it drops down and stretches its head and neck along the ground, so from a distance it looks like a mound of earth. Heat haze over its hot, dry habitat adds to the effect, and with head and neck pressed to the ground, the head can seem to have gone under.\n\nAnother sight is easy to misread. An ostrich nest is a shallow pit scraped in the ground, and the parents lower their heads into it to turn the eggs. The Smithsonian's National Zoo says this behaviour may account for the myth. Ostriches also swallow sand and pebbles to help grind their food, another head-down moment.",
+    "origin": "The Roman writer Pliny the Elder wrote that ostriches thrust their head and neck into a bush and imagine their whole body is hidden. His version has a bush, while the one most people know today has sand; the idea is thought to have likely begun with him. The misconception also gave us the term \"ostrich effect\", for avoiding unwelcome information.",
+    "instead": "The saying still works as a metaphor. When you're talking about the real bird, picture it keeping low and still, or sprinting away.",
+    "sources": [
+      {
+        "label": "Smithsonian's National Zoo — Ostrich",
+        "url": "https://nationalzoo.si.edu/animals/ostrich"
+      },
+      {
+        "label": "Wikipedia — Common ostrich",
+        "url": "https://en.wikipedia.org/wiki/Common_ostrich"
+      },
+      {
+        "label": "Pliny the Elder, Natural History 10.1 (Bostock and Riley translation, Perseus)",
+        "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0137%3Abook%3D10%3Achapter%3D1"
+      }
+    ]
+  },
+  "film-hollywood-frog-ribbit": {
+    "belief": "The frogs you hear in a film's night scene are the ones that live where the story is set",
+    "truth": "Not necessarily. That 'ribbit' belongs to a few chorus frogs from North America's west coast, and Hollywood has dubbed it onto night scenes set all over the world.",
+    "detail": "Frogs around the world make a huge range of sounds. The call that English writes as 'ribbit' belongs to the Pacific chorus frog of North America's west coast and its close relatives. California Herps, a site on western reptiles and amphibians, says one of the Baja California treefrog's calls is a two-part one, often described as \"rib-it\", and that the frog's call has been widely used as night-time background sound in Hollywood films, including ones set far outside its range. Two close relatives sound identical.\n\nSo the frog turns up in odd places. A reader's letter in High Country News gives an example: in O Brother, Where Art Thou? (2000), a leopard frog in Mississippi goes 'ribbit'.",
+    "origin": "The reason is practical: these frogs are common around Hollywood, so sound recordists could capture them close to home. A University of Puget Sound museum page notes that because so many films were made there, this became what many people think of as the typical frog call. According to the same letter, Stanford professor George Myers was writing about how the film industry had spread the call as early as 1951.",
+    "instead": "Try it as a film-night game: if a story set in Africa, Asia or the American South has 'ribbit' in the background, a West Coast chorus frog may well be making a guest appearance. To meet your own local frogs, listen near water after dark.",
+    "sources": [
+      {
+        "label": "California Herps — Sounds of the Baja California Treefrog",
+        "url": "https://www.californiaherps.com/frogs/pages/p.hypochondriaca.sounds.html"
+      },
+      {
+        "label": "Puget Sound Museum of Natural History — Pacific Treefrog",
+        "url": "https://www.pugetsound.edu/puget-sound-museum-natural-history/exhibits/terrestrial-panel/pacific-treefrog"
+      },
+      {
+        "label": "High Country News, letter from Richard G. Zwiefel, 2011 — The “ribbit” heard ’round the world",
+        "url": "https://www.hcn.org/issues/43-7/the-ribbit-heard-round-the-world/"
+      },
+      {
+        "label": "KQED — Michael Ellis, Hollywood Frogs",
+        "url": "https://www.kqed.org/perspectives/201601135544/hollywood-frogs"
+      }
+    ]
+  },
+  "origin-nylon-new-york-london": {
+    "belief": "The word “nylon” joins New York (NY) and London (LON)",
+    "truth": "DuPont, an American company, developed the fibre with no London organisation involved, and reworked the name in-house from hundreds of candidates.",
+    "detail": "Nylon came out of DuPont's laboratories in the United States. Writing in the Journal of Chemical Education in 2005, William B. Jensen noted that there were more than 350 candidate names and that company managers and executives made the choice. “New York plus London” is one of the meanings outsiders later read into it.\n\nOne account from inside DuPont traces the steps. According to Ernest Gladding, who managed the Nylon Division in 1941, the name began as Nuron, which is “no run” spelled backwards. It sat too close to existing trademarks, so it became Nilon, and the i was then swapped for a y to settle the pronunciation.\n\nThere is a second version of the details: in 1940 a DuPont employee explained that the letters “nyl” were arbitrary and that “on” was borrowed from the endings of cotton and rayon. Neither version involves New York or London.",
+    "origin": "Nylon reached the public around the time of the 1939 New York World's Fair. Jensen records that some visitors thought it was named after the fair's Trylon tower, while others read it as New York and London. The second reading fits the letters and uses two famous cities, so it has stuck.",
+    "instead": "Try: “Nylon is a name DuPont made up. The word has no particular meaning, though the idea of ‘no run’ was in the mix while they were choosing it.”",
+    "sources": [
+      {
+        "label": "William B. Jensen, J. Chem. Educ. 82 (2005) 676 — The origin of the name “nylon”",
+        "url": "https://homepages.uc.edu/~jensenwb/reprints/112.%20Nylon.pdf"
+      },
+      {
+        "label": "Science History Institute, Distillations — Nylon: A Revolution in Textiles",
+        "url": "https://www.sciencehistory.org/stories/magazine/nylon-a-revolution-in-textiles/"
+      },
+      {
+        "label": "Wikipedia — Nylon (etymology section)",
+        "url": "https://en.wikipedia.org/wiki/Nylon"
+      }
+    ]
+  },
+  "nuts-do-not-mean-weight-gain": {
+    "belief": "Nuts are fatty and full of kilojoules, so eating them will make you put on weight",
+    "truth": "Pooled studies show no weight gain from eating nuts. They are energy-dense, so a modest serve swapped for other snacks works best.",
+    "detail": "A 2021 meta-analysis in Obesity Reviews combined 6 long-term cohort studies (about 570,000 people) with 86 randomised controlled trials (5,873 people). In the trials, body weight differed by about 0.09 kg between the nut groups and the comparison groups, which is effectively nothing. In the cohorts, people who ate nuts were slightly less likely to become overweight or obese. The certainty of evidence was rated high for the first finding and moderate for the second.\n\nThere are some likely reasons. Nut cell walls are tough, so part of the fat is never fully absorbed, and the protein and fibre are filling, so you may eat a little less later.\n\nTwo cautions apply. The findings apply to the amounts eaten in these studies. Nuts are energy-dense, and eating far more than that is a separate question. Some of the review's authors have also received funding or fees from nut industry bodies, which is worth bearing in mind.",
+    "origin": "Nuts are high in fat and energy-dense, and the figures on the nutrition label stand out, so it seems to follow that they must be fattening.",
+    "instead": "Have a small handful (about 30 g) of plain nuts a day in place of snacks such as chips or sweets, so your overall intake does not keep climbing. Go easy on salted, candied or fried varieties. This does not apply to anyone with a nut allergy.",
+    "sources": [
+      {
+        "label": "Nishi et al., Obesity Reviews 2021 — Are fatty nuts a weighty concern? A systematic review and meta-analysis",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34494363/"
+      },
+      {
+        "label": "Neale, Tan and Probst, University of Wollongong (republished from The Conversation) 2019 — Health check: will eating nuts make you gain weight?",
+        "url": "https://www.uow.edu.au/media/2019/health-check-will-eating-nuts-make-you-gain-weight.php"
+      },
+      {
+        "label": "Harvard Health Publishing 2020 — Eating nuts: a strategy for weight control?",
+        "url": "https://www.harvardhealth.org/staying-healthy/eating-nuts-a-strategy-for-weight-control"
+      }
+    ]
+  },
+  "raw-vegetables-not-always-better": {
+    "belief": "Raw vegetables are always more nutritious than cooked ones",
+    "truth": "It depends on the nutrient. Some are lost in cooking, while others become easier to absorb. A mix of raw and cooked works well.",
+    "detail": "Cooking does cost something. Vitamin C and some B vitamins dissolve in water, so long boiling in plenty of water can leave much of them in the pot.\n\nOther nutrients go the other way. Heat softens plant cells, which makes the beta-carotene in carrots and the lycopene in tomatoes easier for the body to use. In a small absorption study of 8 people, about 65% of the beta-carotene was absorbed from cooked, puréed carrot and about 41% from raw, chopped carrot (cooking and puréeing were combined there). An Italian experiment compared cooking methods for carrots, zucchini and broccoli, and found that boiling and steaming kept carotenoids better than frying, concluding that each vegetable has methods that suit it.\n\nA 2014 review of more than 100 papers concluded that cooking works both ways: heat breaks down some compounds, while softened tissue releases more of others, and the result depends on the method, the vegetable and the compound.\n\nNo single way of eating wins on everything. A nutrition expert at Tufts University puts it practically: eating your vegetables matters more than whether they are raw or cooked.",
+    "origin": "'Heat destroys nutrients' holds for things like vitamin C. Stretched to cover every nutrient, it becomes 'raw is always better'. Raw food diets have reinforced the impression.",
+    "instead": "To keep water-soluble vitamins, use little water and short times: steam, stir-fry, blanch or microwave. Carrots and tomatoes are great cooked, and a little oil helps you absorb fat-soluble nutrients. Keep enjoying raw the vegetables you like that way, washed well.",
+    "sources": [
+      {
+        "label": "Palermo, Pellegrini and Fogliano, J Sci Food Agric 2014 — The effect of cooking on the phytochemical content of vegetables (review)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24227349/"
+      },
+      {
+        "label": "Tufts Now, Tufts University 2024 — The benefits of raw versus cooked vegetables",
+        "url": "https://now.tufts.edu/2024/09/30/benefits-raw-versus-cooked-vegetables"
+      },
+      {
+        "label": "Miglio et al., J Agric Food Chem 2008 — Effects of different cooking methods on nutritional and physicochemical characteristics of selected vegetables",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18069785/"
+      },
+      {
+        "label": "Livny et al., Eur J Nutr 2003 — Beta-carotene bioavailability from differently processed carrot meals",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/14673607/"
+      }
+    ]
+  },
+  "base-tan-does-not-prevent-sunburn": {
+    "belief": "Get a base tan first and you won't burn so easily",
+    "truth": "A tan blocks very little UV, only about as much as SPF 3, and getting it already damages your skin.",
+    "detail": "Better Health Channel, run by the Victorian Government in Australia, says many people mistakenly believe a tan protects their skin against sunburn. In fact it offers only about the equivalent of SPF 3 (depending on skin type), and it will not protect your skin cells' DNA from later UV damage.\n\nCancer Council Australia's position page adds that tans produced by UVA give no photoprotection, and those produced by UVB give only minimal protection. Worse, a false sense of protection from a base tan encourages people to stay in the sun longer, which raises the risk of burning.\n\nThe tan itself is a sign of skin damage. Whether it comes from sunlight or a solarium, there is no such thing as a safe tan.",
+    "origin": "After a few outings the skin darkens and seems to cope with sun better, so it is easy to think a base coat gives protection.",
+    "instead": "When the UV index is 3 or higher, combine the lot: covering clothes, a broad-brimmed hat, sunglasses, shade, and a high-SPF, broad-spectrum, water-resistant sunscreen on exposed skin, reapplied on time. If you like the bronzed look, fake tan can colour your skin, but it gives little or no sun protection, so keep protecting it.",
+    "sources": [
+      {
+        "label": "Better Health Channel (Victorian Government) — Skin cancer and tanning",
+        "url": "https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/skin-cancer-tanning"
+      },
+      {
+        "label": "Cancer Council Australia — Tanning (position statement page)",
+        "url": "https://www.cancer.org.au/about-us/policy-and-advocacy/prevention/uv-radiation/related-resources/tanning"
+      }
+    ]
+  },
+  "film-pyramids-built-by-slaves": {
+    "belief": "Just like in the movies, the pyramids were built by crowds of slaves under the whip",
+    "truth": "The digs at Giza point to a different picture: builders who worked in teams and ate well, and who researchers say weren't slaves in today's sense.",
+    "detail": "Near the Giza pyramids, the archaeologist Mark Lehner uncovered the 'city' where the builders lived. Harvard Magazine reported in 2003 that the site held huge amounts of cattle bone, much of it from young males under two, a sign that many people there were eating prime beef. There were scores of bakeries too.\n\nInside the monuments, work gangs left graffiti with names such as 'Friends of Khufu' and 'Drunkards of Menkaure'. Many Egyptologists think the pyramids were built by a rotating labour force organised into teams.\n\nThe fuller picture matters. There were slaves in Egypt, and the work was hard: remains from a workers' cemetery show that pyramid building was hazardous. Lehner thinks almost everyone then owed labour to someone higher up, so people may not have had much choice. That is still a long way from the screen image of a slave horde.",
+    "origin": "The idea of slave builders is deeply rooted. Harvard Magazine notes that Hollywood helped popularise it, for instance in Cecil B. DeMille's The Ten Commandments, where captives labour in the scorching sun under the overseers' whips.",
+    "instead": "Treat those scenes as film drama. When talking about the real pyramids, you can say they were raised by organised work teams who had team names, places to sleep, bread and meat.",
+    "sources": [
+      {
+        "label": "Harvard Magazine, Jonathan Shaw 2003 — Who Built the Pyramids?",
+        "url": "https://www.harvardmagazine.com/2003/07/who-built-the-pyramids-html"
+      },
+      {
+        "label": "PBS NOVA — Who Built the Pyramids? (interview with Mark Lehner)",
+        "url": "https://www.pbs.org/wgbh/nova/article/who-built-the-pyramids/"
+      }
+    ]
+  },
+  "film-frankenstein-is-the-monster-name": {
+    "belief": "Frankenstein is the name of the big man-made monster",
+    "truth": "In the original novel, Frankenstein is Victor, the young man who makes it. The being he creates has no name.",
+    "detail": "Mary Shelley's Frankenstein appeared in 1818. Its Frankenstein is a young student of science. After bringing a being to life he calls it things like 'wretch' and 'monster', and never gives it a proper name.\n\nThe best-known screen version comes from Universal's 1931 film, with Boris Karloff. It doesn't name the creature either: the opening credits list it simply as 'The Monster', with a question mark in place of the actor's name, and Karloff is named in the closing credits.\n\nLanguage moves on, and some usage commentators say 'Frankenstein' for the monster is well established and fine. Knowing who's who in the novel just adds to the fun.",
+    "origin": "The name began drifting early: within ten years of the novel, people were using 'Frankenstein' for the creature. Films helped. In the 1935 sequel Bride of Frankenstein a narrator calls it that, and in Van Helsing (2004) the hero addresses it as 'Frankenstein' to its face.",
+    "instead": "For precision, say 'Frankenstein's monster' or 'the creature' and keep 'Frankenstein' for its maker. If a friend mixes them up, it's a nice excuse to talk about the book.",
+    "sources": [
+      {
+        "label": "Mary Shelley, Frankenstein, full text (Project Gutenberg)",
+        "url": "https://www.gutenberg.org/cache/epub/84/pg84.txt"
+      },
+      {
+        "label": "Wikipedia — Frankenstein's monster",
+        "url": "https://en.wikipedia.org/wiki/Frankenstein%27s_monster"
+      }
+    ]
+  },
+  "origin-potato-chips-angry-customer": {
+    "belief": "Potato chips were invented by a chef who sliced them paper-thin to spite a fussy customer",
+    "truth": "The story is set in 1853, but crisp, salted fried potato slices were already in a cookbook printed in London in 1817.",
+    "detail": "The 1817 edition of William Kitchiner's The Cook's Oracle has a recipe for potatoes fried in slices: peel them, cut them the thickness of a twopenny coin, dry and flour them, fry in lard until crisp, drain and add a little salt. An 1822 edition offers another cut, round and round in shavings, as you would peel a lemon.\n\nThe popular tale says that in 1853 a cook in Saratoga Springs, New York, George Crum (born George Speck), grew tired of a diner sending his potatoes back, sliced them extra thin, and the diner loved them. Historians point to problems: the Moons, who ran the lakeside restaurant in the story, didn't buy it until 1854.\n\nSpeck was a successful local cook, and 'Saratoga chips' did help make the snack famous.",
+    "origin": "The claim that Crum invented them appears in newspapers and local histories after his death. National advertising in the 1970s spread the story further, and the version with the railway tycoon Vanderbilt as the diner caught on around then.",
+    "instead": "Try it this way: people were already frying potato slices, and 'Saratoga chips' made them famous. Enjoy the spiteful-chef scene as a legend.",
+    "sources": [
+      {
+        "label": "William Kitchiner, The Cook's Oracle, London 1817, scan (Internet Archive)",
+        "url": "https://archive.org/details/b21533908"
+      },
+      {
+        "label": "The Cook's Oracle, Boston 1822, scan (Internet Archive)",
+        "url": "https://archive.org/details/cooksoraclecont04kitcgoog"
+      },
+      {
+        "label": "Wikipedia — Potato chip (History)",
+        "url": "https://en.wikipedia.org/wiki/Potato_chip"
+      },
+      {
+        "label": "Wikipedia — George Speck (Crum)",
+        "url": "https://en.wikipedia.org/wiki/George_Crum"
+      }
+    ]
+  },
+  "origin-adidas-all-day-i-dream": {
+    "belief": "adidas stands for 'All Day I Dream About Sports'",
+    "truth": "The name comes from the founder, Adi Dassler. The acronym was fitted to it afterwards.",
+    "detail": "Adi was the name Adolf Dassler went by. He and his brother Rudolf registered a shoe company, the Dassler Brothers Shoe Factory, in 1924.\n\nThe brothers later went separate ways. According to the company's own history, on 18 August 1949 Adi registered a new sports-shoe factory under the name 'Adolf Dassler adidas' and set to work with 47 employees in the small town of Herzogenaurach. The Adi and das in the name match Adi Dassler.\n\nRudolf started his own firm, the brand we now know as Puma.",
+    "origin": "'What it stands for' versions have circulated in English, and the sporty daydream is one of them. An expansion invented after the name already exists is called a backronym.",
+    "instead": "Remember it as a name made from a name: Adi + Das. Enjoy the English sentence as a catchy joke.",
+    "sources": [
+      {
+        "label": "adidas Group — History",
+        "url": "https://www.adidas-group.com/en/about/history"
+      },
+      {
+        "label": "Wikipedia — Adidas",
+        "url": "https://en.wikipedia.org/wiki/Adidas"
+      }
+    ]
+  },
+  "why-ocean-blue-not-sky-mirror": {
+    "belief": "The sea looks blue because it reflects the blue sky",
+    "truth": "The surface does mirror the sky, but the sea's blue comes mainly from the water itself, which soaks up the reddish light.",
+    "detail": "Sunlight is a mix of colours from red to violet. In water, the longer wavelengths are absorbed first, so reds and oranges fade and more blue is left. The US National Oceanic and Atmospheric Administration likens the ocean to a filter.\n\nThe Woods Hole Oceanographic Institution offers an easy test: go below the surface and the blue is still there, where the water isn't mirroring any sky.\n\nReflection plays a part too. From the shore the sea can look deep blue on a sunny day, grey in a storm and pink at sunrise or sunset. Sediment and algae can tint it green or red. Water in a glass looks clear because there's too little of it to show the faint blue.",
+    "origin": "From the shore, the sea often changes colour along with the sky, so it's natural to think of it as one big mirror. That explanation gets part of the surface story right.",
+    "instead": "You could tell a child: part of the story is the sky mirrored on the surface, and the bigger part is the water itself. Watch some diving footage and notice that it's still blue below the surface.",
+    "sources": [
+      {
+        "label": "NOAA National Ocean Service — Why is the ocean blue?",
+        "url": "https://oceanservice.noaa.gov/facts/oceanblue.html"
+      },
+      {
+        "label": "Woods Hole Oceanographic Institution — Why is the ocean blue?",
+        "url": "https://whoi.edu/ocean-learning-hub/ocean-facts/why-is-the-ocean-blue/"
+      },
+      {
+        "label": "Christopher S. Baird, West Texas A&M University — Science Questions with Surprising Answers, 2012",
+        "url": "https://wtamu.edu/~cbaird/sq/2012/12/20/what-is-it-about-the-ocean-that-makes-it-look-blue-when-it-reflects-the-sky"
+      }
+    ]
+  },
+  "world-gandhi-eye-for-eye-blind": {
+    "belief": "\"An eye for an eye makes the whole world blind.\" — Gandhi",
+    "truth": "Gandhi may have said something like it, but no reliable record of him saying or writing it has been found.",
+    "detail": "The quotation-research site Quote Investigator has traced the line. The Yale Book of Quotations notes that, according to a Gandhi institute for nonviolence, the Gandhi family believes it is his, yet no example of him using it has ever been discovered.\n\nThe earliest known link to Gandhi is in Louis Fischer's 1947 book Gandhi and Stalin. Fischer was explaining Gandhi's approach to conflict in his own words and didn't present the line as a quotation from him.\n\nA close relative turns up even earlier. In 1914 the Canadian politician George Perry Graham told parliament that if they went back to an eye for an eye and a tooth for a tooth, few members would not, figuratively speaking, be blind and toothless.",
+    "origin": "Quote Investigator suggests some readers may have misread Fischer and taken his explanation for Gandhi's own words. The 1982 film Gandhi then gave its hero a line with the same meaning, which helped the attribution travel.",
+    "instead": "Say it's 'often attributed to Gandhi', or quote it as Fischer's summary of Gandhi's thinking. Its plea to let go of revenge is still worth holding on to.",
+    "sources": [
+      {
+        "label": "Quote Investigator 2010 (format updated 2025) — An Eye for an Eye Will Make the Whole World Blind",
+        "url": "https://quoteinvestigator.com/2010/12/27/eye-for-eye-blind/"
+      }
+    ]
+  },
   "film-silencer": {
     "belief": "Put a silencer on a gun and all you hear is a soft 'pfft' — nobody nearby can hear a thing",
     "truth": "A suppressor makes a gunshot quieter, not quiet; the shooter's ears are still in a range that can damage hearing.",

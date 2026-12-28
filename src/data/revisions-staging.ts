@@ -248,6 +248,78 @@ export const STAGING_REVISIONS: Record<string, { added: string; updated: string 
     "added": "2026-12-21",
     "updated": "2026-12-21"
   },
+  "film-tumbleweed-russian-immigrant": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "film-t-rex-motion-vision": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "why-marathon-distance-42195": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "why-camel-hump-fat": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "origin-kangaroo-i-dont-understand": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "why-porcupine-cannot-shoot-quills": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "why-ostrich-head-in-sand": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "film-hollywood-frog-ribbit": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "origin-nylon-new-york-london": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "nuts-do-not-mean-weight-gain": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "raw-vegetables-not-always-better": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "base-tan-does-not-prevent-sunburn": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "film-pyramids-built-by-slaves": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "film-frankenstein-is-the-monster-name": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "origin-potato-chips-angry-customer": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "origin-adidas-all-day-i-dream": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "why-ocean-blue-not-sky-mirror": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "world-gandhi-eye-for-eye-blind": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
   "origin-kongming-lantern": {
     "added": "2026-10-11",
     "updated": "2026-10-11"

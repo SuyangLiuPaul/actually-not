@@ -1644,6 +1644,443 @@ export const MYTHS_EXTRA: Myth[] = [
     ]
   },
   {
+    "id": "film-tumbleweed-russian-immigrant",
+    "category": "film",
+    "belief": "西部片里满地打滚的风滚草，是美国西部土生土长的老住户",
+    "truth": "最常见的那种风滚草来自欧亚草原，1870 年代才混在亚麻籽里进了美国。",
+    "detail": "决斗前的空街、呼啸的风、一团滚过的枯草，风滚草几乎是西部片的标配。可我们脑子里那一团，多半是俄罗斯蓟（学名 Salsola tragus，属于苋科），原产于欧亚大陆的干旱草原。一般认为它在 1873 年前后随俄国移民带来的亚麻籽抵达南达科他州，种子里掺了它。\n\n它扩散得极快。长成以后整株干枯、从根部断开，被风推着走，一路撒种，一株能撒大约 25 万粒。到 1900 年，它已经滚到了加利福尼亚。\n\n西部的一些老城建镇比它来得早：道奇城 1872 年建镇，拉勒米、夏延在 1860 年代就有了，那时街上还没有俄罗斯蓟可滚。",
+    "origin": "拍西部片需要一个一眼就懂的「荒凉」符号，风滚草会动、好认，一部接一部地用下来，就和牛仔帽一样成了西部的象征。等观众记住它的时候，它在当地也确实到处都是了，于是很少有人想到它是外来的。",
+    "instead": "看西部片时可以留意故事发生在哪一年。想说「地道的美国西部植物」，仙人掌和蒿丛更稳妥；风滚草算是一位后来的移民。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "英国自然历史博物馆，Emily Osterloff —— 风滚草：美国史上最快的植物入侵之一",
+        "url": "https://www.nhm.ac.uk/discover/tumbleweeds-fastest-plant-invasion-in-usa-history.html"
+      },
+      {
+        "label": "科罗拉多大学博尔德分校文理学院杂志 2018 —— Tumbleweeds, despised icons of the West",
+        "url": "https://www.colorado.edu/asmagazine/2018/02/09/tumbleweeds-despised-icons-west"
+      },
+      {
+        "label": "TodayIFoundOut 2023 —— 风滚草到底是什么，怎么成了西部的象征",
+        "url": "https://www.todayifoundout.com/index.php/2023/03/so-what-actually-is-a-tumbleweed-anyway-and-how-did-it-become-associated-with-the-american-west/"
+      }
+    ]
+  },
+  {
+    "id": "film-t-rex-motion-vision",
+    "category": "film",
+    "belief": "碰上霸王龙只要一动不动，它就看不见你",
+    "truth": "按化石头骨复原推算，霸王龙视力很好，「不动就看不见」在化石上找不到依据。",
+    "detail": "《侏罗纪公园》里有个经典场面：暴雨中霸王龙逼近吉普车，古生物学家压低声音叫大家别动，说不动它就看不见。\n\n俄勒冈大学的 Kent Stevens 用按化石做的头部复原模型，测量了几种兽脚类恐龙两只眼睛能同时看到的范围，2006 年发表在《古脊椎动物学杂志》上。霸王龙等类群的双眼重叠视野宽约 45–60 度，和现代猛禽相近；到暴龙类这一支，甚至比现代的鹰还宽。双眼视野越宽，越容易判断距离、分辨静止的东西。研究对它视觉清晰度的最乐观估计，是人类的 13 倍。\n\n这些数字来自复原模型和现存近亲动物的推算，没有人能给活的霸王龙验光。不过现有证据都指向视力出色，「看不见不动的东西」在化石上找不到依据。",
+    "origin": "这个设定随 1993 年的电影传遍全球。那场雨夜戏太紧张、太好记，很多人从此把一句台词当成了恐龙知识。",
+    "instead": "把它当成一场精彩的电影设计就好。想知道恐龙能看见什么，可以留意古生物学家怎样从头骨和眼眶去推算。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Stevens KA. Journal of Vertebrate Paleontology 2006;26(2):321–330 —— Binocular vision in theropod dinosaurs"
+      },
+      {
+        "label": "俄勒冈大学 Kent Stevens 项目页 —— 兽脚类恐龙的双眼视觉",
+        "url": "https://ix.cs.uoregon.edu/~kent/paleontology/binocularVision/index.html"
+      },
+      {
+        "label": "JSTOR Daily —— 关于霸王龙你多半弄错的五件事",
+        "url": "https://daily.jstor.org/five-things-you-probably-have-wrong-about-the-t-rex/"
+      },
+      {
+        "label": "TodayIFoundOut 2014 —— 不动霸王龙就看不见你吗",
+        "url": "https://www.todayifoundout.com/index.php/2014/05/true-t-rex-couldnt-see-didnt-move/"
+      }
+    ]
+  },
+  {
+    "id": "why-marathon-distance-42195",
+    "category": "why",
+    "belief": "马拉松跑 42.195 公里，是因为当年报信的希腊士兵就跑了这么远",
+    "truth": "零头来自 1908 年伦敦奥运会的路线：起点在温莎城堡，终点在王室包厢前。",
+    "detail": "传说里，希腊士兵从马拉松跑回雅典报捷，说完就倒下了。1896 年第一届现代奥运会照着这个故事设了长跑，距离大约 40 公里。此后几届的长度各不相同，大致在 40 到 42 公里多一点之间。\n\n定下今天这个数字的是 1908 年伦敦奥运会。主办方把起点放在温莎城堡的东草坪，终点设在白城体育场的王室包厢正前方，全程是 26 英里 385 码，换算过来正好 42.195 公里。流传很广的一个细节是：起点这样安排，方便王室的孩子从育婴室窗口观看。\n\n那场比赛的结尾极富戏剧性，领先的意大利选手皮耶特里几次跌倒，被人扶过终点后取消了成绩。随后几年的复赛沿用了同一距离，到 1920 年代它被正式定为标准。",
+    "origin": "赛事名字叫「马拉松」，纪念的又是那位报信人，大家自然以为距离也是照他量的。其实连传说本身，历史学界也有疑问。",
+    "instead": "跑完全马可以这样讲：故事来自古希腊，多出来的 2.195 公里要算在 1908 年的伦敦头上。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "World Athletics —— 马拉松项目介绍",
+        "url": "https://www.worldathletics.org/en/disciplines/road-running/marathon"
+      },
+      {
+        "label": "国际奥委会奥林匹克研究中心通讯 —— 1908 年马拉松秩序册",
+        "url": "https://oscnewsletter.olympics.com/article/34/hidden-treasures_lang=en.html"
+      },
+      {
+        "label": "AIMS（国际马拉松和路跑协会），Hugh Jones 2008 —— Going the distance",
+        "url": "https://aims-worldrunning.org/articles/678.html"
+      }
+    ]
+  },
+  {
+    "id": "why-camel-hump-fat",
+    "category": "why",
+    "belief": "骆驼背上的驼峰是个水囊，里面存着水",
+    "truth": "驼峰里装的是脂肪，一滴水也没存。",
+    "detail": "英国自然历史博物馆说得很清楚：骆驼不在驼峰里储水，驼峰由脂肪组成。在食物和水都稀缺的地方，这份脂肪储备可以转化成能量，帮它撑过去。\n\n为什么脂肪要堆在背上？哺乳动物常把脂肪铺在身体各处，像裹了层毯子。骆驼把大部分脂肪集中到驼峰里，身体其他部位就更容易散热，适合炎热的环境。\n\n骆驼耐渴另有本事：尿很浓稠，粪便很干，很少出汗，体温还能随气温上下浮动。它能承受相当于体重三成的水分流失。喝起水来又快又多，喝下去的水进入消化和循环系统，用来补足身体缺掉的部分。",
+    "origin": "驼峰常让人联想到骆驼长时间不喝水的本领，于是「里面装着水」听上去顺理成章。西德州农工大学一位物理学副教授的科普文章推测，骆驼能在很短时间内喝下大量的水，这可能也是误会的来源。",
+    "instead": "看到驼峰，可以把它想成随身带的干粮袋。单峰驼一个袋子，双峰驼两个。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "英国自然历史博物馆 —— How do camels survive in deserts?",
+        "url": "https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html"
+      },
+      {
+        "label": "Christopher S. Baird（West Texas A&M University）—— How much water can a camel store in its hump?",
+        "url": "https://www.wtamu.edu/~cbaird/sq/2013/09/18/how-much-water-can-a-camel-store-in-its-hump/"
+      }
+    ]
+  },
+  {
+    "id": "origin-kangaroo-i-dont-understand",
+    "category": "origin",
+    "belief": "袋鼠的英文 kangaroo，在原住民语言里的意思是「我听不懂」",
+    "truth": "kangaroo 就是当地 Guugu Yimidhirr 语里一种大袋鼠的名字，库克一行记下来的词没有记错。",
+    "detail": "流传的版本很生动：1770 年库克船长的队伍在澳大利亚东北部靠岸，指着一只蹦跳的动物问当地人那叫什么，对方回答「kangaroo」，意思是「我听不懂你说什么」，英国人就当成了名字。\n\n库克的日记里写着，当地人把这种动物叫 Kangooroo 或 Kanguru。语言学家后来在当地做调查，确认 Guugu Yimidhirr 语里的 gangurru 指一种体型大的袋鼠。《麦考瑞词典》的文章也说，这个词指某一类黑色或灰色大袋鼠的雄性，当地语言对不同的袋鼠分得很细。",
+    "origin": "疑问起于 1820 年前后。航海家菲利普·金到同一地区记录词汇，别的词都和库克的记录对得上，唯独袋鼠他记到的是另一个词 menuah，可能是泛指「能吃的动物」的 minha。两份记录对不上，人们就开始猜库克当年是不是听岔了，「我听不懂」的故事由此有了生长的空间。这个说法到 1970 年代被语言研究推翻，至今仍在流传。",
+    "instead": "讲词源时可以说：「kangaroo 来自澳大利亚东北部 Guugu Yimidhirr 语的 gangurru。」也值得记住这个词的主人：当地的原住民和他们的语言。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "《麦考瑞词典》博客 2019 —— kangaroo 词源辨误",
+        "url": "https://www.macquariedictionary.com.au/the-origin-of-kangaroo-getting-to-the-bottom-of-an-australian-furphy/"
+      },
+      {
+        "label": "《库克船长第一次环球航行日记》（古登堡计划全文）",
+        "url": "https://www.gutenberg.org/cache/epub/8106/pg8106.txt"
+      },
+      {
+        "label": "Wikipedia —— Kangaroo（词源一节）",
+        "url": "https://en.wikipedia.org/wiki/Kangaroo"
+      }
+    ]
+  },
+  {
+    "id": "why-porcupine-cannot-shoot-quills",
+    "category": "why",
+    "belief": "豪猪遇到危险，会把身上的刺像箭一样射出去",
+    "truth": "豪猪射不出刺。刺长得很松，别的动物一碰就可能扎在身上、从豪猪身上脱落。",
+    "detail": "豪猪的刺其实是特化的毛发，主要成分是角蛋白，和我们的头发、指甲一样。每根刺的根部有肌肉，受惊时能让刺竖起来，整只动物一下子显得大了许多。美国圣迭戈动物园和纽约州立大学环境科学与林业学院的资料说得一致：它能竖刺，但不能把刺发射或抛出去。\n\n它的厉害之处在于「松」。刺和皮肤连得不牢，别的动物一碰上去，刺就留在对方身上；生活在美洲的豪猪还会甩动带刺的尾巴主动拍打。刺像毛发一样会自然脱落，抖身子的时候，松动的刺也可能飞出来一些，只是不具杀伤力。",
+    "origin": "这个说法很古老。古罗马的老普林尼在《博物志》里写道，豪猪绷紧皮肤就能让刺飞出，猎犬扑上来会被扎到嘴，离得远的也射得到。纽约州立大学的资料推测了一个可能的来由：豪猪的尾巴甩到石头之类的硬物上时，刺会脱落飞起来，旁人看着就像是它在投射。",
+    "instead": "把豪猪的刺理解成「一碰就掉的防身盔甲」，它需要对方靠近才起作用。在野外或动物园看到豪猪竖起刺，就是它在说「别过来」，保持距离、安静观看就好。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国圣迭戈动物园 —— Porcupine",
+        "url": "https://animals.sandiegozoo.org/animals/porcupine"
+      },
+      {
+        "label": "纽约州立大学环境科学与林业学院 —— Porcupine",
+        "url": "https://www.esf.edu/aec/adks/mammals/porcupine.php"
+      },
+      {
+        "label": "老普林尼《博物志》第 8 卷第 125 节（Rackham 等英译，维基文库）",
+        "url": "https://en.wikisource.org/wiki/Natural_History_(Rackham,_Jones,_%26_Eichholz)/Book_8"
+      }
+    ]
+  },
+  {
+    "id": "why-ostrich-head-in-sand",
+    "category": "why",
+    "belief": "鸵鸟遇到危险，会把头埋进沙子里，以为这样就安全了",
+    "truth": "鸵鸟不会靠埋头躲危险。它会跑；躲藏时则趴下，把头颈平贴在地上。",
+    "detail": "鸵鸟腿长善跑，是跑得最快的两足动物之一，时速可以超过 70 公里。需要躲藏时，它会伏在地上，把头和脖子放平，远远看去像一个土堆；栖息地又热又干，地面蒸腾的热浪让这层伪装更难看破。头颈贴着地，也就容易让人以为脑袋钻进了土里。\n\n还有一个容易看错的场景。鸵鸟的巢是在地上刨出的浅坑，孵蛋期间亲鸟要低下头去翻蛋。美国史密森尼国家动物园认为，这个动作可能正是传言的由来。另外，鸵鸟会吞沙子和小石子帮助磨碎食物，低头啄食时也可能让人误会。",
+    "origin": "古罗马的老普林尼在《博物志》里写过，鸵鸟把头颈伸进灌木丛，就以为全身都藏好了。注意他说的是灌木丛；一般认为传言很可能由此开始，而今天流传最广的版本说的是沙子。英语里的「ostrich effect」（鸵鸟效应）也由这个误会而来，指回避不想面对的信息。",
+    "instead": "「鸵鸟心态」当比喻用没有问题，大家都听得懂。讲到真实的鸵鸟时，可以换一个画面：它趴低身子悄悄隐蔽，该跑的时候跑得飞快。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国史密森尼国家动物园 —— Ostrich",
+        "url": "https://nationalzoo.si.edu/animals/ostrich"
+      },
+      {
+        "label": "维基百科（英文）—— Common ostrich",
+        "url": "https://en.wikipedia.org/wiki/Common_ostrich"
+      },
+      {
+        "label": "老普林尼《博物志》第 10 卷第 1 章（Bostock 与 Riley 英译，Perseus）",
+        "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0137%3Abook%3D10%3Achapter%3D1"
+      }
+    ]
+  },
+  {
+    "id": "film-hollywood-frog-ribbit",
+    "category": "film",
+    "belief": "电影里夜晚响起的那片蛙声，就是故事发生地的青蛙在叫",
+    "truth": "未必。那声「ribbit」来自北美西海岸的几种合唱蛙，好莱坞把它配进了世界各地的夜色里。",
+    "detail": "世界上的蛙叫声五花八门。英语里拟作「ribbit」的叫声，属于北美西海岸的太平洋合唱蛙和它的近亲。研究西部爬行和两栖动物的网站 California Herps 说，下加利福尼亚树蛙有一种两段式叫声，常被描述成「rib-it」；它的叫声被好莱坞电影广泛用作夜晚背景音，连故事发生地远在它分布区之外的片子也照用；另有两种近亲的叫声和它一模一样。\n\n于是银幕上常有「串场」。《高地新闻》刊登的一封读者来信举过例子：2000 年的影片《逃狱三王》中，密西西比的一只豹蛙也发出了「ribbit」。",
+    "origin": "原因很实在：这些蛙在好莱坞一带很常见，录音师就近就能录到。普吉特湾大学的博物馆资料认为，电影拍得多了，这声叫唤就成了许多人心目中的标准蛙叫。据上述读者来信，斯坦福大学教授 George Myers 早在 1951 年就撰文谈过电影业怎样把这种蛙声传遍各地。",
+    "instead": "看电影时可以玩个小游戏：故事发生在非洲、亚洲或美国南方，背景里却响起「ribbit」，很可能是美国西海岸的合唱蛙在客串。想认识身边的青蛙，晚上到水边听一听，本地的蛙有自己的唱法。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "California Herps —— 下加利福尼亚树蛙的叫声",
+        "url": "https://www.californiaherps.com/frogs/pages/p.hypochondriaca.sounds.html"
+      },
+      {
+        "label": "普吉特湾大学自然历史博物馆 —— Pacific Treefrog",
+        "url": "https://www.pugetsound.edu/puget-sound-museum-natural-history/exhibits/terrestrial-panel/pacific-treefrog"
+      },
+      {
+        "label": "《高地新闻》读者来信，Richard G. Zwiefel 2011 —— The “ribbit” heard ’round the world",
+        "url": "https://www.hcn.org/issues/43-7/the-ribbit-heard-round-the-world/"
+      },
+      {
+        "label": "KQED —— Michael Ellis, Hollywood Frogs",
+        "url": "https://www.kqed.org/perspectives/201601135544/hollywood-frogs"
+      }
+    ]
+  },
+  {
+    "id": "origin-nylon-new-york-london",
+    "category": "origin",
+    "belief": "尼龙（nylon）这个名字，是纽约（NY）和伦敦（LON）两个地名拼起来的",
+    "truth": "这种纤维是美国杜邦公司研发的，伦敦的机构没有参与；名字是公司内部从几百个候选里反复改出来的。",
+    "detail": "尼龙出自美国杜邦公司的实验室。化学史专栏作者延森（William B. Jensen）2005 年在《化学教育杂志》上写道，新材料的候选名字超过 350 个，最后由公司的管理层拍板选出；「纽约加伦敦」是外界后来给它安上的解读之一。\n\n名字具体怎么改出来的，有一条杜邦方面的线索：据 1941 年时任尼龙部门经理格拉丁（Ernest Gladding）的说法，名字起初是 Nuron，倒过来拼正是 no run（不脱丝）。因为和已有商标太接近，改成 Nilon，再把 i 换成 y，免得读音含糊。\n\n细节上还有另一种说法：1940 年杜邦的一位员工解释，nyl 三个字母是随意定的，on 则仿照棉（cotton）、人造丝（rayon）的词尾。两种说法都和纽约、伦敦无关。",
+    "origin": "1939 年纽约世界博览会前后，尼龙走到公众面前。据延森记述，有博览会观众以为名字来自地标尖塔 Trylon，也有人把它拆成 New York 和 London。后一种拆法字母对得上、两座城市又够有名，于是一直传到今天。",
+    "instead": "介绍尼龙时可以说：「这是杜邦公司造出来的商品名，词本身没有特定含义，起名时考虑过 no run（不脱丝）这个意思。」",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "William B. Jensen, J. Chem. Educ. 82 (2005) 676 ——「尼龙」名称的由来",
+        "url": "https://homepages.uc.edu/~jensenwb/reprints/112.%20Nylon.pdf"
+      },
+      {
+        "label": "美国科学史研究所《Distillations》—— Nylon: A Revolution in Textiles",
+        "url": "https://www.sciencehistory.org/stories/magazine/nylon-a-revolution-in-textiles/"
+      },
+      {
+        "label": "维基百科（英文）—— Nylon（词源一节）",
+        "url": "https://en.wikipedia.org/wiki/Nylon"
+      }
+    ]
+  },
+  {
+    "id": "nuts-do-not-mean-weight-gain",
+    "category": "eat",
+    "belief": "坚果油多热量高，吃了一定长胖",
+    "truth": "汇总研究里，吃坚果的人体重并没有因此增加；坚果热量确实高，适量、替换别的零食更合适。",
+    "detail": "2021 年《肥胖综述》上的一篇荟萃分析纳入了 6 项长期随访队列（约 57 万人）和 86 项随机对照试验（5873 人）。在试验里，吃坚果组和对照组的体重相差约 0.09 公斤，可以说没有差别；在随访研究里，常吃坚果的人超重和肥胖的发生率还略低一些。前者的证据质量评为高，后者为中等。\n\n可能的原因有几个：坚果细胞壁结实，一部分脂肪没有被完全吸收；蛋白质和膳食纤维让人更有饱腹感，下一顿可能吃得少一点。\n\n也有两点要说明。这些结论来自研究里的吃法，坚果热量确实高，远超研究里的分量会怎样，要另当别论；这篇综述的部分作者接受过坚果行业机构的经费或费用，读结果时可以记着这一点。",
+    "origin": "坚果脂肪多、热量密度高，营养标签上的数字很醒目，于是很自然地推出「吃了会胖」。",
+    "instead": "一天一小把（约 30 克）原味坚果，用它换掉薯片、甜点这类零食，总量就不会越加越多。盐焗、糖衣、油炸的少选。对坚果过敏的人除外。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Nishi 等，Obesity Reviews 2021 —— 坚果与体重、肥胖的系统综述与荟萃分析",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34494363/"
+      },
+      {
+        "label": "Neale、Tan、Probst, 伍伦贡大学（转载自 The Conversation）2019 —— 吃坚果会长胖吗？",
+        "url": "https://www.uow.edu.au/media/2019/health-check-will-eating-nuts-make-you-gain-weight.php"
+      },
+      {
+        "label": "哈佛健康出版社 2020 —— 吃坚果：一种控制体重的办法？",
+        "url": "https://www.harvardhealth.org/staying-healthy/eating-nuts-a-strategy-for-weight-control"
+      }
+    ]
+  },
+  {
+    "id": "raw-vegetables-not-always-better",
+    "category": "eat",
+    "belief": "蔬菜生吃一定比煮熟更有营养",
+    "truth": "要看是哪种营养：有的煮熟会流失，有的煮熟后反而更容易被吸收。生熟搭着吃就好。",
+    "detail": "煮菜确实有损失。维生素 C、部分 B 族维生素溶于水，用大量水久煮，容易跑到汤里。\n\n另一些营养则相反。加热让植物细胞结构变软，胡萝卜里的 β-胡萝卜素、番茄里的番茄红素更容易被身体利用。一项 8 人的小型吸收研究中，煮熟打成泥的胡萝卜，β-胡萝卜素吸收约 65%，切碎生吃的约 41%（这里面煮和打泥两个因素叠在一起）。意大利一项实验比较了胡萝卜、西葫芦和西兰花的几种做法，发现水煮和蒸对类胡萝卜素的保留比油炸好，结论是每种菜各有适合的做法。\n\n2014 年一篇汇总了 100 多篇论文的综述认为，烹调同时带来两种作用：热会破坏一部分成分，组织变软又让另一部分更容易释放出来；结果如何，要看做法、蔬菜和成分。\n\n所以没有哪一种吃法样样占优。塔夫茨大学一位营养学专家的看法很实在：比起纠结生熟，先把蔬菜吃够更重要。",
+    "origin": "「加热会破坏营养」对维生素 C 这类成分是成立的，推广到所有营养，就变成了「生的一定更好」。一些生食饮食的主张也让这种印象更深。",
+    "instead": "想保住水溶性维生素，用少水、短时间的做法，比如蒸、快炒、焯一下或微波。胡萝卜、番茄这类熟吃很好，配一点油有助于吸收脂溶性营养。喜欢生吃的菜照样生吃，洗干净就好。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Palermo、Pellegrini、Fogliano, J Sci Food Agric 2014 —— 烹调对蔬菜植物化学成分的影响（综述）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24227349/"
+      },
+      {
+        "label": "塔夫茨大学 Tufts Now 2024 —— 生吃与熟吃蔬菜各有什么好处",
+        "url": "https://now.tufts.edu/2024/09/30/benefits-raw-versus-cooked-vegetables"
+      },
+      {
+        "label": "Miglio 等，J Agric Food Chem 2008 —— 不同烹调方式对蔬菜营养与质地的影响",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18069785/"
+      },
+      {
+        "label": "Livny 等，Eur J Nutr 2003 —— 不同加工胡萝卜的 β-胡萝卜素生物利用度",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/14673607/"
+      }
+    ]
+  },
+  {
+    "id": "base-tan-does-not-prevent-sunburn",
+    "category": "life",
+    "belief": "先晒黑打个底，以后就不容易晒伤了",
+    "truth": "晒黑能挡的紫外线很有限，大约只相当于防晒指数 3，打底的过程本身就在伤皮肤。",
+    "detail": "澳大利亚维多利亚州政府的健康网站 Better Health Channel 写道，很多人误以为晒黑能保护皮肤不被晒伤，实际上这层颜色提供的保护大约只相当于 SPF 3（因肤质而异），也挡不住紫外线今后对皮肤细胞 DNA 的伤害。\n\n澳大利亚癌症委员会的立场页还指出，只靠 UVA 晒出来的颜色没有光保护作用，UVB 晒出的也只有很少保护。更麻烦的是，以为自己「打过底」的人容易在太阳下待得更久，反而更可能晒伤。\n\n晒黑本身就是皮肤受到损伤的信号。无论来自阳光还是日光浴床，都没有所谓「安全的晒黑」。",
+    "origin": "皮肤晒过几次后颜色变深，看上去更「耐晒」了，于是很多人觉得先打个底就有了保护。",
+    "instead": "紫外线指数达到 3 或以上时，几样一起用：能遮住皮肤的衣服、宽檐帽、太阳镜、阴凉处，露出的地方涂广谱防水的高倍防晒霜并按时补涂。喜欢小麦色的外观，可以用美黑产品上色，但它基本不防晒，防晒照做。",
+    "stakes": "risky",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Better Health Channel（维多利亚州政府）—— 晒黑与皮肤癌",
+        "url": "https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/skin-cancer-tanning"
+      },
+      {
+        "label": "澳大利亚癌症委员会 —— Tanning（立场页）",
+        "url": "https://www.cancer.org.au/about-us/policy-and-advocacy/prevention/uv-radiation/related-resources/tanning"
+      }
+    ]
+  },
+  {
+    "id": "film-pyramids-built-by-slaves",
+    "category": "film",
+    "belief": "像电影里演的那样，金字塔是成群的奴隶在皮鞭下建起来的",
+    "truth": "吉萨的考古发现指向另一幅画面：建造者分队协作、伙食不错，研究者认为他们并非今天意义上的奴隶。",
+    "detail": "考古学家马克·莱纳在吉萨金字塔附近发掘出建造者生活的「城」。据《哈佛杂志》2003 年的报道，遗址里有大量牛骨，很多来自两岁以下的小公牛，说明这里的许多人吃得到上好的牛肉；面包房也很多。\n\n金字塔内部还留着工人队伍的涂鸦，队名有「胡夫之友」「门卡乌拉的醉汉」之类。许多埃及学家认为，建造工作由轮班的劳动队伍分组完成。\n\n这里也要说得周全些：当时的埃及确实有奴隶；劳动也很艰苦，墓地遗骸显示建金字塔有危险。莱纳认为当时几乎人人都对上级负有劳役义务，参加的人未必能自由选择，但这和影视里的奴隶群像很不一样。",
+    "origin": "金字塔由奴隶建造的印象流传很广。《哈佛杂志》指出，好莱坞影片推广了这个画面，例如塞西尔·德米尔导演的《十诫》里，被掳的人群在监工的皮鞭下顶着烈日劳作。",
+    "instead": "看到这类场面，可以当作电影的戏剧表现。讲真实的金字塔时，可以说：它是有组织的劳动队伍建成的，他们有队名、有住处、有面包和肉。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "《哈佛杂志》，Jonathan Shaw 2003 —— Who Built the Pyramids?",
+        "url": "https://www.harvardmagazine.com/2003/07/who-built-the-pyramids-html"
+      },
+      {
+        "label": "PBS NOVA —— Who Built the Pyramids?（马克·莱纳访谈）",
+        "url": "https://www.pbs.org/wgbh/nova/article/who-built-the-pyramids/"
+      }
+    ]
+  },
+  {
+    "id": "film-frankenstein-is-the-monster-name",
+    "category": "film",
+    "belief": "弗兰肯斯坦，就是那个人造大怪物的名字",
+    "truth": "在原著小说里，弗兰肯斯坦是造出它的年轻人维克多；那个被造出来的生命没有名字。",
+    "detail": "玛丽·雪莱的小说《弗兰肯斯坦》1818 年问世。书里的弗兰肯斯坦是一位钻研科学的年轻人，他造出一个生命后，用「可怜虫」「怪物」等词称呼它，始终没给它起正式的名字。\n\n银幕上最有名的形象来自 1931 年环球影业的电影，由鲍里斯·卡洛夫扮演。影片同样没给它起名：片头演员表里只写「怪物」，连演员名字都用问号代替，到片尾才列出卡洛夫。\n\n语言是活的。有些研究用法的评论者认为，拿「弗兰肯斯坦」指怪物早已约定俗成，不算错。知道原著的分工，会多一层趣味。",
+    "origin": "名字移到造物身上很早就开始了：小说出版后十年内，就有人用「弗兰肯斯坦」称呼它。银幕也帮了忙，1935 年的续集《弗兰肯斯坦的新娘》里，叙述者这样叫它；2004 年的《范海辛》里，主角当面喊它「弗兰肯斯坦」。",
+    "instead": "想说得准确，可以叫它「弗兰肯斯坦的怪物」或「那个造物」，把「弗兰肯斯坦」留给造它的人。朋友随口叫错也无妨，正好聊聊这本书。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "玛丽·雪莱《弗兰肯斯坦》原文（古登堡计划）",
+        "url": "https://www.gutenberg.org/cache/epub/84/pg84.txt"
+      },
+      {
+        "label": "维基百科（英文）—— Frankenstein's monster",
+        "url": "https://en.wikipedia.org/wiki/Frankenstein%27s_monster"
+      }
+    ]
+  },
+  {
+    "id": "origin-potato-chips-angry-customer",
+    "category": "origin",
+    "belief": "薯片是一位厨师为了气挑剔的客人，故意把土豆切得飞薄才发明出来的",
+    "truth": "这个故事设定在 1853 年，可又脆又撒盐的炸土豆片，1817 年就印在伦敦出版的烹饪书里了。",
+    "detail": "英国人威廉·基奇纳的烹饪书《厨师的神谕》1817 年版里，有一道「切片炸土豆」：土豆削皮，切成两便士硬币那么厚的片，擦干、裹上面粉，下猪油炸到酥脆，沥油后撒一点盐。1822 年的版本还给了另一种切法：像削柠檬皮那样，一圈圈削下来。\n\n流行故事说，1853 年纽约州萨拉托加的一位厨师乔治·克拉姆（本名乔治·斯佩克）被客人反复退菜，一气之下切出超薄的土豆片，客人反而爱上了。史学者指出了对不上的地方，例如故事发生地那家湖畔餐馆的东家穆恩一家，到 1854 年才把它买下。\n\n斯佩克是当地一位成功的厨师，「萨拉托加薯片」也让这种吃法出了名。",
+    "origin": "把发明权归给克拉姆的说法，在他去世后出现于报纸和地方史。1970 年代的全国广告让这个故事更加流行，客人是铁路富豪范德比尔特的版本也在那时传开。",
+    "instead": "可以这样讲：炸土豆片早就有人做，「萨拉托加薯片」让它名声大噪。至于气客人的桥段，当传说听就好。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "William Kitchiner《厨师的神谕》1817 年伦敦版扫描本（Internet Archive）",
+        "url": "https://archive.org/details/b21533908"
+      },
+      {
+        "label": "《厨师的神谕》1822 年波士顿版扫描本（Internet Archive）",
+        "url": "https://archive.org/details/cooksoraclecont04kitcgoog"
+      },
+      {
+        "label": "维基百科（英文）—— Potato chip（History 节）",
+        "url": "https://en.wikipedia.org/wiki/Potato_chip"
+      },
+      {
+        "label": "维基百科（英文）—— George Speck (Crum)",
+        "url": "https://en.wikipedia.org/wiki/George_Crum"
+      }
+    ]
+  },
+  {
+    "id": "origin-adidas-all-day-i-dream",
+    "category": "origin",
+    "belief": "adidas 是「All Day I Dream About Sports」（整天梦想着运动）的首字母缩写",
+    "truth": "这个名字来自创始人阿迪·达斯勒（Adi Dassler），缩写的解释是后人倒推出来的。",
+    "detail": "阿迪·达斯勒本名阿道夫，「阿迪」是他的称呼。他和兄弟鲁道夫在 1924 年注册了做鞋的公司「达斯勒兄弟鞋厂」。\n\n后来兄弟分开经营。据公司官方历史，1949 年 8 月 18 日，阿迪以「Adolf Dassler adidas」的名号登记了新的运动鞋厂，在黑措根奥拉赫小镇带着 47 名员工起步。名字里的 Adi 和 das，正好对应 Adi Dassler。\n\n鲁道夫另立门户，品牌就是后来的彪马（Puma）。",
+    "origin": "英语世界流传过「首字母」解释，整天梦想运动是其中之一。这类先有名字、再凑出全称的缩写，英文叫 backronym（逆向缩写）。",
+    "instead": "记住「人名拼成的牌子」就好：Adi + Das。那句英文当作一句好记的口号玩笑来听。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "adidas 集团官网 —— History",
+        "url": "https://www.adidas-group.com/en/about/history"
+      },
+      {
+        "label": "维基百科（英文）—— Adidas",
+        "url": "https://en.wikipedia.org/wiki/Adidas"
+      }
+    ]
+  },
+  {
+    "id": "why-ocean-blue-not-sky-mirror",
+    "category": "why",
+    "belief": "海水看起来是蓝的，是因为它倒映着蓝天",
+    "truth": "水面确实会映出天色，但海的蓝主要来自水本身：它把偏红的光吸收掉了。",
+    "detail": "阳光里混着从红到紫的各种颜色。光进入水里，波长长的颜色先被吸收，红、橙最先减弱，剩下更多蓝光。美国国家海洋和大气管理局把海洋比作一片滤光镜。\n\n伍兹霍尔海洋研究所给了一个好懂的检验：潜到水面以下，蓝色依然在，而那里并没有在照天空。\n\n倒影也有份。从岸上看，晴天的海显得深蓝，阴天发灰，日出日落时还会变粉。泥沙和藻类多的地方，海水又可能偏绿或偏红。杯子里的水看着透明，是因为量太少，那点蓝色看不出来。",
+    "origin": "站在岸边，常能看到海跟着天一起变色，晴天蓝、阴天灰，很自然就以为海只是一面大镜子。这个解释说对了水面上的一部分。",
+    "instead": "可以这样讲给孩子：海的蓝，一半故事在水面的倒影，更主要的一半在水自己身上。看潜水画面时留意一下，水面以下照样是蓝的。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国国家海洋和大气管理局 —— Why is the ocean blue?",
+        "url": "https://oceanservice.noaa.gov/facts/oceanblue.html"
+      },
+      {
+        "label": "伍兹霍尔海洋研究所 —— Why is the ocean blue?",
+        "url": "https://whoi.edu/ocean-learning-hub/ocean-facts/why-is-the-ocean-blue/"
+      },
+      {
+        "label": "西得州农工大学 Christopher S. Baird —— Science Questions with Surprising Answers, 2012",
+        "url": "https://wtamu.edu/~cbaird/sq/2012/12/20/what-is-it-about-the-ocean-that-makes-it-look-blue-when-it-reflects-the-sky"
+      }
+    ]
+  },
+  {
+    "id": "world-gandhi-eye-for-eye-blind",
+    "category": "quote",
+    "belief": "「以眼还眼，只会让全世界都瞎掉。」——甘地",
+    "truth": "甘地也许说过类似的话，但迄今找不到他本人说过或写过这句的可靠记录。",
+    "detail": "引语考证网站 Quote Investigator 查过这句话。《耶鲁引语词典》指出，甘地非暴力研究所表示甘地家人认为这是他的话，可是一直没有发现他实际使用的例子。\n\n已知把这个说法和甘地连在一起的最早记载，是传记作家路易斯·费希尔 1947 年的书《甘地与斯大林》。费希尔是在用自己的话解释甘地对冲突的态度，并没有写成甘地说的。\n\n更早还有近似的表达：1914 年，加拿大政治人物乔治·佩里·格雷厄姆在议会辩论中说过，若回到以眼还眼、以牙还牙的做法，在座的人大多会又瞎又没牙。",
+    "origin": "Quote Investigator 推测，一些读者可能误读了费希尔的书，把他的阐释当成甘地原话。1982 年的传记电影《甘地》里，主角说出了意思相同的台词，让这个归属广为人知。",
+    "instead": "可以说「常被认为出自甘地的一句话」，或者引费希尔对甘地思想的概括。话里劝人放下报复的意思，依然值得记取。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Quote Investigator 2010（2025 更新格式）—— An Eye for an Eye Will Make the Whole World Blind",
+        "url": "https://quoteinvestigator.com/2010/12/27/eye-for-eye-blind/"
+      }
+    ]
+  },
+  {
     "id": "film-silencer",
     "category": "film",
     "belief": "枪装上消音器，开火就只剩一声轻轻的「噗」，旁人什么也听不见",
