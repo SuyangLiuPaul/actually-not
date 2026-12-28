@@ -248,6 +248,10 @@ export const STAGING_REVISIONS: Record<string, { added: string; updated: string 
     "added": "2026-12-21",
     "updated": "2026-12-21"
   },
+  "film-lemming-mass-suicide": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
   "film-tumbleweed-russian-immigrant": {
     "added": "2026-12-28",
     "updated": "2026-12-28"
@@ -260,11 +264,119 @@ export const STAGING_REVISIONS: Record<string, { added: string; updated: string 
     "added": "2026-12-28",
     "updated": "2026-12-28"
   },
+  "why-golf-18-holes": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "world-darwin-most-adaptable": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "zh-tianxia-xingwang-gu-yanwu": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "world-edison-inspiration-second-half": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "world-ford-faster-horses": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "world-franklin-tell-me-involve-me": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "handwashing-hot-water": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "rinse-after-brushing": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "swim-after-eating": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "film-missing-person-24-hours": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "film-snakebite-cut-and-suck": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
   "why-camel-hump-fat": {
     "added": "2026-12-28",
     "updated": "2026-12-28"
   },
+  "why-zebra-stripes-flies": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "origin-nero-fiddle": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "origin-croissant-vienna-siege": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "zh-hegel-existence-is-reasonable": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "world-galileo-and-yet-it-moves": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "coffee-sobers-you-up": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "kids-strength-training-height": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "yawn-brain-oxygen": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "film-pirates-walk-the-plank": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "why-moths-circle-lights": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "why-chameleons-change-colour": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
   "origin-kangaroo-i-dont-understand": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "world-lincoln-sharpen-the-axe": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "world-churchill-going-through-hell": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "spinach-tofu-stones": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "strength-training-makes-stiff": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "coffee-stunts-growth": {
     "added": "2026-12-28",
     "updated": "2026-12-28"
   },
@@ -280,7 +392,31 @@ export const STAGING_REVISIONS: Record<string, { added: string; updated: string 
     "added": "2026-12-28",
     "updated": "2026-12-28"
   },
+  "film-cavemen-with-dinosaurs": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
   "origin-nylon-new-york-london": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "origin-chop-suey-li-hongzhang": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "world-yeats-filling-of-a-pail": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "zh-zhaopu-half-analects": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "blood-type-diet": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "charcoal-toothpaste-whitening": {
     "added": "2026-12-28",
     "updated": "2026-12-28"
   },
@@ -289,6 +425,10 @@ export const STAGING_REVISIONS: Record<string, { added: string; updated: string 
     "updated": "2026-12-28"
   },
   "raw-vegetables-not-always-better": {
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "antibacterial-soap-no-proven-edge": {
     "added": "2026-12-28",
     "updated": "2026-12-28"
   },

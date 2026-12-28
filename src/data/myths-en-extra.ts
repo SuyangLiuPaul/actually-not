@@ -1330,6 +1330,23 @@ export const MYTHS_EN_EXTRA: Record<string, MythText> = {
       }
     ]
   },
+  "film-lemming-mass-suicide": {
+    "belief": "Lemmings march to the cliff and throw themselves off in a mass suicide",
+    "truth": "Lemmings do not commit mass suicide. The cliff scene that made the idea famous was staged by the film crew.",
+    "detail": "Disney's 1958 nature documentary White Wilderness has a famous sequence: a crowd of lemmings reaches a cliff edge and plunges into the water one after another. The Alaska Department of Fish and Game puts it plainly: lemmings do not commit mass suicide. A 1983 investigation by Canadian Broadcasting Corporation producer Brian Vallee found the scenes were faked. The lemmings going over the cliff had been thrown off by the filmmakers, and the great 'migration' was a few dozen lemmings running on a snow-covered turntable, shot and edited to look like a horde.\n\nThe location does not fit either. It was filmed in landlocked Alberta, in an area with no lemmings, so the crew bought them from Inuit children in Manitoba.\n\nThere is a grain of truth behind the legend. When numbers boom and food runs short, lemmings spread out, swim across water on the way, and some drown. That is an accident on the road, a long way from choosing to die.",
+    "origin": "One Alaska state wildlife biologist thinks Disney likely mistook dispersal for migration and then inflated a kernel of fact into drama. The images were so striking that people found them hard to forget.",
+    "instead": "When a nature film delivers a moment with an unusually neat storyline, it is fair to ask whether it was observed or arranged. And for blind conformity, pick another comparison: the lemming has not earned it.",
+    "sources": [
+      {
+        "label": "Alaska Department of Fish and Game, Riley Woodford, 2003 — Lemming Suicide Myth",
+        "url": "https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=56"
+      },
+      {
+        "label": "Live Science — Do lemmings actually jump off of cliffs?",
+        "url": "https://www.livescience.com/animals/land-mammals/do-lemmings-actually-jump-off-of-cliffs"
+      }
+    ]
+  },
   "film-tumbleweed-russian-immigrant": {
     "belief": "The tumbleweeds bouncing through Westerns are old natives of the American West",
     "truth": "The best-known tumbleweed comes from the Eurasian steppes and only reached the United States in the 1870s, mixed in with flax seed.",
@@ -1396,6 +1413,273 @@ export const MYTHS_EN_EXTRA: Record<string, MythText> = {
       }
     ]
   },
+  "why-golf-18-holes": {
+    "belief": "Golf has 18 holes because a bottle of whisky pours exactly 18 shots",
+    "truth": "The number comes from a change at St Andrews in 1764, when holes were combined and a 22-hole round became 18.",
+    "detail": "The bottle story paints a great picture: a Scottish golfer takes one nip per hole, the bottle runs dry after 18, and the round is over. The records tell a different tale.\n\nBefore 1764 the St Andrews links had 12 holes strung along the coast, played out and back, with 10 of them played twice for a round of 22. On 4 October 1764 the golfing society met, and its minute records the members' opinion that it would improve the Links if the first four holes were converted into two. Because the same ground was used going out and coming in, the round dropped from 22 holes to 18. The reason given in that recorded line is the improvement of the course.\n\nNor did 18 catch on overnight. Courses then had all sorts of totals, such as 5, 7 or 12 holes, and it took about a century for others to follow. The St Andrews society later became the Royal and Ancient Golf Club, whose influence helped make the number standard.",
+    "origin": "The whisky tale has circulated for years as an old golfing legend. The numbers match and it gets a laugh, which makes it far easier to remember than a minute from more than two centuries ago.",
+    "instead": "Tell your golfing mates both: the bottle as the joke, the 1764 change as the answer.",
+    "sources": [
+      {
+        "label": "Golf Business News, 2014 — St Andrews marks 250 years of 18 holes (quotes the 1764 minute)",
+        "url": "https://golfbusinessnews.com/news/management-topics/st-andrews-links-celebrates-250th-anniversary-of-18-holes-at-the-old-course/"
+      },
+      {
+        "label": "Scottish Golf History — 18 Hole Round",
+        "url": "https://www.scottishgolfhistory.org/origin-of-golf-terms/18-hole-round/"
+      },
+      {
+        "label": "Your Golf Travel — 18 shots for 18 holes",
+        "url": "https://www.yourgolftravel.com/19th-hole/18-shots-for-18-holes/"
+      }
+    ]
+  },
+  "world-darwin-most-adaptable": {
+    "belief": "\"It is not the strongest of the species that survives, nor the most intelligent, but the one most adaptable to change.\" — Charles Darwin",
+    "truth": "Darwin never wrote it. It grew out of a 1963 summary of his ideas by an American management professor.",
+    "detail": "Cambridge's Darwin Correspondence Project keeps a list of things Darwin never said, and this one heads it. You won't find it in On the Origin of Species.\n\nThe earliest source found so far is a 1963 speech by Leon C. Megginson, a management professor at Louisiana State University. In his own words, he said that according to the Origin, the species that survives is the one best able to adapt and adjust to its changing environment. He used no quotation marks.\n\nIn 1964 he wrote it again in a petroleum management journal, adding \"so says Charles Darwin\". Over the following decades the sentence was trimmed, given quotation marks and signed with Darwin's name alone.",
+    "origin": "The line took off in business books and training courses as a lesson about embracing change. It was even set into the stone floor of the California Academy of Sciences, though the attribution has since been removed.",
+    "instead": "Say \"as the management scholar Leon Megginson summed up Darwin\". If you want Darwin himself, quote from the Origin.",
+    "sources": [
+      {
+        "label": "Darwin Correspondence Project, University of Cambridge — Six things Darwin never said",
+        "url": "https://www.darwinproject.ac.uk/people/about-darwin/six-things-darwin-never-said"
+      },
+      {
+        "label": "Darwin Correspondence Project — The evolution of a misquotation",
+        "url": "https://www.darwinproject.ac.uk/people/about-darwin/six-things-darwin-never-said/evolution-misquotation"
+      },
+      {
+        "label": "Quote Investigator, 2014 — origin of the \"adaptable to change\" line",
+        "url": "https://quoteinvestigator.com/2014/05/04/adapt/"
+      }
+    ]
+  },
+  "zh-tianxia-xingwang-gu-yanwu": {
+    "belief": "\"The rise and fall of All-under-Heaven is every commoner's duty.\" — Gu Yanwu's own words",
+    "truth": "Gu Yanwu wrote a longer sentence about protecting All-under-Heaven. The famous eight characters are a later condensation.",
+    "detail": "The passage is in Gu's Rizhilu (Record of Daily Knowledge). He first separates two things: a state can perish, and All-under-Heaven can perish. A change of ruling house is the fall of a state. When humaneness and rightness are blocked and people prey on one another, that is the fall of All-under-Heaven.\n\nHe goes on: protecting the state is for the ruler and ministers, who live on its salaries, to plan; protecting All-under-Heaven is something even the humblest person has a share in. His \"state\" means one family's dynasty. What everyone shares is the duty to keep basic morality alive.\n\nThe late Qing scholar Zhang Taiyan argued that Gu's \"state\" matched a single imperial house, and that his \"All-under-Heaven\" should, in Zhang's day, be read as the nation. So the patriotic reading has a history, while Gu's own focus was morals and social conduct.",
+    "origin": "The eight characters were already in print in the late Qing: Liang Qichao used them in an 1897 appeal for a girls' school, and in a 1915 essay he explicitly credited them to Gu. Readers came to take those eight characters as Gu's original text.",
+    "instead": "Quote the original sentence, or say the eight-character line is \"based on Gu Yanwu's Rizhilu\".",
+    "sources": [
+      {
+        "label": "Gu Yanwu, Rizhilu, entry on the Zhengshi era (Chinese Wikisource)",
+        "url": "https://zh.wikisource.org/wiki/%E6%97%A5%E7%9F%A5%E9%8C%84_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B717"
+      },
+      {
+        "label": "Liang Qichao, appeal for a girls' school, 1897 (Chinese Wikisource)",
+        "url": "https://zh.wikisource.org/wiki/%E5%80%A1%E8%A8%AD%E5%A5%B3%E5%AD%B8%E5%A0%82%E5%95%9F"
+      },
+      {
+        "label": "Liang Qichao, Tong ding zui yan, 1915 (Chinese Wikisource)",
+        "url": "https://zh.wikisource.org/wiki/%E7%97%9B%E5%AE%9A%E7%BD%AA%E8%A8%80"
+      },
+      {
+        "label": "Zhang Taiyan, On Revolutionary Morality (Chinese Wikisource)",
+        "url": "https://zh.wikisource.org/wiki/%E5%A4%AA%E7%82%8E%E6%96%87%E9%8C%84%E5%88%9D%E7%B7%A8/%E9%9D%A9%E5%91%BD%E9%81%93%E5%BE%B7%E8%AA%AC"
+      }
+    ]
+  },
+  "world-edison-inspiration-second-half": {
+    "belief": "Edison's line has a hidden second half: \"but that 1% inspiration matters most, more than the 99% perspiration.\"",
+    "truth": "No known record of Edison has that second half. What he did say kept putting the weight on perspiration.",
+    "detail": "The familiar half is well recorded. In Harper's in 1932, M. A. Rosanoff, who had worked in Edison's lab, quoted him: \"Genius is one per cent inspiration, ninety-nine per cent perspiration.\" In a letter of 1927 he wrote that he had indeed made the statement that genius is one percent inspiration and 99 percent perspiration, and that he was still of the same opinion. Neither goes on to rank inspiration higher.\n\nHis other remarks point the same way. An American magazine in 1898 quoted him: \"Inspiration is perspiration.\" In a biography published in 1910, when someone praised his genius, he replied that genius is hard work, sticking to it and common sense.\n\nThe second half circulates mainly on the Chinese internet. One person who traced it found an early version in a 2005 reposted forum thread which said textbooks had cut the second half, with no original source given.",
+    "origin": "The idea that schoolbooks chopped off the second half is very appealing, because it feels like uncovering something hidden. So this line often travels in bundles of \"the missing half\" of famous sayings.",
+    "instead": "Stop at \"ninety-nine per cent perspiration\". If you think inspiration matters too, say it as your own view.",
+    "sources": [
+      {
+        "label": "Quote Investigator, 2012 — the genius ratio",
+        "url": "https://quoteinvestigator.com/2012/12/14/genius-ratio/"
+      },
+      {
+        "label": "Wikiquote — Thomas Edison (the 1927 letter and the 1932 Harper's record)",
+        "url": "https://en.wikiquote.org/wiki/Thomas_Edison"
+      },
+      {
+        "label": "Sohu article, 2017 (Chinese) — records the circulating second half",
+        "url": "https://www.sohu.com/a/203020355_99933273"
+      },
+      {
+        "label": "Sina blog (Chinese) — an attempt to trace the second half",
+        "url": "https://blog.sina.com.cn/s/blog_627f41230100oaot.html"
+      }
+    ]
+  },
+  "world-ford-faster-horses": {
+    "belief": "\"If I had asked people what they wanted, they would have said faster horses.\" — Henry Ford",
+    "truth": "There's no good evidence Ford said it. Writing that links him to the line appears decades after his death.",
+    "detail": "Ford died in 1947. According to Quote Investigator, the earliest link between the idea and Ford is from a cruise industry periodical in 1999: a ship designer supposed that if Ford had surveyed people about building a car, they would probably have asked for a faster horse. He was speculating, and did not say Ford had said it.\n\nThe first direct attribution found is a reader's letter in Britain's Marketing Week in 2001. Ford's great-grandson, Bill Ford, also used it in 2006 as his forebear's words, on what basis is unclear.\n\nThe comparison itself is older. A biology journal used a similar image about breeding faster horses in 1930.",
+    "origin": "It is a perfect innovation story: a famous carmaker and a vivid picture. So it passes from business books to product launches to training courses.",
+    "instead": "Call it \"a line often credited to Ford\". When arguing about whether to listen to users, a concrete case will persuade better.",
+    "sources": [
+      {
+        "label": "Quote Investigator, 2011 — the faster horse",
+        "url": "https://quoteinvestigator.com/2011/07/28/ford-faster-horse/"
+      },
+      {
+        "label": "Wikiquote — Henry Ford (listed under Misattributed)",
+        "url": "https://en.wikiquote.org/wiki/Henry_Ford"
+      }
+    ]
+  },
+  "world-franklin-tell-me-involve-me": {
+    "belief": "\"Tell me and I forget, teach me and I remember, involve me and I learn.\" — Benjamin Franklin",
+    "truth": "There's no solid evidence Franklin said it. A related passage appears in the Chinese philosopher Xunzi over two thousand years ago.",
+    "detail": "The line is usually credited to Franklin, sometimes to Confucius. Quote Investigator found no substantive evidence that Franklin wrote it. The attribution to him shows up by the 1980s.\n\nThe earliest partial match known is in Xunzi, a Confucian text from the third century BCE: not hearing is not as good as hearing, hearing is not as good as seeing, seeing is not as good as knowing, knowing is not as good as doing; learning reaches its goal in doing.\n\nThe match isn't word for word. Xunzi was writing about putting the Confucian way into practice, while the modern three-liner is about hands-on teaching. Quote Investigator thinks the Chinese passage probably seeded the later variants.",
+    "origin": "From the mid-twentieth century, English writers passed around \"Chinese proverb\" versions: I hear and forget, I see and remember, I do and understand. After many rewrites it picked up Franklin's name and travelled on through teaching and training materials.",
+    "instead": "For learning by doing, quote Xunzi directly. For the three-line version, call it a popular teaching maxim.",
+    "sources": [
+      {
+        "label": "Quote Investigator, 2019 — Tell me and I forget",
+        "url": "https://quoteinvestigator.com/2019/02/27/tell/"
+      },
+      {
+        "label": "Xunzi, chapter 8, The Achievements of the Ru (Chinese Wikisource)",
+        "url": "https://zh.wikisource.org/wiki/%E8%8D%80%E5%AD%90/%E5%84%92%E6%95%88%E7%AF%87"
+      }
+    ]
+  },
+  "handwashing-hot-water": {
+    "belief": "You need hot water to wash the germs off your hands",
+    "truth": "Cold and warm water remove the same number of germs. Soap, rubbing and rinsing do the job.",
+    "detail": "The US CDC answers this directly: use whichever temperature you prefer, because warm and cold water remove the same number of germs. Water itself doesn't usually kill germs, and water hot enough to do so would scald you. Warmer water can also irritate skin more and costs more energy.\n\nExperiments point the same way. In a 2017 Rutgers University study, 20 volunteers had a harmless strain of E. coli put on their hands before washing, and water temperatures from 15°C to 38°C made no significant difference to how much was removed. The study was small and some authors worked for GOJO, a maker of hand hygiene products; its finding matches the CDC's position.",
+    "origin": "Boiling water disinfects and hot water cuts grease on dishes, so it seems natural that hotter means cleaner hands. Many government and health bodies have also long advised warm or hot water. In a 2013 survey of 510 US adults, about 69% believed a higher temperature made handwashing more effective.",
+    "instead": "Pick a temperature that feels comfortable. Wet your hands, lather with soap, and scrub palms, backs, between the fingers and under the nails for at least 20 seconds, then rinse under running water and dry. Warm water on a cold day is fine if it keeps you scrubbing longer.",
+    "sources": [
+      {
+        "label": "US CDC — Hand Hygiene FAQs",
+        "url": "https://www.cdc.gov/clean-hands/faq/index.html"
+      },
+      {
+        "label": "US CDC — Clean Hands: Facts and Stats",
+        "url": "https://www.cdc.gov/clean-hands/data-research/facts-stats/index.html"
+      },
+      {
+        "label": "Jensen et al., Journal of Food Protection 2017 — water temperature, soap volume and lather time",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28504614/"
+      },
+      {
+        "label": "Carrico et al., International Journal of Consumer Studies 2013 — public beliefs about water temperature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23814480/"
+      }
+    ]
+  },
+  "rinse-after-brushing": {
+    "belief": "After brushing, rinse well until all the toothpaste is gone",
+    "truth": "Spit out the extra toothpaste and skip the water rinse, so the fluoride stays on your teeth longer.",
+    "detail": "The UK's National Health Service advises spitting out excess toothpaste and not rinsing straight afterwards, because water washes away the concentrated fluoride left behind and reduces its protective effect. The UK government's oral health toolkit likewise stresses keeping fluoride in the mouth without rinsing it away, and tells children to spit and not rinse.\n\nThe strength of the evidence matters here. The toolkit says that a combination of habits — higher-fluoride paste, brushing twice a day and not rinsing — appears to be associated with less new decay in teenagers. One often-cited study followed 3,005 Scottish schoolchildren for three years and found more new cavities in those who rinsed with a cup of water. That was an observation of habits, and it was run by researchers at Unilever, a toothpaste maker. Two two-year randomised trials (in Saudi adults, and in orthodontic patients studied by a Swedish group) found fewer cavities with a package of steps that included not rinsing, although they cannot show how much of that came from skipping the rinse.\n\nA 2026 crossover trial in 18 Thai six-year-olds found fluoride in saliva was much higher at first without rinsing, but similar either way from five minutes on, and the children swallowed slightly more fluoride when they didn't rinse. The advice is sensible and costs almost nothing; how many cavities it prevents on its own is still not firmly established.",
+    "origin": "A mouth free of foam feels properly clean. Many of us learned to brush with a rinsing cup in the other hand, and since clothes and dishes get rinsed until clear, teeth seem to deserve the same.",
+    "instead": "Brush twice a day for about two minutes with fluoride toothpaste, spit, and don't rinse. If you use mouthwash, use it at another time, such as after lunch. Young children need only a little paste (a smear under 3, pea-sized from 3 to 6), with an adult watching and teaching them to spit it out.",
+    "sources": [
+      {
+        "label": "UK government, Delivering Better Oral Health, chapter 8 — oral hygiene (children should spit out excess toothpaste and not rinse with water after brushing)",
+        "url": "https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention/chapter-8-oral-hygiene"
+      },
+      {
+        "label": "NHS — How to keep your teeth clean",
+        "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/"
+      },
+      {
+        "label": "UK Government, Delivering Better Oral Health, chapter 9 — Fluoride",
+        "url": "https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention/chapter-9-fluoride"
+      },
+      {
+        "label": "Chesters et al., Caries Research 1992 — oral care habits and caries in adolescents",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1423447/"
+      },
+      {
+        "label": "Sitthisettapong et al., International Journal of Paediatric Dentistry 2026 — salivary fluoride with and without rinsing",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42104582/"
+      },
+      {
+        "label": "Sonbul et al., Community Dental Health 2011 — two-year trial of a modified fluoride toothpaste technique",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22320068/"
+      },
+      {
+        "label": "Al Mulla et al., Am J Orthod Dentofacial Orthop 2010 — two-year trial in orthodontic patients",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20816297/"
+      }
+    ]
+  },
+  "swim-after-eating": {
+    "belief": "Don't swim straight after eating — you'll cramp and drown",
+    "truth": "There's no compelling evidence for a long wait. A big meal can make hard swimming uncomfortable; alcohol and weak swimming skills matter far more.",
+    "detail": "A 2023 Harvard Health column says research gives no compelling support for a long wait after eating, although no study clearly refutes the advice either. If people have got into trouble because they didn't wait long enough, it is rare.\n\nThe worry has a basis: after a meal more blood flows to the gut, so hard exercise may bring on a stitch, and movements such as diving may cause reflux or an unsettled stomach. Professor Peter Milburn of Griffith University argues that we have enough blood to supply digestion and limbs at once, and noted in 2012 that several years of Royal Life Saving drowning reports in Australia mentioned no deaths linked to eating.\n\nOne caution: drowning records usually don't document the last meal. So the fair statement is that no evidence of the danger has been found, which falls short of proof that there is none.",
+    "origin": "The usual explanation sounds tidy: blood rushes to the stomach to digest the meal, the limbs run short, they cramp, and a cramp in the water is dangerous. Parents have long told children to wait half an hour or an hour.",
+    "instead": "After a snack there's no need to watch the clock. After a big meal, waiting a while before swimming hard will feel better, and if you get pain, cramp or unusual fatigue, get out. The bigger safeguards: no alcohol before swimming, lifejackets for weak swimmers, swim where someone is watching, and never take your eyes off children in the water.",
+    "sources": [
+      {
+        "label": "Harvard Health — The truth about eating and swimming, 2023",
+        "url": "https://www.harvardhealth.org/column/the-truth-about-eating-and-swimming"
+      },
+      {
+        "label": "Peter Milburn, The Conversation 2012 — Wait 30 minutes after eating before you swim",
+        "url": "https://theconversation.com/mondays-medical-myth-wait-30-minutes-after-eating-before-you-swim-10653"
+      }
+    ]
+  },
+  "film-missing-person-24-hours": {
+    "belief": "You have to wait 24 hours before reporting someone missing",
+    "truth": "There is no waiting period. If you can't find someone and you're worried about their safety, report it straight away.",
+    "detail": "Victoria Police put it plainly: make an immediate report, you do not have to wait 24 hours, and there is no time limit. The Australian Federal Police say the same: if you're concerned for someone's safety or welfare and don't know where they are, file a report at your local police station.\n\nIn China, the head of the Ministry of Public Security's anti-trafficking office stated publicly in 2014 that when a child or teenage girl goes missing, guardians should report at once and police will open a case immediately, with no 24-hour wait.\n\nThe line did have a basis in practice. A commentary at the time noted that some local police had long waited 24 hours before opening a case, and that compliance was still uneven after orders in 2009 and 2011 that missing-child cases be opened immediately. It should no longer stop anyone from reporting.",
+    "origin": "Screen dramas like the 24-hour wait because it builds tension. In 2014 the Chinese film Dearest included a line saying police only open a case after 24 hours, and the public security ministry stepped in to correct it. A detective in Tennessee who works missing-person cases also blames Hollywood for keeping the idea alive. A newspaper commentary of the time mentioned a mother in Yinchuan who waited 24 hours to report her missing six-year-old because she had heard this rule.",
+    "instead": "Report as soon as you are worried (000 in Australia for emergencies, or your local police station). Bring a recent photo and say when and where the person was last seen, what they were wearing and where they might go. Be especially quick for children, older people and anyone who needs care. If you're told to wait, say clearly why you're concerned and ask for the report to be taken.",
+    "sources": [
+      {
+        "label": "Victoria Police — Report a missing person",
+        "url": "https://www.police.vic.gov.au/report-missing-person"
+      },
+      {
+        "label": "Australian Federal Police — Missing persons",
+        "url": "https://afp.gov.au/our-services/national-policing-services/missing-persons"
+      },
+      {
+        "label": "China News Service (from The Beijing News), 2014 — commentary on the 24-hour misunderstanding (Chinese)",
+        "url": "https://www.chinanews.com.cn/fz/2014/10-06/6651016.shtml"
+      },
+      {
+        "label": "China National Radio, 2021 — Remember: don't wait 24 hours for this (reposted on The Paper by Duocai Guizhou, in Chinese)",
+        "url": "https://m.thepaper.cn/newsDetail_forward_11434942"
+      },
+      {
+        "label": "Police Magazine — No Waiting: Detective Busts Missing Persons Myth",
+        "url": "https://www.policemag.com/digital-cover-features/no-waiting-detective-busts-missing-persons-myth"
+      }
+    ]
+  },
+  "film-snakebite-cut-and-suck": {
+    "belief": "If a snake bites you, cut the wound and suck the venom out",
+    "truth": "Don't cut and don't suck. Call an ambulance first, keep the person calm and still, and get medical care.",
+    "detail": "MedlinePlus, from the US National Library of Medicine, says not to cut into a snake bite and not to try to suck the venom out by mouth. Australia's healthdirect likewise lists cutting and suction as things to avoid.\n\nPurpose-built suction devices don't work either. In a 2004 study, researchers injected radioactively labelled mock venom into the lower legs of eight volunteers, then ran a popular suction pump for 15 minutes. It recovered about 0.04% of what went in. A pig experiment found no reduction in swelling, and some suctioned sites developed dead skin.\n\nA cut simply adds a second wound.",
+    "origin": "This used to be official advice. According to a Texas Parks and Wildlife article, incision and suction had become the most widely used snakebite treatment in the United States by the 1850s, and thousands of kits with a razor blade and suction cups were sold. American Red Cross guidelines in 1978 still called for it in severe cases. Research later overturned it, but the scene from old westerns stuck.",
+    "instead": "Call emergency services first (000 in Australia, 911 in the US, 120 in mainland China). Move away from the snake and keep the person sitting or lying still. No cutting, sucking, ice or tourniquet, and don't try to catch the snake. Bandaging advice differs between countries, so follow the call-taker and local guidelines.",
+    "sources": [
+      {
+        "label": "MedlinePlus (US National Library of Medicine) — Snake bites",
+        "url": "https://medlineplus.gov/ency/article/000031.htm"
+      },
+      {
+        "label": "healthdirect (Australia) — Snake bites",
+        "url": "https://www.healthdirect.gov.au/accidents-and-injuries/bites-and-stings/snake-bites"
+      },
+      {
+        "label": "Alberts et al., Annals of Emergency Medicine 2004 — Suction for venomous snakebite: a mock venom study",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/14747805/"
+      },
+      {
+        "label": "Bush et al., Wilderness & Environmental Medicine 2000 — Extractor device in a porcine model",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11055564/"
+      },
+      {
+        "label": "Texas Parks & Wildlife — Snake Bit! (1995, revised 2008)",
+        "url": "https://tpwd.texas.gov/education/resources/texas-junior-naturalists/snakes-alive/snake-bit"
+      },
+      {
+        "label": "Mental Floss — Can You Actually Suck the Poison Out of a Snakebite?",
+        "url": "https://www.mentalfloss.com/columns/survival-tactics/can-you-suck-poison-out-snakebite"
+      }
+    ]
+  },
   "why-camel-hump-fat": {
     "belief": "A camel's hump is a water tank",
     "truth": "The hump is made of fat. No water is stored in it.",
@@ -1410,6 +1694,233 @@ export const MYTHS_EN_EXTRA: Record<string, MythText> = {
       {
         "label": "Christopher S. Baird, West Texas A&M University — How much water can a camel store in its hump?",
         "url": "https://www.wtamu.edu/~cbaird/sq/2013/09/18/how-much-water-can-a-camel-store-in-its-hump/"
+      }
+    ]
+  },
+  "why-zebra-stripes-flies": {
+    "belief": "A zebra's stripes are camouflage to hide it from lions",
+    "truth": "The stripes do little to hide a zebra from lions. The best-supported use is making it hard for biting horseflies to land.",
+    "detail": "In 2016 researchers filtered zebra photos to show them as lions and hyenas would see them. Beyond about 50 metres in daylight and 30 metres at twilight, these hunters would struggle to make out the stripes, though humans can. On the open plains where zebras spend most of their time, a lion would pick one out as clearly as a similar-sized grazer. The authors concluded that stripes are highly unlikely to be anti-predator camouflage.\n\nFlies tell a livelier story. At a British farm in a 2019 study, significantly fewer horseflies landed on zebras than on plain horses. Horses wearing striped cloth coats got far fewer touches and landings on the coat, with no difference on their bare heads. Video showed flies failing to slow down as they reached stripes, often bumping and leaving.\n\nThe puzzle isn't fully solved. A 2025 review found fly deterrence has the strongest support but can't explain every feature of the stripes, and a 2026 study suggests the broad rump stripes may still play a role against predators.",
+    "origin": "The idea that stripes hide zebras from hunters has been around for more than a century, and it sounds plausible: bold bands seem to break up the body against grass and tree shadows. Human eyes, though, resolve much finer detail than a lion's, so patterns we see may be a blur to a lion at a distance.",
+    "instead": "Picture a horsefly coming in to land, meeting black and white bands and fluffing the braking. When telling children, add that scientists are still studying what else the stripes might do.",
+    "sources": [
+      {
+        "label": "Melin et al., PLOS ONE 2016 — Zebra stripes through the eyes of their predators, zebras, and humans",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0145679"
+      },
+      {
+        "label": "Caro et al., PLOS ONE 2019 — Behaviour of tabanid flies around zebras and horses",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0210831"
+      },
+      {
+        "label": "Ireland & Ruxton, Biological Reviews 2025 — Zebra stripes: the questions raised by the answers",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40745963/"
+      },
+      {
+        "label": "Muhl-Richardson et al., Perception 2026 — Perceiving zebra rump stripes through the eyes of their predators",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41295970/"
+      }
+    ]
+  },
+  "origin-nero-fiddle": {
+    "belief": "While Rome burned, the tyrant Nero watched the flames and played the violin.",
+    "truth": "The violin appeared in Italy in the 16th century, about 1,500 years later. The ancient writers talk about singing, and they disagree even on that.",
+    "detail": "The Great Fire of Rome broke out in AD 64. Violins were first built in Italy in the early 16th century, so Nero could not have owned one.\n\nThe historian Tacitus writes that Nero was at the seaside town of Antium when the fire started, and came back only as it neared his own house. He then opened the Campus Martius and his gardens to the homeless, brought in food and cut the price of grain. A rumour still went round that while the city burned, the emperor had stepped onto a private stage and sung of the destruction of Troy. Tacitus records it as a rumour.\n\nSuetonius, another historian, states it as fact: Nero watched from the tower of Maecenas and sang the whole of the 'Sack of Ilium' in his stage costume. So the singing is disputed in the ancient sources, while the violin is simply centuries too early.",
+    "origin": "Nero loved performing, and ancient writers held it against him, so the picture of an emperor putting on a show while his city burned is very old. In the old rumour the instrument was a lyre. The English phrase 'fiddle while Rome burns', meaning to ignore a crisis, fixed the picture of a violin in people's minds.",
+    "instead": "The idiom is fine as a figure of speech. For the history, say: 'Nero was rumoured to have sung about the fall of Troy during the fire. Tacitus calls it a rumour; Suetonius believed it.'",
+    "sources": [
+      {
+        "label": "Tacitus, Annals, Book 15 (English translation, Wikisource)",
+        "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15"
+      },
+      {
+        "label": "Suetonius, Life of Nero, ch. 38 (English translation, Wikisource)",
+        "url": "https://en.wikisource.org/wiki/The_Lives_of_the_Twelve_Caesars/Nero"
+      },
+      {
+        "label": "Wikipedia — History of the violin",
+        "url": "https://en.wikipedia.org/wiki/History_of_the_violin"
+      },
+      {
+        "label": "Wikipedia — Great Fire of Rome",
+        "url": "https://en.wikipedia.org/wiki/Great_Fire_of_Rome"
+      },
+      {
+        "label": "Wiktionary — fiddle while Rome burns",
+        "url": "https://en.wiktionary.org/wiki/fiddle_while_Rome_burns"
+      }
+    ]
+  },
+  "origin-croissant-vienna-siege": {
+    "belief": "Viennese bakers invented the croissant in 1683 to celebrate beating back the Ottoman army.",
+    "truth": "The croissant's ancestor, a crescent-shaped Austrian pastry called the kipferl, was on record in the 13th century, more than four hundred years before the siege.",
+    "detail": "The croissant takes its shape from the Austrian kipferl. This crescent pastry goes back to at least the 13th century, with a record from 1227, long before the 1683 siege of Vienna.\n\nIn the popular tale, bakers working before dawn heard the enemy tunnelling, raised the alarm, and later shaped a bread after the crescent on the enemy's flags. One version even names the baker, Peter Wendler. Austria's register of traditional foods points out that he died in 1680, three years before the siege.\n\nThe flaky croissant we eat today came much later. In the late 1830s an Austrian officer, August Zang, opened a Viennese bakery in Paris, and by the early 20th century French bakers had swapped the kipferl's dough for a yeasted, layered one.",
+    "origin": "A crescent shape easily suggests the crescent on a flag. Add a baker who saves the city at night, and a breakfast pastry gets a hero story. Such tales have circulated since the 19th century.",
+    "instead": "Try: 'The croissant descends from the Austrian kipferl and took its present form in France.' Tell the siege story as a legend.",
+    "sources": [
+      {
+        "label": "Austrian agriculture ministry, register of traditional foods: Kipfel (in German)",
+        "url": "https://www.bmluk.gv.at/themen/lebensmittel/trad-lebensmittel/backerzeugnisse/kipfel.html"
+      },
+      {
+        "label": "Wikipedia — Croissant",
+        "url": "https://en.wikipedia.org/wiki/Croissant"
+      },
+      {
+        "label": "Wikipedia — Kipferl",
+        "url": "https://en.wikipedia.org/wiki/Kipferl"
+      }
+    ]
+  },
+  "zh-hegel-existence-is-reasonable": {
+    "belief": "'Whatever exists is reasonable.' — Hegel",
+    "truth": "Hegel wrote about what is rational and what is actual, and he explained that things which merely happen to exist do not deserve to be called actual.",
+    "detail": "The line comes from the preface to Hegel's Philosophy of Right: 'What is rational is real; and what is real is rational.' The popular Chinese version boils it down to five characters meaning 'to exist is to be reasonable'.\n\nThe key word is 'actual' (wirklich). Answering his critics in the introduction to the Encyclopaedia Logic, Hegel said existence is partly mere appearance. In everyday talk any error, evil or passing thing gets called actual, but a chance existence has not earned that name.\n\nThe sentence does have a side that affirms things as they are: Engels noted that every stage of history has its justification for its own time and conditions. When the conditions change, so does the verdict. In his reading, actuality belongs to what is also necessary. The French monarchy of 1789 had lost its necessity, so the revolution became the actual thing. He even drew the reverse conclusion: all that exists deserves to perish.",
+    "origin": "The sentence caused a stir from the start because it sounded like a blessing on things as they were. In Chinese, 'actual' is easily read as 'existing', and after several rounds of shortening it became a handy way to tell people to accept whatever is in front of them.",
+    "instead": "Quote both halves: 'What is rational is actual, and what is actual is rational.' If you mean that everything has a cause, just say that.",
+    "sources": [
+      {
+        "label": "Engels, Ludwig Feuerbach and the End of Classical German Philosophy (Chinese text, marxists.org)",
+        "url": "https://www.marxists.org/chinese/marx-engels/21/020.htm"
+      },
+      {
+        "label": "Hegel, Encyclopaedia Logic, Introduction §6 (English translation, marxists.org)",
+        "url": "https://www.marxists.org/reference/archive/hegel/works/sl/slintro.htm"
+      },
+      {
+        "label": "Zhao Miaofa, 'Is whatever exists reasonable?' (Aisixiang, in Chinese)",
+        "url": "https://www.aisixiang.com/data/28905.html"
+      }
+    ]
+  },
+  "world-galileo-and-yet-it-moves": {
+    "belief": "Forced to recant, Galileo muttered, 'And yet it moves.'",
+    "truth": "No record from his lifetime has him saying it. The earliest known printed version is from 1757, more than a century after he died.",
+    "detail": "The historian of science Antonio Favaro, who spent decades on Galileo, traced the earliest printed mention to The Italian Library, published in London in 1757 by the Italian writer Giuseppe Baretti. The scene there is vivid: the moment Galileo was set free, he looked up at the sky and down at the ground, stamped his foot and said the words.\n\nThe astrophysicist Mario Livio, writing in Scientific American, notes that saying this in front of the inquisitors would have been insanely risky. A painting bearing the motto later surfaced in Belgium and was claimed to date from the 1640s, but that date has never been confirmed, and a nearly identical picture was painted in 1837.\n\nHis verdict is that the motto is likely apocryphal. Whether Galileo ever said it in private, nobody can tell.",
+    "origin": "Baretti's anecdote is short and dramatic: one stamp of the foot gives you the unbowed scientist. Biographies, textbooks and paintings have retold it ever since.",
+    "instead": "Try: 'Galileo is said to have muttered \"And yet it moves\", a story first recorded in the mid-18th century.'",
+    "sources": [
+      {
+        "label": "Mario Livio, Scientific American 2020 — Did Galileo truly say 'And yet it moves'?",
+        "url": "https://www.scientificamerican.com/blog/observations/did-galileo-truly-say-and-yet-it-moves-a-modern-detective-story/"
+      },
+      {
+        "label": "Wikiquote — Galileo Galilei (Misattributed section)",
+        "url": "https://en.wikiquote.org/wiki/Galileo_Galilei"
+      }
+    ]
+  },
+  "coffee-sobers-you-up": {
+    "belief": "A strong coffee and a shower will sober you up",
+    "truth": "Coffee can take the edge off sleepiness, but your judgement and coordination are still affected. Sobering up takes time.",
+    "detail": "The US National Institute on Alcohol Abuse and Alcoholism (NIAAA) lists 'coffee will sober you up' as a myth: caffeine may help with drowsiness, but it does not help with alcohol's effects on decision-making or coordination. Your body needs time to break the alcohol down.\n\nLab work points the same way. In a small double-blind trial from 2001, 15 adults drank alcohol and then did tests including simulated driving. Caffeine won back some braking speed, though braking was still slower than without alcohol. A separate reaction-time test and body sway did not improve.\n\nNIAAA also says there is no way to sober up faster and that only time helps, so a shower leaves you waiting just the same. For someone who has had a dangerous amount, NIAAA says cold showers, hot coffee and walking do not reverse the effects of alcohol and could make things worse.",
+    "origin": "The lift from coffee is real, and feeling more awake is easy to mistake for being sober. Film and TV scenes of black coffee and cold water make the routine look like common sense.",
+    "instead": "If you've been drinking, don't drive, coffee or no coffee. Arrange a lift or public transport beforehand. If someone can't be woken, is breathing slowly or irregularly, or has a seizure: call emergency services first, then stay with them and roll them onto their side if they're lying down. Don't wait for every warning sign.",
+    "sources": [
+      {
+        "label": "US National Institute on Alcohol Abuse and Alcoholism (NIAAA): The Truth About Holiday Spirits (updated December 2025)",
+        "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/truth-about-holiday-spirits"
+      },
+      {
+        "label": "NIAAA: Understanding the Dangers of Alcohol Overdose",
+        "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose"
+      },
+      {
+        "label": "Liguori & Robinson, Drug and Alcohol Dependence 2001: caffeine and alcohol-impaired simulated driving",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11376916/"
+      }
+    ]
+  },
+  "kids-strength-training-height": {
+    "belief": "Strength training will stunt a child's growth",
+    "truth": "With proper supervision and technique, studies have found no sign that strength training affects how tall children grow.",
+    "detail": "A 2006 evidence-based review looked at 22 reports of strength training in children before and in early puberty. The programmes did not affect growth in height or weight, and the children got noticeably stronger. It concluded that supervised training with weights and machines, with few children per instructor, is relatively safe and does not harm growth and maturation.\n\nThose conditions matter. Most of the programmes ran for only 8 to 12 weeks, and someone was watching. The American Academy of Pediatrics also warns that unsupervised lifting can injure the discs and growth plates of the spine, and that weights falling on the chest have occasionally caused deaths.",
+    "origin": "Children's bones have growth plates near the ends that are still developing, and parents worry that heavy loads will crush them. Unsupervised lifting does carry real injury risk, and that worry has hardened into 'lifting stops you growing'.",
+    "instead": "Find a qualified coach and keep an adult watching. Learn the movements first, add weight gradually, and favour lighter loads with more repetitions. No maximum lifts before the skeleton has matured, and stop if something hurts. Children with conditions such as high blood pressure, seizures or heart disease should see a doctor before starting.",
+    "sources": [
+      {
+        "label": "Malina, Clinical Journal of Sport Medicine 2006: evidence-based review of youth weight training, growth and maturation",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17119361/"
+      },
+      {
+        "label": "American Academy of Pediatrics, HealthyChildren.org: Strength Training (2011)",
+        "url": "https://www.healthychildren.org/English/healthy-living/sports/Pages/Strength-Training.aspx"
+      }
+    ]
+  },
+  "yawn-brain-oxygen": {
+    "belief": "We yawn because the brain is short of oxygen",
+    "truth": "In an experiment, breathing pure oxygen did not reduce yawning. The experiment gave no support to the low-oxygen explanation.",
+    "detail": "In 1987 the psychologist R. R. Provine and colleagues put the idea to the test. College-age volunteers breathed ordinary compressed air, pure oxygen, or gas with extra carbon dioxide (3% or 5%). If too little oxygen or too much carbon dioxide triggered yawns, the yawn rate should have shifted. Neither pure oxygen nor the extra carbon dioxide made a significant difference, although both made people breathe faster.\n\nThe team also had people exercise hard enough to double their breathing rate. Yawning was unaffected.\n\nIt is a small, old study. A 2022 review notes that there is still no agreement on what yawning is mainly for; that review puts forward its own hypothesis, that yawning may help long-term oxygenation by repositioning muscles and widening the airway, and that idea remains untested.",
+    "origin": "A yawn looks like one long, deep breath, as if the body were topping up on air. The explanation is tidy and easy to repeat, and it was widely cited before anyone had tested it.",
+    "instead": "Treat a yawn as an ordinary bit of body behaviour. If you're sleepy, take a break and get enough sleep at night. Open the window if you like, but don't expect extra air to switch the yawns off.",
+    "sources": [
+      {
+        "label": "Provine et al., Behavioral and Neural Biology 1987: Yawning: no effect of 3-5% CO2, 100% O2, and exercise",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3120687/"
+      },
+      {
+        "label": "Doelman & Rijken, Sleep and Breathing 2022: scoping review of yawning and airway physiology",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35122606/"
+      }
+    ]
+  },
+  "film-pirates-walk-the-plank": {
+    "belief": "Pirates loved making their captives walk the plank",
+    "truth": "There's no record of plank-walking in the Golden Age of Piracy, which ended around 1730. Novels, plays and films made it famous.",
+    "detail": "Royal Museums Greenwich is blunt about it: pirates never made their victims walk the plank. They threw them overboard or left them on desert islands. Marooning was also a punishment a captain could use to keep discipline among the crew.\n\nThe documented cases of plank-walking are few, and all come well after the Golden Age, including reports from 1822 and 1829. So it did get recorded now and then, but it was never a pirate trademark.",
+    "origin": "The phrase was in print by the second half of the 18th century. Stevenson's Treasure Island mentions the practice several times, J. M. Barrie's Peter Pan made it a set piece for Captain Hook, and pirate films kept repeating it.",
+    "instead": "Enjoy the scene as a classic bit of storytelling. For what really happened, look up marooning: Alexander Selkirk, a privateer's sailor left on a lonely island in 1704, helped inspire Robinson Crusoe.",
+    "sources": [
+      {
+        "label": "Royal Museums Greenwich — Pirates: fact or fiction?",
+        "url": "https://www.rmg.co.uk/stories/topics/pirates-fact-or-fiction"
+      },
+      {
+        "label": "Wikipedia — Walking the plank",
+        "url": "https://en.wikipedia.org/wiki/Walking_the_plank"
+      }
+    ]
+  },
+  "why-moths-circle-lights": {
+    "belief": "Moths fly into flames because they love light and head straight for it",
+    "truth": "Filming shows that insects near a lamp mostly turn their backs to it, which sends them circling and unable to get away.",
+    "detail": "In a 2024 study, researchers used motion capture in the lab and stereo video in Costa Rica to reconstruct the 3D flight of moths, dragonflies and other insects around lights. The insects did not steer straight at the lamp. They commonly circled it side-on, climbed until they stalled, or flipped over and dived when they passed above it. Through all of this they kept their backs to the light.\n\nThis comes from an old way of staying upright. In nature the brightest part of the view is usually the sky, so keeping your back to it tells you which way is up. A nearby lamp passes itself off as the sky, the insect corrects its posture to match, and its flight path goes wrong.\n\nThe authors call this the most plausible explanation so far. Some questions remain: oleander hawkmoths were barely affected in the lab, and how much lamps matter from far away still needs more data.",
+    "origin": "'Like a moth to a flame' is a very old saying. Suggested causes have included insects navigating by the moon, trying to escape towards brightness, being drawn by heat, or being blinded. Tracking the posture of small insects in the dark was very hard, so these ideas went largely untested.",
+    "instead": "To draw and trap fewer insects, switch off lights you don't need, shield lamps so they shine downwards, avoid pointing light at the sky and cut down ground glare.",
+    "sources": [
+      {
+        "label": "Fabian et al., Nature Communications 2024 — Why flying insects gather at artificial light (NSF public access copy)",
+        "url": "https://par.nsf.gov/servlets/purl/10503365"
+      },
+      {
+        "label": "Imperial College London news, 2024 — Flying insects become disorientated and trapped by artificial light",
+        "url": "https://www.imperial.ac.uk/news/251217/"
+      }
+    ]
+  },
+  "why-chameleons-change-colour": {
+    "belief": "Chameleons evolved their dramatic colour change so they could match the background and hide",
+    "truth": "A comparative study found that this talent for dramatic change evolved mainly for signalling to other chameleons.",
+    "detail": "Males facing off, or courting a female, often switch to very showy colours. A comparative study of southern African dwarf chameleons found that species with the greatest ability to change colour display signals that stand out most to other chameleons. The researchers found no evidence that the ability evolved to match a range of backgrounds.\n\nTemperature plays a part too: turning dark soaks up more light and heat, and turning pale reflects more.\n\nCamouflage does happen. One dwarf chameleon responds with different colours to birds and to snakes. Still, the dramatic changes are usually about communication.\n\nAs for how they do it, a University of Geneva team found that panther chameleons have a layer of tiny, neatly arranged crystals in the skin. Changing the spacing between the crystals changes the colour reflected.",
+    "origin": "The colour change of chameleons and animals such as octopuses has featured in legend and popular culture since Aristotle described it in his History of Animals. The authors of the 2008 study note that the popular belief is that the ability evolved for camouflage.",
+    "instead": "If a chameleon suddenly turns bright, it's probably dealing with another chameleon, squaring up or courting, though body temperature can also play a part.",
+    "sources": [
+      {
+        "label": "Stuart-Fox & Moussalli, PLoS Biology 2008 — Selection for social signalling drives the evolution of chameleon colour change",
+        "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060025"
+      },
+      {
+        "label": "Teyssier et al., Nature Communications 2015 — Photonic crystals cause active colour change in chameleons (PMID 25757068)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25757068/"
+      },
+      {
+        "label": "Stuart-Fox et al., Biology Letters 2008 — Predator-specific camouflage in chameleons (PMID 18492645)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18492645/"
+      },
+      {
+        "label": "Wikipedia — Chameleon",
+        "url": "https://en.wikipedia.org/wiki/Chameleon"
       }
     ]
   },
@@ -1431,6 +1942,127 @@ export const MYTHS_EN_EXTRA: Record<string, MythText> = {
       {
         "label": "Wikipedia — Kangaroo (terminology)",
         "url": "https://en.wikipedia.org/wiki/Kangaroo"
+      }
+    ]
+  },
+  "world-lincoln-sharpen-the-axe": {
+    "belief": "'Give me six hours to chop down a tree and I will spend the first four sharpening the axe.' — Abraham Lincoln",
+    "truth": "No reliable source shows Lincoln said this. The earliest version found so far is a 1944 speech in which a minister quoted an unnamed lumberjack.",
+    "detail": "Lincoln died in 1865. The earliest version found so far is from December 1944, when the Reverend W. H. Alexander of Oklahoma City, speaking about preparation, quoted an unnamed lumberjack. The time was counted in minutes, and for some years the line still went round as the wisdom of an anonymous woodsman.\n\nThe idea is older. In 1901 Josiah Strong wrote in a book for young men that time spent sharpening the axe may well be spared from swinging it. Lincoln is not mentioned there either.",
+    "origin": "The first credit to Lincoln found so far is a 1960 advertisement for drilling equipment in a trade journal, still speaking of minutes. Minutes later grew into hours, the form printed in a self-help book in 1983, and Lincoln's name travelled with it.",
+    "instead": "Use the idea freely: 'As the old saying goes, sharpen the axe before you start.' No name needed.",
+    "sources": [
+      {
+        "label": "Quote Investigator, 2014 — the sharpen-the-axe quotation",
+        "url": "https://quoteinvestigator.com/2014/03/29/sharp-axe/"
+      },
+      {
+        "label": "Abraham Lincoln Research Site (Roger J. Norton) — Unproven quotations attributed to Abraham Lincoln",
+        "url": "https://rogerjnorton.com/Lincoln56.html"
+      },
+      {
+        "label": "Josiah Strong, The Times and Young Men, 1901 (Internet Archive full text)",
+        "url": "https://archive.org/download/timesyoungmen00stroiala/timesyoungmen00stroiala_djvu.txt"
+      }
+    ]
+  },
+  "world-churchill-going-through-hell": {
+    "belief": "'If you're going through hell, keep going.' — Winston Churchill",
+    "truth": "No one has found this in anything Churchill said or wrote. The earliest version known so far dates from 1943 and names no famous author.",
+    "detail": "Churchill specialists are clear. The International Churchill Society lists it among false quotations and says it appears nowhere in his writings or speeches. The journal Finest Hour wrote in 2009 that it could not be verified in the roughly 50 million published words by and about him.\n\nThe earliest version found so far is in a dialogue printed in October 1943 in the Christian Science Sentinel, between people who are not named. It turned up in the same magazine in 1969, again with no famous name.",
+    "origin": "In the 1990s it circulated in newspapers and books with endings such as 'keep going' and 'don't stop'. The first link to Churchill found so far is a 1995 American newspaper report of a company's shareholder meeting, thirty years after his death.",
+    "instead": "Keep the line if it helps you, and introduce it with 'as the saying goes'. To quote Churchill, pick a sentence you can trace to a named speech or book.",
+    "sources": [
+      {
+        "label": "International Churchill Society — Quotes falsely attributed to Winston Churchill",
+        "url": "https://winstonchurchill.org/resources/quotes/quotes-falsely-attributed/"
+      },
+      {
+        "label": "Quote Investigator, 2014 — If you're going through hell, keep going",
+        "url": "https://quoteinvestigator.com/2014/09/14/keep-going/"
+      }
+    ]
+  },
+  "spinach-tofu-stones": {
+    "belief": "Spinach and tofu shouldn't be eaten together, or you'll get kidney stones",
+    "truth": "Calcium binds oxalate in the gut first, so your body absorbs less of it. Spinach with calcium-containing tofu is fine to cook.",
+    "detail": "Spinach is high in oxalate and tofu often contains calcium, and the two do join up as calcium oxalate. What matters is where that happens. Calcium oxalate formed in the gut is poorly absorbed, and most of it leaves in your stools.\n\nHuman trials back this up. In a 1997 study, people swallowed a dose of oxalate with calcium, and absorption fell from about 18% with oxalate alone to 7–8%. In a 2003 trial with 10 people, spinach eaten with sour cream and calcium-enriched milk led to less oxalate in the urine than spinach on its own. These trials used calcium supplements and dairy. We have found no direct human trial with tofu so far, so the verdict on tofu rests on what calcium does. A German study in 2004 also showed that, between 200 and 1,200 mg of calcium a day, the more calcium people took in, the less oxalate they absorbed.\n\nThe cost falls on the calcium side: the calcium tied up with oxalate is hard for your body to absorb too. So don't count on this dish as a main source of calcium.\n\nSpinach itself is worth a thought. A study following more than 200,000 people found a somewhat higher risk of kidney stones in men and older women who ate it often, with no such link in younger women. The authors also state that their data do not implicate dietary oxalate as a major risk factor for stones. Soy foods also carry some oxalate, and the amount varies a lot between products. If you've had stones, ask your doctor or dietitian how much is right for you.",
+    "origin": "Spinach leaves a chalky, puckery feeling in the mouth, which is linked to oxalic acid. Oxalate plus calcium makes calcium oxalate, the main ingredient of the most common kidney stones. Join those steps and you get the warning.",
+    "instead": "Eat it as usual. You can boil the spinach briefly and tip the water out: tests on a range of vegetables show that boiling lowers soluble oxalate. Get your calcium mainly from foods such as milk and yoghurt. If you've had calcium oxalate stones, go easy on spinach itself and check with your doctor.",
+    "sources": [
+      {
+        "label": "Liebman & Chai, Am J Clin Nutr 1997: effect of dietary calcium on oxalate absorption",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9129476/"
+      },
+      {
+        "label": "Brogren & Savage, Asia Pac J Clin Nutr 2003: oxalate from spinach eaten with and without milk products",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12810415/"
+      },
+      {
+        "label": "Taylor & Curhan, J Am Soc Nephrol 2007: oxalate intake and the risk for kidney stones",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17538185/"
+      },
+      {
+        "label": "von Unruh et al., J Am Soc Nephrol 2004: dependence of oxalate absorption on daily calcium intake",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15153567/"
+      },
+      {
+        "label": "Chai & Liebman, J Agric Food Chem 2005: cooking methods and vegetable oxalate content",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15826055/"
+      },
+      {
+        "label": "Massey et al., J Agric Food Chem 2001: oxalate content of soybeans and soyfoods",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11559120/"
+      },
+      {
+        "label": "US National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK): eating, diet and nutrition for kidney stones",
+        "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/eating-diet-nutrition"
+      },
+      {
+        "label": "UK National Health Service (NHS): calcium sources in a vegan diet",
+        "url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/"
+      }
+    ]
+  },
+  "strength-training-makes-stiff": {
+    "belief": "Lifting weights makes you stiff and less flexible",
+    "truth": "In controlled studies, people who did strength training gained range of motion on average.",
+    "detail": "A 2023 analysis pooling 55 studies found that ongoing strength training increased joint range of motion, with bigger gains in people who had not been exercising. Compared with stretching programmes, no difference showed up.\n\nAnother analysis in 2025, covering 36 studies and about 1,500 healthy adults, pointed the same way. It also cautioned that the studies were generally of limited quality and varied widely, so the matter isn't settled.\n\nThere are two limits. Training with body weight alone brought no clear improvement in the 2023 analysis; the gains came with external loads. And these studies looked at ordinary training over a period of time, so the very large muscle mass of competitive bodybuilders falls outside the finding.",
+    "origin": "Very muscular people can look restricted, and the soreness and tightness after a session feel a lot like stiffening up. Together they make strength and flexibility seem like a trade-off.",
+    "instead": "Lift if you want to, moving through as full a range as feels comfortable and controlled. If your activity needs a lot of flexibility, such as dance or gymnastics, keep your dedicated stretching. If a joint is injured or a movement hurts, see a doctor or physiotherapist first.",
+    "sources": [
+      {
+        "label": "Alizadeh et al., Sports Medicine 2023: resistance training improves range of motion, systematic review and meta-analysis",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36622555/"
+      },
+      {
+        "label": "Favro et al., Journal of Strength and Conditioning Research 2025: resistance training and joint flexibility in healthy adults",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39787531/"
+      },
+      {
+        "label": "Afonso et al., Healthcare 2021: strength training versus stretching for range of motion",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33917036/"
+      }
+    ]
+  },
+  "coffee-stunts-growth": {
+    "belief": "Coffee stunts children's growth",
+    "truth": "There is no sound evidence that coffee makes anyone shorter. Limiting caffeine for children still makes sense, for other reasons.",
+    "detail": "Harvard Medical School's health publisher puts it plainly: there is no scientifically valid evidence that coffee stunts growth. Height depends largely on your parents' height and on diet and general health while you're growing.\n\nThe idea seems to have come by way of osteoporosis. Early studies found a higher risk in coffee drinkers, and the likelier explanation turned out to be that they got less milk and calcium. A study that followed 81 girls from age 12 to 18 also found no link between caffeine intake and the bone they gained. None of them had much caffeine, so it says nothing about heavy use. MedlinePlus also cautions that large amounts of caffeine may hinder calcium absorption and lead to thinning bones. That is a matter of bone health; there is still no evidence about height.\n\nThere are other reasons to limit it. MedlinePlus, from the US National Library of Medicine, notes that the American Academy of Pediatrics discourages caffeine for children and teenagers, especially energy drinks. Caffeinated drinks can harm nutrition if they replace drinks such as milk, and caffeine dampens appetite.",
+    "origin": "An old impression that coffee is bad for bones met a parent's need for a reason a child would take seriously, and \"you won't grow\" did the job.",
+    "instead": "If a child wants a pick-me-up, give the real reasons: it can upset sleep and appetite, and it can crowd out milk. Milk tea, cola and energy drinks contain caffeine too, so count them. Adults who sipped coffee as children needn't wonder whether it cost them any height.",
+    "sources": [
+      {
+        "label": "Harvard Health Publishing: Can coffee really stunt your growth? (2020)",
+        "url": "https://www.harvardhealth.org/healthy-aging-and-longevity/can-coffee-really-stunt-your-growth"
+      },
+      {
+        "label": "Lloyd et al., Journal of the American College of Nutrition 1998: caffeine intake and adolescent bone gain",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9791842/"
+      },
+      {
+        "label": "MedlinePlus (US National Library of Medicine): Caffeine in the diet",
+        "url": "https://medlineplus.gov/ency/article/002445.htm"
       }
     ]
   },
@@ -1501,6 +2133,27 @@ export const MYTHS_EN_EXTRA: Record<string, MythText> = {
       }
     ]
   },
+  "film-cavemen-with-dinosaurs": {
+    "belief": "Cave people lived alongside dinosaurs and often had to fight them",
+    "truth": "Humans and non-bird dinosaurs never lived at the same time. Those dinosaurs disappeared about 66 million years ago, long before people appeared.",
+    "detail": "London's Natural History Museum says non-bird dinosaurs lived between about 245 and 66 million years ago, many millions of years before the first modern humans. When the US Geological Survey answers whether people and dinosaurs lived at the same time, its first word is 'No'.\n\nTwo footnotes are rather lovely. Mammals were already around in the age of dinosaurs, including shrew-sized early primates, so our distant relatives did see them. And many palaeontologists think birds are the direct descendants of dinosaurs, which makes dinosaur descendants our everyday neighbours.",
+    "origin": "Putting cave people and dinosaurs in the same shot is an old film habit. The 1966 British picture One Million Years B.C. is the classic case: a remake of a 1940 film, with stop-motion dinosaurs by the effects master Ray Harryhausen. It was made as a fantasy adventure and doesn't follow the geological timeline.",
+    "instead": "Enjoy these films as fantasy. To explain it to children, draw a timeline: the dinosaurs leave the stage far back at one end, and humans walk on in the last little stretch near today. For a living relative of the dinosaurs, look up at a bird.",
+    "sources": [
+      {
+        "label": "US Geological Survey — Did People and Dinosaurs Live at the Same Time?",
+        "url": "https://pubs.usgs.gov/gip/dinosaurs/people.html"
+      },
+      {
+        "label": "Natural History Museum, London — When did dinosaurs live?",
+        "url": "https://www.nhm.ac.uk/discover/when-did-dinosaurs-live.html"
+      },
+      {
+        "label": "Wikipedia — One Million Years B.C.",
+        "url": "https://en.wikipedia.org/wiki/One_Million_Years_B.C."
+      }
+    ]
+  },
   "origin-nylon-new-york-london": {
     "belief": "The word “nylon” joins New York (NY) and London (LON)",
     "truth": "DuPont, an American company, developed the fibre with no London organisation involved, and reworked the name in-house from hundreds of candidates.",
@@ -1519,6 +2172,115 @@ export const MYTHS_EN_EXTRA: Record<string, MythText> = {
       {
         "label": "Wikipedia — Nylon (etymology section)",
         "url": "https://en.wikipedia.org/wiki/Nylon"
+      }
+    ]
+  },
+  "origin-chop-suey-li-hongzhang": {
+    "belief": "Chop suey was invented during Li Hongzhang's 1896 visit to the United States",
+    "truth": "“Chow chop suey” was already being written about in American print before Li Hongzhang ever set foot in America.",
+    "detail": "The Chinese American writer Wong Chin Foo mentioned chop suey in the Brooklyn Eagle in 1884, saying it might justly be called China's national dish. In 1888 he described “chow chop suey” as a staple for Chinese diners, made with chicken giblets, mushrooms, bamboo shoots and bean sprouts among other things. That is eight to twelve years before Li's 1896 visit.\n\nThe historian Renqiu Yu looked into the story. Li travelled with his own cooks. He missed the banquet hosted by New York's Chinese merchants because his finger had been caught in a carriage door. Yu went through the New York Times coverage of the tour and found no mention of chop suey at all.\n\nAs for where the dish came from, some researchers link it to tsap seui from the Taishan area of Guangdong. Li's visit did make it far better known, which is a separate matter from inventing it.",
+    "origin": "Li's 1896 tour caused a sensation. Yu suggests that restaurant owners made the most of the publicity by promoting chop suey as Li's favourite. Liang Qichao, touring the United States in 1903, noted that menus often advertised “Li Hongzhang chop suey”. Later retellings added banquets, venues and a quick-thinking old chef.",
+    "instead": "Try: “Chop suey is a dish early Chinese migrants brought to America and kept adapting, and Li Hongzhang's visit helped make it famous.”",
+    "sources": [
+      {
+        "label": "Renqiu Yu, A study of chop suey (in Chinese; reposted on Wenxuecity)",
+        "url": "https://www.wenxuecity.com/blog/201109/7358/31006.html"
+      },
+      {
+        "label": "Wikipedia — Chop suey",
+        "url": "https://en.wikipedia.org/wiki/Chop_suey"
+      }
+    ]
+  },
+  "world-yeats-filling-of-a-pail": {
+    "belief": "“Education is not the filling of a pail, but the lighting of a fire.” — W. B. Yeats",
+    "truth": "There is no good evidence Yeats said it; the image goes back about 1,900 years to an essay by Plutarch.",
+    "detail": "Quote Investigator found no substantive evidence that Yeats ever said or wrote the line.\n\nThe idea is clearly set out in Plutarch's essay On Listening. In the 1927 Loeb Classical Library translation, the mind does not require filling like a bottle; like wood, it only requires kindling, which stirs an urge to think for oneself and a longing for the truth. So the original image is a bottle and firewood. The popular “pail” and “fire” version is a later, tighter rewording.\n\nPlutarch wrote in Greek in the first and second centuries. The passage encourages young people not to sit waiting to be fed at lectures, and to carry the thinking further themselves.",
+    "origin": "Quote Investigator traced a likely path. In a 1968 book by James Johnson Sweeney, a remark by Yeats sits right beside the pail-and-fire sentence, which is credited to Plutarch. In 1987 the Barnes & Noble Book of Quotations printed the same wording under Yeats's name. Names slipping between neighbouring quotations is a common way for attributions to go astray.",
+    "instead": "Try: “As Plutarch put it, the mind is less like a bottle waiting to be filled and more like wood waiting to be kindled.”",
+    "sources": [
+      {
+        "label": "Quote Investigator, 2013 — Quote Origin: The Mind Is Not a Vessel That Needs Filling, But Wood That Needs Igniting",
+        "url": "https://quoteinvestigator.com/2013/03/28/mind-fire/"
+      },
+      {
+        "label": "Plutarch, On Listening to Lectures (Loeb, 1927), LacusCurtius, University of Chicago",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/De_auditu*.html"
+      }
+    ]
+  },
+  "zh-zhaopu-half-analects": {
+    "belief": "“With half of the Analects one can govern the world.” — Zhao Pu, Song dynasty chancellor",
+    "truth": "Nothing from Zhao Pu's lifetime or the Northern Song records it; the early versions we know appear more than 180 years after he died.",
+    "detail": "Zhao Pu died in 992. According to the historian William Hung, the earliest known book to tell the “half the Analects” story is the Le'an Yulu of 1178. In it, Zhao is mocked for reading only the Analects and replies that he used half of it to help the first Song emperor win the empire, and has the other half to help the second. Luo Dajing's Helin Yulu, compiled in 1252, tells much the same story. Another account names Lin Jiong's Gujin Yuanliu Zhilun, also from the Southern Song, as the earliest source.\n\nBoth have him say he had used half and had half left. The neat line about governing the world with half a book is a later condensation.\n\nThe official History of Song, compiled under the Yuan dynasty, does connect Zhao with the Analects: he often read behind closed doors, and after his death his family opened his book box and found the twenty chapters of the Analects. It says nothing about governing with half of it. Jiang Feifei of Peking University goes further and argues that Southern Song Neo-Confucians made the saying up during their political disputes; that step is a scholar's inference.",
+    "origin": "Southern Song scholars held the Analects in high regard, and the tale of a great chancellor relying on that one book travelled well. A Yuan dynasty play also refers to it, and later dictionaries cited the Helin Yulu as its source, which fixed it as Zhao Pu's own saying.",
+    "instead": "Try: “Tradition has Zhao Pu governing with half the Analects, a story first recorded in the Southern Song.” To encourage someone to read the Analects, quoting the book itself works well.",
+    "sources": [
+      {
+        "label": "Nankai University News, 2007 (in Chinese) — on the “half the Analects” story, summarising William Hung and Jiang Feifei",
+        "url": "https://news.nankai.edu.cn/rwsd/system/2007/12/05/000012685.shtml"
+      },
+      {
+        "label": "Central Commission for Discipline Inspection website (in Chinese) — Where does the saying come from?",
+        "url": "https://m.ccdi.gov.cn/content/9d/c2/2585.html"
+      },
+      {
+        "label": "History of Song, chapter 256, biography of Zhao Pu (Chinese Wikisource)",
+        "url": "https://zh.wikisource.org/wiki/%E5%AE%8B%E5%8F%B2/%E5%8D%B7256"
+      }
+    ]
+  },
+  "blood-type-diet": {
+    "belief": "You should eat for your blood type: type O needs meat, type A should go vegetarian",
+    "truth": "Research so far does not support choosing food by blood type. How well a diet works shows no clear link to your blood group.",
+    "detail": "A 2013 systematic review in the American Journal of Clinical Nutrition screened more than 1,400 references and found no study showing that eating by ABO blood type improves health. At that point the idea had simply not been properly tested.\n\nTests came later. A Canadian study of 1,455 people found that those whose eating resembled the 'type A diet' did have better BMI, blood pressure and blood fats, but this held across blood groups. The same team then analysed six months of dietary intervention data from 973 overweight adults, and matching the diet to the blood group again added no benefit. A secondary analysis of a low-fat vegan diet trial (68 people) also found no significant differences between blood types in weight or cholesterol changes.\n\nThe limits matter: these are mostly observational studies and secondary analyses, and trials that group people by blood type and randomly assign diets are still lacking. The fair summary is that the central claim of the blood type diet has no supporting evidence, and the checks made so far have gone against it.",
+    "origin": "P. J. D'Adamo popularised the method with the 1996 book Eat Right 4 Your Type, arguing that blood groups reflect ancestral diets: O is the oldest, so those people should eat meat like hunters, while A arose with farming and suits a vegetarian diet. The book went on to sell millions of copies. Some genetic research suggests A is in fact the older group.",
+    "instead": "Choose food by your taste, your health and the overall balance. Plenty of vegetables, fruit and whole grains suits every blood group. If a blood type menu made you feel good, the likely reason is that it nudged you towards a more balanced way of eating. With a chronic condition, or before cutting out whole food groups, ask a doctor or dietitian.",
+    "sources": [
+      {
+        "label": "Cusack et al., Am J Clin Nutr 2013 — Blood type diets lack supporting evidence: a systematic review",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23697707/"
+      },
+      {
+        "label": "Wang et al., PLoS One 2014 — ABO genotype, 'blood-type' diet and cardiometabolic risk factors",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0084749"
+      },
+      {
+        "label": "Wang et al., J Nutr 2018 — ABO genotype does not modify the association between the 'blood-type' diet and cardiometabolic biomarkers",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29659952/"
+      },
+      {
+        "label": "Barnard et al., J Acad Nutr Diet 2021 — Blood type is not associated with changes in response to a plant-based diet",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33288495/"
+      }
+    ]
+  },
+  "charcoal-toothpaste-whitening": {
+    "belief": "Charcoal toothpaste will whiten your teeth",
+    "truth": "The evidence so far shows charcoal toothpastes and powders do little for whitening, and scrubbing with something too abrasive can harm teeth.",
+    "detail": "A 2024 randomised controlled trial had 56 people use their assigned product for two weeks. Activated charcoal toothpaste and powder changed tooth colour about as much as ordinary fluoride toothpaste did. A carbamide peroxide whitener worked far better, though the risk of sensitivity also rose after the first week.\n\nOn safety, a 2023 systematic review of laboratory studies (using extracted teeth and the like) concluded that activated charcoal toothpastes whiten less than other options, and most studies found them more abrasive. An earlier 2017 literature review found the clinical and laboratory data too thin to back the claims of either effectiveness or safety. The American Dental Association takes the same view.\n\nThis is a case of insufficient evidence. Charcoal may well rub off some surface stain, and long-term clinical studies are scarce. What is clear is that the whitening promises in the ads run well ahead of the research.",
+    "origin": "Some people do brush with raw charcoal or soot, and a 2017 review collected 13 studies reporting the practice. Charcoal toothpastes and powders later surged onto the online market, with some advertising adding unsupported claims such as antibacterial or 'detox' effects.",
+    "instead": "Use a fluoride toothpaste day to day, clean between your teeth, and limit the time coffee, tea, red wine and tobacco have to stain. For a real change in shade, see a dentist first and then pick a tested whitening method. Harsh scrubbing can even make teeth look yellower, because thinner enamel lets the yellowish dentine underneath show through.",
+    "sources": [
+      {
+        "label": "Ribeiro et al., J Dent 2024 — Whitening efficacy of activated charcoal-based products: a randomised controlled clinical trial",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38316199/"
+      },
+      {
+        "label": "Tomás et al., Ann Anat 2023 — Effectiveness and abrasiveness of activated charcoal as a whitening agent: a systematic review of in vitro studies",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36183933/"
+      },
+      {
+        "label": "Brooks et al., J Am Dent Assoc 2017 — Charcoal and charcoal-based dentifrices: a literature review",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28599961/"
+      },
+      {
+        "label": "American Dental Association — Whitening (oral health topic page)",
+        "url": "https://www.ada.org/resources/ada-library/oral-health-topics/whitening"
+      },
+      {
+        "label": "ADA MouthHealthy — Natural teeth whitening: fact vs. fiction",
+        "url": "https://www.mouthhealthy.org/all-topics-a-z/natural-teeth-whitening"
       }
     ]
   },
@@ -1565,6 +2327,27 @@ export const MYTHS_EN_EXTRA: Record<string, MythText> = {
       {
         "label": "Livny et al., Eur J Nutr 2003 — Beta-carotene bioavailability from differently processed carrot meals",
         "url": "https://pubmed.ncbi.nlm.nih.gov/14673607/"
+      }
+    ]
+  },
+  "antibacterial-soap-no-proven-edge": {
+    "belief": "Antibacterial soap protects you from getting sick better than ordinary soap",
+    "truth": "For everyday home use, there isn't enough evidence that antibacterial soap prevents illness any better than plain soap and water.",
+    "detail": "The US Food and Drug Administration (FDA) is direct about it: there currently isn't sufficient evidence that over-the-counter antibacterial soaps prevent illness better than plain soap and water. In 2016 it ruled that 19 ingredients, including triclosan and triclocarban, could no longer be sold in consumer antiseptic washes, because manufacturers had not provided the data to show they were both safe for long-term daily use and more effective.\n\nA 2007 systematic review of 27 studies found that soaps with triclosan, at the strengths used in the community, did no better than plain soap at preventing infection symptoms or reducing bacteria on hands. Some laboratory studies also suggested triclosan could make bacteria more tolerant of certain antibiotics.\n\nThe scope matters. The FDA rule does not cover hand sanitisers, hand wipes or antibacterial soaps used in hospitals and other health-care settings, and three other antibacterial ingredients were left out of it. This is about washing at home.",
+    "origin": "The word 'antibacterial' on a label is reassuring. The FDA's consumer page opens by describing exactly that: people reach for these products hoping to keep their family safer.",
+    "instead": "At home, plain soap and running water will do. What counts is washing thoroughly: palms, backs, between fingers and fingertips for about 20 seconds, then rinse and dry. In health-care settings, follow their rules.",
+    "sources": [
+      {
+        "label": "US FDA — Antibacterial soap? You can skip it, use plain soap and water (content current as of December 2024)",
+        "url": "https://www.fda.gov/consumers/consumer-updates/antibacterial-soap-you-can-skip-it-use-plain-soap-and-water"
+      },
+      {
+        "label": "Aiello, Larson and Levy, Clinical Infectious Diseases 2007 — Consumer antibacterial soaps: effective or just risky?",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17683018/"
+      },
+      {
+        "label": "NHS — How to wash your hands",
+        "url": "https://www.nhs.uk/live-well/best-way-to-wash-your-hands/"
       }
     ]
   },

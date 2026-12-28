@@ -1644,6 +1644,27 @@ export const MYTHS_EXTRA: Myth[] = [
     ]
   },
   {
+    "id": "film-lemming-mass-suicide",
+    "category": "film",
+    "belief": "旅鼠会成群结队跳下悬崖，集体自杀",
+    "truth": "旅鼠不会集体自杀。让全世界记住的那段跳崖镜头，是摄制组摆拍的。",
+    "detail": "1958 年的迪士尼自然纪录片《白色荒野》里有一段名场面：一群旅鼠涌到崖边，接连跳进水里。阿拉斯加鱼类与野生动物部的介绍写得很直接：旅鼠不会集体自杀。加拿大广播公司制片人 Brian Vallee 1983 年的调查发现，这段画面是造出来的，跳崖的旅鼠是被拍摄人员扔下去的；浩浩荡荡的「大迁徙」则是几十只旅鼠在铺了雪的转盘上跑，靠剪辑和取景拼成的。\n\n连外景地也对不上。影片在加拿大内陆的艾伯塔省拍摄，当地没有旅鼠，剧组是从曼尼托巴省的因纽特孩子手里买来的。\n\n传说也有一点真实的影子：旅鼠数量多起来、食物不够时会向外扩散，途中会游过水面，有些会淹死。这是搬家路上的意外，和寻死是两回事。",
+    "origin": "阿拉斯加州的一位野生动物学家认为，迪士尼很可能把旅鼠向外扩散当成了大迁徙，再把一点事实放大成戏剧。画面又实在太有冲击力，看过的人很难忘掉。",
+    "instead": "看到自然纪录片里特别「有剧情」的一幕，可以多问一句：这是跟拍到的，还是搭出来的？形容盲从时不妨换个比方，旅鼠担不起这个名声。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "阿拉斯加鱼类与野生动物部（ADF&G），Riley Woodford 2003 —— Lemming Suicide Myth",
+        "url": "https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=56"
+      },
+      {
+        "label": "Live Science —— 旅鼠真的会跳崖吗",
+        "url": "https://www.livescience.com/animals/land-mammals/do-lemmings-actually-jump-off-of-cliffs"
+      }
+    ]
+  },
+  {
     "id": "film-tumbleweed-russian-immigrant",
     "category": "film",
     "belief": "西部片里满地打滚的风滚草，是美国西部土生土长的老住户",
@@ -1722,6 +1743,317 @@ export const MYTHS_EXTRA: Myth[] = [
     ]
   },
   {
+    "id": "why-golf-18-holes",
+    "category": "why",
+    "belief": "高尔夫打 18 洞，是因为一瓶威士忌刚好能倒 18 小杯",
+    "truth": "18 这个数来自圣安德鲁斯球场 1764 年的一次并洞：22 洞改成了 18 洞。",
+    "detail": "酒瓶版本很有画面：苏格兰球手每洞喝一口，18 口喝完一瓶，球局也就结束了。能查到的记录讲的是另一回事。\n\n1764 年以前，圣安德鲁斯球场沿海岸排着 12 个洞，打出去再折返，其中 10 个洞要打两遍，一轮共 22 洞。1764 年 10 月 4 日，当地球会开会，会议记录写着：在场会员认为，把最前面四个洞并成两个，会让球场更好。因为去程和回程共用这些洞，一轮就从 22 洞变成了 18 洞。留下来的这句记录，给出的理由是让球场更好。\n\n18 洞也没有立刻通行。当时各地球场洞数五花八门，5 洞、7 洞、12 洞都有，过了大约一百年，别的球场才陆续跟进。圣安德鲁斯的球会后来就是皇家古老高尔夫球会（R&A），它的影响力帮这个数字成了标准。",
+    "origin": "威士忌故事作为高尔夫老传说一直在口头和球场趣闻里流传，数字对得上、又好笑，比一条两百多年前的会议记录好记得多。",
+    "instead": "讲给球友时可以两个都讲：酒瓶那个当笑话，1764 年并洞那个当答案。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Golf Business News —— 2014 年圣安德鲁斯 18 洞 250 周年（附 1764 年会议记录原句）",
+        "url": "https://golfbusinessnews.com/news/management-topics/st-andrews-links-celebrates-250th-anniversary-of-18-holes-at-the-old-course/"
+      },
+      {
+        "label": "Scottish Golf History —— 18 Hole Round",
+        "url": "https://www.scottishgolfhistory.org/origin-of-golf-terms/18-hole-round/"
+      },
+      {
+        "label": "Your Golf Travel —— 18 杯与 18 洞的老传说",
+        "url": "https://www.yourgolftravel.com/19th-hole/18-shots-for-18-holes/"
+      }
+    ]
+  },
+  {
+    "id": "world-darwin-most-adaptable",
+    "category": "quote",
+    "belief": "「能活下来的不是最强的物种，也不是最聪明的，而是最能适应变化的。」——达尔文",
+    "truth": "达尔文从没写过这句话，它出自1963年一位美国管理学教授对达尔文思想的概括。",
+    "detail": "剑桥大学的达尔文书信项目整理过一份「达尔文没说过的话」，这句排在第一条。《物种起源》里也找不到它。\n\n目前能查到的最早源头，是路易斯安那州立大学管理学教授莱昂·麦金森（Leon C. Megginson）1963年的一篇演讲。他用自己的话转述：按照《物种起源》，存活下来的，是最能适应和应对环境变化的物种。他当时没有加引号。\n\n1964年他在一本石油管理刊物上又写了一遍，句末带了一句「达尔文在《物种起源》里这么说」。此后几十年，句子被越磨越短，引号也加上了，署名只剩达尔文。",
+    "origin": "这句话在管理学书籍和培训课里特别流行，常用来讲企业要拥抱变化。它还一度被刻在加州科学院大楼的石地板上，署名后来去掉了。",
+    "instead": "想用这个意思，可以说「管理学者麦金森这样概括达尔文」。要引达尔文本人，就从《物种起源》原书里摘句子。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "剑桥大学达尔文书信项目 —— 达尔文没说过的六句话",
+        "url": "https://www.darwinproject.ac.uk/people/about-darwin/six-things-darwin-never-said"
+      },
+      {
+        "label": "达尔文书信项目 —— 一句误引的演变",
+        "url": "https://www.darwinproject.ac.uk/people/about-darwin/six-things-darwin-never-said/evolution-misquotation"
+      },
+      {
+        "label": "Quote Investigator, 2014 —— 这句「适应变化」名言的来历",
+        "url": "https://quoteinvestigator.com/2014/05/04/adapt/"
+      }
+    ]
+  },
+  {
+    "id": "zh-tianxia-xingwang-gu-yanwu",
+    "category": "quote",
+    "belief": "「天下兴亡，匹夫有责。」——顾炎武原话",
+    "truth": "顾炎武写的是「保天下者，匹夫之贱与有责焉耳矣」，八个字是后人压缩成的。",
+    "detail": "这段话出自《日知录》。顾炎武先分清两件事：「有亡国，有亡天下。」改朝换代叫亡国；仁义被堵塞、人与人相残，叫亡天下。\n\n接着他说：「保国者，其君其臣，肉食者谋之。保天下者，匹夫之贱与有责焉耳矣。」在他这里，「国」指一家一姓的王朝，由君臣去操心；普通人都有份的，是守住「天下」，也就是做人的道义。\n\n清末章太炎讲到这段时认为，顾炎武说的「国」相当于一姓皇室，他说的「天下」，到了当时应当理解为国家。所以今天用这句话讲爱国，有它的来路；顾炎武落笔时，着眼点在道义风俗。",
+    "origin": "梁启超1897年为女学堂写的启事里就用过，1915年的《痛定罪言》更明确写作顾亭林（顾炎武）所说。后来大家便把这八个字当成了顾炎武的原文。",
+    "instead": "引原文可以说「保天下者，匹夫之贱与有责焉耳矣」。用八个字时，说「语本顾炎武《日知录》」就很稳妥。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "顾炎武《日知录》「正始」条（维基文库点校本）",
+        "url": "https://zh.wikisource.org/wiki/%E6%97%A5%E7%9F%A5%E9%8C%84_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B717"
+      },
+      {
+        "label": "梁启超《倡设女学堂启》，1897（维基文库）",
+        "url": "https://zh.wikisource.org/wiki/%E5%80%A1%E8%A8%AD%E5%A5%B3%E5%AD%B8%E5%A0%82%E5%95%9F"
+      },
+      {
+        "label": "梁启超《痛定罪言》，1915（维基文库）",
+        "url": "https://zh.wikisource.org/wiki/%E7%97%9B%E5%AE%9A%E7%BD%AA%E8%A8%80"
+      },
+      {
+        "label": "章太炎《革命道德说》（维基文库）",
+        "url": "https://zh.wikisource.org/wiki/%E5%A4%AA%E7%82%8E%E6%96%87%E9%8C%84%E5%88%9D%E7%B7%A8/%E9%9D%A9%E5%91%BD%E9%81%93%E5%BE%B7%E8%AA%AC"
+      }
+    ]
+  },
+  {
+    "id": "world-edison-inspiration-second-half",
+    "category": "quote",
+    "belief": "爱迪生那句名言还有后半句：「但那1%的灵感是最重要的，甚至比99%的汗水都重要。」",
+    "truth": "爱迪生可查到的说法里没有这后半句，他留下的话一直把分量压在汗水上。",
+    "detail": "通行的前半句有可靠记录：1932年《哈泼》杂志上，曾在他实验室工作的罗萨诺夫记下他的话：「天才是百分之一的灵感，百分之九十九的汗水。」1927年他在一封信里写道，自己确实说过「天才是百分之一的灵感，百分之九十九的汗水」，而且至今仍是这个看法。两处都没有接着说灵感更重要。\n\n他别的说法方向也一样。1898年一本美国杂志记他的话：「灵感就是汗水。」1910年出版的传记里，有人夸他是天才，他回答说天才就是苦干、坚持和常识。\n\n这后半句主要在中文网络流传。有网友追查过，找到的较早版本是2005年天涯论坛上的一篇转载帖，帖子称教材删掉了后半句，原始出处没有给出。",
+    "origin": "「名言被课本砍掉了后半句」这种说法很有吸引力，读者会觉得自己发现了被藏起来的真相。爱迪生这句因此常和另外几句「后半句」一起打包转发。",
+    "instead": "引用时停在「百分之九十九的汗水」就好。想说灵感也重要，当作自己的看法讲出来就行。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Quote Investigator, 2012 ——「1%灵感、99%汗水」的来历",
+        "url": "https://quoteinvestigator.com/2012/12/14/genius-ratio/"
+      },
+      {
+        "label": "Wikiquote —— Thomas Edison（1927 年信件与 1932 年《哈泼斯》的记录）",
+        "url": "https://en.wikiquote.org/wiki/Thomas_Edison"
+      },
+      {
+        "label": "搜狐号 2017 —— 爱迪生什么时候说过1%的灵感更重要（记录流传的后半句）",
+        "url": "https://www.sohu.com/a/203020355_99933273"
+      },
+      {
+        "label": "新浪博客 —— 爱迪生名言是否有后半句的调查",
+        "url": "https://blog.sina.com.cn/s/blog_627f41230100oaot.html"
+      }
+    ]
+  },
+  {
+    "id": "world-ford-faster-horses",
+    "category": "quote",
+    "belief": "「如果我当初问顾客想要什么，他们会说要一匹更快的马。」——亨利·福特",
+    "truth": "查不到福特说过这话的可靠记录，把它安到福特头上的文字要到他去世几十年后才出现。",
+    "detail": "福特1947年去世。研究名言出处的网站 Quote Investigator 查到，最早把这个意思和福特连在一起的，是1999年一本邮轮业刊物：一位邮轮设计师打比方说，假如福特去问大家要不要造汽车，人家大概会说想要更快的马。他是在推测，没有说福特讲过。\n\n直接署福特名字的最早例子，是2001年英国《Marketing Week》上的一封读者来信。2006年福特的曾孙比尔·福特也引用过，并当成曾祖父的话，依据是什么并不清楚。\n\n「靠改良马匹得不到新发明」这个比方本身出现得更早，1930年的一本生物学刊物就用过类似说法。",
+    "origin": "这句话太适合讲创新了：一位家喻户晓的汽车大王，一个生动的画面，于是在商业书、发布会和培训课里一传再传。",
+    "instead": "可以说「有句常被归给福特的话」。讨论要不要听用户意见时，拿具体案例来讲更有说服力。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Quote Investigator, 2011 ——「更快的马」的来历",
+        "url": "https://quoteinvestigator.com/2011/07/28/ford-faster-horse/"
+      },
+      {
+        "label": "Wikiquote —— Henry Ford（列在 Misattributed 栏）",
+        "url": "https://en.wikiquote.org/wiki/Henry_Ford"
+      }
+    ]
+  },
+  {
+    "id": "world-franklin-tell-me-involve-me",
+    "category": "quote",
+    "belief": "「告诉我，我会忘记；教给我，我会记住；让我参与，我才能学会。」——富兰克林",
+    "truth": "没有可靠证据说明富兰克林说过这话，意思相近的文字在两千多年前的《荀子》里就有。",
+    "detail": "这句英文常署富兰克林，也有人署孔子。Quote Investigator 的结论是：找不到富兰克林写过它的实据，到1980年代，它已经挂在富兰克林名下。\n\n目前查到的最早近似文字在《荀子·儒效》：「不闻不若闻之，闻之不若见之，见之不若知之，知之不若行之，学至于行之而止矣。」意思是听到胜过没听到，看见胜过听到，懂得胜过看见，做到胜过懂得，学到能实行才算到头。\n\n两者并不是逐字对应。荀子讲的是修身求道要落到行动上，现代这三句讲教学要让人动手参与。Quote Investigator 认为荀子这段很可能是后来各种版本的种子。",
+    "origin": "20世纪中叶起，英语世界里流传着几种「中国谚语」版本：听过就忘，看过记得，做过才懂。句子几经改写，后来换上了富兰克林的名字，又随教学和培训材料传回中文世界。",
+    "instead": "讲「做中学」时，直接引《荀子》原句最稳：「闻之不若见之，见之不若知之，知之不若行之。」要用三句版，就说「一句流行的教育格言」。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Quote Investigator, 2019 ——「告诉我，我会忘记」的来历",
+        "url": "https://quoteinvestigator.com/2019/02/27/tell/"
+      },
+      {
+        "label": "《荀子·儒效》（维基文库）",
+        "url": "https://zh.wikisource.org/wiki/%E8%8D%80%E5%AD%90/%E5%84%92%E6%95%88%E7%AF%87"
+      }
+    ]
+  },
+  {
+    "id": "handwashing-hot-water",
+    "category": "life",
+    "belief": "洗手要用热水，才能把细菌洗掉",
+    "truth": "冷水和温水洗掉的细菌一样多。起作用的是肥皂、搓洗和流水冲净。",
+    "detail": "美国疾控中心的常见问题里写得很清楚：冷水温水随你喜欢，两者从手上去掉的细菌数量相同。水本身一般杀不了菌，要热到能杀菌，手早就烫伤了。水温偏高反而更容易刺激皮肤，也更费能源。\n\n实验结果也一致。美国罗格斯大学 2017 年让 20 名志愿者先在手上沾上一种不致病的大肠杆菌再洗手，15°C 到 38°C 的水温对去菌效果没有显著影响。这项研究规模不大，部分作者来自洗手液厂商 GOJO，结论与疾控中心的说法方向一致。",
+    "origin": "热水能烫碗、煮沸能消毒，很容易让人以为洗手也是越热越好。不少政府和健康机构的宣传材料也长期建议用温水或热水。2013 年一项对 510 名美国成年人的调查里，大约 69% 的人认为水温高一些洗得更干净。",
+    "instead": "挑一个自己舒服的水温。打湿双手，抹上肥皂，手心、手背、指缝、指甲缝都搓到，至少 20 秒，再用流水冲净、擦干。冬天嫌冷可以用温水，图的是舒服，好让自己愿意多搓一会儿。",
+    "stakes": "wasteful",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国疾控中心 (CDC) —— 手卫生常见问题",
+        "url": "https://www.cdc.gov/clean-hands/faq/index.html"
+      },
+      {
+        "label": "美国疾控中心 (CDC) —— 手部清洁：事实与数据",
+        "url": "https://www.cdc.gov/clean-hands/data-research/facts-stats/index.html"
+      },
+      {
+        "label": "Jensen 等，Journal of Food Protection 2017 —— 水温、皂量、搓洗时间与去菌效果",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28504614/"
+      },
+      {
+        "label": "Carrico 等，International Journal of Consumer Studies 2013 —— 公众对洗手水温的看法",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23814480/"
+      }
+    ]
+  },
+  {
+    "id": "rinse-after-brushing",
+    "category": "life",
+    "belief": "刷完牙要多漱几口，把牙膏漱干净",
+    "truth": "把多余的牙膏吐掉就好，别马上用清水漱口，让含氟牙膏在牙上多留一会儿。",
+    "detail": "英国国民保健署（NHS）的建议是：刷完吐掉多余的牙膏，不要紧接着漱口，因为清水会冲走残留牙膏里浓度较高的氟，削弱防蛀效果。英国官方的口腔预防指南强调要让氟留在嘴里、别被冲掉，并明确建议儿童只吐不漱。\n\n证据的分量要说清楚。指南的措辞是，用含氟量较高的牙膏、每天刷两次、刷后不漱口这一组习惯，看起来与青少年蛀牙增长较少有关。其中一项常被引用的研究跟踪了 3005 名苏格兰学童三年，用杯子漱口的孩子新增蛀牙较多；这是对习惯的观察，研究者来自牙膏生产商联合利华。另有两项为期两年的随机试验（分别在沙特成年人和瑞典研究团队的矫牙患者中做），把不漱口和其他几个步骤打包在一起，蛀牙更少，但分不出其中多少归功于不漱口。\n\n2026 年泰国一项 18 名 6 岁儿童的交叉试验发现，不漱口时口腔里的氟起初明显更高，从第 5 分钟起两种做法就差不多了，同时不漱口的孩子吞进的氟略多一些。所以这条建议有道理、成本几乎为零，单独能少蛀多少牙还没有很硬的数据。",
+    "origin": "漱口漱到没有泡沫、嘴里清清爽爽，才像是“洗干净了”。很多人从小就是一手牙刷一手漱口杯这样学的，衣服要漂净、碗要冲净，牙齿似乎也该如此。",
+    "instead": "每天两次、每次约两分钟，用含氟牙膏；刷完吐掉泡沫，不接着漱。想用漱口水，换个时间用，例如午饭后。小孩子牙膏用量要少（3 岁以下薄薄一层，3 到 6 岁豌豆大小），由大人看着，教他们吐出来、不要吞。",
+    "stakes": "wasteful",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "英国政府《改善口腔健康》指南第 8 章 —— 口腔卫生（写明儿童应吐掉多余牙膏、刷后不用清水漱口）",
+        "url": "https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention/chapter-8-oral-hygiene"
+      },
+      {
+        "label": "英国 NHS —— 如何保持牙齿清洁",
+        "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/"
+      },
+      {
+        "label": "英国政府《改善口腔健康》指南第 9 章 —— 氟化物",
+        "url": "https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention/chapter-9-fluoride"
+      },
+      {
+        "label": "Chesters 等，Caries Research 1992 —— 青少年口腔护理习惯与龋齿",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1423447/"
+      },
+      {
+        "label": "Sitthisettapong 等，International Journal of Paediatric Dentistry 2026 —— 漱口与不漱口的唾液氟浓度",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42104582/"
+      },
+      {
+        "label": "Sonbul 等，Community Dental Health 2011 —— 改良含氟牙膏用法的 2 年试验",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22320068/"
+      },
+      {
+        "label": "Al Mulla 等，Am J Orthod Dentofacial Orthop 2010 —— 矫牙患者的 2 年试验",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20816297/"
+      }
+    ]
+  },
+  {
+    "id": "swim-after-eating",
+    "category": "move",
+    "belief": "刚吃完饭不能下水游泳，会抽筋溺水",
+    "truth": "没有有力证据支持“饭后要等很久才能下水”。吃撑了猛游可能不舒服，溺水更该防的是酒和不会游。",
+    "detail": "哈佛健康出版社 2023 年的文章说，医学文献里找不到有力证据支持饭后长时间等待，不过也没有研究明确推翻它。就算因为刚吃完而出事，也很罕见。\n\n担心是有来由的：饭后血液会更多流向肠胃，剧烈运动时可能出现岔气一类的腹痛，潜水等动作还可能引起反酸、胃里不舒服。澳大利亚格里菲斯大学的 Milburn 教授认为，人体的血量足够同时照应消化和四肢；他在 2012 年指出，澳大利亚救生协会近几年的溺水报告里没有提到因进食导致的死亡。\n\n也要留余地：溺水记录里通常没有写明最后一餐是什么时候吃的，所以只能说没看到风险的证据，还不能说已经证明完全没有风险。",
+    "origin": "常见的解释听上去很顺：刚吃完饭，血液都跑去胃里消化了，手脚供血不足就会抽筋，在水里一抽筋就危险。家长让孩子饭后等半小时、一小时再下水，也就一代代传了下来。",
+    "instead": "小吃一点就下水，一般不用掐着表。大餐之后想游得猛，歇一会儿会舒服些；游的时候肚子疼、抽筋或特别乏力，就先上岸。更要紧的几件事：喝了酒别下水，不会游的人穿好救生衣，在有人看护的地方游，孩子下水大人眼睛别离开。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "哈佛健康出版社 (Harvard Health) —— 吃东西与游泳的真相 2023",
+        "url": "https://www.harvardhealth.org/column/the-truth-about-eating-and-swimming"
+      },
+      {
+        "label": "Peter Milburn, The Conversation 2012 —— 饭后要等 30 分钟才能游泳吗",
+        "url": "https://theconversation.com/mondays-medical-myth-wait-30-minutes-after-eating-before-you-swim-10653"
+      }
+    ]
+  },
+  {
+    "id": "film-missing-person-24-hours",
+    "category": "film",
+    "belief": "人失踪了，要等满 24 小时才能报警",
+    "truth": "不用等。一发现人找不到、又担心对方的安全，马上就可以报警。",
+    "detail": "澳大利亚维多利亚州警方写得很直白：发现有人失踪就立即报案，不必等 24 小时，也没有任何时间门槛。澳大利亚联邦警察的说法一样：只要你担心对方的安全或处境，又不知道人在哪里，就去当地警署报案。\n\n在中国，2014 年公安部刑侦局打拐办负责人公开澄清过：儿童、少女失踪或走失，监护人应立即报案，警方接报后第一时间立案调查，不需要等 24 小时。\n\n这句话在现实里确实有过影子。当年有评论指出，一些基层单位长期按「满 24 小时才立案」办事，公安部等部门 2009、2011 年多次要求儿童失踪必须立即立案后，执行上仍有参差。所以听过这个说法的人并不奇怪，只是它早就不该拦住任何人报警。",
+    "origin": "影视剧常拿这 24 小时制造紧张感。2014 年电影《亲爱的》里一句「失踪超过 24 小时，警方才会立案」引起热议，公安部随即出面澄清。美国田纳西州一位办理失踪案的警探受访时也认为，好莱坞让这个说法一传再传。当时的报道还提到，银川一位母亲在 6 岁女儿走失后，听信这个说法，等了 24 小时才报警。",
+    "instead": "担心就报，当下就报（中国拨 110）。带上近照，说清最后一次见到人的时间、地点、衣着和可能去的地方。失踪的是孩子、老人或身体、精神状况需要照护的人，更要抓紧。如果对方当场表示要等，可以明确说明情况紧急并要求登记。",
+    "stakes": "risky",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Victoria Police —— Report a missing person",
+        "url": "https://www.police.vic.gov.au/report-missing-person"
+      },
+      {
+        "label": "澳大利亚联邦警察（AFP）—— Missing persons",
+        "url": "https://afp.gov.au/our-services/national-policing-services/missing-persons"
+      },
+      {
+        "label": "中新网转载《新京报》2014 ——「24小时才立案」，误解仍待消除",
+        "url": "https://www.chinanews.com.cn/fz/2014/10-06/6651016.shtml"
+      },
+      {
+        "label": "中央广电总台中国之声 2021 —— 千万记住！这事不要等24小时！（多彩贵州网转发于澎湃号）",
+        "url": "https://m.thepaper.cn/newsDetail_forward_11434942"
+      },
+      {
+        "label": "Police Magazine —— No Waiting: Detective Busts Missing Persons Myth",
+        "url": "https://www.policemag.com/digital-cover-features/no-waiting-detective-busts-missing-persons-myth"
+      }
+    ]
+  },
+  {
+    "id": "film-snakebite-cut-and-suck",
+    "category": "film",
+    "belief": "被毒蛇咬了，赶紧划开伤口把毒吸出来",
+    "truth": "别划也别吸。先打急救电话，让伤者保持安静、尽量别动，等专业救治。",
+    "detail": "美国国家医学图书馆的 MedlinePlus 明确写着：不要用刀片划开蛇咬伤口，不要用嘴吸毒。澳大利亚的 healthdirect 同样把划开、吸吮列为不该做的事。\n\n连专门的吸毒器械也不灵。2004 年一项研究给 8 名志愿者的小腿注入带放射标记的「模拟蛇毒」，用一款常见的吸毒泵抽了 15 分钟，抽出来的量只有注入量的约 0.04%。另一项用猪做的实验也没看到肿胀减轻，个别吸过的部位还出现了皮肤坏死。\n\n划一刀只会多添一个伤口。",
+    "origin": "这招曾经是正经的急救建议。据德州公园与野生动物部的文章，到 19 世纪 50 年代，切开吸毒已是美国最常见的蛇咬处理法，带刀片和吸杯的蛇伤急救包卖出成千上万；美国红十字会 1978 年的指南里还写着严重时应立即切开抽吸。后来研究推翻了它，老西部片里的那一幕却一直留在人们脑子里。",
+    "instead": "先打急救电话（中国 120，澳大利亚 000，美国 911）。离开蛇的活动范围，让伤者冷静、躺着或坐着别走动。不划、不吸、不冰敷、不扎止血带，也不要去抓蛇。包扎固定的方法各地指南不一，按接线员和当地指南的指示做。",
+    "stakes": "risky",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "MedlinePlus（美国国家医学图书馆）—— Snake bites",
+        "url": "https://medlineplus.gov/ency/article/000031.htm"
+      },
+      {
+        "label": "healthdirect（澳大利亚）—— Snake bites",
+        "url": "https://www.healthdirect.gov.au/accidents-and-injuries/bites-and-stings/snake-bites"
+      },
+      {
+        "label": "Alberts et al., Annals of Emergency Medicine 2004 —— 吸毒泵抽取「模拟蛇毒」实验",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/14747805/"
+      },
+      {
+        "label": "Bush et al., Wilderness & Environmental Medicine 2000 —— 吸毒器的猪模型实验",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11055564/"
+      },
+      {
+        "label": "Texas Parks & Wildlife —— Snake Bit!（1995，2008 修订）",
+        "url": "https://tpwd.texas.gov/education/resources/texas-junior-naturalists/snakes-alive/snake-bit"
+      },
+      {
+        "label": "Mental Floss —— Can You Actually Suck the Poison Out of a Snakebite?",
+        "url": "https://www.mentalfloss.com/columns/survival-tactics/can-you-suck-poison-out-snakebite"
+      }
+    ]
+  },
+  {
     "id": "why-camel-hump-fat",
     "category": "why",
     "belief": "骆驼背上的驼峰是个水囊，里面存着水",
@@ -1739,6 +2071,277 @@ export const MYTHS_EXTRA: Myth[] = [
       {
         "label": "Christopher S. Baird（West Texas A&M University）—— How much water can a camel store in its hump?",
         "url": "https://www.wtamu.edu/~cbaird/sq/2013/09/18/how-much-water-can-a-camel-store-in-its-hump/"
+      }
+    ]
+  },
+  {
+    "id": "why-zebra-stripes-flies",
+    "category": "why",
+    "belief": "斑马的条纹是保护色，专门用来躲狮子",
+    "truth": "条纹很难帮斑马瞒过狮子。目前证据最扎实的用处，是让吸血的马蝇难以落脚。",
+    "detail": "2016 年，一组研究者把斑马照片处理成狮子和鬣狗眼中的样子。结果是：白天超过约 50 米、黄昏超过约 30 米，这些猎手就很难分辨出条纹，人眼却看得出。在斑马常待的开阔草地上，狮子认出它和认出个头相近的其他食草动物一样清楚。作者认为条纹极不可能是躲避天敌的伪装。\n\n苍蝇这边的证据就热闹多了。2019 年英国一个农场的观察里，落在斑马身上的马蝇比落在纯色马身上的明显更少；给马披上条纹布衣，身上被马蝇碰触和降落的次数大减，露在外面的头部则没有差别。录像显示，马蝇靠近条纹时没有减速，常常撞一下就走。\n\n谜还没有完全解开。2025 年一篇综述认为防虫说支持最强，但解释不了条纹的全部特点；2026 年也有研究提出，臀部的宽条纹可能仍和应付天敌有关。",
+    "origin": "「条纹帮斑马藏身、躲过猎手」的想法流传了一百多年，听着很合理：黑白条纹好像能把身形打散，混进草丛树影。可人的眼睛比狮子分辨得细，人看到的花纹，狮子在远处未必看得见。",
+    "instead": "想象一只马蝇正要降落，眼前黑白交错，刹车没踩好。讲给孩子听时可以补一句：科学家还在研究条纹的其他用处。",
+    "stakes": "harmless",
+    "confidence": "debated",
+    "sources": [
+      {
+        "label": "Melin et al., PLOS ONE 2016 —— 天敌、斑马和人眼中的斑马条纹",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0145679"
+      },
+      {
+        "label": "Caro et al., PLOS ONE 2019 —— 马蝇在斑马与家马身边的行为",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0210831"
+      },
+      {
+        "label": "Ireland & Ruxton, Biological Reviews 2025 —— 斑马条纹各种假说的综述",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40745963/"
+      },
+      {
+        "label": "Muhl-Richardson et al., Perception 2026 —— 臀部条纹与天敌视觉",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41295970/"
+      }
+    ]
+  },
+  {
+    "id": "origin-nero-fiddle",
+    "category": "origin",
+    "belief": "罗马大火时，暴君尼禄一边看着火海一边拉小提琴",
+    "truth": "小提琴要到大约一千五百年后的 16 世纪才在意大利出现。古代史家留下的说法是他「唱歌」，连这件事也有两种讲法。",
+    "detail": "罗马大火发生在公元 64 年。小提琴最早在 16 世纪初的意大利制作出来，尼禄手里不可能有这件乐器。\n\n史家塔西佗写道，起火时尼禄在海滨城市安提乌姆，直到火势逼近自己的宫宅才返回罗马。他回来后开放战神广场和自家园林安置灾民，运来粮食、压低粮价。可是城里仍流传一个谣言：大火正烧着的时候，皇帝登上自己的私人舞台，吟唱特洛伊的陷落。塔西佗是把它当作谣言记下的。\n\n另一位史家苏埃托尼乌斯说得很肯定：尼禄在梅塞纳斯塔上观火，穿着演出服唱完了整部《伊利昂的陷落》。所以「唱歌」一事，古书里有分歧；「拉小提琴」则完全对不上年代。",
+    "origin": "尼禄爱登台演唱，在古代记载里名声很差，「城在烧，皇帝在表演」的画面很早就有了。旧传说里他弹的是里拉琴一类的古乐器；英语成语 fiddle while Rome burns（大难当前却不理正事）让「拉琴」的画面深入人心。",
+    "instead": "成语照样可以用，当作比喻就好。讲历史时可以说：「传说尼禄在大火中吟唱特洛伊的陷落，塔西佗记为谣言，苏埃托尼乌斯则信以为真。」",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "塔西佗《编年史》第 15 卷（英译，维基文库）",
+        "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15"
+      },
+      {
+        "label": "苏埃托尼乌斯《罗马十二帝王传·尼禄传》第 38 章（英译，维基文库）",
+        "url": "https://en.wikisource.org/wiki/The_Lives_of_the_Twelve_Caesars/Nero"
+      },
+      {
+        "label": "Wikipedia —— History of the violin（小提琴的出现年代）",
+        "url": "https://en.wikipedia.org/wiki/History_of_the_violin"
+      },
+      {
+        "label": "Wikipedia —— Great Fire of Rome（大火年代）",
+        "url": "https://en.wikipedia.org/wiki/Great_Fire_of_Rome"
+      },
+      {
+        "label": "Wiktionary —— fiddle while Rome burns（成语来历）",
+        "url": "https://en.wiktionary.org/wiki/fiddle_while_Rome_burns"
+      }
+    ]
+  },
+  {
+    "id": "origin-croissant-vienna-siege",
+    "category": "origin",
+    "belief": "可颂是 1683 年维也纳面包师为庆祝打退奥斯曼军队而发明的",
+    "truth": "可颂的前身是弯月形的奥地利面点 kipferl，13 世纪就有记载，比维也纳之围早四百多年。",
+    "detail": "可颂的造型来自奥地利的 kipferl。这种弯月形面点至少从 13 世纪起就出现在奥地利，记载可追到 1227 年，那时离 1683 年的维也纳之围还很远。\n\n流行的故事说，面包师天不亮干活时听见敌军挖地道，及时报了警，事后照着敌旗上的新月做出这款面包。有个版本连面包师的名字都有：彼得·文德勒（Peter Wendler）。奥地利农业部门的传统食品名录指出，这位师傅在 1680 年就去世了，没赶上三年后的围城。\n\n今天层层起酥的可颂出现得晚得多：19 世纪 30 年代末，奥地利军官奥古斯特·张（August Zang）在巴黎开了一家维也纳面包房；到 20 世纪初，法国面包师把 kipferl 的面团换成了加酵母的起酥面团。",
+    "origin": "弯月形状很容易让人联想到旗帜上的新月，再配上一个半夜救城的面包师，一口点心就有了英雄故事。这类传说从 19 世纪起流传。",
+    "instead": "可以说：「可颂的祖先是奥地利的 kipferl，在法国变成了今天的样子。」围城的故事当作传说来讲就好。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "奥地利农业主管部门传统食品名录 —— Kipfel（德文）",
+        "url": "https://www.bmluk.gv.at/themen/lebensmittel/trad-lebensmittel/backerzeugnisse/kipfel.html"
+      },
+      {
+        "label": "Wikipedia —— Croissant（起源与传说一节）",
+        "url": "https://en.wikipedia.org/wiki/Croissant"
+      },
+      {
+        "label": "Wikipedia —— Kipferl",
+        "url": "https://en.wikipedia.org/wiki/Kipferl"
+      }
+    ]
+  },
+  {
+    "id": "zh-hegel-existence-is-reasonable",
+    "category": "quote",
+    "belief": "「存在即合理。」——黑格尔",
+    "truth": "黑格尔的原话讲的是「合乎理性」与「现实」。他还特意说明，偶然存在的东西配不上「现实」这个称呼。",
+    "detail": "这句话出自黑格尔《法哲学原理》序言，通行中译是：「凡是合乎理性的东西都是现实的，凡是现实的东西都是合乎理性的。」\n\n关键在「现实」二字。黑格尔后来在《小逻辑》导言里专门回应过批评：存在的东西有一部分只是现象，日常生活里人们随口把任何谬误、罪恶和转瞬即逝的事物都叫作现实，可偶然的存在担不起这个名称。\n\n这句话也确实有肯定现状的一面：恩格斯指出，每个历史阶段对它发生的时代和条件来说，都有它存在的理由。可条件一变，理由也会消失。按他的解释，现实性只属于那些同时具有必然性的东西；1789 年的法国君主制已经丧失必然性，革命就成了现实的一方。他由此推出一个反过来的命题：凡是现存的，都是应当灭亡的。",
+    "origin": "原句在当年就引起争议，听上去像在替现状背书。进入中文后，「现实」容易被读成「存在」，「合乎理性」缩成「合理」，几经简化就成了五个字，常被用来劝人接受眼前的一切。",
+    "instead": "引用时写全：「凡是合乎理性的东西都是现实的，凡是现实的东西都是合乎理性的。」想表达「事情发生总有原因」，直接这么说就好，不必请黑格尔作证。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "恩格斯《路德维希·费尔巴哈和德国古典哲学的终结》（中文马克思主义文库）",
+        "url": "https://www.marxists.org/chinese/marx-engels/21/020.htm"
+      },
+      {
+        "label": "黑格尔《小逻辑》导言 §6（英译，marxists.org）",
+        "url": "https://www.marxists.org/reference/archive/hegel/works/sl/slintro.htm"
+      },
+      {
+        "label": "赵妙法《「存在即合理」吗？》（爱思想）",
+        "url": "https://www.aisixiang.com/data/28905.html"
+      }
+    ]
+  },
+  {
+    "id": "world-galileo-and-yet-it-moves",
+    "category": "quote",
+    "belief": "伽利略被迫认错后低声说：「可是地球还是在转动啊。」",
+    "truth": "迄今查不到可靠出处，最早能查到的是 1757 年巴雷蒂的《意大利书库》，距伽利略去世已一百多年。",
+    "detail": "科学史家安东尼奥·法瓦罗（Antonio Favaro）花了几十年研究伽利略，他考订出这句话最早见于意大利作家朱塞佩·巴雷蒂（Giuseppe Baretti）1757 年在伦敦出版的《意大利书库》。书里的场面很生动：伽利略一获自由，抬头望天、低头看地，跺着脚说出了这句话。\n\n天体物理学家马里奥·利维奥（Mario Livio）在《科学美国人》撰文指出，当着审判者的面说这种话会极其危险。后来比利时出现过一幅带有这句格言的画，据称作于 1640 年代，可它的年代一直无法证实，还有一幅几乎一样的画作于 1837 年。\n\n他的结论是：这句话很可能是后人附会的。私下里有没有说过，没人能断定。",
+    "origin": "巴雷蒂的故事短小有力，一个跺脚的动作就把不屈的科学家立了起来，此后被传记、课本和画作一再复述。",
+    "instead": "可以说：「相传伽利略说过『可是它仍在转动』，这个说法到 18 世纪中叶才见于记载。」",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Mario Livio, Scientific American 2020 —— Did Galileo Truly Say, 'And Yet It Moves'?",
+        "url": "https://www.scientificamerican.com/blog/observations/did-galileo-truly-say-and-yet-it-moves-a-modern-detective-story/"
+      },
+      {
+        "label": "Wikiquote —— Galileo Galilei（Misattributed 一节）",
+        "url": "https://en.wikiquote.org/wiki/Galileo_Galilei"
+      }
+    ]
+  },
+  {
+    "id": "coffee-sobers-you-up",
+    "category": "life",
+    "belief": "喝多了，灌杯浓咖啡、冲个澡就醒酒了",
+    "truth": "咖啡能赶走一点困意，判断力和协调性照样受酒精影响。醒酒靠时间。",
+    "detail": "美国国家酒精滥用与酒精中毒研究所（NIAAA）把「喝咖啡能醒酒」直接列为误区：咖啡因也许能让人没那么困，对酒精造成的决策和协调问题没有帮助。身体需要时间把酒精代谢掉。\n\n实验室里看到的情况也类似。2001 年一项小型双盲试验让 15 名成年人饮酒后做模拟驾驶等测试：咖啡因让刹车反应快回来一部分，仍然比没喝酒时慢；另一项反应时间测试和身体摇晃程度则没有改善。\n\nNIAAA 还写道，没有办法让人醒得更快，只有时间管用，洗个澡也一样要等。对酒精过量的人，NIAAA 明确写着：冷水澡、热咖啡和散步都逆转不了酒精的作用，还可能让情况更糟。",
+    "origin": "咖啡提神是实实在在的感受。人一精神起来，很容易以为自己也清醒了。影视剧里「灌咖啡、冲冷水」的桥段又让这套做法显得理所当然。",
+    "instead": "喝了酒就别开车，喝完咖啡也一样，提前安排好代驾或公共交通。如果身边的人叫不醒、呼吸很慢或不规律、抽搐：先打急救电话，然后守在旁边，躺着的帮对方侧过身。别等所有危险信号都出现。",
+    "stakes": "risky",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国国家酒精滥用与酒精中毒研究所（NIAAA）—— 节日饮酒真相（2025 年 12 月更新）",
+        "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/truth-about-holiday-spirits"
+      },
+      {
+        "label": "NIAAA —— 识别酒精过量的危险信号",
+        "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose"
+      },
+      {
+        "label": "Liguori & Robinson, Drug and Alcohol Dependence 2001 —— 咖啡因与酒后模拟驾驶",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11376916/"
+      }
+    ]
+  },
+  {
+    "id": "kids-strength-training-height",
+    "category": "move",
+    "belief": "小孩子练力量会压得长不高",
+    "truth": "有人指导、方法得当的力量训练，研究里没有看到它影响孩子长个子。",
+    "detail": "2006 年一篇证据综述汇总了 22 份针对青春期前和青春早期孩子的力量训练研究：参加训练并没有影响身高和体重的增长，力气则明显变大。结论是，在有人监督、每个教练带的孩子不多的情况下，用重量和器械训练相对安全，对生长发育没有负面影响。\n\n这里的前提很要紧。这些研究里的训练多数只持续 8 到 12 周，又都有人看着。美国儿科学会同样提醒：没人指导地乱练，可能伤到脊柱的椎间盘和生长板，甚至有重物砸胸致死的个案。",
+    "origin": "孩子骨头两端有还在生长的软骨（生长板），家长担心重物会把它压坏。没人指导时受伤的风险确实存在，这份担心慢慢被说成了「练了就长不高」。",
+    "instead": "找合格的教练，保证有人看护，先学动作，再一点点加重量，用较轻的重量、较多的次数。骨骼成熟以前不要试最大重量，疼了就停。孩子有高血压、癫痫、心脏病等情况的，开始前先问医生。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Malina, Clinical Journal of Sport Medicine 2006 —— 青少年力量训练与生长发育的证据综述",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17119361/"
+      },
+      {
+        "label": "美国儿科学会（AAP）HealthyChildren.org —— 力量训练问答（2011）",
+        "url": "https://www.healthychildren.org/English/healthy-living/sports/Pages/Strength-Training.aspx"
+      }
+    ]
+  },
+  {
+    "id": "yawn-brain-oxygen",
+    "category": "sleep",
+    "belief": "打哈欠是因为大脑缺氧",
+    "truth": "实验里给人吸纯氧，哈欠并没有变少。「缺氧才打哈欠」在实验里没有得到支持。",
+    "detail": "1987 年，心理学家 Provine 等人专门检验了这个说法：让大学年龄的受试者分别吸普通压缩空气、纯氧，以及二氧化碳含量偏高（3% 或 5%）的气体。如果缺氧或二氧化碳太多会引出哈欠，次数应该跟着变。结果纯氧和高二氧化碳都没有带来明显差别，呼吸频率倒是变快了。\n\n他们又让人运动到呼吸频率翻倍，打哈欠还是没有受影响。\n\n这是一项规模不大的老实验。2022 年一篇综述指出，打哈欠的主要作用到现在仍没有共识；那篇综述自己提出的假说是，哈欠也许靠调整肌肉、撑开气道来帮助长期供氧，这个想法还没有得到验证。",
+    "origin": "打哈欠看上去就是一次又长又深的吸气，很像身体在「补气」。这个解释顺口又好懂，在被实验检验之前就已经流传很广。",
+    "instead": "把哈欠当成一个普通的身体动作就好。犯困了就歇一歇，晚上睡够。开窗透气照常开，只是别指望靠多吸几口气把哈欠止住。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Provine 等，Behavioral and Neural Biology 1987 —— 吸入氧气、二氧化碳与运动对打哈欠的影响",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3120687/"
+      },
+      {
+        "label": "Doelman & Rijken, Sleep and Breathing 2022 —— 打哈欠与气道生理的范围综述",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35122606/"
+      }
+    ]
+  },
+  {
+    "id": "film-pirates-walk-the-plank",
+    "category": "film",
+    "belief": "海盗抓到俘虏，最爱逼人蒙着眼走跳板掉进海里",
+    "truth": "海盗的黄金时代（到 1730 年前后）里找不到走跳板的记录，这一幕主要是小说、戏剧和电影带火的。",
+    "detail": "英国皇家格林尼治博物馆的说法很干脆：海盗没有让受害者走过跳板，他们要处置人，就直接扔下海，或者丢在荒岛上。把人放逐到无人小岛，也是船长维持纪律的一种惩罚。\n\n翻历史记录，能找到的走跳板事例很少，而且都发生在黄金时代结束很久以后，比如 1822 年和 1829 年的几桩记载。所以更稳妥的说法是：偶尔有人这么干过的记载，但它从来算不上海盗的招牌手段。",
+    "origin": "英语里「走跳板」这个说法，18 世纪下半叶已经见于文字。后来史蒂文森的小说《金银岛》几次提到它，巴里的《彼得·潘》又让铁钩船长把它演成了重头戏，再往后的海盗片一部接一部地照着拍。",
+    "instead": "看海盗片时尽管享受这场戏，把它当作故事里的经典桥段。想知道真实的海盗怎么惩罚人，可以去查「放逐荒岛」的记载，1704 年被留在孤岛上的水手塞尔柯克就是《鲁滨逊漂流记》的灵感来源（他当时是私掠船船员）。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "英国皇家格林尼治博物馆 —— Pirates: fact or fiction?",
+        "url": "https://www.rmg.co.uk/stories/topics/pirates-fact-or-fiction"
+      },
+      {
+        "label": "维基百科（英文）—— Walking the plank",
+        "url": "https://en.wikipedia.org/wiki/Walking_the_plank"
+      }
+    ]
+  },
+  {
+    "id": "why-moths-circle-lights",
+    "category": "why",
+    "belief": "飞蛾扑火，是因为它喜欢光，看见亮处就直冲过去",
+    "truth": "拍摄发现，飞虫在灯边主要是把后背转向亮处，结果绕着灯打转，脱不了身。",
+    "detail": "2024 年，一个研究团队在实验室用动作捕捉、在哥斯达黎加野外用立体摄像，记录了蛾、蜻蜓等昆虫在灯光周围的三维飞行轨迹。它们并没有对准灯直飞，常见的动作是侧身绕圈、向上爬到失速，或者飞到灯上方时翻个身栽下来。共同点是后背总朝着灯。\n\n这和昆虫认方向的老办法有关：自然环境里最亮的一面通常是天空，让后背对着亮处，就能分清上下。一盏近处的灯冒充了天空，身体跟着它校正，飞行路线就乱了。\n\n研究者认为这是目前最说得通的解释。仍有没弄清的地方，比如有一种夹竹桃天蛾在实验室里几乎不受影响；灯在远处能起多大作用，也还需要更多数据。",
+    "origin": "「飞蛾扑火」是流传很久的成语。关于原因，过去常见的猜想有：飞虫把灯当月亮导航、想从亮处逃出去、被灯的热量吸引，或被强光晃瞎。过去很难在暗处追踪小虫的飞行姿态，这些说法一直缺少直接检验。",
+    "instead": "想少招飞虫、也少困住它们，可以关掉不必要的灯，给灯加罩让光只照向下方，避免朝天打光，也少让地面反光。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Fabian et al., Nature Communications 2024 —— Why flying insects gather at artificial light（NSF 公共存档全文）",
+        "url": "https://par.nsf.gov/servlets/purl/10503365"
+      },
+      {
+        "label": "帝国理工学院新闻 2024 —— Flying insects become disorientated and trapped by artificial light",
+        "url": "https://www.imperial.ac.uk/news/251217/"
+      }
+    ]
+  },
+  {
+    "id": "why-chameleons-change-colour",
+    "category": "why",
+    "belief": "变色龙练出大幅变色的本事，是为了跟着背景换颜色、藏起来",
+    "truth": "比较研究发现，这身大幅变色的本事，主要是为了给同类发信号演化出来的。",
+    "detail": "雄性之间对峙、向雌性求偶时，变色龙常换上很扎眼的颜色。一项针对南非侏儒变色龙的比较研究发现，变色本领越强的种类，亮出来的信号在同类眼里跟环境反差越大；研究者没有找到证据说明这种本领是为了适应各种背景而演化出来的。\n\n体温也有份：变成深色可以多吸收光和热，变浅则多反射一些。\n\n伪装当然也有。有一种侏儒变色龙面对鸟和蛇时会做出不同的颜色反应。只是大幅度换色的主要用途，通常在交流上。\n\n至于怎么变，日内瓦大学团队在豹变色龙身上发现，皮肤里有一层排列整齐的微小晶体，调整晶体间距，反射出的颜色就跟着变。",
+    "origin": "变色龙和章鱼这类动物的变色本领，从亚里士多德的《动物志》起就常出现在传说和大众文化里。2008 年那项研究的作者也写明，大家普遍以为这种本领是为伪装而来的。",
+    "instead": "看到一只变色龙突然变得鲜艳，可以猜它多半在跟同类打交道，比如示威或求偶；也可能跟体温有关。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Stuart-Fox & Moussalli, PLoS Biology 2008 —— Selection for social signalling drives the evolution of chameleon colour change",
+        "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060025"
+      },
+      {
+        "label": "Teyssier et al., Nature Communications 2015 —— Photonic crystals cause active colour change in chameleons（PMID 25757068）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25757068/"
+      },
+      {
+        "label": "Stuart-Fox et al., Biology Letters 2008 —— Predator-specific camouflage in chameleons（PMID 18492645）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18492645/"
+      },
+      {
+        "label": "维基百科（英文）—— Chameleon",
+        "url": "https://en.wikipedia.org/wiki/Chameleon"
       }
     ]
   },
@@ -1764,6 +2367,147 @@ export const MYTHS_EXTRA: Myth[] = [
       {
         "label": "Wikipedia —— Kangaroo（词源一节）",
         "url": "https://en.wikipedia.org/wiki/Kangaroo"
+      }
+    ]
+  },
+  {
+    "id": "world-lincoln-sharpen-the-axe",
+    "category": "quote",
+    "belief": "「给我六个小时砍树，我会用前四个小时磨斧头。」——林肯",
+    "truth": "迄今查不到林肯说过这话的可靠出处；最早能查到的是 1944 年一位牧师引用的无名伐木工的话。",
+    "detail": "林肯 1865 年去世。目前能查到的最早版本出现在 1944 年 12 月：美国俄克拉何马城的牧师 W. H. Alexander 讲「准备」的重要，引了一位无名伐木工的话，时间单位还是分钟。此后一些年里，它仍以无名樵夫、伐木人的名义流传。\n\n「磨斧头花的时间值得」这个意思更早就有。1901 年 Josiah Strong 在一本写给青年的书里说过：花在磨斧头上的时间，大可以从挥斧头的时间里省出来。那里同样没有提到林肯。",
+    "origin": "现在查到的第一次署名林肯，是 1960 年一份行业刊物上的钻探设备广告，说的是几分钟。后来分钟变成了小时，1983 年的励志书里已经是「小时」版本，林肯的名字也就一路跟着。",
+    "instead": "想用就用这个道理：「有句老话说，动手前先把斧头磨快。」不必署名。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Quote Investigator, 2014 —— 磨斧头名言考",
+        "url": "https://quoteinvestigator.com/2014/03/29/sharp-axe/"
+      },
+      {
+        "label": "Abraham Lincoln Research Site（Roger J. Norton）—— 未经证实的林肯语录",
+        "url": "https://rogerjnorton.com/Lincoln56.html"
+      },
+      {
+        "label": "Josiah Strong《The Times and Young Men》1901（Internet Archive 全文）",
+        "url": "https://archive.org/download/timesyoungmen00stroiala/timesyoungmen00stroiala_djvu.txt"
+      }
+    ]
+  },
+  {
+    "id": "world-churchill-going-through-hell",
+    "category": "quote",
+    "belief": "「如果你正在穿越地狱，那就继续走。」——丘吉尔",
+    "truth": "迄今查不到丘吉尔说过或写过这句话；目前最早能查到的版本出现在 1943 年，没有署任何名人。",
+    "detail": "研究丘吉尔的机构态度很清楚。国际丘吉尔学会把它列在误传名言里，指出丘吉尔的著述和讲话中找不到这句话；《Finest Hour》丘吉尔研究刊物 2009 年也写道，在他本人以及关于他的约五千万词出版文字里无法核实。\n\n目前能查到的最早版本，是 1943 年 10 月《基督教科学箴言》周刊（Christian Science Sentinel）上的一段对话，说话的是没有姓名的人。1969 年同一刊物又出现过一次，仍然没有署名。",
+    "origin": "1990 年代它以「别停下」「继续走」几种样子在报刊和书里流传。现在查到的第一次和丘吉尔挂钩，是 1995 年美国一家报纸对某公司股东会的报道，那时丘吉尔已去世三十年。",
+    "instead": "喜欢这句话可以照用，说「有句话讲」就好。要引丘吉尔，请引能在他讲话或著作里查到篇目的句子。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "国际丘吉尔学会 —— 误归于丘吉尔的名言",
+        "url": "https://winstonchurchill.org/resources/quotes/quotes-falsely-attributed/"
+      },
+      {
+        "label": "Quote Investigator, 2014 —— 「继续走」名言考",
+        "url": "https://quoteinvestigator.com/2014/09/14/keep-going/"
+      }
+    ]
+  },
+  {
+    "id": "spinach-tofu-stones",
+    "category": "eat",
+    "belief": "菠菜和豆腐不能一起吃，会长结石",
+    "truth": "钙和草酸在肠道里先结合，身体吸收的草酸反而变少。含钙的豆腐配菠菜，这道菜可以放心做。",
+    "detail": "菠菜的草酸确实多，豆腐常常含钙，两样碰在一起会结合成草酸钙。担心的人想到的是这一步，关键在于它发生在哪里：在肠道里结合的草酸钙不容易被吸收，大部分随粪便排出去。\n\n人体试验支持这一点。1997 年一项研究让受试者喝下草酸，同时补钙，草酸的吸收率从单喝草酸时的约 18% 降到 7%～8%。2003 年另一项 10 人的试验里，菠菜配上酸奶油和加钙牛奶吃，尿里排出的草酸比单吃菠菜少。这些试验用的是钙剂和奶制品，直接拿豆腐做的人体试验迄今没有找到，对豆腐的判断是按钙的作用推出来的。2004 年一项德国研究还测到，每天吃进的钙在 200 到 1200 毫克之间时，钙越多，草酸吸收得越少。\n\n代价在钙这一头：和草酸结合掉的那部分钙，身体也很难吸收。所以别把这道菜当成补钙的主力。\n\n菠菜本身倒值得留意。一项跟踪二十多万人的研究发现，经常吃菠菜的男性和年长女性，肾结石风险高一些，年轻女性没有看到这种关联；该研究的作者同时写明，这些数据并不足以把膳食草酸认定为肾结石的主要风险因素。豆制品自身也带草酸，不同产品差别很大。得过结石的人，吃多少要听医生或营养师的。",
+    "origin": "菠菜涩口，涩味和草酸有关；草酸遇钙生成草酸钙，而草酸钙正是常见肾结石的主要成分。几步一连，就成了「这两样同吃会长结石」。",
+    "instead": "照常吃。菠菜可以先下开水煮一下、把水倒掉：对多种蔬菜的测定显示，水煮能减少可溶性草酸。补钙另靠牛奶、酸奶这类食物。得过草酸钙结石的人，菠菜本身就要少吃，具体问医生。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Liebman & Chai, Am J Clin Nutr 1997 —— 同时摄入钙对草酸吸收的影响",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9129476/"
+      },
+      {
+        "label": "Brogren & Savage, Asia Pac J Clin Nutr 2003 —— 菠菜配奶制品时草酸的吸收",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12810415/"
+      },
+      {
+        "label": "Taylor & Curhan, J Am Soc Nephrol 2007 —— 草酸摄入与肾结石风险",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17538185/"
+      },
+      {
+        "label": "von Unruh et al., J Am Soc Nephrol 2004 —— 草酸吸收与每日钙摄入量的关系",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15153567/"
+      },
+      {
+        "label": "Chai & Liebman, J Agric Food Chem 2005 —— 烹调方式与蔬菜草酸含量",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15826055/"
+      },
+      {
+        "label": "Massey et al., J Agric Food Chem 2001 —— 大豆与豆制品的草酸含量",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11559120/"
+      },
+      {
+        "label": "美国国家糖尿病、消化与肾病研究所（NIDDK）—— 肾结石的饮食",
+        "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/eating-diet-nutrition"
+      },
+      {
+        "label": "英国国民保健署（NHS）—— 纯素饮食中的钙来源",
+        "url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/"
+      }
+    ]
+  },
+  {
+    "id": "strength-training-makes-stiff",
+    "category": "move",
+    "belief": "练力量会把人练僵硬，肌肉越练柔韧性越差",
+    "truth": "对照研究里，做力量训练的人关节活动范围平均变大了。",
+    "detail": "2023 年一项汇总了 55 项研究的分析发现，长期做力量训练能增加关节活动范围，平时不运动的人进步更明显。和专门做拉伸相比，两者没有看出差别。\n\n2025 年另一项汇总 36 项研究、约 1500 名健康成年人的分析，方向一致。它同时提醒：纳入的研究质量普遍不理想，结果差异也大，还不能把话说死。\n\n还有两个限定。只用自身体重做动作的训练，在 2023 年那项分析里没有带来明显改善，加了器械或重量的才有。这些研究考察的是一段时间的普通训练，健美选手那种极大的肌肉量不在结论范围里。",
+    "origin": "大块头看上去动作受限，刚练完的酸胀和发紧也很像「变僵了」。两种印象叠在一起，力量和柔韧就被当成了此消彼长的两头。",
+    "instead": "想练力量就练，动作在舒服可控的范围内尽量做完整。舞蹈、体操这类需要很大柔韧度的项目，照常保留专门的拉伸。关节有伤或做某个动作会痛，先找医生或物理治疗师看看。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Alizadeh et al., Sports Medicine 2023 —— 力量训练与关节活动范围的系统综述和荟萃分析",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36622555/"
+      },
+      {
+        "label": "Favro et al., Journal of Strength and Conditioning Research 2025 —— 力量训练对健康成年人柔韧性的影响",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39787531/"
+      },
+      {
+        "label": "Afonso et al., Healthcare 2021 —— 力量训练与拉伸改善活动范围的比较",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33917036/"
+      }
+    ]
+  },
+  {
+    "id": "coffee-stunts-growth",
+    "category": "eat",
+    "belief": "小孩子喝咖啡会长不高",
+    "truth": "没有可靠证据说咖啡让人长不高。孩子少碰咖啡因仍然有道理，理由在别处。",
+    "detail": "哈佛医学院旗下的健康网站写得很直接：没有科学上站得住的证据表明咖啡会妨碍长个子。身高主要取决于父母的身高，以及成长期间的饮食和整体健康。\n\n这个说法多半绕道骨质疏松而来。早年有研究发现喝咖啡的人骨质疏松风险偏高，后来看，更可能的原因是这些人牛奶和钙摄入得少。一项跟踪 81 名少女从 12 岁到 18 岁的研究也发现，咖啡因摄入量和骨量增长没有关联。这项研究里的人喝得都不多，大量饮用的情况它回答不了。MedlinePlus 也提醒，大量咖啡因可能妨碍钙吸收、让骨头变薄。这关系到骨头健康，身高方面仍然没有证据。\n\n给孩子控制咖啡因另有原因。美国国家医学图书馆的 MedlinePlus 写到：美国儿科学会不鼓励儿童和青少年摄入咖啡因，尤其是能量饮料；含咖啡因的饮料如果顶掉了牛奶这类饮品，会影响营养；咖啡因还会压低食欲。",
+    "origin": "「咖啡伤骨头」的早年印象，加上大人想让孩子少喝咖啡时需要一个孩子听得进去的理由，「会长不高」就很好用。",
+    "instead": "孩子想喝提神饮料，可以直接说实话：影响睡眠和胃口，还容易挤掉牛奶。奶茶、可乐、能量饮料里也有咖啡因，一起算上。大人如果小时候喝过几口咖啡，也不必担心自己因此矮了一截。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "哈佛健康出版社（Harvard Health Publishing）—— 咖啡真的会妨碍长高吗？（2020）",
+        "url": "https://www.harvardhealth.org/healthy-aging-and-longevity/can-coffee-really-stunt-your-growth"
+      },
+      {
+        "label": "Lloyd et al., Journal of the American College of Nutrition 1998 —— 咖啡因摄入与青春期骨量增长",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9791842/"
+      },
+      {
+        "label": "MedlinePlus（美国国家医学图书馆）—— 饮食中的咖啡因",
+        "url": "https://medlineplus.gov/ency/article/002445.htm"
       }
     ]
   },
@@ -1847,6 +2591,31 @@ export const MYTHS_EXTRA: Myth[] = [
     ]
   },
   {
+    "id": "film-cavemen-with-dinosaurs",
+    "category": "film",
+    "belief": "远古时候，原始人和恐龙生活在一起，还常常和恐龙搏斗",
+    "truth": "人和非鸟类恐龙从未同时生活过。它们在大约 6600 万年前就消失了，比人类出现早得多。",
+    "detail": "英国自然历史博物馆的资料说，非鸟类恐龙生活在大约 2.45 亿到 6600 万年前，比最早的现代人早了许多百万年。美国地质调查局回答「人和恐龙是否同时生活过」时，第一个词就是「No」。\n\n有两点补充很有意思。恐龙时代确实已经有哺乳动物，包括个头像鼩鼱的早期灵长类，所以我们的远亲见过恐龙。另外，许多古生物学家认为鸟类是恐龙的直系后代，从这个意义上说，今天的人每天都在和恐龙的后代做邻居。",
+    "origin": "让原始人和恐龙同框是电影里的老套路。1966 年的英国影片《公元前一百万年》就是代表：它翻拍自 1940 年的同类影片，恐龙由特效大师雷·哈里豪森用定格动画制作。这类影片本来就是奇幻冒险，并没有按地质年代来编排。",
+    "instead": "把这类电影当奇幻故事欣赏就好。给孩子讲的时候，可以画一条时间线：恐龙在很远的一头退场，人类在最靠近今天的一小段才登场。想在现实里看恐龙的亲戚，抬头看看鸟。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国地质调查局 —— Did People and Dinosaurs Live at the Same Time?",
+        "url": "https://pubs.usgs.gov/gip/dinosaurs/people.html"
+      },
+      {
+        "label": "英国自然历史博物馆 —— When did dinosaurs live?",
+        "url": "https://www.nhm.ac.uk/discover/when-did-dinosaurs-live.html"
+      },
+      {
+        "label": "维基百科（英文）—— One Million Years B.C.",
+        "url": "https://en.wikipedia.org/wiki/One_Million_Years_B.C."
+      }
+    ]
+  },
+  {
     "id": "origin-nylon-new-york-london",
     "category": "origin",
     "belief": "尼龙（nylon）这个名字，是纽约（NY）和伦敦（LON）两个地名拼起来的",
@@ -1868,6 +2637,135 @@ export const MYTHS_EXTRA: Myth[] = [
       {
         "label": "维基百科（英文）—— Nylon（词源一节）",
         "url": "https://en.wikipedia.org/wiki/Nylon"
+      }
+    ]
+  },
+  {
+    "id": "origin-chop-suey-li-hongzhang",
+    "category": "origin",
+    "belief": "美式中餐「杂碎」（chop suey），是 1896 年李鸿章访美时发明出来的",
+    "truth": "李鸿章踏上美国之前，「炒杂碎」早已出现在美国的英文报刊上。",
+    "detail": "旅美华人王清福 1884 年在《布鲁克林鹰报》介绍中餐时就提到杂碎，称它可算中国的「国菜」。1888 年他又撰文说，「炒杂碎」是中国食客的一道主菜，用鸡杂、蘑菇、笋尖、豆芽等烹成。这比李鸿章 1896 年访美早了八到十二年。\n\n历史学者于仁秋专门考证过这件事：李鸿章随行带着自己的厨师；纽约华人商会设宴那天，他因手指被车门夹伤没有出席；于仁秋查遍《纽约时报》对他访美的报道，没见到一个字提到杂碎。\n\n至于这道菜的老家，一些研究者认为它和广东台山一带的「杂碎」有渊源。李鸿章访美确实让它声名大噪，出名和发明是两回事。",
+    "origin": "李鸿章 1896 年访美轰动一时。于仁秋推测，一些华人餐馆老板借这股热度，把杂碎宣传成李鸿章爱吃的菜。梁启超 1903 年游美时记下，杂碎馆的菜单上往往大书「李鸿章杂碎」。后来的讲述越添越细，连宴会地点和老厨师的急智都有了。",
+    "instead": "可以这样讲这段故事：「杂碎是早期华人移民带到美国、又不断改良的菜，李鸿章访美帮它打响了名气。」",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "于仁秋《杂碎考》（文学城博客转载）",
+        "url": "https://www.wenxuecity.com/blog/201109/7358/31006.html"
+      },
+      {
+        "label": "维基百科（英文）—— Chop suey",
+        "url": "https://en.wikipedia.org/wiki/Chop_suey"
+      }
+    ]
+  },
+  {
+    "id": "world-yeats-filling-of-a-pail",
+    "category": "quote",
+    "belief": "「教育不是注满一桶水，而是点燃一把火。」——叶芝",
+    "truth": "在叶芝那里查不到这句话；这个比喻的源头是约一千九百年前普鲁塔克的文章。",
+    "detail": "名言考据网站 Quote Investigator 没有找到叶芝说过或写过这句话的实质证据。\n\n这个意思在普鲁塔克的《论听讲》里写得很清楚。1927 年洛布古典丛书的英译大意是：心智并不像瓶子那样需要灌满，它像木柴，只需要引火，激起独立思考的冲动和求真的热望。原文说的是「瓶」和「木柴」，今天流行的「桶」和「火」是后人压缩、换词的版本。\n\n普鲁塔克是公元 1 至 2 世纪的希腊语作家。这段话本是劝年轻人听课时别光等着老师喂，要自己动脑把道理接着想下去。",
+    "origin": "Quote Investigator 追到一条线索：1968 年斯威尼（James Johnson Sweeney）的一本书里，一句叶芝的话和一句「桶与火」（署名普鲁塔克）紧挨着出现；1987 年《巴诺名言集》收录同样措辞时，署名变成了叶芝。相邻引文串了名字，是名言张冠李戴的常见路径。",
+    "instead": "引用时写：「普鲁塔克说过类似的意思：心智不像等着灌满的瓶子，倒像等着点燃的木柴。」",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Quote Investigator, 2013 —— Quote Origin: The Mind Is Not a Vessel That Needs Filling, But Wood That Needs Igniting",
+        "url": "https://quoteinvestigator.com/2013/03/28/mind-fire/"
+      },
+      {
+        "label": "普鲁塔克《论听讲》英译（Loeb 1927），芝加哥大学 LacusCurtius",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/De_auditu*.html"
+      }
+    ]
+  },
+  {
+    "id": "zh-zhaopu-half-analects",
+    "category": "quote",
+    "belief": "「半部《论语》治天下。」——北宋宰相赵普",
+    "truth": "赵普生前及北宋的记载里查不到这句话；目前所知较早的版本，出现在他去世一百八十多年后的南宋。",
+    "detail": "赵普 992 年去世。据史学家洪业考证，目前可知最早记下赵普「半部《论语》」故事的，是 1178 年成书的《乐庵语录》：有人说赵普只读《论语》，赵普回答，自己用半部辅佐太祖定天下，还有半部可以辅佐太宗。南宋罗大经的《鹤林玉露》（1252 年编成）也有大致相同的记载。另有一种看法把林駧《古今源流至论》列为最早出处，两书同属南宋。\n\n两处原话都是「用了半部，还剩半部」，「半部《论语》治天下」是后人压缩成的句子。\n\n元代官修的《宋史·赵普传》里确有赵普与《论语》的故事：他回家常关门读书，去世后家人打开书箱，里面是《论语》二十篇。传中没有「半部治天下」的话。北京大学学者蒋非非进一步认为，这个说法是南宋理学一派在论争中编出来的；这一层属于学者的推断。",
+    "origin": "南宋学者推重《论语》，赵普「靠一本《论语》当好宰相」的故事随之流传。元代杂剧《遇上皇》里也出现了这个典故，后来辞书引《鹤林玉露》作出处，这句话就以赵普名言的面貌固定下来。",
+    "instead": "可以说：「相传赵普有『半部《论语》治天下』之说，这个故事最早见于南宋人的记述。」想劝人读《论语》，直接引《论语》原文就很好。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "南开大学新闻网 2007—— 流传千载的一句谎言：半部《论语》治天下",
+        "url": "https://news.nankai.edu.cn/rwsd/system/2007/12/05/000012685.shtml"
+      },
+      {
+        "label": "中央纪委网站 ——「半部《论语》治天下」这句话是怎么来的？",
+        "url": "https://m.ccdi.gov.cn/content/9d/c2/2585.html"
+      },
+      {
+        "label": "《宋史》卷二百五十六·赵普传（维基文库）",
+        "url": "https://zh.wikisource.org/wiki/%E5%AE%8B%E5%8F%B2/%E5%8D%B7256"
+      }
+    ]
+  },
+  {
+    "id": "blood-type-diet",
+    "category": "eat",
+    "belief": "不同血型要吃不同的东西：O 型多吃肉，A 型适合吃素",
+    "truth": "现有研究不支持按血型挑食物：吃法的效果好坏，看不出和血型有什么关系。",
+    "detail": "2013 年《美国临床营养学杂志》的一篇系统综述检索了 1400 多条文献，没有找到任何一项研究能证明按 ABO 血型饮食对健康有好处。当时的问题是「没有人好好检验过」。\n\n后来有人做了检验。加拿大一项研究分析了 1455 人，发现饮食接近「A 型食谱」的人，体重指数、血压、血脂等指标确实更好看，可这种关联在各种血型的人身上都一样。同一团队又分析了 973 名超重成年人半年的饮食干预数据，血型和食谱「对上号」同样没有带来额外好处。另一项低脂纯素饮食试验的二次分析（68 人）也显示，各血型在体重和血脂上的变化没有显著差别。\n\n要说清楚分寸：这些多是观察性研究和二次分析，还缺少专门按血型分组、随机分配食谱的试验。所以准确的说法是，血型饮食法的核心主张至今没有证据支持，已有的检验结果也都对它不利。",
+    "origin": "1996 年，P. J. D'Adamo 在《Eat Right 4 Your Type》一书中让这套说法广为流传，认为血型反映了祖先的饮食：O 型最古老，应当像猎人那样多吃肉；A 型出现在农耕时代，适合吃素。这本书后来卖出数百万册。也有遗传学研究认为 A 型才是更古老的血型。",
+    "instead": "挑食物看自己的口味、身体状况和整体搭配，蔬菜、水果、全谷物多一些，对哪种血型都合适。如果照着某套血型食谱吃下来感觉不错，多半是因为它本身让人吃得更清淡均衡。有慢性病或要大幅忌口，先问医生或营养师。",
+    "stakes": "wasteful",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Cusack 等，Am J Clin Nutr 2013 —— 血型饮食缺乏证据支持（系统综述）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23697707/"
+      },
+      {
+        "label": "Wang 等，PLoS One 2014 —— ABO 基因型、「血型饮食」与心血管代谢指标",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0084749"
+      },
+      {
+        "label": "Wang 等，J Nutr 2018 —— 超重成年人中 ABO 基因型不改变血型饮食与指标的关联",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29659952/"
+      },
+      {
+        "label": "Barnard 等，J Acad Nutr Diet 2021 —— 血型与植物性饮食干预效果无关",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33288495/"
+      }
+    ]
+  },
+  {
+    "id": "charcoal-toothpaste-whitening",
+    "category": "life",
+    "belief": "竹炭、活性炭牙膏能把牙齿刷白",
+    "truth": "目前的证据显示，炭类牙膏、牙粉的美白效果很有限，磨得太狠还可能伤牙。",
+    "detail": "2024 年一项随机对照试验让 56 人分组使用两周：活性炭牙膏和活性炭牙粉带来的牙色变化，与普通含氟牙膏差不多；含过氧化脲的美白剂效果明显好得多（使用一周后牙齿敏感的风险也升高）。\n\n安全方面，2023 年一篇汇总体外实验（用离体牙等）的系统综述认为，活性炭牙膏的美白效果不如其他方案，多数研究显示它的磨损性偏高。更早的 2017 年文献综述结论是：临床和实验室数据都不足以支持炭类牙膏宣称的功效与安全性。美国牙科协会也持相同看法。\n\n这里属于「证据不足」：炭能蹭掉一些表面色渍并非完全不可能，长期使用的临床研究也还少。可以确定的是，广告里的美白承诺远远走在了证据前面。",
+    "origin": "直接用木炭或烟灰擦牙的做法在一些人群里确实存在，2017 年一篇综述就收录到 13 项相关研究。后来炭类牙膏和牙粉在网上迅速热卖，一些广告还打出抗菌、「排毒」之类缺乏依据的说法。",
+    "instead": "日常选含氟牙膏，配合牙线或牙缝刷，少让咖啡、茶、红酒和烟长时间染色。想明显变白，先请牙医检查，再选经过验证的美白方式。磨料太粗、刷得太狠，反而可能让牙齿看起来更黄，因为牙釉质磨薄后会透出里面偏黄的牙本质。",
+    "stakes": "wasteful",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Ribeiro 等，J Dent 2024 —— 活性炭产品美白效果的随机对照试验",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38316199/"
+      },
+      {
+        "label": "Tomás 等，Ann Anat 2023 —— 活性炭美白效果与磨损性的体外研究系统综述",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36183933/"
+      },
+      {
+        "label": "Brooks 等，J Am Dent Assoc 2017 —— 炭与炭类牙膏文献综述",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28599961/"
+      },
+      {
+        "label": "美国牙科协会 —— Whitening（口腔健康专题）",
+        "url": "https://www.ada.org/resources/ada-library/oral-health-topics/whitening"
+      },
+      {
+        "label": "美国牙科协会 MouthHealthy —— 天然美白：传言与事实",
+        "url": "https://www.mouthhealthy.org/all-topics-a-z/natural-teeth-whitening"
       }
     ]
   },
@@ -1922,6 +2820,31 @@ export const MYTHS_EXTRA: Myth[] = [
       {
         "label": "Livny 等，Eur J Nutr 2003 —— 不同加工胡萝卜的 β-胡萝卜素生物利用度",
         "url": "https://pubmed.ncbi.nlm.nih.gov/14673607/"
+      }
+    ]
+  },
+  {
+    "id": "antibacterial-soap-no-proven-edge",
+    "category": "life",
+    "belief": "抗菌香皂、抗菌洗手液比普通肥皂更能防病",
+    "truth": "对日常家用来说，没有足够证据显示抗菌皂比普通肥皂加清水更能预防生病。",
+    "detail": "美国食品药品监督管理局（FDA）的说法很直接：目前没有足够证据表明非处方抗菌皂在预防疾病上胜过普通肥皂和清水。2016 年它发布规定，三氯生、三氯卡班等 19 种成分不得再用于消费类抗菌洗涤产品，理由是厂家没有提供足够资料证明长期每天使用安全、而且更有效。\n\n2007 年一篇系统综述看了 27 项研究，社区常用浓度的含三氯生肥皂，在减少感染症状和手上细菌数量上都没有胜过普通肥皂。一些实验室研究还提示，三氯生可能让细菌对某些抗生素更耐受。\n\n要分清范围：FDA 的这项规定不包括免洗洗手液、湿巾，也不包括医院等医疗场所使用的抗菌皂；另有三种抗菌成分当时没有纳入规定。这里说的是家里洗手、洗澡。",
+    "origin": "包装上的「抗菌」两个字很让人安心。FDA 的科普页开头就描述了这种心理：人们挑这类产品，是盼着它让家人更安全。",
+    "instead": "家里用普通肥皂和流动清水就够了。关键在搓洗到位：手心、手背、指缝、指尖都搓到，大约 20 秒，再冲净擦干。医疗场所按那里的规定做。",
+    "stakes": "wasteful",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "美国 FDA —— 抗菌皂？可以不用，普通肥皂和水就好（2024 年 12 月版）",
+        "url": "https://www.fda.gov/consumers/consumer-updates/antibacterial-soap-you-can-skip-it-use-plain-soap-and-water"
+      },
+      {
+        "label": "Aiello、Larson、Levy, Clinical Infectious Diseases 2007 —— 消费类抗菌皂：有效，还是徒增风险？",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17683018/"
+      },
+      {
+        "label": "英国 NHS —— 怎样洗手",
+        "url": "https://www.nhs.uk/live-well/best-way-to-wash-your-hands/"
       }
     ]
   },
