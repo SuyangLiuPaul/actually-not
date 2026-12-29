@@ -1,0 +1,135 @@
+[
+  {
+    "id": "zh-shaonian-yi-lao-not-zhu-xi",
+    "category": "quote",
+    "belief": "「少年易老学难成，一寸光阴不可轻。」——朱熹",
+    "truth": "朱熹的诗文集里找不到这首诗，目前所知最早的文本见于日本禅僧的诗文集。",
+    "detail": "这首常被题作《偶成》的小诗，很多人背过，署名是南宋的朱熹。可是翻遍朱熹的诗文集，找不到它。\n\n日本学者从平成年间起陆续追查，在几种更早的汉诗文集里发现了几乎相同的诗，题目和作者却各不一样。2005 年，日本学者朝倉和指出它收在室町时代禅僧观中中谛（1342—1406）的《青嶂集》里，题为《进学斋》，这是目前所知最早的文本。\n\n作者到底是谁，还没有完全定论。已经知道的是，把它归给朱熹缺少依据。",
+    "origin": "日本明治时代的汉文教科书把它标为朱熹的作品，例如 1901 年出版的《中学汉文读本》。后来的许多教科书沿用了这个署名。",
+    "instead": "引用时可以说「古诗云」，或者说「相传是朱熹所作」。诗里劝人珍惜光阴的心意，照样值得记住。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "日文维基百科 ——《少年老いやすく学なりがたし》出典考",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B0%91%E5%B9%B4%E8%80%81%E3%81%84%E3%82%84%E3%81%99%E3%81%8F%E5%AD%A6%E3%81%AA%E3%82%8A%E3%81%8C%E3%81%9F%E3%81%97"
+      },
+      {
+        "label": "JapanKnowledge 专栏「日本語、どうでしょう？」第160回（2013）",
+        "url": "https://japanknowledge.com/articles/blognihongo/entry.html?entryid=160"
+      },
+      {
+        "label": "网易号 ——《南宋理学家朱熹的「偶成」》（署朱熹的常见版本示例）",
+        "url": "https://m.163.com/dy/article/L9M4LNUG0518E673.html"
+      }
+    ],
+    "en": {
+      "belief": "\"Youth passes quickly and learning is hard to master; do not take an inch of time lightly.\" — Zhu Xi",
+      "truth": "The poem is missing from Zhu Xi's collected works, and the oldest known text is in a Japanese Zen monk's collection.",
+      "detail": "Many readers in China and Japan know this little poem, often titled \"Impromptu\", as the work of Zhu Xi of the Southern Song. It does not appear in his collected writings.\n\nFrom around 1990, scholars in Japan have found nearly identical poems in several older collections of Chinese-style verse, under different titles and names. In 2005 the scholar Asakura (朝倉和) pointed out that it appears in the 青嶂集, the collected writings of Kanchu Chutai (1342–1406), a Zen monk of the Muromachi period. That is the oldest text known so far.\n\nThe question of authorship is not fully closed. What can be said is that the link to Zhu Xi lacks support.",
+      "origin": "Japanese classical Chinese textbooks of the Meiji era printed it under Zhu Xi's name, for example a middle school reader of 1901. Many later textbooks followed.",
+      "instead": "Call it an old poem, or say it is traditionally attributed to Zhu Xi. Its advice to treasure your time is still worth keeping.",
+      "sources": [
+        {
+          "label": "Japanese Wikipedia — on the source of the poem",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B0%91%E5%B9%B4%E8%80%81%E3%81%84%E3%82%84%E3%81%99%E3%81%8F%E5%AD%A6%E3%81%AA%E3%82%8A%E3%81%8C%E3%81%9F%E3%81%97"
+        },
+        {
+          "label": "JapanKnowledge column, \"Nihongo, do desho?\" no. 160 (2013)",
+          "url": "https://japanknowledge.com/articles/blognihongo/entry.html?entryid=160"
+        },
+        {
+          "label": "NetEase article crediting the poem to Zhu Xi (example of the common attribution)",
+          "url": "https://m.163.com/dy/article/L9M4LNUG0518E673.html"
+        }
+      ]
+    },
+    "scene": "a writing brush beside a closed thread-bound book with a blank cover and one small red fallen leaf"
+  },
+  {
+    "id": "world-twain-twenty-years-disappointed",
+    "category": "quote",
+    "belief": "「二十年后，让你更失望的是那些你没做过的事。」——马克·吐温",
+    "truth": "马克·吐温没写过这句话，目前查到最早的版本出自 1990 年的一本书。",
+    "detail": "这句话常带着后半段出现：解开缆绳，驶出安全的港湾，去探索、去梦想、去发现。下面署名马克·吐温。\n\n引语考证网站 Quote Investigator 明确指出，吐温从未写过它。查到的最早出现是在 1990 年：美国畅销书作者 H. Jackson Brown Jr. 的《P.S. I Love You》，书里收集的是他母亲 Sarah Frances Brown 的人生叮嘱，这一条印在第 13 页。\n\n马克·吐温研究中心也撰文确认，这不是吐温说的话。",
+    "origin": "Quote Investigator 认为，在 1990 年到 1998 年之间，这位母亲的叮嘱被安到了马克·吐温名下。1998 年《纽约客》上的一则整版广告、同年的报纸文章，都这样署名。",
+    "instead": "想引用时可以写「一位母亲给儿子的叮嘱」，署 Sarah Frances Brown。想做的好事，今天就可以迈出第一步。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Quote Investigator 2011 —— 「二十年后」这句话的出处考证",
+        "url": "https://quoteinvestigator.com/2011/09/29/you-did/"
+      },
+      {
+        "label": "马克·吐温研究中心 —— The Apocryphal Twain: The things you didn't do",
+        "url": "https://marktwainstudies.com/the-apocryphal-twain/the-apocryphal-twain-the-things-you-didnt-do/"
+      }
+    ],
+    "en": {
+      "belief": "\"Twenty years from now you will be more disappointed by the things you didn't do than by the ones you did do.\" — Mark Twain",
+      "truth": "Mark Twain never wrote it; the earliest version found so far is in a book from 1990.",
+      "detail": "The line often continues: throw off the bowlines, sail away from the safe harbor, explore, dream, discover. It is signed Mark Twain.\n\nQuote Investigator states that Twain never wrote it. The earliest appearance it found is from 1990, in P.S. I Love You by H. Jackson Brown Jr. The book collects advice from his mother, Sarah Frances Brown, and this line is on page 13.\n\nThe Center for Mark Twain Studies has also written that it is not something Twain said.",
+      "origin": "According to Quote Investigator, the mother's advice was reassigned to Twain some time between 1990 and 1998. A full-page advertisement in The New Yorker in 1998 and newspaper pieces that year used his name.",
+      "instead": "Credit it as a mother's advice to her son, from Sarah Frances Brown. If there is something good you want to do, today is a fine day for the first step.",
+      "sources": [
+        {
+          "label": "Quote Investigator 2011 — origin of the \"Twenty years from now\" line",
+          "url": "https://quoteinvestigator.com/2011/09/29/you-did/"
+        },
+        {
+          "label": "Center for Mark Twain Studies — The Apocryphal Twain: \"The things you didn't do\"",
+          "url": "https://marktwainstudies.com/the-apocryphal-twain/the-apocryphal-twain-the-things-you-didnt-do/"
+        }
+      ]
+    },
+    "scene": "a small wooden sailboat with a small red pennant leaving a short wooden dock on calm water"
+  },
+  {
+    "id": "why-menthol-feels-cold",
+    "category": "why",
+    "belief": "薄荷的清凉，就是一种味道。",
+    "truth": "薄荷的凉走的是感受温度的「线路」：薄荷醇能打开身体感受「冷」的那个感受器。",
+    "detail": "含一颗薄荷糖，嘴里凉丝丝的。我们常把这叫作「薄荷味」，和甜味、酸味放在一起说。\n\n这股凉另有来头。神经末梢上有一种叫 TRPM8 的蛋白，长在一部分负责感受温度和疼痛的神经细胞上。低温能让它打开，薄荷里的薄荷醇也能让它打开。所以薄荷一碰上来，身体收到的就是「冷」的信号。\n\n2002 年，两个研究团队分别借助薄荷醇，找出了这个冷感受器。带领团队的 David Julius 和 Ardem Patapoutian，后来因为发现温度和触觉感受器，共同获得 2021 年诺贝尔生理学或医学奖。",
+    "origin": "凉意和香气总是一起出现，日常说话就把它们统统叫作「薄荷味」了。",
+    "instead": "下次吃薄荷糖，可以分开体会一下：清香是一回事，那股凉是神经在报告「冷」。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "诺贝尔奖官网 —— 2021 年生理学或医学奖新闻稿",
+        "url": "https://www.nobelprize.org/prizes/medicine/2021/press-release/"
+      },
+      {
+        "label": "McKemy, Neuhausser, Julius, Nature 2002;416:52-58 —— 薄荷醇与冷感受器",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11882888/"
+      },
+      {
+        "label": "Peier 等，Cell 2002;108:705-715 —— 感受冷与薄荷醇的 TRP 通道",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11893340/"
+      }
+    ],
+    "en": {
+      "belief": "The coolness of mint is just a flavour.",
+      "truth": "Mint's chill uses the body's temperature wiring: menthol switches on the receptor that senses cold.",
+      "detail": "Suck on a mint and your mouth feels cool. We tend to call that \"minty taste\" and list it beside sweet and sour.\n\nThe chill has its own source. A protein called TRPM8 sits on some of the nerve cells that sense temperature and pain. Cold can open it, and so can menthol from mint. So when mint arrives, your body receives a \"cold\" signal.\n\nIn 2002, two research teams each used menthol to find this cold receptor. Their leaders, David Julius and Ardem Patapoutian, later shared the 2021 Nobel Prize in Physiology or Medicine for discovering receptors for temperature and touch.",
+      "origin": "The chill and the aroma always arrive together, so everyday speech calls the whole thing \"mint flavour\".",
+      "instead": "Next time you have a mint, try telling them apart: the fresh aroma is one thing, and the chill is your nerves reporting \"cold\".",
+      "sources": [
+        {
+          "label": "Nobel Prize — 2021 Physiology or Medicine press release",
+          "url": "https://www.nobelprize.org/prizes/medicine/2021/press-release/"
+        },
+        {
+          "label": "McKemy, Neuhausser, Julius, Nature 2002;416:52-58 — a menthol and cold receptor",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11882888/"
+        },
+        {
+          "label": "Peier et al., Cell 2002;108:705-715 — a TRP channel sensing cold and menthol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11893340/"
+        }
+      ]
+    },
+    "scene": "a round white mint candy half unwrapped from a plain red wrapper beside fresh green mint leaves"
+  }
+]

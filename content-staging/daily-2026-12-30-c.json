@@ -1,0 +1,186 @@
+[
+  {
+    "id": "light-weights-build-muscle",
+    "category": "move",
+    "belief": "要长肌肉就得举大重量，轻哑铃练了也白练",
+    "truth": "轻一些的重量，每组做到做不动为止，肌肉一样能变大；想把力气练得更大，重一些的更占优势。",
+    "detail": "2021 年一篇网络荟萃分析汇总了 28 项研究、747 名健康成年人，这些研究里每组都做到做不动为止。结果显示，轻、中、大三档重量带来的肌肉增大没有发现明显差别；力量的提高则是中、大重量更好。\n\n2025 年发表的一项试验让 20 名健康年轻男性左右两侧分别用重、轻两种重量练 10 周，每组同样练到力竭，肌肉增大不受重量影响。\n\n美国运动医学会 2026 年的立场声明汇总了 137 篇系统综述：大重量有利于力量，肌肉增大则和每周的总组数关系更大。",
+    "origin": "健身房里常见的画面是大杠铃配大块头，力气大和肌肉大又常被当成一回事，于是「重量不够等于没练」的印象就传开了。",
+    "instead": "手边只有小哑铃、弹力带，或靠自身体重，也值得开始练：动作做稳，每组做到明显吃力，每周各大肌群至少练 2 天，慢慢加量。有心脏病、关节问题或受过伤的人，先问医生或理疗师。",
+    "stakes": "wasteful",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Lopez 等, Med Sci Sports Exerc 2021 —— 负荷大小与肌肉增大、力量（网络荟萃分析）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33433148/"
+      },
+      {
+        "label": "Lees 等, J Physiol 2025 —— 训练负荷不决定肌肉增大幅度",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41474371/"
+      },
+      {
+        "label": "美国运动医学会立场声明, Med Sci Sports Exerc 2026 —— 抗阻训练处方",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41843416/"
+      },
+      {
+        "label": "英国 NHS —— 19 至 64 岁成年人的运动建议",
+        "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/"
+      }
+    ],
+    "en": {
+      "belief": "You need heavy weights to build muscle, so light dumbbells are a waste of time",
+      "truth": "Lighter weights can grow muscle too when each set is taken to the point of fatigue, while heavier weights have the edge for building strength.",
+      "detail": "A 2021 network meta-analysis pooled 28 studies with 747 healthy adults, all of which had people lift until they could not do another repetition. It found no clear difference in muscle growth between light, moderate and heavy loads, while strength improved more with moderate and heavy loads.\n\nA trial published in 2025 had 20 healthy young men train one side with heavier weights and the other with lighter ones for 10 weeks, taking every set to fatigue. Muscle growth was unaffected by the load.\n\nThe American College of Sports Medicine 2026 position stand, drawing on 137 systematic reviews, found that heavy loads help strength, while muscle growth depends more on the number of sets per week.",
+      "origin": "Gyms offer a familiar picture of big barbells and big bodies, and strength and muscle size are often treated as the same thing, so light weights came to look like no training at all.",
+      "instead": "Small dumbbells, resistance bands or your own body weight are worth starting with. Move with control, make each set clearly challenging, work the major muscle groups on at least 2 days a week, and build up gradually. If you have heart disease, joint problems or an injury, check with a doctor or physiotherapist first.",
+      "sources": [
+        {
+          "label": "Lopez et al., Med Sci Sports Exerc 2021 — Resistance training load effects on hypertrophy and strength (network meta-analysis)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33433148/"
+        },
+        {
+          "label": "Lees et al., J Physiol 2025 — Resistance training load does not determine hypertrophy",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41474371/"
+        },
+        {
+          "label": "ACSM Position Stand, Med Sci Sports Exerc 2026 — Resistance training prescription",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41843416/"
+        },
+        {
+          "label": "NHS — Physical activity guidelines for adults aged 19 to 64",
+          "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/"
+        }
+      ]
+    },
+    "scene": "two small light dumbbells beside a plain unlabelled water bottle with red cap",
+    "verification": "https://pubmed.ncbi.nlm.nih.gov/33433148/ ：\"Although muscle hypertrophy improvements seem to be load independent, increases in muscle strength are superior in high-load RT programs.\" https://pubmed.ncbi.nlm.nih.gov/41474371/ ：\"muscle hypertrophy following RET was relatively well conserved within versus between subjects and was unaffected by load\" https://pubmed.ncbi.nlm.nih.gov/41843416/ ：\"voluntary strength was enhanced by lifting heavier loads (≥80% one-repetition maximum)\" https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/ ：\"you should do them to the point where you need a short rest before repeating the activity\" https://pubmed.ncbi.nlm.nih.gov/41843416/ ：\"Muscle hypertrophy was enhanced by higher volumes (≥10 sets/wk) and eccentric overload.\" https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/ ：\"do strengthening activities that work all the major muscle groups (legs, hips, back, abdomen, chest, shoulders and arms) on at least 2 days a week\" 检索 2026-12-30：PubMed；33433148 有勘误（Erratum 2022），无 Update in；41474371、41843416 无 UpdateIn。"
+  },
+  {
+    "id": "wet-phone-rice",
+    "category": "life",
+    "belief": "手机进水了，赶紧塞进米袋里吸一吸",
+    "truth": "苹果官方明确写着别把 iPhone 放进米袋：细小的米粒碎屑可能损坏手机。",
+    "detail": "苹果有一个支持页面讲 iPhone 接口检测到液体时怎么办。页面列出几件不要做的事，不要用外部热源或压缩空气吹干，不要往接口里塞棉签、纸巾之类的东西，也不要把手机放进米袋。\n\n官方给的做法很简单：接口朝下，在手上轻轻拍几下，把多余的水甩出来，然后放在干燥通风的地方。看到接口提示时，至少等 30 分钟再试；如果手机是沾过水，苹果关于防水的页面建议至少等 5 小时，才用线充电或接配件。",
+    "origin": "大米看起来又干又能吸潮，家家厨房都有，手一忙就成了最顺手的「干燥剂」。",
+    "instead": "先拔掉充电线，接口朝下轻拍，放到通风干燥处等它自己干。其他品牌的手机，按厂家官网的说明处理；开不了机或一直异常，交给正规维修点。",
+    "stakes": "wasteful",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "苹果支持 —— iPhone 出现液体检测提示时怎么办（2024）",
+        "url": "https://support.apple.com/en-us/102643"
+      },
+      {
+        "label": "苹果支持 —— iPhone 的防溅、防水与防尘",
+        "url": "https://support.apple.com/en-us/108039"
+      }
+    ],
+    "en": {
+      "belief": "Dropped your phone in water? Bury it in a bag of rice",
+      "truth": "Apple says plainly not to put an iPhone in a bag of rice, because small particles of rice could damage it.",
+      "detail": "Apple has a support page on what to do when an iPhone detects liquid in its connector. It lists things to avoid: drying the phone with an external heat source or compressed air, pushing items such as cotton swabs or paper towels into the connector, and putting the phone in a bag of rice.\n\nThe official steps are simple. Tap the phone gently against your hand with the connector facing down to remove excess liquid, then leave it somewhere dry with some airflow. After a connector alert, wait at least 30 minutes before trying again. If the phone has been exposed to liquid, Apple’s water-resistance page advises waiting at least 5 hours before using a cable or accessory.",
+      "origin": "Rice looks dry and thirsty, and nearly every kitchen has some, so in a rush it becomes the handiest drying agent.",
+      "instead": "Unplug the charger, tap the phone with the connector facing down, and let it dry somewhere airy. For other brands, follow the maker’s official instructions. If it will not turn on or keeps misbehaving, take it to a reputable repairer.",
+      "sources": [
+        {
+          "label": "Apple Support — If you see a liquid-detection alert on your iPhone (2024)",
+          "url": "https://support.apple.com/en-us/102643"
+        },
+        {
+          "label": "Apple Support — About splash, water, and dust resistance on iPhone",
+          "url": "https://support.apple.com/en-us/108039"
+        }
+      ]
+    },
+    "scene": "a dark blank-screen smartphone with droplets on towel, red peg",
+    "verification": "https://support.apple.com/en-us/102643 ：\"Don’t put your iPhone in a bag of rice. Doing so could allow small particles of rice to damage your iPhone.\" https://support.apple.com/en-us/102643 ：\"Tap your iPhone gently against your hand with the connector facing down to remove excess liquid. Leave your iPhone in a dry area with some airflow.\" https://support.apple.com/en-us/102643 ：\"After at least 30 minutes, try charging\" https://support.apple.com/en-us/108039 ：\"Allow at least 5 hours before charging with a Lightning or USB-C cable or connecting an accessory.\" 页面 Published Date: October 30, 2024；curl 200，检索 2026-12-30。"
+  },
+  {
+    "id": "waking-at-night-normal",
+    "category": "sleep",
+    "belief": "睡得好就该一觉到天亮，半夜醒了说明睡眠有问题",
+    "truth": "夜里短暂醒来是睡眠里很平常的一部分，关键看能不能比较顺利地再睡着。",
+    "detail": "睡眠并不是整夜一个深度。美国国家心肺血液研究所介绍，人睡着后在不同睡眠阶段之间循环，大约 80 到 100 分钟一轮，一晚通常有四到六轮，两轮之间可能会短暂醒来。\n\n澳大利亚睡眠健康基金会也说，整夜的睡眠像坐过山车，深浅交替，短暂醒来非常正常，要紧的是能在合理的时间里重新睡着。\n\n如果经常醒后很久睡不着，白天也受影响，那就值得找医生聊聊。",
+    "origin": "「一觉睡到大天亮」常被用来形容睡得香，听久了，中途睁一次眼就像是没睡好。",
+    "instead": "醒了先别盯着时钟，放松躺着就好。如果躺到心烦，起身到光线暗的地方做点安静的事，有睡意再回床上。长期睡不好，或白天很困，请咨询医生。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国国家心肺血液研究所 NHLBI —— 睡眠的阶段",
+        "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep"
+      },
+      {
+        "label": "澳大利亚睡眠健康基金会 —— 认识并改善睡眠不佳",
+        "url": "https://www.sleephealthfoundation.org.au/sleep-topics/understanding-and-helping-poor-sleep"
+      }
+    ],
+    "en": {
+      "belief": "Good sleepers sleep straight through, so waking at night means something is wrong",
+      "truth": "Brief awakenings are a very normal part of a night’s sleep, and what matters is getting back to sleep reasonably easily.",
+      "detail": "Sleep does not stay at one depth all night. The US National Heart, Lung, and Blood Institute explains that we cycle through sleep stages, with a new cycle every 80 to 100 minutes and usually four to six a night, and that you may wake briefly between cycles.\n\nAustralia’s Sleep Health Foundation likewise describes the night as a rollercoaster of lighter and deeper sleep in which brief awakenings are very normal. The key is getting back to sleep within a reasonable time.\n\nIf you often lie awake for a long time and feel it during the day, it is worth talking to a doctor.",
+      "origin": "Sleeping right through until morning is a common way of describing a good night, so opening your eyes even once can feel like a failure.",
+      "instead": "If you wake, leave the clock alone and rest. If lying there gets frustrating, get up, keep the lights dim, do something quiet, and go back when you feel sleepy. See a doctor if poor sleep keeps going or you are very sleepy by day.",
+      "sources": [
+        {
+          "label": "US NHLBI — Sleep phases and stages",
+          "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep"
+        },
+        {
+          "label": "Sleep Health Foundation — Understanding and helping poor sleep",
+          "url": "https://www.sleephealthfoundation.org.au/sleep-topics/understanding-and-helping-poor-sleep"
+        }
+      ]
+    },
+    "scene": "a crescent moon above a soft pillow and one red marble",
+    "verification": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep ：\"The cycle starts over every 80 to 100 minutes. Usually there are four to six cycles per night. You may wake up briefly between cycles.\" https://www.sleephealthfoundation.org.au/sleep-topics/understanding-and-helping-poor-sleep ：\"brief awakenings are a very normal part of a night’s sleep.\" https://www.sleephealthfoundation.org.au/sleep-topics/understanding-and-helping-poor-sleep ：\"The key is really to get back to sleep within a reasonable time.\" https://www.sleephealthfoundation.org.au/sleep-topics/understanding-and-helping-poor-sleep ：\"If you are lying awake feeling frustrated then get out of bed and do something relaxing until you feel more ready for sleep. Keep the lights dim.\" 两页均 curl 200，检索 2026-12-30。"
+  },
+  {
+    "id": "protein-30g-per-meal",
+    "category": "eat",
+    "belief": "蛋白质一顿最多吸收 30 克，多吃的都浪费了",
+    "truth": "超过 30 克的蛋白质照样能被消化吸收；一项实验里，一次 100 克被身体持续利用了超过 12 小时。",
+    "detail": "2023 年荷兰研究者让 36 名健康年轻男性在全身力量训练后喝下 0、25 或 100 克牛奶蛋白，并追踪了 12 小时。100 克那组血液里来自食物的氨基酸更多，进入肌肉蛋白的也更多，持续时间超过 12 小时。\n\n「一顿 20 到 30 克就够」的说法，多来自观察时间较短、使用吸收快的蛋白质的实验。\n\n这件事还有讨论：有学者评论提醒，不能据此认为三餐怎么分配完全无所谓，受试者也只是年轻男性，「没有上限」这一点看来未必适用于做力量训练的年轻女性。2018 年一篇综述建议，想增肌的人把蛋白质大致均匀分到至少四餐里。",
+    "origin": "早期实验发现，训练后吃约 20 到 25 克优质蛋白，肌肉合成的速度就接近顶点。传着传着，「肌肉合成接近顶点」变成了「身体只能吸收这么多」。",
+    "instead": "不用为了一顿多吃了几口肉或豆制品担心浪费。日常把蛋白质分到各餐里依然是稳妥的吃法。有肾病等需要控制蛋白质的人，按医生或营养师的安排吃。",
+    "stakes": "harmless",
+    "confidence": "debated",
+    "sources": [
+      {
+        "label": "Trommelen 等, Cell Reports Medicine 2023 —— 运动后蛋白质摄入的合成反应没有上限",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38118410/"
+      },
+      {
+        "label": "Witard & Mettler, IJSNEM 2024 —— 对上述研究的评论",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38991545/"
+      },
+      {
+        "label": "Schoenfeld & Aragon, JISSN 2018 —— 一餐能利用多少蛋白质来增肌",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29497353/"
+      }
+    ],
+    "en": {
+      "belief": "Your body can only absorb about 30 g of protein per meal, and the rest is wasted",
+      "truth": "Protein beyond 30 g is still digested and absorbed, and in one trial a 100 g serving kept being used by the body for more than 12 hours.",
+      "detail": "In 2023, researchers in the Netherlands gave 36 healthy young men 0, 25 or 100 g of milk protein after a whole-body strength session and followed them for 12 hours. The 100 g group had more food-derived amino acids in the blood and built more of them into muscle protein, for longer than 12 hours.\n\nThe idea that 20 to 30 g per meal is enough comes largely from shorter experiments using fast-digesting proteins.\n\nThe question is still being discussed. A published commentary cautioned against concluding that meal distribution no longer matters, that the volunteers were all young men, and that the “no upper limit” finding does not appear to apply to resistance-trained young women. A 2018 review suggested that people trying to build muscle spread protein fairly evenly over at least four meals.",
+      "origin": "Earlier experiments found that about 20 to 25 g of good-quality protein after training brought muscle protein synthesis close to its peak. In retelling, that peak turned into the most the body can absorb.",
+      "instead": "A bigger serving of meat or soy at one meal is no cause to worry about waste. Spreading protein across your meals is still a sensible habit. If you have kidney disease or another reason to limit protein, follow your doctor or dietitian.",
+      "sources": [
+        {
+          "label": "Trommelen et al., Cell Reports Medicine 2023 — The anabolic response to protein ingestion has no upper limit",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38118410/"
+        },
+        {
+          "label": "Witard & Mettler, IJSNEM 2024 — A commentary on that study",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38991545/"
+        },
+        {
+          "label": "Schoenfeld & Aragon, JISSN 2018 — How much protein can the body use in a single meal for muscle-building?",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29497353/"
+        }
+      ]
+    },
+    "scene": "a tall glass of milk, an hourglass and one small red bead",
+    "verification": "https://pubmed.ncbi.nlm.nih.gov/38118410/ ：\"the ingestion of 100 g protein results in a greater and more prolonged (>12 h) anabolic response when compared to the ingestion of 25 g protein\" https://pubmed.ncbi.nlm.nih.gov/38118410/ ：\"We demonstrate a dose-response increase in dietary-protein-derived plasma amino acid availability and subsequent incorporation into muscle protein.\" https://pmc.ncbi.nlm.nih.gov/articles/PMC10772463/ ：\"A total of 36 healthy, recreationally active young men were selected\" https://pubmed.ncbi.nlm.nih.gov/38991545/ ：\"this idea that the anabolic response to protein ingestion has no upper limit does not appear to translate to resistance-trained young women\" https://pmc.ncbi.nlm.nih.gov/articles/PMC10772463/ ：\"dose-response studies with a small range of protein intakes (≤45 g) and relative short assessment periods (≤6 h)\" https://pmc.ncbi.nlm.nih.gov/articles/PMC10772463/ ：\"a 60-min whole-body resistance-type exercise bout\" https://pubmed.ncbi.nlm.nih.gov/38991545/ ：\"we respectfully caution that the practical implications of these findings may have been misinterpreted\" https://pubmed.ncbi.nlm.nih.gov/29497353/ ：\"It has been proposed that muscle protein synthesis is maximized in young adults with an intake of ~ 20-25 g of a high-quality protein\" https://pubmed.ncbi.nlm.nih.gov/29497353/ ：\"these findings are specific to the provision of fast-digesting proteins without the addition of other macronutrients\" https://pubmed.ncbi.nlm.nih.gov/29497353/ ：\"one should consume protein at a target intake of 0.4 g/kg/meal across a minimum of four meals\" 全文经 NCBI efetch（db=pmc, 10772463）读取；38118410 无 UpdateIn。作者之一受雇于 FrieslandCampina（摘要页利益声明）。检索 2026-12-30。"
+  }
+]

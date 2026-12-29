@@ -1,0 +1,213 @@
+[
+  {
+    "id": "why-sunflower-mature-faces-east",
+    "category": "why",
+    "belief": "向日葵一辈子都跟着太阳转",
+    "truth": "正在长个子的向日葵会跟着太阳从东转到西；花盘成熟以后就停下来，一直朝着东方。",
+    "detail": "年轻的向日葵确实会追太阳：早上朝东，白天慢慢转向西，夜里再转回东边。美国加州大学戴维斯分校的研究者发现，这个节奏由植物体内的生物钟参与控制：白天茎的东侧长得快一些，夜里西侧长得快一些。\n\n等花盘成熟、开放，整株的生长慢下来，摆动也一点点减少，最后停在朝东的方向。\n\n朝东有好处。研究者把一部分盆栽向日葵转向西边作比较，发现朝东的花盘早晨暖得更快，引来的传粉昆虫是转向西边那些的五倍。",
+    "origin": "「跟着太阳转」描述的是生长期的向日葵，这个现象科学家早在 1898 年就记录过。人们很容易把它套到整片盛开的花田上。",
+    "instead": "看到盛开的向日葵田，可以留意花盘朝哪边：成熟的花大多面向清晨太阳升起的方向。想看它们「追太阳」，要趁花还在长的时候。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "加州大学戴维斯分校新闻 2016 —— 向日葵按生物钟运动",
+        "url": "https://www.ucdavis.edu/news/sunflowers-move-clock"
+      },
+      {
+        "label": "加州大学戴维斯分校 —— 向日葵为什么面向东方",
+        "url": "https://www.ucdavis.edu/curiosity/news/why-sunflowers-face-east"
+      },
+      {
+        "label": "Ripley's Believe It or Not! —— 向日葵总是面向太阳吗",
+        "url": "https://www.ripleys.com/stories/sunflowers-face-the-sun"
+      }
+    ],
+    "en": {
+      "belief": "Sunflowers follow the sun all their lives",
+      "truth": "Growing sunflowers swing from east to west with the sun; once the flower heads mature they stop and stay facing east.",
+      "detail": "Young sunflowers really do track the sun: they face east in the morning, swing west through the day and turn back east at night. Researchers at the University of California, Davis found that the plant's internal clock helps run this rhythm, with the east side of the stem growing faster by day and the west side faster by night.\n\nAs the flower matures and opens, overall growth slows, the swinging fades and the head settles facing east.\n\nFacing east pays off. The researchers turned some potted sunflowers to the west for comparison and found that east-facing heads warmed up faster in the morning and attracted five times as many pollinating insects.",
+      "origin": "'Following the sun' describes the growing plant, a behaviour scientists had written about as early as 1898. It is easy to carry that picture over to a whole field in full bloom.",
+      "instead": "In a blooming sunflower field, check which way the heads point: mature flowers mostly face the sunrise. To watch them chase the sun, visit while they are still growing.",
+      "sources": [
+        {
+          "label": "UC Davis News, 2016 — Sunflowers move by the clock",
+          "url": "https://www.ucdavis.edu/news/sunflowers-move-clock"
+        },
+        {
+          "label": "UC Davis — Why sunflowers face east",
+          "url": "https://www.ucdavis.edu/curiosity/news/why-sunflowers-face-east"
+        },
+        {
+          "label": "Ripley's Believe It or Not! — Do sunflowers always face the sun?",
+          "url": "https://www.ripleys.com/stories/sunflowers-face-the-sun"
+        }
+      ]
+    },
+    "scene": "three tall sunflowers all facing the same way, one tiny red ladybird"
+  },
+  {
+    "id": "why-woodpecker-head-stiff-hammer",
+    "category": "why",
+    "belief": "啄木鸟啄树不头疼，是因为脑袋里装着减震器",
+    "truth": "高速摄像显示，啄木鸟的头更像一把硬锤子，几乎不减震；它们的脑子小，平常啄木的冲击还在安全范围内。",
+    "detail": "比利时安特卫普大学的萨姆·范瓦森伯格（Sam Van Wassenbergh）和同事拍摄了三种啄木鸟啄木的高速影像，发现鸟嘴和脑袋几乎同步停下，撞击的力量并没有被中途缓冲掉。\n\n他们又用模型推算：如果在嘴和头之间加一个「弹簧」，啄木的力道会大打折扣，要凿出同样的洞就得更费力。对靠啄木找食、筑巢的鸟来说，硬碰硬更划算。\n\n那脑子受得了吗？研究者认为，每一下的减速虽然超过了让人和猴子脑震荡的门槛，但啄木鸟的脑子小，耐受得住；它们平常啄树干的力度，离危险线还有距离。至于鸟类还有没有别的护脑办法，科学家仍在继续研究。",
+    "origin": "啄木鸟自带「安全头盔」的解释在媒体、图书和动物园里流传已久，工程师还曾参考它的头骨结构设计减震材料和头盔。范瓦森伯格说，他在动物园拍摄时就听到过家长这样给孩子讲。",
+    "instead": "下次听到「笃笃笃」，可以把啄木鸟的头想成一把好锤子：不浪费力气，个头小正是它的本钱。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Van Wassenbergh 等，Current Biology 2022 研究新闻稿（EurekAlert）—— 啄木鸟的头像硬锤子",
+        "url": "https://www.eurekalert.org/news-releases/957444"
+      },
+      {
+        "label": "美国奥杜邦学会 Audubon —— 新研究动摇啄木鸟减震说",
+        "url": "https://www.audubon.org/magazine/new-study-shakes-long-held-belief-woodpecker-hammering"
+      }
+    ],
+    "en": {
+      "belief": "Woodpeckers don't get headaches because they have shock absorbers built into their heads",
+      "truth": "High-speed video shows a woodpecker's head works like a stiff hammer with next to no cushioning, and its small brain stays within safe limits in ordinary pecking.",
+      "detail": "Sam Van Wassenbergh of the University of Antwerp and colleagues filmed three woodpecker species at high speed. Beak and head came to a stop together, so the impact was not being soaked up along the way.\n\nTheir computer models showed that adding a 'spring' between beak and head would sharply weaken each peck, forcing the bird to work harder for the same hole. For an animal that pecks to feed and to nest, stiff is the better design.\n\nAnd the brain? Each peck slows the head more abruptly than the concussion threshold for people and monkeys, yet the researchers calculate that the woodpecker's much smaller brain can take it. Ordinary pecking on tree trunks stays generally well below the danger line. Scientists are still studying what else may help protect the bird.",
+      "origin": "The built-in safety helmet explanation has been popular in the media, books and zoos, and engineers have even looked to the woodpecker skull when designing shock-absorbing materials and helmets. Van Wassenbergh says that while filming in zoos he heard parents telling their children exactly this.",
+      "instead": "Next time you hear that rapid tapping, picture a good hammer: no wasted effort, and a small head that is part of the secret.",
+      "sources": [
+        {
+          "label": "EurekAlert news release on Van Wassenbergh et al., Current Biology 2022 — Woodpeckers' heads act more like stiff hammers",
+          "url": "https://www.eurekalert.org/news-releases/957444"
+        },
+        {
+          "label": "Audubon — New study shakes up long-held belief on woodpecker hammering",
+          "url": "https://www.audubon.org/magazine/new-study-shakes-long-held-belief-woodpecker-hammering"
+        }
+      ]
+    },
+    "scene": "a black and white woodpecker with a small red cap perched on a short floating log"
+  },
+  {
+    "id": "why-swiss-cheese-hole-starting-points",
+    "category": "why",
+    "belief": "瑞士奶酪上的洞，只靠细菌产气就能形成",
+    "truth": "细菌产生二氧化碳只是一半条件，牛奶里还要有极细小的干草颗粒当起点，洞才容易长出来。",
+    "detail": "瑞士联邦农业研究所 Agroscope 和材料研究机构 EMPA 用 X 射线断层扫描，跟踪了奶酪 130 天熟成过程中洞的形成。结果是：加入的干草微粒多少不同，洞的数量几乎可以随意控制。\n\n原理要两样东西配合。微小的干草颗粒带着细小的气泡，细菌产生的二氧化碳把这些气泡撑大，就成了看得见的「奶酪眼」。没有这些颗粒，气体大多会跑掉，洞就很少。\n\n用量极小：每 1000 公斤牛奶大约 5 到 10 毫克就够。研究所特别说明，好奶酪仍然需要卫生干净的牛奶，这点颗粒不影响卫生质量。",
+    "origin": "「细菌产气，气泡变成洞」是流传很广的解释，1917 年时它还只算假说，有些科普文章也只讲这一步。后来传统的开口奶桶挤奶换成密闭系统，瑞士埃曼塔尔奶酪出现洞太稀的「缺洞」现象，牛奶里的干草微粒变少是原因。",
+    "instead": "可以这样讲：细菌负责吹气，干草屑负责给气泡安家。没有洞的奶酪也很正常，例如格鲁耶尔，用的乳酸菌产气很少。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Agroscope（瑞士联邦农业研究所）2015 年 5 月 28 日新闻稿及补充说明 —— 奶酪成洞之谜解开",
+        "url": "https://www.newsd.admin.ch/newsd/message/attachments/39613.pdf"
+      },
+      {
+        "label": "Mental Floss —— 瑞士奶酪为什么有洞（只讲细菌产气的常见解释）",
+        "url": "https://www.mentalfloss.com/food/why-does-swiss-cheese-have-holes"
+      }
+    ],
+    "en": {
+      "belief": "Bacterial gas alone is what makes the holes in Swiss cheese",
+      "truth": "Carbon dioxide from bacteria is only half of it: tiny specks of hay in the milk give the bubbles the starting points they need.",
+      "detail": "The Swiss research institute Agroscope and the materials science centre EMPA used X-ray CT scans to watch holes form over 130 days of ripening. Depending on how much hay dust they added, they could control the number of holes almost at will.\n\nIt takes two things together. Microscopic hay particles carry tiny air bubbles, and the carbon dioxide made by bacteria inflates them into the visible 'eyes'. Without the particles most of the gas escapes and hardly any holes form.\n\nThe dose is minute, about 5 to 10 milligrams per 1,000 kilograms of milk. The institute stresses that fine cheese still needs hygienically clean milk, and this trace does not affect it.",
+      "origin": "Bacteria give off gas and the bubbles become holes: that explanation is widely told, and some popular articles stop there. In 1917 even this was still a hypothesis. Much later, open milking pails gave way to closed systems, Emmental developed a hole shortage, and fewer hay specks in the milk turned out to be the reason.",
+      "instead": "Tell it this way: bacteria blow the bubbles and hay dust gives them somewhere to start. A cheese without holes can be perfectly normal, as with Gruyère, where the bacteria give off very little gas.",
+      "sources": [
+        {
+          "label": "Agroscope press release and supplement, 28 May 2015 — Riddle of hole formation in cheese solved",
+          "url": "https://www.newsd.admin.ch/newsd/message/attachments/39613.pdf"
+        },
+        {
+          "label": "Mental Floss — Why does Swiss cheese have holes? (an example of the bacteria-only explanation)",
+          "url": "https://www.mentalfloss.com/food/why-does-swiss-cheese-have-holes"
+        }
+      ]
+    },
+    "scene": "a pale yellow Swiss cheese wedge with round holes beside a few dry hay stalks and one tiny red berry"
+  },
+  {
+    "id": "film-barrel-cactus-water",
+    "category": "film",
+    "belief": "电影里渴了就砍开一棵仙人掌，里面全是清水",
+    "truth": "桶形仙人掌里没有现成的清水，只有黏滑的汁肉，不适合当饮用水。",
+    "detail": "美国萨瓜罗（巨人柱）国家公园明确说：老电影里西部牛仔切开桶形仙人掌、捧出清凉清水的画面，只是好莱坞的想象。仙人掌的汁液含大量有机酸，并不适合饮用。\n\n仙人掌确实很会存水。茎上一道道像手风琴的褶皱，让它下雨时能鼓起来，干旱时再收缩。可这些水藏在植物组织里，和水壶里的水是两回事。美国通托国家纪念区的介绍也说，里面是一种黏滑的汁液，把它当水源是个迷思。",
+    "origin": "仙人掌「能存水」是事实，老西部片把它演成了随手可取的水罐。",
+    "instead": "去沙漠或干热地区徒步，出发前就带足饮用水，别指望沿途的植物。看到仙人掌，欣赏它的褶皱和刺就好。",
+    "stakes": "risky",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国国家公园管理局 萨瓜罗国家公园 —— 仙人掌与沙漠多肉植物",
+        "url": "https://www.nps.gov/sagu/learn/nature/cacti-and-desert-succulents.htm"
+      },
+      {
+        "label": "美国国家公园管理局 通托国家纪念区 —— 仙人掌",
+        "url": "https://www.nps.gov/tont/learn/nature/cacti.htm"
+      }
+    ],
+    "en": {
+      "belief": "In the movies, a thirsty traveller slices open a cactus and finds clear water inside",
+      "truth": "A barrel cactus holds no ready supply of clear water, only slimy, juicy tissue that is unfit to drink.",
+      "detail": "Saguaro National Park says it plainly: old movies showing a Westerner cutting open a barrel cactus for handfuls of clear, cold water are Hollywood fantasy. The liquids in a cactus are rich in organic acids and the stored water is not fit to drink.\n\nCacti really are expert water keepers. Their accordion-like pleats let them swell after rain and shrink in dry spells. But that water is held inside living tissue, a far cry from a canteen. Tonto National Monument likewise describes a slimy juice and calls the barrel-cactus water source a myth.",
+      "origin": "It is true that cacti store water. Old Westerns turned that into a jug you can open whenever you like.",
+      "instead": "Before hiking in desert or hot, dry country, carry all the drinking water you need and count on none from plants. Enjoy the cactus for its pleats and spines.",
+      "sources": [
+        {
+          "label": "US National Park Service, Saguaro National Park — Cacti and desert succulents",
+          "url": "https://www.nps.gov/sagu/learn/nature/cacti-and-desert-succulents.htm"
+        },
+        {
+          "label": "US National Park Service, Tonto National Monument — Cacti and desert succulents",
+          "url": "https://www.nps.gov/tont/learn/nature/cacti.htm"
+        }
+      ]
+    },
+    "scene": "a round green barrel cactus with one tiny red flower beside a plain metal canteen"
+  },
+  {
+    "id": "origin-chocolate-chip-cookie-accident",
+    "category": "origin",
+    "belief": "巧克力豆曲奇是一次手忙脚乱的意外做出来的",
+    "truth": "发明人露丝·韦克菲尔德（Ruth Wakefield）是经验丰富的厨艺行家，据报道她本人说过，把碎巧克力加进面糊是有意的尝试。",
+    "detail": "常见的故事有两种：一说她做饼干时坚果用完了，临时切了块巧克力顶上；一说可可粉用完了，她以为巧克力块会化开，结果没化。\n\n美国国会图书馆的博客转述了记者尼克·奥马利（Nick O'Malley）的考证：20 世纪 70 年代，韦克菲尔德否认了「意外说」，表示她是有心做一款新曲奇。亨利·福特博物馆的文章也写道，客栈原本供应一款很受欢迎的奶油糖曲奇，她想给客人换点新花样。\n\n她的做法是把雀巢半甜巧克力块凿碎，拌进黄油面糊。配方在 1938 年发表，最初叫「巧克力脆曲奇」。",
+    "origin": "「美丽的意外」很好讲，至今仍有美食文章这样写。后来雀巢和她合作，把配方印在巧克力包装上，还推出了现成的巧克力豆，这款曲奇越传越远。",
+    "instead": "可以这样讲：一位懂行的女主人想给客人换换口味，动手试出了经典。下次烤曲奇时，也值得大胆加点自己的新主意。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "美国国会图书馆博客 Inside Adams 2025 —— Ruth Wakefield 与巧克力豆曲奇",
+        "url": "https://blogs.loc.gov/inside_adams/2025/12/ruthwakefield/"
+      },
+      {
+        "label": "亨利·福特博物馆 —— 发明美国最受欢迎的曲奇",
+        "url": "https://www.thehenryford.org/explore/blog/inventing-america-s-favorite-cookie"
+      },
+      {
+        "label": "New England Today（Yankee 杂志）—— Toll House 曲奇（意外说的例子）",
+        "url": "https://newengland.com/today/food/toll-house-cookies/"
+      }
+    ],
+    "en": {
+      "belief": "The chocolate chip cookie was invented by a lucky kitchen accident",
+      "truth": "Ruth Wakefield was a seasoned food professional, and she is reported to have said that adding chopped chocolate to her batter was deliberate.",
+      "detail": "Two versions are common: she ran out of nuts and chopped up a chocolate bar instead, or she ran out of cocoa and expected the chunks to melt into the dough.\n\nA Library of Congress blog relays research by the reporter Nick O'Malley: in the 1970s Wakefield dismissed the accident stories and said she had set out to make a new cookie. A Henry Ford museum article likewise says her inn was serving a much-loved butterscotch cookie and she wanted to give guests something different.\n\nShe chopped a Nestlé semi-sweet bar with an ice pick and stirred the bits into a butter cookie batter. The recipe was published in 1938, first under the name Chocolate Crunch Cookie.",
+      "origin": "A happy accident makes a good story, and food writing still tells it that way. Nestlé later partnered with Wakefield, printed the recipe on its packaging and brought out ready-made chips, carrying the cookie far and wide.",
+      "instead": "Tell it this way: a skilled hostess wanted to offer her guests something new and tried her way to a classic. Your next batch could use a bold idea of your own.",
+      "sources": [
+        {
+          "label": "Library of Congress blog Inside Adams, 2025 — Ruth Wakefield and the chocolate chip cookie",
+          "url": "https://blogs.loc.gov/inside_adams/2025/12/ruthwakefield/"
+        },
+        {
+          "label": "The Henry Ford — Inventing America's favorite cookie",
+          "url": "https://www.thehenryford.org/explore/blog/inventing-america-s-favorite-cookie"
+        },
+        {
+          "label": "New England Today (Yankee) — Toll House cookies (an example of the accident version)",
+          "url": "https://newengland.com/today/food/toll-house-cookies/"
+        }
+      ]
+    },
+    "scene": "two chocolate chip cookies beside a plain unwrapped chocolate bar and one small red cherry"
+  }
+]

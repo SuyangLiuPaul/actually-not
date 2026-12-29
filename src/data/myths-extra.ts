@@ -3361,6 +3361,286 @@ export const MYTHS_EXTRA: Myth[] = [
     ]
   },
   {
+    "id": "why-sunflower-mature-faces-east",
+    "category": "why",
+    "belief": "向日葵一辈子都跟着太阳转",
+    "truth": "正在长个子的向日葵会跟着太阳从东转到西；花盘成熟以后就停下来，一直朝着东方。",
+    "detail": "年轻的向日葵确实会追太阳：早上朝东，白天慢慢转向西，夜里再转回东边。美国加州大学戴维斯分校的研究者发现，这个节奏由植物体内的生物钟参与控制：白天茎的东侧长得快一些，夜里西侧长得快一些。\n\n等花盘成熟、开放，整株的生长慢下来，摆动也一点点减少，最后停在朝东的方向。\n\n朝东有好处。研究者把一部分盆栽向日葵转向西边作比较，发现朝东的花盘早晨暖得更快，引来的传粉昆虫是转向西边那些的五倍。",
+    "origin": "「跟着太阳转」描述的是生长期的向日葵，这个现象科学家早在 1898 年就记录过。人们很容易把它套到整片盛开的花田上。",
+    "instead": "看到盛开的向日葵田，可以留意花盘朝哪边：成熟的花大多面向清晨太阳升起的方向。想看它们「追太阳」，要趁花还在长的时候。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "加州大学戴维斯分校新闻 2016 —— 向日葵按生物钟运动",
+        "url": "https://www.ucdavis.edu/news/sunflowers-move-clock"
+      },
+      {
+        "label": "加州大学戴维斯分校 —— 向日葵为什么面向东方",
+        "url": "https://www.ucdavis.edu/curiosity/news/why-sunflowers-face-east"
+      },
+      {
+        "label": "Ripley's Believe It or Not! —— 向日葵总是面向太阳吗",
+        "url": "https://www.ripleys.com/stories/sunflowers-face-the-sun"
+      }
+    ]
+  },
+  {
+    "id": "why-woodpecker-head-stiff-hammer",
+    "category": "why",
+    "belief": "啄木鸟啄树不头疼，是因为脑袋里装着减震器",
+    "truth": "高速摄像显示，啄木鸟的头更像一把硬锤子，几乎不减震；它们的脑子小，平常啄木的冲击还在安全范围内。",
+    "detail": "比利时安特卫普大学的萨姆·范瓦森伯格（Sam Van Wassenbergh）和同事拍摄了三种啄木鸟啄木的高速影像，发现鸟嘴和脑袋几乎同步停下，撞击的力量并没有被中途缓冲掉。\n\n他们又用模型推算：如果在嘴和头之间加一个「弹簧」，啄木的力道会大打折扣，要凿出同样的洞就得更费力。对靠啄木找食、筑巢的鸟来说，硬碰硬更划算。\n\n那脑子受得了吗？研究者认为，每一下的减速虽然超过了让人和猴子脑震荡的门槛，但啄木鸟的脑子小，耐受得住；它们平常啄树干的力度，离危险线还有距离。至于鸟类还有没有别的护脑办法，科学家仍在继续研究。",
+    "origin": "啄木鸟自带「安全头盔」的解释在媒体、图书和动物园里流传已久，工程师还曾参考它的头骨结构设计减震材料和头盔。范瓦森伯格说，他在动物园拍摄时就听到过家长这样给孩子讲。",
+    "instead": "下次听到「笃笃笃」，可以把啄木鸟的头想成一把好锤子：不浪费力气，个头小正是它的本钱。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Van Wassenbergh 等，Current Biology 2022 研究新闻稿（EurekAlert）—— 啄木鸟的头像硬锤子",
+        "url": "https://www.eurekalert.org/news-releases/957444"
+      },
+      {
+        "label": "美国奥杜邦学会 Audubon —— 新研究动摇啄木鸟减震说",
+        "url": "https://www.audubon.org/magazine/new-study-shakes-long-held-belief-woodpecker-hammering"
+      }
+    ]
+  },
+  {
+    "id": "why-swiss-cheese-hole-starting-points",
+    "category": "why",
+    "belief": "瑞士奶酪上的洞，只靠细菌产气就能形成",
+    "truth": "细菌产生二氧化碳只是一半条件，牛奶里还要有极细小的干草颗粒当起点，洞才容易长出来。",
+    "detail": "瑞士联邦农业研究所 Agroscope 和材料研究机构 EMPA 用 X 射线断层扫描，跟踪了奶酪 130 天熟成过程中洞的形成。结果是：加入的干草微粒多少不同，洞的数量几乎可以随意控制。\n\n原理要两样东西配合。微小的干草颗粒带着细小的气泡，细菌产生的二氧化碳把这些气泡撑大，就成了看得见的「奶酪眼」。没有这些颗粒，气体大多会跑掉，洞就很少。\n\n用量极小：每 1000 公斤牛奶大约 5 到 10 毫克就够。研究所特别说明，好奶酪仍然需要卫生干净的牛奶，这点颗粒不影响卫生质量。",
+    "origin": "「细菌产气，气泡变成洞」是流传很广的解释，1917 年时它还只算假说，有些科普文章也只讲这一步。后来传统的开口奶桶挤奶换成密闭系统，瑞士埃曼塔尔奶酪出现洞太稀的「缺洞」现象，牛奶里的干草微粒变少是原因。",
+    "instead": "可以这样讲：细菌负责吹气，干草屑负责给气泡安家。没有洞的奶酪也很正常，例如格鲁耶尔，用的乳酸菌产气很少。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Agroscope（瑞士联邦农业研究所）2015 年 5 月 28 日新闻稿及补充说明 —— 奶酪成洞之谜解开",
+        "url": "https://www.newsd.admin.ch/newsd/message/attachments/39613.pdf"
+      },
+      {
+        "label": "Mental Floss —— 瑞士奶酪为什么有洞（只讲细菌产气的常见解释）",
+        "url": "https://www.mentalfloss.com/food/why-does-swiss-cheese-have-holes"
+      }
+    ]
+  },
+  {
+    "id": "film-barrel-cactus-water",
+    "category": "film",
+    "belief": "电影里渴了就砍开一棵仙人掌，里面全是清水",
+    "truth": "桶形仙人掌里没有现成的清水，只有黏滑的汁肉，不适合当饮用水。",
+    "detail": "美国萨瓜罗（巨人柱）国家公园明确说：老电影里西部牛仔切开桶形仙人掌、捧出清凉清水的画面，只是好莱坞的想象。仙人掌的汁液含大量有机酸，并不适合饮用。\n\n仙人掌确实很会存水。茎上一道道像手风琴的褶皱，让它下雨时能鼓起来，干旱时再收缩。可这些水藏在植物组织里，和水壶里的水是两回事。美国通托国家纪念区的介绍也说，里面是一种黏滑的汁液，把它当水源是个迷思。",
+    "origin": "仙人掌「能存水」是事实，老西部片把它演成了随手可取的水罐。",
+    "instead": "去沙漠或干热地区徒步，出发前就带足饮用水，别指望沿途的植物。看到仙人掌，欣赏它的褶皱和刺就好。",
+    "stakes": "risky",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国国家公园管理局 萨瓜罗国家公园 —— 仙人掌与沙漠多肉植物",
+        "url": "https://www.nps.gov/sagu/learn/nature/cacti-and-desert-succulents.htm"
+      },
+      {
+        "label": "美国国家公园管理局 通托国家纪念区 —— 仙人掌",
+        "url": "https://www.nps.gov/tont/learn/nature/cacti.htm"
+      }
+    ]
+  },
+  {
+    "id": "origin-chocolate-chip-cookie-accident",
+    "category": "origin",
+    "belief": "巧克力豆曲奇是一次手忙脚乱的意外做出来的",
+    "truth": "发明人露丝·韦克菲尔德（Ruth Wakefield）是经验丰富的厨艺行家，据报道她本人说过，把碎巧克力加进面糊是有意的尝试。",
+    "detail": "常见的故事有两种：一说她做饼干时坚果用完了，临时切了块巧克力顶上；一说可可粉用完了，她以为巧克力块会化开，结果没化。\n\n美国国会图书馆的博客转述了记者尼克·奥马利（Nick O'Malley）的考证：20 世纪 70 年代，韦克菲尔德否认了「意外说」，表示她是有心做一款新曲奇。亨利·福特博物馆的文章也写道，客栈原本供应一款很受欢迎的奶油糖曲奇，她想给客人换点新花样。\n\n她的做法是把雀巢半甜巧克力块凿碎，拌进黄油面糊。配方在 1938 年发表，最初叫「巧克力脆曲奇」。",
+    "origin": "「美丽的意外」很好讲，至今仍有美食文章这样写。后来雀巢和她合作，把配方印在巧克力包装上，还推出了现成的巧克力豆，这款曲奇越传越远。",
+    "instead": "可以这样讲：一位懂行的女主人想给客人换换口味，动手试出了经典。下次烤曲奇时，也值得大胆加点自己的新主意。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "美国国会图书馆博客 Inside Adams 2025 —— Ruth Wakefield 与巧克力豆曲奇",
+        "url": "https://blogs.loc.gov/inside_adams/2025/12/ruthwakefield/"
+      },
+      {
+        "label": "亨利·福特博物馆 —— 发明美国最受欢迎的曲奇",
+        "url": "https://www.thehenryford.org/explore/blog/inventing-america-s-favorite-cookie"
+      },
+      {
+        "label": "New England Today（Yankee 杂志）—— Toll House 曲奇（意外说的例子）",
+        "url": "https://newengland.com/today/food/toll-house-cookies/"
+      }
+    ]
+  },
+  {
+    "id": "zh-shaonian-yi-lao-not-zhu-xi",
+    "category": "quote",
+    "belief": "「少年易老学难成，一寸光阴不可轻。」——朱熹",
+    "truth": "朱熹的诗文集里找不到这首诗，目前所知最早的文本见于日本禅僧的诗文集。",
+    "detail": "这首常被题作《偶成》的小诗，很多人背过，署名是南宋的朱熹。可是翻遍朱熹的诗文集，找不到它。\n\n日本学者从平成年间起陆续追查，在几种更早的汉诗文集里发现了几乎相同的诗，题目和作者却各不一样。2005 年，日本学者朝倉和指出它收在室町时代禅僧观中中谛（1342—1406）的《青嶂集》里，题为《进学斋》，这是目前所知最早的文本。\n\n作者到底是谁，还没有完全定论。已经知道的是，把它归给朱熹缺少依据。",
+    "origin": "日本明治时代的汉文教科书把它标为朱熹的作品，例如 1901 年出版的《中学汉文读本》。后来的许多教科书沿用了这个署名。",
+    "instead": "引用时可以说「古诗云」，或者说「相传是朱熹所作」。诗里劝人珍惜光阴的心意，照样值得记住。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "日文维基百科 ——《少年老いやすく学なりがたし》出典考",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B0%91%E5%B9%B4%E8%80%81%E3%81%84%E3%82%84%E3%81%99%E3%81%8F%E5%AD%A6%E3%81%AA%E3%82%8A%E3%81%8C%E3%81%9F%E3%81%97"
+      },
+      {
+        "label": "JapanKnowledge 专栏「日本語、どうでしょう？」第160回（2013）",
+        "url": "https://japanknowledge.com/articles/blognihongo/entry.html?entryid=160"
+      },
+      {
+        "label": "网易号 ——《南宋理学家朱熹的「偶成」》（署朱熹的常见版本示例）",
+        "url": "https://m.163.com/dy/article/L9M4LNUG0518E673.html"
+      }
+    ]
+  },
+  {
+    "id": "world-twain-twenty-years-disappointed",
+    "category": "quote",
+    "belief": "「二十年后，让你更失望的是那些你没做过的事。」——马克·吐温",
+    "truth": "马克·吐温没写过这句话，目前查到最早的版本出自 1990 年的一本书。",
+    "detail": "这句话常带着后半段出现：解开缆绳，驶出安全的港湾，去探索、去梦想、去发现。下面署名马克·吐温。\n\n引语考证网站 Quote Investigator 明确指出，吐温从未写过它。查到的最早出现是在 1990 年：美国畅销书作者 H. Jackson Brown Jr. 的《P.S. I Love You》，书里收集的是他母亲 Sarah Frances Brown 的人生叮嘱，这一条印在第 13 页。\n\n马克·吐温研究中心也撰文确认，这不是吐温说的话。",
+    "origin": "Quote Investigator 认为，在 1990 年到 1998 年之间，这位母亲的叮嘱被安到了马克·吐温名下。1998 年《纽约客》上的一则整版广告、同年的报纸文章，都这样署名。",
+    "instead": "想引用时可以写「一位母亲给儿子的叮嘱」，署 Sarah Frances Brown。想做的好事，今天就可以迈出第一步。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Quote Investigator 2011 —— 「二十年后」这句话的出处考证",
+        "url": "https://quoteinvestigator.com/2011/09/29/you-did/"
+      },
+      {
+        "label": "马克·吐温研究中心 —— The Apocryphal Twain: The things you didn't do",
+        "url": "https://marktwainstudies.com/the-apocryphal-twain/the-apocryphal-twain-the-things-you-didnt-do/"
+      }
+    ]
+  },
+  {
+    "id": "why-menthol-feels-cold",
+    "category": "why",
+    "belief": "薄荷的清凉，就是一种味道。",
+    "truth": "薄荷的凉走的是感受温度的「线路」：薄荷醇能打开身体感受「冷」的那个感受器。",
+    "detail": "含一颗薄荷糖，嘴里凉丝丝的。我们常把这叫作「薄荷味」，和甜味、酸味放在一起说。\n\n这股凉另有来头。神经末梢上有一种叫 TRPM8 的蛋白，长在一部分负责感受温度和疼痛的神经细胞上。低温能让它打开，薄荷里的薄荷醇也能让它打开。所以薄荷一碰上来，身体收到的就是「冷」的信号。\n\n2002 年，两个研究团队分别借助薄荷醇，找出了这个冷感受器。带领团队的 David Julius 和 Ardem Patapoutian，后来因为发现温度和触觉感受器，共同获得 2021 年诺贝尔生理学或医学奖。",
+    "origin": "凉意和香气总是一起出现，日常说话就把它们统统叫作「薄荷味」了。",
+    "instead": "下次吃薄荷糖，可以分开体会一下：清香是一回事，那股凉是神经在报告「冷」。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "诺贝尔奖官网 —— 2021 年生理学或医学奖新闻稿",
+        "url": "https://www.nobelprize.org/prizes/medicine/2021/press-release/"
+      },
+      {
+        "label": "McKemy, Neuhausser, Julius, Nature 2002;416:52-58 —— 薄荷醇与冷感受器",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11882888/"
+      },
+      {
+        "label": "Peier 等，Cell 2002;108:705-715 —— 感受冷与薄荷醇的 TRP 通道",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11893340/"
+      }
+    ]
+  },
+  {
+    "id": "light-weights-build-muscle",
+    "category": "move",
+    "belief": "要长肌肉就得举大重量，轻哑铃练了也白练",
+    "truth": "轻一些的重量，每组做到做不动为止，肌肉一样能变大；想把力气练得更大，重一些的更占优势。",
+    "detail": "2021 年一篇网络荟萃分析汇总了 28 项研究、747 名健康成年人，这些研究里每组都做到做不动为止。结果显示，轻、中、大三档重量带来的肌肉增大没有发现明显差别；力量的提高则是中、大重量更好。\n\n2025 年发表的一项试验让 20 名健康年轻男性左右两侧分别用重、轻两种重量练 10 周，每组同样练到力竭，肌肉增大不受重量影响。\n\n美国运动医学会 2026 年的立场声明汇总了 137 篇系统综述：大重量有利于力量，肌肉增大则和每周的总组数关系更大。",
+    "origin": "健身房里常见的画面是大杠铃配大块头，力气大和肌肉大又常被当成一回事，于是「重量不够等于没练」的印象就传开了。",
+    "instead": "手边只有小哑铃、弹力带，或靠自身体重，也值得开始练：动作做稳，每组做到明显吃力，每周各大肌群至少练 2 天，慢慢加量。有心脏病、关节问题或受过伤的人，先问医生或理疗师。",
+    "stakes": "wasteful",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Lopez 等，Med Sci Sports Exerc 2021 —— 负荷大小与肌肉增大、力量（网络荟萃分析）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33433148/"
+      },
+      {
+        "label": "Lees 等，J Physiol 2025 —— 训练负荷不决定肌肉增大幅度",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41474371/"
+      },
+      {
+        "label": "美国运动医学会立场声明，Med Sci Sports Exerc 2026 —— 抗阻训练处方",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41843416/"
+      },
+      {
+        "label": "英国 NHS —— 19 至 64 岁成年人的运动建议",
+        "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/"
+      }
+    ]
+  },
+  {
+    "id": "wet-phone-rice",
+    "category": "life",
+    "belief": "手机进水了，赶紧塞进米袋里吸一吸",
+    "truth": "苹果官方明确写着别把 iPhone 放进米袋：细小的米粒碎屑可能损坏手机。",
+    "detail": "苹果有一个支持页面讲 iPhone 接口检测到液体时怎么办。页面列出几件不要做的事，不要用外部热源或压缩空气吹干，不要往接口里塞棉签、纸巾之类的东西，也不要把手机放进米袋。\n\n官方给的做法很简单：接口朝下，在手上轻轻拍几下，把多余的水甩出来，然后放在干燥通风的地方。看到接口提示时，至少等 30 分钟再试；如果手机是沾过水，苹果关于防水的页面建议至少等 5 小时，才用线充电或接配件。",
+    "origin": "大米看起来又干又能吸潮，家家厨房都有，手一忙就成了最顺手的「干燥剂」。",
+    "instead": "先拔掉充电线，接口朝下轻拍，放到通风干燥处等它自己干。其他品牌的手机，按厂家官网的说明处理；开不了机或一直异常，交给正规维修点。",
+    "stakes": "wasteful",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "苹果支持 —— iPhone 出现液体检测提示时怎么办（2024）",
+        "url": "https://support.apple.com/en-us/102643"
+      },
+      {
+        "label": "苹果支持 —— iPhone 的防溅、防水与防尘",
+        "url": "https://support.apple.com/en-us/108039"
+      }
+    ]
+  },
+  {
+    "id": "waking-at-night-normal",
+    "category": "sleep",
+    "belief": "睡得好就该一觉到天亮，半夜醒了说明睡眠有问题",
+    "truth": "夜里短暂醒来是睡眠里很平常的一部分，关键看能不能比较顺利地再睡着。",
+    "detail": "睡眠并不是整夜一个深度。美国国家心肺血液研究所介绍，人睡着后在不同睡眠阶段之间循环，大约 80 到 100 分钟一轮，一晚通常有四到六轮，两轮之间可能会短暂醒来。\n\n澳大利亚睡眠健康基金会也说，整夜的睡眠像坐过山车，深浅交替，短暂醒来非常正常，要紧的是能在合理的时间里重新睡着。\n\n如果经常醒后很久睡不着，白天也受影响，那就值得找医生聊聊。",
+    "origin": "「一觉睡到大天亮」常被用来形容睡得香，听久了，中途睁一次眼就像是没睡好。",
+    "instead": "醒了先别盯着时钟，放松躺着就好。如果躺到心烦，起身到光线暗的地方做点安静的事，有睡意再回床上。长期睡不好，或白天很困，请咨询医生。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国国家心肺血液研究所 NHLBI —— 睡眠的阶段",
+        "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep"
+      },
+      {
+        "label": "澳大利亚睡眠健康基金会 —— 认识并改善睡眠不佳",
+        "url": "https://www.sleephealthfoundation.org.au/sleep-topics/understanding-and-helping-poor-sleep"
+      }
+    ]
+  },
+  {
+    "id": "protein-30g-per-meal",
+    "category": "eat",
+    "belief": "蛋白质一顿最多吸收 30 克，多吃的都浪费了",
+    "truth": "超过 30 克的蛋白质照样能被消化吸收；一项实验里，一次 100 克被身体持续利用了超过 12 小时。",
+    "detail": "2023 年荷兰研究者让 36 名健康年轻男性在全身力量训练后喝下 0、25 或 100 克牛奶蛋白，并追踪了 12 小时。100 克那组血液里来自食物的氨基酸更多，进入肌肉蛋白的也更多，持续时间超过 12 小时。\n\n「一顿 20 到 30 克就够」的说法，多来自观察时间较短、使用吸收快的蛋白质的实验。\n\n这件事还有讨论：有学者评论提醒，不能据此认为三餐怎么分配完全无所谓，受试者也只是年轻男性，「没有上限」这一点看来未必适用于做力量训练的年轻女性。2018 年一篇综述建议，想增肌的人把蛋白质大致均匀分到至少四餐里。",
+    "origin": "早期实验发现，训练后吃约 20 到 25 克优质蛋白，肌肉合成的速度就接近顶点。传着传着，「肌肉合成接近顶点」变成了「身体只能吸收这么多」。",
+    "instead": "不用为了一顿多吃了几口肉或豆制品担心浪费。日常把蛋白质分到各餐里依然是稳妥的吃法。有肾病等需要控制蛋白质的人，按医生或营养师的安排吃。",
+    "stakes": "harmless",
+    "confidence": "debated",
+    "sources": [
+      {
+        "label": "Trommelen 等，Cell Reports Medicine 2023 —— 运动后蛋白质摄入的合成反应没有上限",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38118410/"
+      },
+      {
+        "label": "Witard & Mettler, IJSNEM 2024 —— 对上述研究的评论",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38991545/"
+      },
+      {
+        "label": "Schoenfeld & Aragon, JISSN 2018 —— 一餐能利用多少蛋白质来增肌",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29497353/"
+      }
+    ]
+  },
+  {
     "id": "film-silencer",
     "category": "film",
     "belief": "枪装上消音器，开火就只剩一声轻轻的「噗」，旁人什么也听不见",

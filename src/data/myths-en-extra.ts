@@ -2783,6 +2783,238 @@ export const MYTHS_EN_EXTRA: Record<string, MythText> = {
       }
     ]
   },
+  "why-sunflower-mature-faces-east": {
+    "belief": "Sunflowers follow the sun all their lives",
+    "truth": "Growing sunflowers swing from east to west with the sun; once the flower heads mature they stop and stay facing east.",
+    "detail": "Young sunflowers really do track the sun: they face east in the morning, swing west through the day and turn back east at night. Researchers at the University of California, Davis found that the plant's internal clock helps run this rhythm, with the east side of the stem growing faster by day and the west side faster by night.\n\nAs the flower matures and opens, overall growth slows, the swinging fades and the head settles facing east.\n\nFacing east pays off. The researchers turned some potted sunflowers to the west for comparison and found that east-facing heads warmed up faster in the morning and attracted five times as many pollinating insects.",
+    "origin": "'Following the sun' describes the growing plant, a behaviour scientists had written about as early as 1898. It is easy to carry that picture over to a whole field in full bloom.",
+    "instead": "In a blooming sunflower field, check which way the heads point: mature flowers mostly face the sunrise. To watch them chase the sun, visit while they are still growing.",
+    "sources": [
+      {
+        "label": "UC Davis News, 2016 — Sunflowers move by the clock",
+        "url": "https://www.ucdavis.edu/news/sunflowers-move-clock"
+      },
+      {
+        "label": "UC Davis — Why sunflowers face east",
+        "url": "https://www.ucdavis.edu/curiosity/news/why-sunflowers-face-east"
+      },
+      {
+        "label": "Ripley's Believe It or Not! — Do sunflowers always face the sun?",
+        "url": "https://www.ripleys.com/stories/sunflowers-face-the-sun"
+      }
+    ]
+  },
+  "why-woodpecker-head-stiff-hammer": {
+    "belief": "Woodpeckers don't get headaches because they have shock absorbers built into their heads",
+    "truth": "High-speed video shows a woodpecker's head works like a stiff hammer with next to no cushioning, and its small brain stays within safe limits in ordinary pecking.",
+    "detail": "Sam Van Wassenbergh of the University of Antwerp and colleagues filmed three woodpecker species at high speed. Beak and head came to a stop together, so the impact was not being soaked up along the way.\n\nTheir computer models showed that adding a 'spring' between beak and head would sharply weaken each peck, forcing the bird to work harder for the same hole. For an animal that pecks to feed and to nest, stiff is the better design.\n\nAnd the brain? Each peck slows the head more abruptly than the concussion threshold for people and monkeys, yet the researchers calculate that the woodpecker's much smaller brain can take it. Ordinary pecking on tree trunks stays generally well below the danger line. Scientists are still studying what else may help protect the bird.",
+    "origin": "The built-in safety helmet explanation has been popular in the media, books and zoos, and engineers have even looked to the woodpecker skull when designing shock-absorbing materials and helmets. Van Wassenbergh says that while filming in zoos he heard parents telling their children exactly this.",
+    "instead": "Next time you hear that rapid tapping, picture a good hammer: no wasted effort, and a small head that is part of the secret.",
+    "sources": [
+      {
+        "label": "EurekAlert news release on Van Wassenbergh et al., Current Biology 2022 — Woodpeckers' heads act more like stiff hammers",
+        "url": "https://www.eurekalert.org/news-releases/957444"
+      },
+      {
+        "label": "Audubon — New study shakes up long-held belief on woodpecker hammering",
+        "url": "https://www.audubon.org/magazine/new-study-shakes-long-held-belief-woodpecker-hammering"
+      }
+    ]
+  },
+  "why-swiss-cheese-hole-starting-points": {
+    "belief": "Bacterial gas alone is what makes the holes in Swiss cheese",
+    "truth": "Carbon dioxide from bacteria is only half of it: tiny specks of hay in the milk give the bubbles the starting points they need.",
+    "detail": "The Swiss research institute Agroscope and the materials science centre EMPA used X-ray CT scans to watch holes form over 130 days of ripening. Depending on how much hay dust they added, they could control the number of holes almost at will.\n\nIt takes two things together. Microscopic hay particles carry tiny air bubbles, and the carbon dioxide made by bacteria inflates them into the visible 'eyes'. Without the particles most of the gas escapes and hardly any holes form.\n\nThe dose is minute, about 5 to 10 milligrams per 1,000 kilograms of milk. The institute stresses that fine cheese still needs hygienically clean milk, and this trace does not affect it.",
+    "origin": "Bacteria give off gas and the bubbles become holes: that explanation is widely told, and some popular articles stop there. In 1917 even this was still a hypothesis. Much later, open milking pails gave way to closed systems, Emmental developed a hole shortage, and fewer hay specks in the milk turned out to be the reason.",
+    "instead": "Tell it this way: bacteria blow the bubbles and hay dust gives them somewhere to start. A cheese without holes can be perfectly normal, as with Gruyère, where the bacteria give off very little gas.",
+    "sources": [
+      {
+        "label": "Agroscope press release and supplement, 28 May 2015 — Riddle of hole formation in cheese solved",
+        "url": "https://www.newsd.admin.ch/newsd/message/attachments/39613.pdf"
+      },
+      {
+        "label": "Mental Floss — Why does Swiss cheese have holes? (an example of the bacteria-only explanation)",
+        "url": "https://www.mentalfloss.com/food/why-does-swiss-cheese-have-holes"
+      }
+    ]
+  },
+  "film-barrel-cactus-water": {
+    "belief": "In the movies, a thirsty traveller slices open a cactus and finds clear water inside",
+    "truth": "A barrel cactus holds no ready supply of clear water, only slimy, juicy tissue that is unfit to drink.",
+    "detail": "Saguaro National Park says it plainly: old movies showing a Westerner cutting open a barrel cactus for handfuls of clear, cold water are Hollywood fantasy. The liquids in a cactus are rich in organic acids and the stored water is not fit to drink.\n\nCacti really are expert water keepers. Their accordion-like pleats let them swell after rain and shrink in dry spells. But that water is held inside living tissue, a far cry from a canteen. Tonto National Monument likewise describes a slimy juice and calls the barrel-cactus water source a myth.",
+    "origin": "It is true that cacti store water. Old Westerns turned that into a jug you can open whenever you like.",
+    "instead": "Before hiking in desert or hot, dry country, carry all the drinking water you need and count on none from plants. Enjoy the cactus for its pleats and spines.",
+    "sources": [
+      {
+        "label": "US National Park Service, Saguaro National Park — Cacti and desert succulents",
+        "url": "https://www.nps.gov/sagu/learn/nature/cacti-and-desert-succulents.htm"
+      },
+      {
+        "label": "US National Park Service, Tonto National Monument — Cacti and desert succulents",
+        "url": "https://www.nps.gov/tont/learn/nature/cacti.htm"
+      }
+    ]
+  },
+  "origin-chocolate-chip-cookie-accident": {
+    "belief": "The chocolate chip cookie was invented by a lucky kitchen accident",
+    "truth": "Ruth Wakefield was a seasoned food professional, and she is reported to have said that adding chopped chocolate to her batter was deliberate.",
+    "detail": "Two versions are common: she ran out of nuts and chopped up a chocolate bar instead, or she ran out of cocoa and expected the chunks to melt into the dough.\n\nA Library of Congress blog relays research by the reporter Nick O'Malley: in the 1970s Wakefield dismissed the accident stories and said she had set out to make a new cookie. A Henry Ford museum article likewise says her inn was serving a much-loved butterscotch cookie and she wanted to give guests something different.\n\nShe chopped a Nestlé semi-sweet bar with an ice pick and stirred the bits into a butter cookie batter. The recipe was published in 1938, first under the name Chocolate Crunch Cookie.",
+    "origin": "A happy accident makes a good story, and food writing still tells it that way. Nestlé later partnered with Wakefield, printed the recipe on its packaging and brought out ready-made chips, carrying the cookie far and wide.",
+    "instead": "Tell it this way: a skilled hostess wanted to offer her guests something new and tried her way to a classic. Your next batch could use a bold idea of your own.",
+    "sources": [
+      {
+        "label": "Library of Congress blog Inside Adams, 2025 — Ruth Wakefield and the chocolate chip cookie",
+        "url": "https://blogs.loc.gov/inside_adams/2025/12/ruthwakefield/"
+      },
+      {
+        "label": "The Henry Ford — Inventing America's favorite cookie",
+        "url": "https://www.thehenryford.org/explore/blog/inventing-america-s-favorite-cookie"
+      },
+      {
+        "label": "New England Today (Yankee) — Toll House cookies (an example of the accident version)",
+        "url": "https://newengland.com/today/food/toll-house-cookies/"
+      }
+    ]
+  },
+  "zh-shaonian-yi-lao-not-zhu-xi": {
+    "belief": "\"Youth passes quickly and learning is hard to master; do not take an inch of time lightly.\" — Zhu Xi",
+    "truth": "The poem is missing from Zhu Xi's collected works, and the oldest known text is in a Japanese Zen monk's collection.",
+    "detail": "Many readers in China and Japan know this little poem, often titled \"Impromptu\", as the work of Zhu Xi of the Southern Song. It does not appear in his collected writings.\n\nFrom around 1990, scholars in Japan have found nearly identical poems in several older collections of Chinese-style verse, under different titles and names. In 2005 the scholar Asakura (朝倉和) pointed out that it appears in the 青嶂集, the collected writings of Kanchu Chutai (1342–1406), a Zen monk of the Muromachi period. That is the oldest text known so far.\n\nThe question of authorship is not fully closed. What can be said is that the link to Zhu Xi lacks support.",
+    "origin": "Japanese classical Chinese textbooks of the Meiji era printed it under Zhu Xi's name, for example a middle school reader of 1901. Many later textbooks followed.",
+    "instead": "Call it an old poem, or say it is traditionally attributed to Zhu Xi. Its advice to treasure your time is still worth keeping.",
+    "sources": [
+      {
+        "label": "Japanese Wikipedia — on the source of the poem",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B0%91%E5%B9%B4%E8%80%81%E3%81%84%E3%82%84%E3%81%99%E3%81%8F%E5%AD%A6%E3%81%AA%E3%82%8A%E3%81%8C%E3%81%9F%E3%81%97"
+      },
+      {
+        "label": "JapanKnowledge column, \"Nihongo, do desho?\" no. 160 (2013)",
+        "url": "https://japanknowledge.com/articles/blognihongo/entry.html?entryid=160"
+      },
+      {
+        "label": "NetEase article crediting the poem to Zhu Xi (example of the common attribution)",
+        "url": "https://m.163.com/dy/article/L9M4LNUG0518E673.html"
+      }
+    ]
+  },
+  "world-twain-twenty-years-disappointed": {
+    "belief": "\"Twenty years from now you will be more disappointed by the things you didn't do than by the ones you did do.\" — Mark Twain",
+    "truth": "Mark Twain never wrote it; the earliest version found so far is in a book from 1990.",
+    "detail": "The line often continues: throw off the bowlines, sail away from the safe harbor, explore, dream, discover. It is signed Mark Twain.\n\nQuote Investigator states that Twain never wrote it. The earliest appearance it found is from 1990, in P.S. I Love You by H. Jackson Brown Jr. The book collects advice from his mother, Sarah Frances Brown, and this line is on page 13.\n\nThe Center for Mark Twain Studies has also written that it is not something Twain said.",
+    "origin": "According to Quote Investigator, the mother's advice was reassigned to Twain some time between 1990 and 1998. A full-page advertisement in The New Yorker in 1998 and newspaper pieces that year used his name.",
+    "instead": "Credit it as a mother's advice to her son, from Sarah Frances Brown. If there is something good you want to do, today is a fine day for the first step.",
+    "sources": [
+      {
+        "label": "Quote Investigator 2011 — origin of the \"Twenty years from now\" line",
+        "url": "https://quoteinvestigator.com/2011/09/29/you-did/"
+      },
+      {
+        "label": "Center for Mark Twain Studies — The Apocryphal Twain: \"The things you didn't do\"",
+        "url": "https://marktwainstudies.com/the-apocryphal-twain/the-apocryphal-twain-the-things-you-didnt-do/"
+      }
+    ]
+  },
+  "why-menthol-feels-cold": {
+    "belief": "The coolness of mint is just a flavour.",
+    "truth": "Mint's chill uses the body's temperature wiring: menthol switches on the receptor that senses cold.",
+    "detail": "Suck on a mint and your mouth feels cool. We tend to call that \"minty taste\" and list it beside sweet and sour.\n\nThe chill has its own source. A protein called TRPM8 sits on some of the nerve cells that sense temperature and pain. Cold can open it, and so can menthol from mint. So when mint arrives, your body receives a \"cold\" signal.\n\nIn 2002, two research teams each used menthol to find this cold receptor. Their leaders, David Julius and Ardem Patapoutian, later shared the 2021 Nobel Prize in Physiology or Medicine for discovering receptors for temperature and touch.",
+    "origin": "The chill and the aroma always arrive together, so everyday speech calls the whole thing \"mint flavour\".",
+    "instead": "Next time you have a mint, try telling them apart: the fresh aroma is one thing, and the chill is your nerves reporting \"cold\".",
+    "sources": [
+      {
+        "label": "Nobel Prize — 2021 Physiology or Medicine press release",
+        "url": "https://www.nobelprize.org/prizes/medicine/2021/press-release/"
+      },
+      {
+        "label": "McKemy, Neuhausser, Julius, Nature 2002;416:52-58 — a menthol and cold receptor",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11882888/"
+      },
+      {
+        "label": "Peier et al., Cell 2002;108:705-715 — a TRP channel sensing cold and menthol",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11893340/"
+      }
+    ]
+  },
+  "light-weights-build-muscle": {
+    "belief": "You need heavy weights to build muscle, so light dumbbells are a waste of time",
+    "truth": "Lighter weights can grow muscle too when each set is taken to the point of fatigue, while heavier weights have the edge for building strength.",
+    "detail": "A 2021 network meta-analysis pooled 28 studies with 747 healthy adults, all of which had people lift until they could not do another repetition. It found no clear difference in muscle growth between light, moderate and heavy loads, while strength improved more with moderate and heavy loads.\n\nA trial published in 2025 had 20 healthy young men train one side with heavier weights and the other with lighter ones for 10 weeks, taking every set to fatigue. Muscle growth was unaffected by the load.\n\nThe American College of Sports Medicine 2026 position stand, drawing on 137 systematic reviews, found that heavy loads help strength, while muscle growth depends more on the number of sets per week.",
+    "origin": "Gyms offer a familiar picture of big barbells and big bodies, and strength and muscle size are often treated as the same thing, so light weights came to look like no training at all.",
+    "instead": "Small dumbbells, resistance bands or your own body weight are worth starting with. Move with control, make each set clearly challenging, work the major muscle groups on at least 2 days a week, and build up gradually. If you have heart disease, joint problems or an injury, check with a doctor or physiotherapist first.",
+    "sources": [
+      {
+        "label": "Lopez et al., Med Sci Sports Exerc 2021 — Resistance training load effects on hypertrophy and strength (network meta-analysis)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33433148/"
+      },
+      {
+        "label": "Lees et al., J Physiol 2025 — Resistance training load does not determine hypertrophy",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41474371/"
+      },
+      {
+        "label": "ACSM Position Stand, Med Sci Sports Exerc 2026 — Resistance training prescription",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41843416/"
+      },
+      {
+        "label": "NHS — Physical activity guidelines for adults aged 19 to 64",
+        "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/"
+      }
+    ]
+  },
+  "wet-phone-rice": {
+    "belief": "Dropped your phone in water? Bury it in a bag of rice",
+    "truth": "Apple says plainly not to put an iPhone in a bag of rice, because small particles of rice could damage it.",
+    "detail": "Apple has a support page on what to do when an iPhone detects liquid in its connector. It lists things to avoid: drying the phone with an external heat source or compressed air, pushing items such as cotton swabs or paper towels into the connector, and putting the phone in a bag of rice.\n\nThe official steps are simple. Tap the phone gently against your hand with the connector facing down to remove excess liquid, then leave it somewhere dry with some airflow. After a connector alert, wait at least 30 minutes before trying again. If the phone has been exposed to liquid, Apple’s water-resistance page advises waiting at least 5 hours before using a cable or accessory.",
+    "origin": "Rice looks dry and thirsty, and nearly every kitchen has some, so in a rush it becomes the handiest drying agent.",
+    "instead": "Unplug the charger, tap the phone with the connector facing down, and let it dry somewhere airy. For other brands, follow the maker’s official instructions. If it will not turn on or keeps misbehaving, take it to a reputable repairer.",
+    "sources": [
+      {
+        "label": "Apple Support — If you see a liquid-detection alert on your iPhone (2024)",
+        "url": "https://support.apple.com/en-us/102643"
+      },
+      {
+        "label": "Apple Support — About splash, water, and dust resistance on iPhone",
+        "url": "https://support.apple.com/en-us/108039"
+      }
+    ]
+  },
+  "waking-at-night-normal": {
+    "belief": "Good sleepers sleep straight through, so waking at night means something is wrong",
+    "truth": "Brief awakenings are a very normal part of a night’s sleep, and what matters is getting back to sleep reasonably easily.",
+    "detail": "Sleep does not stay at one depth all night. The US National Heart, Lung, and Blood Institute explains that we cycle through sleep stages, with a new cycle every 80 to 100 minutes and usually four to six a night, and that you may wake briefly between cycles.\n\nAustralia’s Sleep Health Foundation likewise describes the night as a rollercoaster of lighter and deeper sleep in which brief awakenings are very normal. The key is getting back to sleep within a reasonable time.\n\nIf you often lie awake for a long time and feel it during the day, it is worth talking to a doctor.",
+    "origin": "Sleeping right through until morning is a common way of describing a good night, so opening your eyes even once can feel like a failure.",
+    "instead": "If you wake, leave the clock alone and rest. If lying there gets frustrating, get up, keep the lights dim, do something quiet, and go back when you feel sleepy. See a doctor if poor sleep keeps going or you are very sleepy by day.",
+    "sources": [
+      {
+        "label": "US NHLBI — Sleep phases and stages",
+        "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep"
+      },
+      {
+        "label": "Sleep Health Foundation — Understanding and helping poor sleep",
+        "url": "https://www.sleephealthfoundation.org.au/sleep-topics/understanding-and-helping-poor-sleep"
+      }
+    ]
+  },
+  "protein-30g-per-meal": {
+    "belief": "Your body can only absorb about 30 g of protein per meal, and the rest is wasted",
+    "truth": "Protein beyond 30 g is still digested and absorbed, and in one trial a 100 g serving kept being used by the body for more than 12 hours.",
+    "detail": "In 2023, researchers in the Netherlands gave 36 healthy young men 0, 25 or 100 g of milk protein after a whole-body strength session and followed them for 12 hours. The 100 g group had more food-derived amino acids in the blood and built more of them into muscle protein, for longer than 12 hours.\n\nThe idea that 20 to 30 g per meal is enough comes largely from shorter experiments using fast-digesting proteins.\n\nThe question is still being discussed. A published commentary cautioned against concluding that meal distribution no longer matters, that the volunteers were all young men, and that the “no upper limit” finding does not appear to apply to resistance-trained young women. A 2018 review suggested that people trying to build muscle spread protein fairly evenly over at least four meals.",
+    "origin": "Earlier experiments found that about 20 to 25 g of good-quality protein after training brought muscle protein synthesis close to its peak. In retelling, that peak turned into the most the body can absorb.",
+    "instead": "A bigger serving of meat or soy at one meal is no cause to worry about waste. Spreading protein across your meals is still a sensible habit. If you have kidney disease or another reason to limit protein, follow your doctor or dietitian.",
+    "sources": [
+      {
+        "label": "Trommelen et al., Cell Reports Medicine 2023 — The anabolic response to protein ingestion has no upper limit",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38118410/"
+      },
+      {
+        "label": "Witard & Mettler, IJSNEM 2024 — A commentary on that study",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38991545/"
+      },
+      {
+        "label": "Schoenfeld & Aragon, JISSN 2018 — How much protein can the body use in a single meal for muscle-building?",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29497353/"
+      }
+    ]
+  },
   "film-silencer": {
     "belief": "Put a silencer on a gun and all you hear is a soft 'pfft' — nobody nearby can hear a thing",
     "truth": "A suppressor makes a gunshot quieter, not quiet; the shooter's ears are still in a range that can damage hearing.",

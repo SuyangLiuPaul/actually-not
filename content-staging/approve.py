@@ -644,6 +644,14 @@ EXTRA.update({k: {'scene': v} for k, v in EXTRA_SCENES.items()})
 # 斗牛红布：事实扎实，但斗牛题材合不合「正能量」要 Paul 定，留稿。
 SKIP.add('why-matador-red-cape')
 
+# ============ 2026-12-30 审稿改动 ============
+# why-menthol 原稿的分段是字面上的反斜杠 n，换成真正的换行。
+for _e in json.load(open('daily-2026-12-30-b.json')):
+    if _e['id'] == 'why-menthol-feels-cold':
+        REVIEWED[_e['id']] = {lang: {'detail': t['detail'].replace(chr(92) + 'n', chr(10))}
+                              for lang, t in (('zh', _e), ('en', _e['en']))}
+EXTRA.update({k: {'scene': v} for k, v in {'why-sunflower-mature-faces-east': 'three tall sunflowers all facing the same way, one tiny red ladybird', 'why-woodpecker-head-stiff-hammer': 'a black and white woodpecker with a small red cap perched on a short floating log', 'why-swiss-cheese-hole-starting-points': 'a pale yellow Swiss cheese wedge with round holes beside a few dry hay stalks and one tiny red berry', 'film-barrel-cactus-water': 'a round green barrel cactus with one tiny red flower beside a plain metal canteen', 'origin-chocolate-chip-cookie-accident': 'two chocolate chip cookies beside a plain unwrapped chocolate bar and one small red cherry', 'light-weights-build-muscle': 'two small light dumbbells beside a plain unlabelled water bottle with a small red cap', 'wet-phone-rice': 'a dark blank-screen smartphone with a few water droplets lying on a folded beige towel beside one small red clothes peg', 'waking-at-night-normal': 'a crescent moon above a soft white pillow and one small red marble', 'protein-30g-per-meal': 'a tall glass of milk beside a wooden hourglass and one small red bead', 'zh-shaonian-yi-lao-not-zhu-xi': 'a writing brush beside a closed thread-bound book with a blank cover and one small red fallen leaf', 'world-twain-twenty-years-disappointed': 'a small wooden sailboat with a small red pennant leaving a short wooden dock on calm water', 'why-menthol-feels-cold': 'a round white mint candy half unwrapped from a plain red wrapper beside fresh green mint leaves'}.items()})
+
 for name in sys.argv[1:]:
     data = [apply(e) for e in json.load(open(f'{name}.json')) if e['id'] not in SKIP]
     drop = ('verification',)
