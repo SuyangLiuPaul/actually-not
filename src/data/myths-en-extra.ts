@@ -2914,27 +2914,6 @@ export const MYTHS_EN_EXTRA: Record<string, MythText> = {
       }
     ]
   },
-  "why-menthol-feels-cold": {
-    "belief": "The coolness of mint is just a flavour.",
-    "truth": "Mint's chill uses the body's temperature wiring: menthol switches on the receptor that senses cold.",
-    "detail": "Suck on a mint and your mouth feels cool. We tend to call that \"minty taste\" and list it beside sweet and sour.\n\nThe chill has its own source. A protein called TRPM8 sits on some of the nerve cells that sense temperature and pain. Cold can open it, and so can menthol from mint. So when mint arrives, your body receives a \"cold\" signal.\n\nIn 2002, two research teams each used menthol to find this cold receptor. Their leaders, David Julius and Ardem Patapoutian, later shared the 2021 Nobel Prize in Physiology or Medicine for discovering receptors for temperature and touch.",
-    "origin": "The chill and the aroma always arrive together, so everyday speech calls the whole thing \"mint flavour\".",
-    "instead": "Next time you have a mint, try telling them apart: the fresh aroma is one thing, and the chill is your nerves reporting \"cold\".",
-    "sources": [
-      {
-        "label": "Nobel Prize — 2021 Physiology or Medicine press release",
-        "url": "https://www.nobelprize.org/prizes/medicine/2021/press-release/"
-      },
-      {
-        "label": "McKemy, Neuhausser, Julius, Nature 2002;416:52-58 — a menthol and cold receptor",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/11882888/"
-      },
-      {
-        "label": "Peier et al., Cell 2002;108:705-715 — a TRP channel sensing cold and menthol",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/11893340/"
-      }
-    ]
-  },
   "light-weights-build-muscle": {
     "belief": "You need heavy weights to build muscle, so light dumbbells are a waste of time",
     "truth": "Lighter weights can grow muscle too when each set is taken to the point of fatigue, while heavier weights have the edge for building strength.",

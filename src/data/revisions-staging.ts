@@ -500,10 +500,6 @@ export const STAGING_REVISIONS: Record<string, { added: string; updated: string 
     "added": "2026-12-30",
     "updated": "2026-12-30"
   },
-  "why-menthol-feels-cold": {
-    "added": "2026-12-30",
-    "updated": "2026-12-30"
-  },
   "light-weights-build-muscle": {
     "added": "2026-12-30",
     "updated": "2026-12-30"

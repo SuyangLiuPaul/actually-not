@@ -3520,31 +3520,6 @@ export const MYTHS_EXTRA: Myth[] = [
     ]
   },
   {
-    "id": "why-menthol-feels-cold",
-    "category": "why",
-    "belief": "薄荷的清凉，就是一种味道。",
-    "truth": "薄荷的凉走的是感受温度的「线路」：薄荷醇能打开身体感受「冷」的那个感受器。",
-    "detail": "含一颗薄荷糖，嘴里凉丝丝的。我们常把这叫作「薄荷味」，和甜味、酸味放在一起说。\n\n这股凉另有来头。神经末梢上有一种叫 TRPM8 的蛋白，长在一部分负责感受温度和疼痛的神经细胞上。低温能让它打开，薄荷里的薄荷醇也能让它打开。所以薄荷一碰上来，身体收到的就是「冷」的信号。\n\n2002 年，两个研究团队分别借助薄荷醇，找出了这个冷感受器。带领团队的 David Julius 和 Ardem Patapoutian，后来因为发现温度和触觉感受器，共同获得 2021 年诺贝尔生理学或医学奖。",
-    "origin": "凉意和香气总是一起出现，日常说话就把它们统统叫作「薄荷味」了。",
-    "instead": "下次吃薄荷糖，可以分开体会一下：清香是一回事，那股凉是神经在报告「冷」。",
-    "stakes": "harmless",
-    "confidence": "strong",
-    "sources": [
-      {
-        "label": "诺贝尔奖官网 —— 2021 年生理学或医学奖新闻稿",
-        "url": "https://www.nobelprize.org/prizes/medicine/2021/press-release/"
-      },
-      {
-        "label": "McKemy, Neuhausser, Julius, Nature 2002;416:52-58 —— 薄荷醇与冷感受器",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/11882888/"
-      },
-      {
-        "label": "Peier 等，Cell 2002;108:705-715 —— 感受冷与薄荷醇的 TRP 通道",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/11893340/"
-      }
-    ]
-  },
-  {
     "id": "light-weights-build-muscle",
     "category": "move",
     "belief": "要长肌肉就得举大重量，轻哑铃练了也白练",

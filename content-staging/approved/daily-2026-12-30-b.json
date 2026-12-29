@@ -84,52 +84,5 @@
       ]
     },
     "scene": "a small wooden sailboat with a small red pennant leaving a short wooden dock on calm water"
-  },
-  {
-    "id": "why-menthol-feels-cold",
-    "category": "why",
-    "belief": "薄荷的清凉，就是一种味道。",
-    "truth": "薄荷的凉走的是感受温度的「线路」：薄荷醇能打开身体感受「冷」的那个感受器。",
-    "detail": "含一颗薄荷糖，嘴里凉丝丝的。我们常把这叫作「薄荷味」，和甜味、酸味放在一起说。\n\n这股凉另有来头。神经末梢上有一种叫 TRPM8 的蛋白，长在一部分负责感受温度和疼痛的神经细胞上。低温能让它打开，薄荷里的薄荷醇也能让它打开。所以薄荷一碰上来，身体收到的就是「冷」的信号。\n\n2002 年，两个研究团队分别借助薄荷醇，找出了这个冷感受器。带领团队的 David Julius 和 Ardem Patapoutian，后来因为发现温度和触觉感受器，共同获得 2021 年诺贝尔生理学或医学奖。",
-    "origin": "凉意和香气总是一起出现，日常说话就把它们统统叫作「薄荷味」了。",
-    "instead": "下次吃薄荷糖，可以分开体会一下：清香是一回事，那股凉是神经在报告「冷」。",
-    "stakes": "harmless",
-    "confidence": "strong",
-    "sources": [
-      {
-        "label": "诺贝尔奖官网 —— 2021 年生理学或医学奖新闻稿",
-        "url": "https://www.nobelprize.org/prizes/medicine/2021/press-release/"
-      },
-      {
-        "label": "McKemy, Neuhausser, Julius, Nature 2002;416:52-58 —— 薄荷醇与冷感受器",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/11882888/"
-      },
-      {
-        "label": "Peier 等，Cell 2002;108:705-715 —— 感受冷与薄荷醇的 TRP 通道",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/11893340/"
-      }
-    ],
-    "en": {
-      "belief": "The coolness of mint is just a flavour.",
-      "truth": "Mint's chill uses the body's temperature wiring: menthol switches on the receptor that senses cold.",
-      "detail": "Suck on a mint and your mouth feels cool. We tend to call that \"minty taste\" and list it beside sweet and sour.\n\nThe chill has its own source. A protein called TRPM8 sits on some of the nerve cells that sense temperature and pain. Cold can open it, and so can menthol from mint. So when mint arrives, your body receives a \"cold\" signal.\n\nIn 2002, two research teams each used menthol to find this cold receptor. Their leaders, David Julius and Ardem Patapoutian, later shared the 2021 Nobel Prize in Physiology or Medicine for discovering receptors for temperature and touch.",
-      "origin": "The chill and the aroma always arrive together, so everyday speech calls the whole thing \"mint flavour\".",
-      "instead": "Next time you have a mint, try telling them apart: the fresh aroma is one thing, and the chill is your nerves reporting \"cold\".",
-      "sources": [
-        {
-          "label": "Nobel Prize — 2021 Physiology or Medicine press release",
-          "url": "https://www.nobelprize.org/prizes/medicine/2021/press-release/"
-        },
-        {
-          "label": "McKemy, Neuhausser, Julius, Nature 2002;416:52-58 — a menthol and cold receptor",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/11882888/"
-        },
-        {
-          "label": "Peier et al., Cell 2002;108:705-715 — a TRP channel sensing cold and menthol",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/11893340/"
-        }
-      ]
-    },
-    "scene": "a round white mint candy half unwrapped from a plain red wrapper beside fresh green mint leaves"
   }
 ]
