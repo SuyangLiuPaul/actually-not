@@ -2994,6 +2994,214 @@ export const MYTHS_EN_EXTRA: Record<string, MythText> = {
       }
     ]
   },
+  "why-old-window-glass-thicker-bottom": {
+    "belief": "Old church windows are thicker at the bottom because glass has been slowly flowing down for centuries",
+    "truth": "The uneven thickness mainly comes from how the panes were made: they were never uniform to begin with.",
+    "detail": "One common medieval method was 'crown glass': a lump of molten glass was blown, flattened and spun into a large disc, then cut into panes. The disc was thicker towards its edge, and glaziers usually set the heavier side at the bottom.\n\nCalculations based on measured glass viscosity show that glass should not noticeably deform even over many centuries. Roman glassware that has lasted nearly two thousand years is good supporting evidence.\n\nWhether glass counts as a solid or a liquid can be argued from different angles in physics; in the everyday sense, it is a solid.",
+    "origin": "The atoms in glass are not arranged in the neat lattice of a crystal, and glass is often described as a 'supercooled liquid'. Put that next to a window that is thicker at the bottom and the story of flowing glass almost writes itself.",
+    "instead": "Read the ripples and uneven thickness in an old window as fingerprints of handwork: traces of glass that was blown and spun.",
+    "sources": [
+      {
+        "label": "UC Riverside Physics FAQ — Is glass liquid or solid?",
+        "url": "https://math.ucr.edu/home/baez/physics/General/Glass/glass.html"
+      }
+    ]
+  },
+  "why-moon-phases-not-earth-shadow": {
+    "belief": "The Moon waxes and wanes because Earth's shadow covers part of it",
+    "truth": "Phases come from the angle at which we see the Moon's sunlit half; Earth's shadow only falls on the Moon during a lunar eclipse.",
+    "detail": "The Sun always lights half of the Moon. As the Moon circles Earth, the share of that lit half we can see keeps changing: more of it looks round, less of it looks like a sliver.\n\nDuring a crescent, for instance, most of the side facing us is in night, while the far side is mostly sunlit.\n\nEarth's shadow does reach the Moon sometimes, and that is a lunar eclipse. NASA states that eclipses are the only time Earth's shadow affects our view of the Moon.",
+    "origin": "During an eclipse people watch Earth's shadow creep across the Moon, and it is easy to carry that explanation over to the monthly phases. Astronomy teaching materials list it as a very common misconception.",
+    "instead": "Use a ball as the Moon and a lamp as the Sun, stand in as Earth, and move the ball around you. You can watch the phases change for yourself.",
+    "sources": [
+      {
+        "label": "NASA — Top Moon Questions: are Moon phases caused by shadows from Earth?",
+        "url": "https://science.nasa.gov/moon/top-moon-questions/"
+      },
+      {
+        "label": "Astronomical Society of the Pacific / NASA Night Sky Network — Shadows & Silhouettes manual (common misconceptions)",
+        "url": "https://nightsky.jpl.nasa.gov/media/documents/resources/0ShadowsManual.pdf"
+      },
+      {
+        "label": "NASA Goddard, Cosmic Times — eclipse lesson (common misconception and lamp-and-ball activity)",
+        "url": "https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/downloads/lessons/1919/eclipse.pdf"
+      }
+    ]
+  },
+  "film-penguins-polar-bears-neighbours": {
+    "belief": "Penguins and polar bears live on the same ice, just as cartoons show",
+    "truth": "In the wild they never meet: polar bears live around the Arctic, while penguins live in the Southern Hemisphere, reaching north only to the equator.",
+    "detail": "Polar bears live on the sea ice of the Arctic, where they mainly hunt seals. There are no penguins in the Arctic.\n\nPenguins belong to the south. Many live along the coasts of Antarctica, and others are found elsewhere in the Southern Hemisphere. The northernmost is the Galápagos penguin, living on islands at the equator; it is the only penguin found north of the line, and still very far from any polar bear.\n\nThe Arctic does have black-and-white diving birds, such as the Atlantic puffin with its bright orange beak.",
+    "origin": "Cartoons, picture books and holiday decorations like to gather all the 'snow animals' in one cheerful scene. National Geographic lists penguins in the Arctic among the most common mistakes.",
+    "instead": "When reading a picture book with a child, spin a globe: polar bears at the top, Antarctic penguins at the bottom. One small question becomes a geography lesson.",
+    "sources": [
+      {
+        "label": "University of Connecticut Earth Sciences, Robert Thorson 2021 — What Are Penguins Doing Here?",
+        "url": "https://earthsciences.uconn.edu/2021/07/19/what-are-penguins-doing-here/"
+      },
+      {
+        "label": "National Geographic — Arctic and Antarctic wildlife myths explained",
+        "url": "https://www.nationalgeographic.com/animals/article/arctic-antarctica-wildlife-myths-explained"
+      },
+      {
+        "label": "Wikipedia — Galapagos penguin",
+        "url": "https://en.wikipedia.org/wiki/Galapagos_penguin"
+      }
+    ]
+  },
+  "origin-baseball-doubleday": {
+    "belief": "Baseball was invented in Cooperstown in 1839 by a young man named Abner Doubleday",
+    "truth": "The story rests on one man's recollection decades later; baseball was already on record well before 1839.",
+    "detail": "As the legend goes, young Abner Doubleday invented baseball in Cooperstown, New York, in the summer of 1839. That year he was at West Point, and he never claimed to have anything to do with the game.\n\nA local ordinance from Pittsfield, Massachusetts, found in 2004, shows that a game called baseball existed by at least 1791: it banned playing it near the meeting house.\n\nBaseball grew step by step out of older ball games, so it is hard to name a single inventor.",
+    "origin": "In 1907 a commission set up by sporting goods magnate A.J. Spalding looked into the game's origins. It relied on the account of a mining engineer, Abner Graves, who had been five years old in 1839, and credited Doubleday. When the Baseball Hall of Fame was established in Cooperstown in the 1930s, the story spread further.",
+    "instead": "When telling the history, say that baseball has no single inventor; it took shape as generations played it. The Hall of Fame in Cooperstown is still well worth a visit.",
+    "sources": [
+      {
+        "label": "HISTORY.com — Who Invented Baseball?",
+        "url": "https://www.history.com/articles/who-invented-baseball"
+      },
+      {
+        "label": "Wikipedia — Doubleday myth",
+        "url": "https://en.wikipedia.org/wiki/Doubleday_myth"
+      }
+    ]
+  },
+  "world-plant-tree-best-time": {
+    "belief": "\"The best time to plant a tree was 20 years ago; the second best is now.\" — ancient Chinese proverb",
+    "truth": "There is no solid evidence that it is Chinese; the earliest close match known is from a US newspaper in 1967, author unknown.",
+    "detail": "This nudge to get started is often introduced in English as a Chinese proverb, and sometimes credited to Confucius.\n\nThe research site Quote Investigator found an early version in a Cleveland, Ohio newspaper in 1967. A city councilman said the best time to plant a tree was \"30 years ago\" and the second best is now, and disclaimed credit for the line.\n\nIts example of the \"Chinese proverb\" label dates from 1985, and its example of a \"ten years\" version credited to Confucius from 2002. Both are very late, and it found no substantive evidence for a Chinese source. The first author is still unknown.",
+    "origin": "An anonymous saying circulated in newspapers and later picked up the labels Chinese proverb and Confucius.",
+    "instead": "\"As the old saying goes\" works fine. The useful part is the ending: you can make a start today.",
+    "sources": [
+      {
+        "label": "Quote Investigator (2021) — origin of the plant-a-tree saying",
+        "url": "https://quoteinvestigator.com/2021/12/29/plant-tree/"
+      }
+    ]
+  },
+  "world-plato-be-kind-hard-battle": {
+    "belief": "\"Be kind, for everyone you meet is fighting a hard battle.\" — Plato",
+    "truth": "It traces to a Christmas message by the Scottish author Ian Maclaren, probably from late 1897 and in print by early 1898.",
+    "detail": "This warm sentence is often credited to Plato, and sometimes to Philo of Alexandria.\n\nQuote Investigator followed it back through newspapers and books to Ian Maclaren, the pen name of the Scottish writer John Watson. Probably just before Christmas 1897, a British religious weekly asked well-known people for a message, and he sent one short line: \"Be pitiful, for every man is fighting a hard battle.\"\n\n\"Pitiful\" then meant compassionate. That sense became rare, and later versions say \"kind\". Watson developed the same thought in a book in 1903.",
+    "origin": "Newspapers kept repeating Maclaren's message, the wording shifted, and a far more famous ancient name was later attached.",
+    "instead": "Credit Ian Maclaren. When someone is short-tempered, the line is a good reason to give them a little room.",
+    "sources": [
+      {
+        "label": "Quote Investigator (2010) — Be Kind; Everyone You Meet is Fighting a Hard Battle",
+        "url": "https://quoteinvestigator.com/2010/06/29/be-kind/"
+      }
+    ]
+  },
+  "why-summer-closer-to-sun": {
+    "belief": "Summer is hot because Earth is closer to the Sun then",
+    "truth": "Seasons come from the tilt of Earth's axis; in July, the northern summer, Earth is near its farthest point from the Sun.",
+    "detail": "Earth's orbit is slightly oval, so the distance to the Sun changes. We are closest in January, about 91.4 million miles, and farthest in July, about 94.5 million miles. The difference is small compared with the whole distance.\n\nWhat matters is that the axis is tilted. Over the year each hemisphere takes its turn leaning toward the Sun. The half leaning in gets more direct sunlight and has summer, while the other half has winter.\n\nThat is why Melbourne has summer while Beijing has winter. If distance alone set the seasons, both would be hot or cold together.",
+    "origin": "Closer to a heat source usually means warmer, so the idea sounds sensible. NASA's education page notes that many people think this way.",
+    "instead": "To show a child, shine a torch on a sheet of paper. Straight on, the spot is small and bright; at a slant, it spreads out and dims. Direct and slanted sunlight work the same way.",
+    "sources": [
+      {
+        "label": "NASA Space Place — What Causes the Seasons?",
+        "url": "https://spaceplace.nasa.gov/seasons/en/"
+      }
+    ]
+  },
+  "why-bats-not-blind": {
+    "belief": "Bats are blind and find their way only by sonar",
+    "truth": "Bats can see, and many species use ears and eyes together.",
+    "detail": "Bats are not blind. The US Geological Survey says their eyes are small but very sensitive, helping them see in conditions we would call pitch black, though without the sharp, colourful vision humans have.\n\nMany bats echolocate: they call out and read the echoes to find objects and prey. Echolocation only reaches so far, and eyes are still needed beyond that range.\n\nSpecies differ. Large fruit bats have big eyes and rely heavily on sight to fly and find food.",
+    "origin": "English has the saying \"blind as a bat\". The physicist Christopher Baird suggests it may come from their rapid, erratic flight, which looks like groping about.",
+    "instead": "Tell children that bats have working eyes plus a way of \"seeing\" with their ears. Enjoy watching them at dusk from a distance and do not try to handle them.",
+    "sources": [
+      {
+        "label": "US Geological Survey — Are bats blind?",
+        "url": "https://www.usgs.gov/faqs/are-bats-blind"
+      },
+      {
+        "label": "Christopher S. Baird, West Texas A&M University (2013) — Why are bats blind?",
+        "url": "https://www.wtamu.edu/~cbaird/sq/2013/04/09/why-are-bats-blind/"
+      }
+    ]
+  },
+  "word-wangqi-xiangbei": {
+    "belief": "The Chinese idiom 望其项背 (to see someone's neck and back) means trailing far behind",
+    "truth": "It means being close enough to nearly catch up; to say someone cannot, add a negative such as 难以 (hardly).",
+    "detail": "项 is the neck and 背 is the back. If you can make out the neck and back of the person ahead, they are not far away. Two Ministry of Education dictionaries in Taiwan define it as being close in level.\n\nIt usually appears as 难以望其项背 or 无人能望其项背, \"hardly anyone can get near\". The sense of a wide gap comes from the negative in front, yet some people come to think the four characters alone mean falling short.\n\nSo writing 同行都望其项背 to praise a leading company says that its rivals are all nearly level with it. A language column in the People's Daily Overseas Edition discussed a similar sentence and advised adding 难以.",
+    "origin": "In daily use the idiom mostly appears in negative sentences such as \"hard even to see their back\". The whole sentence means \"far behind\", so it is easy to carry that sense over to the four characters on their own.",
+    "instead": "To praise a leader, write 难以望其项背 or 望尘莫及. To say someone is closing in, write 已能望其项背.",
+    "sources": [
+      {
+        "label": "Ministry of Education (Taiwan), Revised Mandarin Dictionary — 望其項背",
+        "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=162969"
+      },
+      {
+        "label": "Ministry of Education (Taiwan), Concise Mandarin Dictionary — 望其項背",
+        "url": "https://dict.concised.moe.edu.tw/search.jsp?md=1&word=%E6%9C%9B%E5%85%B6%E9%A0%85%E8%83%8C"
+      },
+      {
+        "label": "Du Yongdao, People's Daily Overseas Edition (18 Feb 2017) — the correct use of 望其项背",
+        "url": "https://paper.people.com.cn/rmrbhwb/html/2017-02/18/content_1751252.htm"
+      }
+    ]
+  },
+  "running-shoes-foot-type": {
+    "belief": "Choose running shoes to match your foot type — get flat feet or high arches paired correctly and you'll get fewer injuries",
+    "truth": "In the trials so far, matching shoes to foot type did not reduce injuries, and those trials were all in military recruits.",
+    "detail": "A 2022 Cochrane review looked at whether running shoes can prevent lower-limb running injuries. In 3 studies with 7,203 recruits in basic training, some were given shoes based on their standing foot posture and others were not. Injury rates showed no difference, and the authors rated this evidence as moderate certainty.\n\nAll three studies were military, so recreational runners may differ.\n\nThe same review compared cushioned, minimalist, motion control, soft and hard midsole shoes. Most comparisons showed no clear reduction in injuries, but that evidence is low or very low certainty and far from settled.",
+    "origin": "US military researchers noted in 2014 that before 2007, running magazines and shoe companies suggested using footprints to judge arch height and pick a shoe type. In a 2014 interview study of 95 recreational runners, \"wearing the wrong shoes\" was among the most cited outside causes of injury. In a 2020 online survey, runners also leaned slightly towards agreeing that choosing by foot type helps prevent injury, while health professionals tended to disagree.",
+    "instead": "Fit and comfort are a sensible main guide, so there is no need to put up with an awkward shoe just because it matches a foot type. Give your feet time when switching styles. If you already have pain or an old injury, see a doctor or physiotherapist.",
+    "sources": [
+      {
+        "label": "Relph et al., Cochrane Database Syst Rev 2022 — Running shoes for preventing lower limb running injuries in adults",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35993829/"
+      },
+      {
+        "label": "Dhillon et al., BMJ Open Sport Exerc Med 2020 — Perceptions of runners and healthcare professionals on footwear and injury risk",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7328975/"
+      },
+      {
+        "label": "Knapik et al., J Orthop Sports Phys Ther 2014 — Prescribing running shoes by foot arch height: military investigations",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25155917/"
+      },
+      {
+        "label": "Saragiotto et al., J Orthop Sports Phys Ther 2014 — What recreational runners think causes injuries",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25155860/"
+      }
+    ]
+  },
+  "shrimp-vitamin-c-arsenic": {
+    "belief": "Don't eat vitamin C-rich fruit with shrimp, because together they turn into arsenic poison",
+    "truth": "The shrimp and fruit in a normal meal cannot produce enough arsenic trioxide to poison anyone.",
+    "detail": "Taiwan's Food and Drug Administration explains that shrimp, crabs and shellfish do contain arsenic, but more than 90% is organic arsenic, which is nearly non-toxic and quickly excreted. The toxic kind, inorganic arsenic, is present in small amounts.\n\nIn theory, purified vitamin C under laboratory catalysis might turn pentavalent arsenic into the trivalent form. The shrimp and lemon on a plate contain very little of either, and the conditions for that reaction are absent.\n\nOn a conservative assumption, the agency estimates that reaching the lowest possible lethal dose would take about 50 kg of shrimp at once. China's joint online rumour-refuting platform puts the figure at no less than 40 kg.",
+    "origin": "The rumour borrows some plausible-sounding chemistry: shrimp contain arsenic, and vitamin C can turn it into poison. It leaves out the two things that matter, the amounts and the reaction conditions. Who first said it is unclear.",
+    "instead": "Pair shrimp with fruit as you like. People allergic to shrimp should still avoid it, and shrimp should be cooked through.",
+    "sources": [
+      {
+        "label": "Taiwan Food and Drug Administration — Does vitamin C with shrimp produce arsenic trioxide? (in Chinese)",
+        "url": "https://www.fda.gov.tw/tc/newsContent.aspx?cid=5049&id=13601"
+      },
+      {
+        "label": "China Joint Internet Rumour-Refuting Platform 2022 — Do shrimp and fruit together produce arsenic? (in Chinese)",
+        "url": "https://www.piyao.org.cn/2022-01/11/c_1211524977.htm"
+      }
+    ]
+  },
+  "plant-protein-combine-each-meal": {
+    "belief": "Vegetarians need to pair beans and grains in the same meal, or the protein doesn't count",
+    "truth": "Eating a variety of plant proteins across the day is enough; each meal does not need to be paired.",
+    "detail": "Many plant foods are relatively low in one or another essential amino acid, often lysine. The pairing does not have to happen within one meal, though. Victoria's Better Health Channel says it was once thought vegetarians had to combine foods at every meal, that research has found this is not the case, and that various sources over the day should provide what is needed.\n\nA 2019 review of protein in vegetarian diets found no evidence that a single plant protein has to be topped up with another at the same meal, and judged a reasonable variety over the day appropriate. The authors add that same-meal mixing can be a practical safeguard when total protein intake is low.",
+    "origin": "Australia's Better Health Channel notes that it was once thought vegetarians and vegans needed to combine plant foods at each meal to get complete proteins, and that research has since found this is not the case.",
+    "instead": "Include beans, whole grains, nuts and soy foods as usual and rotate them through the day. People who eat very little, vegans, children, older people and anyone recovering from illness should watch their total protein, with a dietitian's help if needed.",
+    "sources": [
+      {
+        "label": "Better Health Channel (Victoria) — Vegetarian and vegan eating",
+        "url": "https://www.betterhealth.vic.gov.au/health/healthyliving/vegetarian-and-vegan-eating"
+      },
+      {
+        "label": "Mariotti & Gardner, Nutrients 2019 — Dietary protein and amino acids in vegetarian diets (review)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6893534/"
+      }
+    ]
+  },
   "film-silencer": {
     "belief": "Put a silencer on a gun and all you hear is a soft 'pfft' — nobody nearby can hear a thing",
     "truth": "A suppressor makes a gunshot quieter, not quiet; the shooter's ears are still in a range that can damage hearing.",

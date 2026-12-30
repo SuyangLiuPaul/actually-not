@@ -656,6 +656,14 @@ EXTRA.update({k: {'scene': v} for k, v in {'why-sunflower-mature-faces-east': 't
 # 上线办法：删掉下一行，重跑 approve（b 批）和 merge-staging；插画与分享图已做好。
 SKIP.add('why-menthol-feels-cold')
 
+# ============ 2026-12-31 审稿改动 ============
+EXTRA.update({k: {'scene': v} for k, v in {'why-old-window-glass-thicker-bottom': 'a wavy hand-spun glass disc beside one small leaded window pane', 'why-moon-phases-not-earth-shadow': 'a half-lit moon ball circling a small glowing lamp, one red string', 'film-desert-all-sand-dunes': 'a small sand dune, a rocky outcrop and an iceberg floating together', 'film-penguins-polar-bears-neighbours': 'a toy penguin and toy polar bear floating beside opposite globe poles', 'origin-baseball-doubleday': 'a plain leather ball and worn wooden bat with one red stitch', 'world-plant-tree-best-time': 'a young sapling with bare roots beside a small red watering can', 'world-plato-be-kind-hard-battle': 'two small paper lanterns glowing softly, one with a red tassel', 'why-summer-closer-to-sun': 'a tilted blank globe floating beside a small glowing red-orange sun', 'why-bats-not-blind': 'a small brown bat with bright eyes beside a red crescent moon', 'word-wangqi-xiangbei': 'two plain unbranded running shoes, one close behind the other, red lace', 'running-shoes-foot-type': 'a pair of plain unbranded running shoes floating, one tiny red lace tip', 'shrimp-vitamin-c-arsenic': 'one small cooked shrimp beside a pale lemon slice, floating', 'plant-protein-combine-each-meal': 'a small pile of dried beans and grains floating, one red bean', 'lifting-straight-back-bent-knees': 'a plain cardboard box floating with a small red ribbon'}.items()})
+# 搬运姿势：2026 年有系统综述持相反意见，又牵涉搬重物安全，先留稿给 Paul 看。
+SKIP.add('lifting-straight-back-bent-knees')
+
+# 沙漠：卡片说的是「电影里」，出处没谈电影，先留稿。补到电影出处后删掉下一行即可。
+SKIP.add('film-desert-all-sand-dunes')
+
 for name in sys.argv[1:]:
     data = [apply(e) for e in json.load(open(f'{name}.json')) if e['id'] not in SKIP]
     drop = ('verification',)

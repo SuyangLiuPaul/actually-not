@@ -3616,6 +3616,262 @@ export const MYTHS_EXTRA: Myth[] = [
     ]
   },
   {
+    "id": "why-old-window-glass-thicker-bottom",
+    "category": "why",
+    "belief": "老教堂的窗玻璃下面厚，是因为玻璃几百年来一直慢慢往下流",
+    "truth": "下厚上薄主要是当年做玻璃的手艺留下的：玻璃板本来就厚薄不匀。",
+    "detail": "中世纪常见的一种做法叫「冠冕玻璃」：把一团熔化的玻璃吹开、压平，最后旋转成一个大圆盘，再切成一块块窗玻璃。圆盘越靠边缘越厚，工匠装窗时通常把厚的一边放在下面。\n\n按实测的玻璃黏度推算，就算过上几百年，玻璃也不会出现看得出的变形。古罗马的玻璃器皿放了近两千年，是很好的旁证。\n\n玻璃到底算固体还是液体，物理学上可以从不同角度讨论；从日常的意义上说，把它当固体就对了。",
+    "origin": "玻璃内部的原子排列不像晶体那样整齐，常被描述成「过冷液体」。这个说法加上老窗户下厚上薄的样子，很容易拼成「玻璃在流动」的故事。",
+    "instead": "下次看到老窗户上的波纹和厚薄不均，可以把它当作手工时代留下的指纹：那是工匠吹制、旋转玻璃的痕迹。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "加州大学河滨分校 Physics FAQ —— 玻璃是液体还是固体",
+        "url": "https://math.ucr.edu/home/baez/physics/General/Glass/glass.html"
+      }
+    ]
+  },
+  {
+    "id": "why-moon-phases-not-earth-shadow",
+    "category": "why",
+    "belief": "月亮有圆有缺，是因为地球的影子挡住了它",
+    "truth": "月相来自我们看月亮受光面的角度；地球的影子只在月食时才落到月亮上。",
+    "detail": "太阳任何时候都照亮着月球的一半。月亮绕着地球转，我们从地球上能看到的那部分受光面一直在变：看得多就圆，看得少就弯。\n\n比如弯月的时候，月球朝向地球的这一面大部分处在黑夜里，背向我们的那一面反而大半被太阳照着。\n\n地球的影子确实会碰到月亮，那就是月食。美国宇航局明确指出，只有月食期间，地球影子才会影响我们看到的月亮。",
+    "origin": "月食时人们亲眼看到地球的影子爬上月面，很容易把同一个解释套到每个月的圆缺上。天文教学资料把它列为很常见的误解。",
+    "instead": "拿一个球当月亮、一盏台灯当太阳，自己站在中间当地球，让球绕着你转一圈，就能亲眼看到圆缺怎么变。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国宇航局 NASA —— 月球常见问题：月相是地球影子造成的吗",
+        "url": "https://science.nasa.gov/moon/top-moon-questions/"
+      },
+      {
+        "label": "太平洋天文学会 / NASA Night Sky Network —— 影子与剪影活动手册（常见误解）",
+        "url": "https://nightsky.jpl.nasa.gov/media/documents/resources/0ShadowsManual.pdf"
+      },
+      {
+        "label": "NASA Goddard, Cosmic Times —— 日食课程（常见误解与灯球实验）",
+        "url": "https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/downloads/lessons/1919/eclipse.pdf"
+      }
+    ]
+  },
+  {
+    "id": "film-penguins-polar-bears-neighbours",
+    "category": "film",
+    "belief": "企鹅和北极熊住在同一片冰天雪地里，动画片里就是这么演的",
+    "truth": "野外的企鹅和北极熊碰不到面：北极熊住在北极一带，企鹅生活在南半球，最北只到赤道附近。",
+    "detail": "北极熊生活在北极地区的海冰上，主要靠捕海豹为生。北极没有企鹅。\n\n企鹅的家在南方。南极洲沿海有很多企鹅，它们也分布到别的南半球地区。走得最北的是加拉帕戈斯企鹅，住在赤道上的加拉帕戈斯群岛，也是唯一能在赤道以北见到的企鹅，离北极熊依然远得很。\n\n北极也有黑白配色、会潜水的鸟，比如大西洋海鹦，长着鲜艳的橙色大嘴。",
+    "origin": "动画、绘本和节日装饰喜欢把「冰雪动物」凑在一起，画面热闹又可爱。美国国家地理把「北极有企鹅」列为最常见的误会之一。",
+    "instead": "给孩子讲绘本时可以顺手转一转地球仪：北极熊在最上面，南极的企鹅在最下面。一个小问题就变成一堂地理课。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "康涅狄格大学地球科学系，Robert Thorson 2021 —— 企鹅怎么跑到这儿来了",
+        "url": "https://earthsciences.uconn.edu/2021/07/19/what-are-penguins-doing-here/"
+      },
+      {
+        "label": "美国国家地理 —— 南北极动物常见误解",
+        "url": "https://www.nationalgeographic.com/animals/article/arctic-antarctica-wildlife-myths-explained"
+      },
+      {
+        "label": "维基百科 —— 加拉帕戈斯企鹅",
+        "url": "https://en.wikipedia.org/wiki/Galapagos_penguin"
+      }
+    ]
+  },
+  {
+    "id": "origin-baseball-doubleday",
+    "category": "origin",
+    "belief": "棒球是 1839 年一位叫道布尔戴的年轻人在库珀斯敦发明的",
+    "truth": "这个故事靠的是几十年后一个人的回忆；棒球早在 1839 年之前就有记载。",
+    "detail": "传说里，年轻的阿布纳·道布尔戴 1839 年夏天在纽约州库珀斯敦发明了棒球。可那一年他正在西点军校读书，本人也从没说过自己和棒球有什么关系。\n\n2004 年发现的一份马萨诸塞州皮茨菲尔德的地方法令显示，至少在 1791 年就有叫 baseball 的游戏了：法令禁止人们在镇上的聚会所附近打这种球。\n\n棒球是从更早的球类游戏里一步步长出来的，很难指定某一个发明人。",
+    "origin": "1907 年，体育用品商斯伯丁组织了一个委员会追查棒球起源。委员会主要依据矿业工程师格雷夫斯的说法，认定道布尔戴是发明者；1839 年时格雷夫斯才 5 岁。1930 年代，库珀斯敦建起棒球名人堂，故事传得更广。",
+    "instead": "讲棒球历史时可以说：它没有单一的发明人，是一代代人玩着玩着定型的。库珀斯敦的名人堂依然值得一看。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "HISTORY.com —— 到底是谁发明了棒球",
+        "url": "https://www.history.com/articles/who-invented-baseball"
+      },
+      {
+        "label": "维基百科 —— 道布尔戴神话",
+        "url": "https://en.wikipedia.org/wiki/Doubleday_myth"
+      }
+    ]
+  },
+  {
+    "id": "world-plant-tree-best-time",
+    "category": "quote",
+    "belief": "「种一棵树最好的时间是二十年前，其次是现在。」——中国古谚语",
+    "truth": "它出自中国的说法缺少可靠依据；目前所知较早的相近版本见于1967年的美国报纸，作者不详。",
+    "detail": "这句鼓励人马上动手的话，在英语世界常被介绍成「中国谚语」，还有人说是孔子讲的。\n\n名言考证网站 Quote Investigator 找到的早期版本出现在1967年美国克利夫兰的一份报纸上：一位市议员说种树最好的时间是「三十年前」，其次是现在，并表明这话另有来处、并非自创。\n\n带「中国谚语」名头的版本，这项考证举出的例子在1985年；署给孔子、说「十年前」的版本，例子在2002年。两者都出现得很晚，它认为把这句话同中国联系起来缺少像样的证据。最初是谁说的，至今不知道。",
+    "origin": "一句无名的俗语在报纸上流传，后来先后被冠上「中国谚语」和「孔子」的名头。",
+    "instead": "引用时说「有句老话」就很好。话里最有用的是后半句：想做的事，今天就可以开个头。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Quote Investigator, 2021 —— 种树最好时间一语的来源考证",
+        "url": "https://quoteinvestigator.com/2021/12/29/plant-tree/"
+      }
+    ]
+  },
+  {
+    "id": "world-plato-be-kind-hard-battle",
+    "category": "quote",
+    "belief": "「善待每一个人，因为人人都在打一场艰难的仗。」——柏拉图",
+    "truth": "能追到的源头是苏格兰作家伊恩·麦克拉伦的一句圣诞寄语，大约写于1897年底，1898年初见于报刊。",
+    "detail": "这句温暖的话常署名柏拉图，也有人说是古代哲学家斐洛。\n\nQuote Investigator 沿着报刊和书籍往前追，追到了伊恩·麦克拉伦。这是苏格兰作家约翰·沃森的笔名。大约在1897年圣诞前，一家英国宗教周刊向名人征集寄语，他寄去短短一句，大意是：要怜恤人，因为每个人都在打一场艰难的仗。\n\n原文开头用的词是 pitiful，当时的意思是「有怜悯心」。这个用法后来少见了，流传中的版本换成了更好懂的 kind（善待）。1903年，沃森在书里又把这个意思展开写过。",
+    "origin": "麦克拉伦的寄语在报纸上一再被转引，措辞渐渐改变，署名后来又换成了更有名气的古人。",
+    "instead": "可以署「伊恩·麦克拉伦」。遇到脾气不好的人时想起这句话，多给对方一点余地。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Quote Investigator, 2010 —— Be Kind; Everyone You Meet is Fighting a Hard Battle",
+        "url": "https://quoteinvestigator.com/2010/06/29/be-kind/"
+      }
+    ]
+  },
+  {
+    "id": "why-summer-closer-to-sun",
+    "category": "why",
+    "belief": "夏天热，是因为地球这时候离太阳更近",
+    "truth": "四季来自地轴的倾斜；北半球盛夏的七月，地球反而处在离太阳最远的位置附近。",
+    "detail": "地球绕太阳的轨道略微偏椭圆，离太阳时远时近。最近的时候在一月，约1.47亿公里；最远的时候在七月，约1.52亿公里。这点差别相对整段距离很小。\n\n起决定作用的是地轴歪着。一年里，南北半球轮流朝向太阳：朝向太阳的那一半，阳光照得更直，就进入夏天；另一半同时过冬。\n\n所以北京过冬的时候，墨尔本正在过夏天。如果全靠距离远近，两地应该同冷同热。",
+    "origin": "离热源越近越暖，所以这个想法听起来很合理。美国航天局的科普页面也提到，很多人是这么想的。",
+    "instead": "想给孩子演示，可以拿手电筒照一张纸：直着照，光斑小而亮；斜着照，光斑摊开变淡。阳光直射和斜射的差别就是这样。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "NASA Space Place —— What Causes the Seasons?",
+        "url": "https://spaceplace.nasa.gov/seasons/en/"
+      }
+    ]
+  },
+  {
+    "id": "why-bats-not-blind",
+    "category": "why",
+    "belief": "蝙蝠是瞎子，全靠超声波认路",
+    "truth": "蝙蝠看得见；很多种类是耳朵和眼睛一起用。",
+    "detail": "蝙蝠并不瞎。美国地质调查局说，它们的眼睛虽小，感光却很灵敏，在人看来漆黑一片的环境里也能看见东西，只是看不到人眼那样鲜明清晰的画面。\n\n很多蝙蝠会回声定位：发出声音，听回声判断周围的东西和猎物在哪里。回声定位的有效距离有限，更远处的事物仍要靠眼睛。\n\n各种蝙蝠也不一样。大型果蝠眼睛大，飞行和找食物很依靠视觉。",
+    "origin": "英语里有句俗话叫「像蝙蝠一样瞎」。物理学者 Christopher Baird 认为，这可能是因为蝙蝠飞起来忽左忽右，看着像在摸索。",
+    "instead": "讲给孩子听时可以说：蝙蝠有一双能用的眼睛，外加一套用耳朵「看」的本领。傍晚看到它们飞舞，远远欣赏就好，不要伸手去抓。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国地质调查局（USGS）—— Are bats blind?",
+        "url": "https://www.usgs.gov/faqs/are-bats-blind"
+      },
+      {
+        "label": "Christopher S. Baird（西德州农工大学），2013 —— Why are bats blind?",
+        "url": "https://www.wtamu.edu/~cbaird/sq/2013/04/09/why-are-bats-blind/"
+      }
+    ]
+  },
+  {
+    "id": "word-wangqi-xiangbei",
+    "category": "word",
+    "belief": "「望其项背」的意思是被远远甩在后面，只能看着人家的背影",
+    "truth": "它说的是差距小、快赶得上；要表示赶不上，前面得加「难以」「无法」。",
+    "detail": "项是脖子，背是后背。能看清前面那个人的脖子和后背，说明离得并不远。教育部两部辞典的解释都是程度与对方接近。\n\n日常看到的多是「难以望其项背」「无人能望其项背」，整句话表示差得远，这个意思来自前面的否定词。时间一长，有人就以为四个字本身等于「赶不上」。\n\n比如想夸一家公司领先，写成「同行都望其项背」，意思就成了同行都快追上来了。人民日报海外版的语文信箱就讨论过一个类似的例子，建议在前面补上「难以」。",
+    "origin": "日常看到这个成语，多半是在「难以望其项背」这样的否定句里。整句话听下来是差得远，四个字单拿出来用时，就容易跟着带上「赶不上」的意思。",
+    "instead": "夸人领先，写「难以望其项背」或「望尘莫及」。想说快追上了，可以写「已能望其项背」。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "教育部《重编国语辞典修订本》——「望其项背」",
+        "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=162969"
+      },
+      {
+        "label": "教育部《国语辞典简编本》——「望其项背」",
+        "url": "https://dict.concised.moe.edu.tw/search.jsp?md=1&word=%E6%9C%9B%E5%85%B6%E9%A0%85%E8%83%8C"
+      },
+      {
+        "label": "杜永道，人民日报海外版 2017-02-18 ——「望其项背」的正确用法（语文信箱）",
+        "url": "https://paper.people.com.cn/rmrbhwb/html/2017-02/18/content_1751252.htm"
+      }
+    ]
+  },
+  {
+    "id": "running-shoes-foot-type",
+    "category": "move",
+    "belief": "跑鞋要按脚型挑，扁平足、高足弓选对了鞋型，就不容易受伤",
+    "truth": "按脚型配跑鞋，在现有试验里没有让人少受伤；这部分试验的对象都是新兵。",
+    "detail": "2022 年的一篇 Cochrane 系统综述专门看了跑鞋能不能预防下肢跑步伤。其中 3 项研究、7203 名参加基础训练的新兵，一部分按站立时的脚型配鞋，另一部分配鞋时不看脚型，两组受伤情况没有看出差别。作者把这项证据评为中等确定性。\n\n需要留意的是，这 3 项研究全部来自军队，业余跑者的情况可能不同。\n\n同一篇综述还比较了缓震鞋、极简鞋、控制型鞋、软底和硬底等类型，大多没有发现受伤减少，但这些比较的证据质量低或很低，还谈不上定论。",
+    "origin": "美国军方研究者 2014 年回顾说，2007 年以前，跑步杂志和鞋厂曾建议用脚底印判断足弓高低，再据此挑鞋型。2014 年一项对 95 名业余跑者的访谈里，「穿错鞋」是最常提到的外部受伤原因之一。2020 年一项网络调查里，跑者对「按脚型选鞋能预防受伤」也略偏向同意，医疗专业人士则倾向不同意。",
+    "instead": "挑跑鞋时，合脚、穿着舒服可以当作主要参考，不必为了「对上脚型」硬穿别扭的鞋。换款式时让脚慢慢适应。已经有疼痛或旧伤的人，请医生或理疗师看。",
+    "stakes": "wasteful",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Relph 等，Cochrane Database Syst Rev 2022 —— 跑鞋与下肢跑步伤预防",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35993829/"
+      },
+      {
+        "label": "Dhillon 等，BMJ Open Sport Exerc Med 2020 —— 跑者与医疗专业人士对跑鞋和受伤的看法",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7328975/"
+      },
+      {
+        "label": "Knapik 等，J Orthop Sports Phys Ther 2014 —— 按足弓高低配鞋的军队研究汇总",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25155917/"
+      },
+      {
+        "label": "Saragiotto 等，J Orthop Sports Phys Ther 2014 —— 业余跑者认为什么导致受伤",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25155860/"
+      }
+    ]
+  },
+  {
+    "id": "shrimp-vitamin-c-arsenic",
+    "category": "eat",
+    "belief": "吃虾的时候不能吃富含维生素 C 的水果，两样一起下肚会变成砒霜",
+    "truth": "正常一餐里的虾和水果合成不出能让人中毒的砒霜。",
+    "detail": "台湾食品药物管理署说明：虾、蟹、贝类确实含砷，但九成以上是有机砷，几乎没有毒性，也能很快排出体外。有毒的是无机砷，含量很少。\n\n理论上，纯化的维生素 C 在实验室里加上催化条件，有可能把五价砷还原成三价砷。餐桌上的虾和柠檬，两样东西含量都很低，也没有这样的反应条件。\n\n该署按保守假设估算，要吃到最低可能致死剂量，得一次吃下约 50 公斤虾。中国互联网联合辟谣平台的估算是至少 40 公斤。",
+    "origin": "传言借用了一段听起来很像回事的化学：虾里有砷，维生素 C 能把它变成砒霜。它省掉了含量和反应条件这两件关键的事。最早是谁说的，现在说不清。",
+    "instead": "虾和水果照常搭配就好。对虾过敏的人仍然要避开虾，虾也要彻底煮熟。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "台湾卫生福利部食品药物管理署 —— 维生素 C+虾并用会产生砒霜？（食药辟谣专区）",
+        "url": "https://www.fda.gov.tw/tc/newsContent.aspx?cid=5049&id=13601"
+      },
+      {
+        "label": "中国互联网联合辟谣平台 2022 —— 虾和水果同食会产生砒霜？",
+        "url": "https://www.piyao.org.cn/2022-01/11/c_1211524977.htm"
+      }
+    ]
+  },
+  {
+    "id": "plant-protein-combine-each-meal",
+    "category": "eat",
+    "belief": "吃素要在同一顿里把豆类和谷物配齐，蛋白质才算数",
+    "truth": "一天里换着吃几种植物蛋白就行，用不着每一顿都配齐。",
+    "detail": "不少植物性食物里个别必需氨基酸含量偏低，常见的是赖氨酸。不过搭配不必以「一顿」为界：澳大利亚维多利亚州的 Better Health Channel 写明，以前认为素食者每餐都要搭配，后来的研究发现并非必要，一天里吃到多种来源，一般就能凑齐。\n\n2019 年一篇关于素食蛋白质的综述认为，没有证据表明单一植物蛋白必须在同一餐里补上另一种，一天内来源有变化就合适。作者同时提到，总蛋白质摄入偏低时，同餐搭配可以是一个实用的保险办法。",
+    "origin": "澳大利亚 Better Health Channel 写道，以前认为素食者和纯素者每一餐都要把植物食物搭配起来，才能吃到完整的蛋白质；后来的研究发现并非如此。",
+    "instead": "饭桌上照常安排豆类、全谷物、坚果和豆制品，一天里轮着来。吃得很少、纯素、孩子、老人或在养病的人，蛋白质总量要多留意，可以请营养师看看。",
+    "stakes": "wasteful",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "澳大利亚 Better Health Channel —— 素食与纯素饮食",
+        "url": "https://www.betterhealth.vic.gov.au/health/healthyliving/vegetarian-and-vegan-eating"
+      },
+      {
+        "label": "Mariotti & Gardner, Nutrients 2019 —— 素食中的膳食蛋白质与氨基酸（综述）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6893534/"
+      }
+    ]
+  },
+  {
     "id": "film-silencer",
     "category": "film",
     "belief": "枪装上消音器，开火就只剩一声轻轻的「噗」，旁人什么也听不见",

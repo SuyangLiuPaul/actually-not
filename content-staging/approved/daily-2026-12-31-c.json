@@ -1,0 +1,135 @@
+[
+  {
+    "id": "running-shoes-foot-type",
+    "category": "move",
+    "belief": "跑鞋要按脚型挑，扁平足、高足弓选对了鞋型，就不容易受伤",
+    "truth": "按脚型配跑鞋，在现有试验里没有让人少受伤；这部分试验的对象都是新兵。",
+    "detail": "2022 年的一篇 Cochrane 系统综述专门看了跑鞋能不能预防下肢跑步伤。其中 3 项研究、7203 名参加基础训练的新兵，一部分按站立时的脚型配鞋，另一部分配鞋时不看脚型，两组受伤情况没有看出差别。作者把这项证据评为中等确定性。\n\n需要留意的是，这 3 项研究全部来自军队，业余跑者的情况可能不同。\n\n同一篇综述还比较了缓震鞋、极简鞋、控制型鞋、软底和硬底等类型，大多没有发现受伤减少，但这些比较的证据质量低或很低，还谈不上定论。",
+    "origin": "美国军方研究者 2014 年回顾说，2007 年以前，跑步杂志和鞋厂曾建议用脚底印判断足弓高低，再据此挑鞋型。2014 年一项对 95 名业余跑者的访谈里，「穿错鞋」是最常提到的外部受伤原因之一。2020 年一项网络调查里，跑者对「按脚型选鞋能预防受伤」也略偏向同意，医疗专业人士则倾向不同意。",
+    "instead": "挑跑鞋时，合脚、穿着舒服可以当作主要参考，不必为了「对上脚型」硬穿别扭的鞋。换款式时让脚慢慢适应。已经有疼痛或旧伤的人，请医生或理疗师看。",
+    "stakes": "wasteful",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Relph 等，Cochrane Database Syst Rev 2022 —— 跑鞋与下肢跑步伤预防",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35993829/"
+      },
+      {
+        "label": "Dhillon 等，BMJ Open Sport Exerc Med 2020 —— 跑者与医疗专业人士对跑鞋和受伤的看法",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7328975/"
+      },
+      {
+        "label": "Knapik 等，J Orthop Sports Phys Ther 2014 —— 按足弓高低配鞋的军队研究汇总",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25155917/"
+      },
+      {
+        "label": "Saragiotto 等，J Orthop Sports Phys Ther 2014 —— 业余跑者认为什么导致受伤",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25155860/"
+      }
+    ],
+    "en": {
+      "belief": "Choose running shoes to match your foot type — get flat feet or high arches paired correctly and you'll get fewer injuries",
+      "truth": "In the trials so far, matching shoes to foot type did not reduce injuries, and those trials were all in military recruits.",
+      "detail": "A 2022 Cochrane review looked at whether running shoes can prevent lower-limb running injuries. In 3 studies with 7,203 recruits in basic training, some were given shoes based on their standing foot posture and others were not. Injury rates showed no difference, and the authors rated this evidence as moderate certainty.\n\nAll three studies were military, so recreational runners may differ.\n\nThe same review compared cushioned, minimalist, motion control, soft and hard midsole shoes. Most comparisons showed no clear reduction in injuries, but that evidence is low or very low certainty and far from settled.",
+      "origin": "US military researchers noted in 2014 that before 2007, running magazines and shoe companies suggested using footprints to judge arch height and pick a shoe type. In a 2014 interview study of 95 recreational runners, \"wearing the wrong shoes\" was among the most cited outside causes of injury. In a 2020 online survey, runners also leaned slightly towards agreeing that choosing by foot type helps prevent injury, while health professionals tended to disagree.",
+      "instead": "Fit and comfort are a sensible main guide, so there is no need to put up with an awkward shoe just because it matches a foot type. Give your feet time when switching styles. If you already have pain or an old injury, see a doctor or physiotherapist.",
+      "sources": [
+        {
+          "label": "Relph et al., Cochrane Database Syst Rev 2022 — Running shoes for preventing lower limb running injuries in adults",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35993829/"
+        },
+        {
+          "label": "Dhillon et al., BMJ Open Sport Exerc Med 2020 — Perceptions of runners and healthcare professionals on footwear and injury risk",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7328975/"
+        },
+        {
+          "label": "Knapik et al., J Orthop Sports Phys Ther 2014 — Prescribing running shoes by foot arch height: military investigations",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25155917/"
+        },
+        {
+          "label": "Saragiotto et al., J Orthop Sports Phys Ther 2014 — What recreational runners think causes injuries",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25155860/"
+        }
+      ]
+    },
+    "scene": "a pair of plain unbranded running shoes floating, one tiny red lace tip"
+  },
+  {
+    "id": "shrimp-vitamin-c-arsenic",
+    "category": "eat",
+    "belief": "吃虾的时候不能吃富含维生素 C 的水果，两样一起下肚会变成砒霜",
+    "truth": "正常一餐里的虾和水果合成不出能让人中毒的砒霜。",
+    "detail": "台湾食品药物管理署说明：虾、蟹、贝类确实含砷，但九成以上是有机砷，几乎没有毒性，也能很快排出体外。有毒的是无机砷，含量很少。\n\n理论上，纯化的维生素 C 在实验室里加上催化条件，有可能把五价砷还原成三价砷。餐桌上的虾和柠檬，两样东西含量都很低，也没有这样的反应条件。\n\n该署按保守假设估算，要吃到最低可能致死剂量，得一次吃下约 50 公斤虾。中国互联网联合辟谣平台的估算是至少 40 公斤。",
+    "origin": "传言借用了一段听起来很像回事的化学：虾里有砷，维生素 C 能把它变成砒霜。它省掉了含量和反应条件这两件关键的事。最早是谁说的，现在说不清。",
+    "instead": "虾和水果照常搭配就好。对虾过敏的人仍然要避开虾，虾也要彻底煮熟。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "台湾卫生福利部食品药物管理署 —— 维生素 C+虾并用会产生砒霜？（食药辟谣专区）",
+        "url": "https://www.fda.gov.tw/tc/newsContent.aspx?cid=5049&id=13601"
+      },
+      {
+        "label": "中国互联网联合辟谣平台 2022 —— 虾和水果同食会产生砒霜？",
+        "url": "https://www.piyao.org.cn/2022-01/11/c_1211524977.htm"
+      }
+    ],
+    "en": {
+      "belief": "Don't eat vitamin C-rich fruit with shrimp, because together they turn into arsenic poison",
+      "truth": "The shrimp and fruit in a normal meal cannot produce enough arsenic trioxide to poison anyone.",
+      "detail": "Taiwan's Food and Drug Administration explains that shrimp, crabs and shellfish do contain arsenic, but more than 90% is organic arsenic, which is nearly non-toxic and quickly excreted. The toxic kind, inorganic arsenic, is present in small amounts.\n\nIn theory, purified vitamin C under laboratory catalysis might turn pentavalent arsenic into the trivalent form. The shrimp and lemon on a plate contain very little of either, and the conditions for that reaction are absent.\n\nOn a conservative assumption, the agency estimates that reaching the lowest possible lethal dose would take about 50 kg of shrimp at once. China's joint online rumour-refuting platform puts the figure at no less than 40 kg.",
+      "origin": "The rumour borrows some plausible-sounding chemistry: shrimp contain arsenic, and vitamin C can turn it into poison. It leaves out the two things that matter, the amounts and the reaction conditions. Who first said it is unclear.",
+      "instead": "Pair shrimp with fruit as you like. People allergic to shrimp should still avoid it, and shrimp should be cooked through.",
+      "sources": [
+        {
+          "label": "Taiwan Food and Drug Administration — Does vitamin C with shrimp produce arsenic trioxide? (in Chinese)",
+          "url": "https://www.fda.gov.tw/tc/newsContent.aspx?cid=5049&id=13601"
+        },
+        {
+          "label": "China Joint Internet Rumour-Refuting Platform 2022 — Do shrimp and fruit together produce arsenic? (in Chinese)",
+          "url": "https://www.piyao.org.cn/2022-01/11/c_1211524977.htm"
+        }
+      ]
+    },
+    "scene": "one small cooked shrimp beside a pale lemon slice, floating"
+  },
+  {
+    "id": "plant-protein-combine-each-meal",
+    "category": "eat",
+    "belief": "吃素要在同一顿里把豆类和谷物配齐，蛋白质才算数",
+    "truth": "一天里换着吃几种植物蛋白就行，用不着每一顿都配齐。",
+    "detail": "不少植物性食物里个别必需氨基酸含量偏低，常见的是赖氨酸。不过搭配不必以「一顿」为界：澳大利亚维多利亚州的 Better Health Channel 写明，以前认为素食者每餐都要搭配，后来的研究发现并非必要，一天里吃到多种来源，一般就能凑齐。\n\n2019 年一篇关于素食蛋白质的综述认为，没有证据表明单一植物蛋白必须在同一餐里补上另一种，一天内来源有变化就合适。作者同时提到，总蛋白质摄入偏低时，同餐搭配可以是一个实用的保险办法。",
+    "origin": "澳大利亚 Better Health Channel 写道，以前认为素食者和纯素者每一餐都要把植物食物搭配起来，才能吃到完整的蛋白质；后来的研究发现并非如此。",
+    "instead": "饭桌上照常安排豆类、全谷物、坚果和豆制品，一天里轮着来。吃得很少、纯素、孩子、老人或在养病的人，蛋白质总量要多留意，可以请营养师看看。",
+    "stakes": "wasteful",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "澳大利亚 Better Health Channel —— 素食与纯素饮食",
+        "url": "https://www.betterhealth.vic.gov.au/health/healthyliving/vegetarian-and-vegan-eating"
+      },
+      {
+        "label": "Mariotti & Gardner, Nutrients 2019 —— 素食中的膳食蛋白质与氨基酸（综述）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6893534/"
+      }
+    ],
+    "en": {
+      "belief": "Vegetarians need to pair beans and grains in the same meal, or the protein doesn't count",
+      "truth": "Eating a variety of plant proteins across the day is enough; each meal does not need to be paired.",
+      "detail": "Many plant foods are relatively low in one or another essential amino acid, often lysine. The pairing does not have to happen within one meal, though. Victoria's Better Health Channel says it was once thought vegetarians had to combine foods at every meal, that research has found this is not the case, and that various sources over the day should provide what is needed.\n\nA 2019 review of protein in vegetarian diets found no evidence that a single plant protein has to be topped up with another at the same meal, and judged a reasonable variety over the day appropriate. The authors add that same-meal mixing can be a practical safeguard when total protein intake is low.",
+      "origin": "Australia's Better Health Channel notes that it was once thought vegetarians and vegans needed to combine plant foods at each meal to get complete proteins, and that research has since found this is not the case.",
+      "instead": "Include beans, whole grains, nuts and soy foods as usual and rotate them through the day. People who eat very little, vegans, children, older people and anyone recovering from illness should watch their total protein, with a dietitian's help if needed.",
+      "sources": [
+        {
+          "label": "Better Health Channel (Victoria) — Vegetarian and vegan eating",
+          "url": "https://www.betterhealth.vic.gov.au/health/healthyliving/vegetarian-and-vegan-eating"
+        },
+        {
+          "label": "Mariotti & Gardner, Nutrients 2019 — Dietary protein and amino acids in vegetarian diets (review)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6893534/"
+        }
+      ]
+    },
+    "scene": "a small pile of dried beans and grains floating, one red bean"
+  }
+]

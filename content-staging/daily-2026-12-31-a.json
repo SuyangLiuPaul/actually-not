@@ -1,0 +1,202 @@
+[
+  {
+    "id": "why-old-window-glass-thicker-bottom",
+    "category": "why",
+    "belief": "老教堂的窗玻璃下面厚，是因为玻璃几百年来一直慢慢往下流",
+    "truth": "下厚上薄主要是当年做玻璃的手艺留下的：玻璃板本来就厚薄不匀。",
+    "detail": "中世纪常见的一种做法叫「冠冕玻璃」：把一团熔化的玻璃吹开、压平，最后旋转成一个大圆盘，再切成一块块窗玻璃。圆盘越靠边缘越厚，工匠装窗时通常把厚的一边放在下面。\n\n按实测的玻璃黏度推算，就算过上几百年，玻璃也不会出现看得出的变形。古罗马的玻璃器皿放了近两千年，是很好的旁证。\n\n玻璃到底算固体还是液体，物理学上可以从不同角度讨论；从日常的意义上说，把它当固体就对了。",
+    "origin": "玻璃内部的原子排列不像晶体那样整齐，常被描述成「过冷液体」。这个说法加上老窗户下厚上薄的样子，很容易拼成「玻璃在流动」的故事。",
+    "instead": "下次看到老窗户上的波纹和厚薄不均，可以把它当作手工时代留下的指纹：那是工匠吹制、旋转玻璃的痕迹。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "加州大学河滨分校 Physics FAQ —— 玻璃是液体还是固体",
+        "url": "https://math.ucr.edu/home/baez/physics/General/Glass/glass.html"
+      }
+    ],
+    "en": {
+      "belief": "Old church windows are thicker at the bottom because glass has been slowly flowing down for centuries",
+      "truth": "The uneven thickness mainly comes from how the panes were made: they were never uniform to begin with.",
+      "detail": "One common medieval method was 'crown glass': a lump of molten glass was blown, flattened and spun into a large disc, then cut into panes. The disc was thicker towards its edge, and glaziers usually set the heavier side at the bottom.\n\nCalculations based on measured glass viscosity show that glass should not noticeably deform even over many centuries. Roman glassware that has lasted nearly two thousand years is good supporting evidence.\n\nWhether glass counts as a solid or a liquid can be argued from different angles in physics; in the everyday sense, it is a solid.",
+      "origin": "The atoms in glass are not arranged in the neat lattice of a crystal, and glass is often described as a 'supercooled liquid'. Put that next to a window that is thicker at the bottom and the story of flowing glass almost writes itself.",
+      "instead": "Read the ripples and uneven thickness in an old window as fingerprints of handwork: traces of glass that was blown and spun.",
+      "sources": [
+        {
+          "label": "UC Riverside Physics FAQ — Is glass liquid or solid?",
+          "url": "https://math.ucr.edu/home/baez/physics/General/Glass/glass.html"
+        }
+      ]
+    },
+    "scene": "a wavy hand-spun glass disc beside one small leaded window pane",
+    "verification": "math.ucr.edu（WebFetch+curl 200）原文：'It's sometimes said that glass in very old churches is thicker at the bottom than at the top because glass is a liquid, and so over several centuries it has flowed towards the bottom. This is not true.' 'The sheets were thicker towards the edge of the disc and were usually installed with the heavier side at the bottom.' 'Theoretical analysis based on measured glass viscosities shows that glass should not deform significantly even over many centuries' 'Roman glassware provides some of the best available evidence that types of soda-lime glass are not fluid, even after nearly 2000 years.' 'from a more commonsense point of view, glass should be considered a solid'。第一句同时证明有人这样说。单一来源（大学物理 FAQ，引用了玻璃史研究者）。"
+  },
+  {
+    "id": "why-moon-phases-not-earth-shadow",
+    "category": "why",
+    "belief": "月亮有圆有缺，是因为地球的影子挡住了它",
+    "truth": "月相来自我们看月亮受光面的角度；地球的影子只在月食时才落到月亮上。",
+    "detail": "太阳任何时候都照亮着月球的一半。月亮绕着地球转，我们从地球上能看到的那部分受光面一直在变：看得多就圆，看得少就弯。\n\n比如弯月的时候，月球朝向地球的这一面大部分处在黑夜里，背向我们的那一面反而大半被太阳照着。\n\n地球的影子确实会碰到月亮，那就是月食。美国宇航局明确指出，只有月食期间，地球影子才会影响我们看到的月亮。",
+    "origin": "月食时人们亲眼看到地球的影子爬上月面，很容易把同一个解释套到每个月的圆缺上。天文教学资料把它列为很常见的误解。",
+    "instead": "拿一个球当月亮、一盏台灯当太阳，自己站在中间当地球，让球绕着你转一圈，就能亲眼看到圆缺怎么变。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国宇航局 NASA —— 月球常见问题：月相是地球影子造成的吗",
+        "url": "https://science.nasa.gov/moon/top-moon-questions/"
+      },
+      {
+        "label": "太平洋天文学会 / NASA Night Sky Network —— 影子与剪影活动手册（常见误解）",
+        "url": "https://nightsky.jpl.nasa.gov/media/documents/resources/0ShadowsManual.pdf"
+      },
+      {
+        "label": "NASA Goddard, Cosmic Times —— 日食课程（常见误解与灯球实验）",
+        "url": "https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/downloads/lessons/1919/eclipse.pdf"
+      }
+    ],
+    "en": {
+      "belief": "The Moon waxes and wanes because Earth's shadow covers part of it",
+      "truth": "Phases come from the angle at which we see the Moon's sunlit half; Earth's shadow only falls on the Moon during a lunar eclipse.",
+      "detail": "The Sun always lights half of the Moon. As the Moon circles Earth, the share of that lit half we can see keeps changing: more of it looks round, less of it looks like a sliver.\n\nDuring a crescent, for instance, most of the side facing us is in night, while the far side is mostly sunlit.\n\nEarth's shadow does reach the Moon sometimes, and that is a lunar eclipse. NASA states that eclipses are the only time Earth's shadow affects our view of the Moon.",
+      "origin": "During an eclipse people watch Earth's shadow creep across the Moon, and it is easy to carry that explanation over to the monthly phases. Astronomy teaching materials list it as a very common misconception.",
+      "instead": "Use a ball as the Moon and a lamp as the Sun, stand in as Earth, and move the ball around you. You can watch the phases change for yourself.",
+      "sources": [
+        {
+          "label": "NASA — Top Moon Questions: are Moon phases caused by shadows from Earth?",
+          "url": "https://science.nasa.gov/moon/top-moon-questions/"
+        },
+        {
+          "label": "Astronomical Society of the Pacific / NASA Night Sky Network — Shadows & Silhouettes manual (common misconceptions)",
+          "url": "https://nightsky.jpl.nasa.gov/media/documents/resources/0ShadowsManual.pdf"
+        },
+        {
+          "label": "NASA Goddard, Cosmic Times — eclipse lesson (common misconception and lamp-and-ball activity)",
+          "url": "https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/downloads/lessons/1919/eclipse.pdf"
+        }
+      ]
+    },
+    "scene": "a half-lit moon ball circling a small glowing lamp, one red string",
+    "verification": "science.nasa.gov/moon/top-moon-questions/（WebFetch+curl）：'Are Moon phases caused by shadows from Earth? No. The only time Earth's shadow affects our view of the Moon is during a lunar eclipse.' 'During a crescent moon … the part of the Moon that faces Earth is mostly in shadow, and the far side of the Moon is mostly sunlit.' 手册（WebFetch+pdftotext）：'Misconception Alert: Many people believe the Moon's phases are caused by the Earth's shadow.' Cosmic Times（WebFetch+pdftotext）：'A very common misconception is that the shadow of the earth causes the moon phases.'，同页有球+灯的实验。两份 PDF 均用 WebFetch 打开，工具返回二进制，原句用 pdftotext 从 WebFetch 保存的文件里读出核对；NASA 网页原文由 WebFetch 直接返回。"
+  },
+  {
+    "id": "film-desert-all-sand-dunes",
+    "category": "film",
+    "belief": "电影里的沙漠总是沙丘连着沙丘，沙漠大多就长这样",
+    "truth": "沙丘只占全世界沙漠的大约十分之一，很多沙漠是岩石、盐滩、山地，甚至冰原。",
+    "detail": "说到沙漠，很多人眼前浮现的是一片流动的沙海。美国国家地理的教育资料指出，沙丘只覆盖了全球沙漠的大约 10%。\n\n其余的沙漠模样很多：有的是山地，有的是大片裸露的岩石，有的是沙地或盐滩，还有的是冰盖。\n\n判断是不是沙漠，主要看降水。多数专家认为，年降水量不超过 25 厘米的地区就算沙漠。按这个标准，世界上最大的沙漠是南极洲。",
+    "origin": "提起沙漠，很多人眼前先浮现的是流动的沙海。沙丘线条漂亮、一眼就认得出，但它只是沙漠众多面貌里的一种。",
+    "instead": "看风景纪录片或旅行时，可以留意沙漠脚下是沙、是石头还是盐。想象沙漠家族时，记得把南极也算进去。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国国家地理学会 教育资源 —— Desert",
+        "url": "https://education.nationalgeographic.org/resource/desert/"
+      }
+    ],
+    "en": {
+      "belief": "Deserts in films are dunes upon dunes, and that is what most deserts look like",
+      "truth": "Dunes cover only about a tenth of the world's deserts; many are rock, salt flats, mountains or even ice.",
+      "detail": "The word 'desert' may bring to mind a sea of shifting sand. National Geographic's education material notes that dunes cover only about 10 percent of the world's deserts.\n\nThe rest look very different: some are mountainous, others are dry expanses of rock, sand or salt flats, and some are ice sheets.\n\nWhat makes a desert is mainly how little precipitation it gets. Most experts agree on no more than 25 centimetres a year. By that measure the largest desert in the world is Antarctica.",
+      "origin": "Say 'desert' and many people picture a sea of shifting sand. Dunes are beautiful and instantly recognisable, but they are only one of the many faces a desert can take.",
+      "instead": "In nature films or on a trip, look at what the desert floor is made of: sand, stone or salt. And count Antarctica as part of the desert family.",
+      "sources": [
+        {
+          "label": "National Geographic Society, Education — Desert",
+          "url": "https://education.nationalgeographic.org/resource/desert/"
+        }
+      ]
+    },
+    "scene": "a small sand dune, a rocky outcrop and an iceberg floating together",
+    "verification": "education.nationalgeographic.org/resource/desert/（WebFetch+curl 200）：'Although the word “desert” may bring to mind a sea of shifting sand, dunes cover only about 10 percent of the world’s deserts. Some deserts are mountainous. Others are dry expanses of rock, sand, salt flats, or even ice sheets: the largest desert in the world is Antarctica.' 'Most experts agree that a desert is an area of land that receives no more than 25 centimeters (10 inches) of precipitation a year.' 页面证明人们有「沙海」印象，没有专门谈电影；卡片上「电影里」的说法没有单独出处。单一来源；另一常见数字（USGS 沙覆盖比例）口径可能不同，USGS 页 403 未能打开。"
+  },
+  {
+    "id": "film-penguins-polar-bears-neighbours",
+    "category": "film",
+    "belief": "企鹅和北极熊住在同一片冰天雪地里，动画片里就是这么演的",
+    "truth": "野外的企鹅和北极熊碰不到面：北极熊住在北极一带，企鹅生活在南半球，最北只到赤道附近。",
+    "detail": "北极熊生活在北极地区的海冰上，主要靠捕海豹为生。北极没有企鹅。\n\n企鹅的家在南方。南极洲沿海有很多企鹅，它们也分布到别的南半球地区。走得最北的是加拉帕戈斯企鹅，住在赤道上的加拉帕戈斯群岛，也是唯一能在赤道以北见到的企鹅，离北极熊依然远得很。\n\n北极也有黑白配色、会潜水的鸟，比如大西洋海鹦，长着鲜艳的橙色大嘴。",
+    "origin": "动画、绘本和节日装饰喜欢把「冰雪动物」凑在一起，画面热闹又可爱。美国国家地理把「北极有企鹅」列为最常见的误会之一。",
+    "instead": "给孩子讲绘本时可以顺手转一转地球仪：北极熊在最上面，南极的企鹅在最下面。一个小问题就变成一堂地理课。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "康涅狄格大学地球科学系, Robert Thorson 2021 —— 企鹅怎么跑到这儿来了",
+        "url": "https://earthsciences.uconn.edu/2021/07/19/what-are-penguins-doing-here/"
+      },
+      {
+        "label": "美国国家地理 —— 南北极动物常见误解",
+        "url": "https://www.nationalgeographic.com/animals/article/arctic-antarctica-wildlife-myths-explained"
+      },
+      {
+        "label": "维基百科 —— 加拉帕戈斯企鹅",
+        "url": "https://en.wikipedia.org/wiki/Galapagos_penguin"
+      }
+    ],
+    "en": {
+      "belief": "Penguins and polar bears live on the same ice, just as cartoons show",
+      "truth": "In the wild they never meet: polar bears live around the Arctic, while penguins live in the Southern Hemisphere, reaching north only to the equator.",
+      "detail": "Polar bears live on the sea ice of the Arctic, where they mainly hunt seals. There are no penguins in the Arctic.\n\nPenguins belong to the south. Many live along the coasts of Antarctica, and others are found elsewhere in the Southern Hemisphere. The northernmost is the Galápagos penguin, living on islands at the equator; it is the only penguin found north of the line, and still very far from any polar bear.\n\nThe Arctic does have black-and-white diving birds, such as the Atlantic puffin with its bright orange beak.",
+      "origin": "Cartoons, picture books and holiday decorations like to gather all the 'snow animals' in one cheerful scene. National Geographic lists penguins in the Arctic among the most common mistakes.",
+      "instead": "When reading a picture book with a child, spin a globe: polar bears at the top, Antarctic penguins at the bottom. One small question becomes a geography lesson.",
+      "sources": [
+        {
+          "label": "University of Connecticut Earth Sciences, Robert Thorson 2021 — What Are Penguins Doing Here?",
+          "url": "https://earthsciences.uconn.edu/2021/07/19/what-are-penguins-doing-here/"
+        },
+        {
+          "label": "National Geographic — Arctic and Antarctic wildlife myths explained",
+          "url": "https://www.nationalgeographic.com/animals/article/arctic-antarctica-wildlife-myths-explained"
+        },
+        {
+          "label": "Wikipedia — Galapagos penguin",
+          "url": "https://en.wikipedia.org/wiki/Galapagos_penguin"
+        }
+      ]
+    },
+    "scene": "a toy penguin and toy polar bear floating beside opposite globe poles",
+    "verification": "UConn 页（WebFetch+curl）：'They do not coexist with polar bears.' 'The bird is Antarctic, the bear is Arctic. Never the twain shall meet.'，并问 'Why does the bad match between penguins and polar bears infect the popular mindset'，举动画片《马达加斯加》为同类混搭例子。国家地理（WebFetch+curl）：'One of the most common mistakes is that penguins live in the Arctic.' 'despite what you may see in cartoons and other popular media, there are no penguins at the South Pole'；同页写北极熊以海豹为食、北极有大西洋海鹦。维基 Galapagos penguin（WebFetch）：'It is the only penguin found north of the equator.' 注意：「企鹅南极点」不是「南极沿海」，正文只说沿海。"
+  },
+  {
+    "id": "origin-baseball-doubleday",
+    "category": "origin",
+    "belief": "棒球是 1839 年一位叫道布尔戴的年轻人在库珀斯敦发明的",
+    "truth": "这个故事靠的是几十年后一个人的回忆；棒球早在 1839 年之前就有记载。",
+    "detail": "传说里，年轻的阿布纳·道布尔戴 1839 年夏天在纽约州库珀斯敦发明了棒球。可那一年他正在西点军校读书，本人也从没说过自己和棒球有什么关系。\n\n2004 年发现的一份马萨诸塞州皮茨菲尔德的地方法令显示，至少在 1791 年就有叫 baseball 的游戏了：法令禁止人们在镇上的聚会所附近打这种球。\n\n棒球是从更早的球类游戏里一步步长出来的，很难指定某一个发明人。",
+    "origin": "1907 年，体育用品商斯伯丁组织了一个委员会追查棒球起源。委员会主要依据矿业工程师格雷夫斯的说法，认定道布尔戴是发明者；1839 年时格雷夫斯才 5 岁。1930 年代，库珀斯敦建起棒球名人堂，故事传得更广。",
+    "instead": "讲棒球历史时可以说：它没有单一的发明人，是一代代人玩着玩着定型的。库珀斯敦的名人堂依然值得一看。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "HISTORY.com —— 到底是谁发明了棒球",
+        "url": "https://www.history.com/articles/who-invented-baseball"
+      },
+      {
+        "label": "维基百科 —— 道布尔戴神话",
+        "url": "https://en.wikipedia.org/wiki/Doubleday_myth"
+      }
+    ],
+    "en": {
+      "belief": "Baseball was invented in Cooperstown in 1839 by a young man named Abner Doubleday",
+      "truth": "The story rests on one man's recollection decades later; baseball was already on record well before 1839.",
+      "detail": "As the legend goes, young Abner Doubleday invented baseball in Cooperstown, New York, in the summer of 1839. That year he was at West Point, and he never claimed to have anything to do with the game.\n\nA local ordinance from Pittsfield, Massachusetts, found in 2004, shows that a game called baseball existed by at least 1791: it banned playing it near the meeting house.\n\nBaseball grew step by step out of older ball games, so it is hard to name a single inventor.",
+      "origin": "In 1907 a commission set up by sporting goods magnate A.J. Spalding looked into the game's origins. It relied on the account of a mining engineer, Abner Graves, who had been five years old in 1839, and credited Doubleday. When the Baseball Hall of Fame was established in Cooperstown in the 1930s, the story spread further.",
+      "instead": "When telling the history, say that baseball has no single inventor; it took shape as generations played it. The Hall of Fame in Cooperstown is still well worth a visit.",
+      "sources": [
+        {
+          "label": "HISTORY.com — Who Invented Baseball?",
+          "url": "https://www.history.com/articles/who-invented-baseball"
+        },
+        {
+          "label": "Wikipedia — Doubleday myth",
+          "url": "https://en.wikipedia.org/wiki/Doubleday_myth"
+        }
+      ]
+    },
+    "scene": "a plain leather ball and worn wooden bat with one red stitch",
+    "verification": "history.com（WebFetch+curl）：'You may have heard that a young man named Abner Doubleday invented the game known as baseball in Cooperstown, New York, during the summer of 1839.' 'Not only is that story untrue' 'was still at West Point in 1839, and he never claimed to have anything to do with baseball.' '1907 … a special commission created by … A.J. Spalding' 'used flimsy evidence—the claims of one man, mining engineer Abner Graves … which managed to stick' 'they established the National Baseball Hall of Fame and Museum' 'at least the 18th century'。维基 Doubleday myth（WebFetch+curl）：'a document was found that dated a sport called baseball to at least 1791' 'It was an ordinance from Pittsfield, Massachusetts, which banned baseball from being played within 80 yards of a meeting house'；'Graves was five years old in 1839'。"
+  }
+]

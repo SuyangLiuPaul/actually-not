@@ -516,6 +516,54 @@ export const STAGING_REVISIONS: Record<string, { added: string; updated: string 
     "added": "2026-12-30",
     "updated": "2026-12-30"
   },
+  "why-old-window-glass-thicker-bottom": {
+    "added": "2026-12-31",
+    "updated": "2026-12-31"
+  },
+  "why-moon-phases-not-earth-shadow": {
+    "added": "2026-12-31",
+    "updated": "2026-12-31"
+  },
+  "film-penguins-polar-bears-neighbours": {
+    "added": "2026-12-31",
+    "updated": "2026-12-31"
+  },
+  "origin-baseball-doubleday": {
+    "added": "2026-12-31",
+    "updated": "2026-12-31"
+  },
+  "world-plant-tree-best-time": {
+    "added": "2026-12-31",
+    "updated": "2026-12-31"
+  },
+  "world-plato-be-kind-hard-battle": {
+    "added": "2026-12-31",
+    "updated": "2026-12-31"
+  },
+  "why-summer-closer-to-sun": {
+    "added": "2026-12-31",
+    "updated": "2026-12-31"
+  },
+  "why-bats-not-blind": {
+    "added": "2026-12-31",
+    "updated": "2026-12-31"
+  },
+  "word-wangqi-xiangbei": {
+    "added": "2026-12-31",
+    "updated": "2026-12-31"
+  },
+  "running-shoes-foot-type": {
+    "added": "2026-12-31",
+    "updated": "2026-12-31"
+  },
+  "shrimp-vitamin-c-arsenic": {
+    "added": "2026-12-31",
+    "updated": "2026-12-31"
+  },
+  "plant-protein-combine-each-meal": {
+    "added": "2026-12-31",
+    "updated": "2026-12-31"
+  },
   "origin-kongming-lantern": {
     "added": "2026-10-11",
     "updated": "2026-10-11"
