@@ -1,0 +1,314 @@
+[
+  {
+    "id": "word-cengji-heshi",
+    "category": "word",
+    "belief": "「曾几何时」就是「很久很久以前」",
+    "truth": "这个成语的意思是「才过了没多久」，常用来感叹变化来得太快。",
+    "detail": "台湾教育部《重编国语辞典修订本》给的释义是「才多少时间，含有感慨的语气」；《国语辞典简编本》写的是「时间没过多久。有感慨之意」；《成语典》附录里的释义与修订本相同。三处说的都是时间很短。\n\n北宋王安石在《祭盛侍郎文》里写道：「补官扬州，公得谢归。曾几何时，讣者来门。」对方告老还乡没多久，报丧的人就上门了，读起来正是「转眼之间」的感叹。\n\n《新闻与写作》整理的易错成语清单专门列了它：容易被误解为「在很久以前」或「过了很长时间」。",
+    "origin": "「几何」是「多少」，「何时」单看又像在问某个说不清的时候，再加一个「曾」字，望文生义就容易读成「从前某个时候」。",
+    "instead": "用在前后对比、变化很快的地方，比如「曾几何时，这里还是一片空地，如今已经高楼成排」。要说年代久远，换成「很久以前」「当年」「从前」就清楚了。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "教育部《重编国语辞典修订本》——曾几何时",
+        "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=142096"
+      },
+      {
+        "label": "教育部《国语辞典简编本》——曾几何时",
+        "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=38236"
+      },
+      {
+        "label": "教育部《成语典》附录——曾几何时",
+        "url": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=8716"
+      },
+      {
+        "label": "王安石《祭盛侍郎文》——维基文库",
+        "url": "https://zh.wikisource.org/wiki/%E7%A5%AD%E7%9B%9B%E4%BE%8D%E9%83%8E%E6%96%87"
+      },
+      {
+        "label": "《新闻与写作》——出错率最高的150个成语（搜狐转载，2020）",
+        "url": "https://www.sohu.com/a/429511187_375507"
+      }
+    ],
+    "en": {
+      "belief": "The Chinese idiom 曾几何时 (céng jǐ hé shí) means 'once upon a time, long, long ago'",
+      "truth": "It means 'not long after': a sigh at how quickly things have changed.",
+      "detail": "Taiwan's Ministry of Education dictionaries agree. The Revised Mandarin Dictionary defines it as 'only a short while, said with feeling'; the Concise dictionary says 'not much time had passed, with a note of regret'; the appendix entry in the idiom dictionary matches the Revised one.\n\nThe Song-dynasty writer Wang Anshi used it in a memorial essay: the official he mourned retired home, and céng jǐ hé shí, the messenger with news of his death was at the door. The sense is 'all too soon'.\n\nA list of commonly misused idioms from the journal News and Writing singles it out: people tend to read it as 'long ago' or 'after a long time'.",
+      "origin": "Jǐ hé means 'how much', hé shí on its own looks like 'some time or other', and céng suggests 'once'. Reading the characters one by one easily gives 'at some point in the past'.",
+      "instead": "Use it for a quick before-and-after contrast: céng jǐ hé shí this was an empty lot, and now it is lined with towers. For something truly ancient, say 'long ago' (很久以前) or 'back then' (当年).",
+      "sources": [
+        {
+          "label": "Taiwan Ministry of Education, Revised Mandarin Chinese Dictionary: 曾幾何時",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=142096"
+        },
+        {
+          "label": "Taiwan Ministry of Education, Concised Mandarin Chinese Dictionary: 曾幾何時",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=38236"
+        },
+        {
+          "label": "Taiwan Ministry of Education, Dictionary of Chinese Idioms (appendix entry)",
+          "url": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=8716"
+        },
+        {
+          "label": "Wang Anshi, memorial essay for Vice Minister Sheng (Chinese Wikisource)",
+          "url": "https://zh.wikisource.org/wiki/%E7%A5%AD%E7%9B%9B%E4%BE%8D%E9%83%8E%E6%96%87"
+        },
+        {
+          "label": "News and Writing, 150 most often misused idioms (reposted on Sohu, 2020)",
+          "url": "https://www.sohu.com/a/429511187_375507"
+        }
+      ]
+    },
+    "scene": "an hourglass with only a few grains fallen beside a tiny red bud",
+    "verification": "三部教育部辞书 curl 只拿到空壳页，正文来自 WebFetch（模型转述）读 dictView/idiomView，均无「很久以前」义项；与 12-19 轮浏览器读到的释义一致。成語典 idiomView 以往读不到，本次读到，请审稿人用浏览器复核。维基文库原文、搜狐转载《新闻与写作》清单已用 curl 打开核对。uptogo.com.tw 返回 403，未引用。"
+  },
+  {
+    "id": "quote-watson-five-computers",
+    "category": "quote",
+    "belief": "「我想全世界的市场大概只需要五台电脑。」——IBM 总裁托马斯·沃森",
+    "truth": "迄今找不到沃森父子说过这句话的可靠记录。",
+    "detail": "引语考据网站 Quote Investigator 查过后认为，没有实质证据表明老沃森或小沃森用过这句话。凯文·曼尼 2003 年写的老沃森传记也说，找不到他讲过「五台电脑」的证据。\n\nIBM 在官网的常见问题里推测，它可能来自一次误会。1953 年 4 月的股东年会上，小沃森谈到新机型 IBM 701：团队带着设计方案去拜访客户，原本预计拿到 5 台订单，结果带回了 18 台。这里说的是一款机器的一轮拜访，跟全世界的市场无关。\n\n类似的低估倒是另有来源。1944 年一篇介绍哈佛 Mark I 计算机的文章提到，设计者艾肯当初设想这样的大机器大概只会造一台。",
+    "origin": "迄今查不到可靠出处，最早能查到的这句原话，是 1981 年《事实与谬误》一书把它记在沃森名下。后来的书又给它配上了「1943 年」这个年份。更早的 1965 年，德国《明镜》周刊写过一句：沃森估计美国经济最多需要五台。那是记者的转述，没有给出他的原话和场合。",
+    "instead": "想说「连内行也会低估未来」，可以讲艾肯那段有据可查的往事；提到「五台」时，说明「相传是沃森说的，查无实据」。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Quote Investigator（2026-08-29）——全世界只需要五台电脑的考证",
+        "url": "https://quoteinvestigator.com/2026/08/29/market-five/"
+      },
+      {
+        "label": "维基语录——Thomas J. Watson（误归条目）",
+        "url": "https://en.wikiquote.org/wiki/Thomas_J._Watson"
+      },
+      {
+        "label": "IEEE 计算机学会——老沃森小传（称此语多半是伪托）",
+        "url": "https://history.computer.org/pioneers/watson-sr.html"
+      }
+    ],
+    "en": {
+      "belief": "'I think there is a world market for about five computers.' — Thomas Watson, head of IBM",
+      "truth": "No reliable record shows that either Thomas Watson, father or son, ever said it.",
+      "detail": "Quote Investigator concluded that there is no substantive evidence that Watson Sr. or Jr. used the line. Kevin Maney's 2003 biography of Watson Sr. likewise found no evidence he made the remark.\n\nIBM's own FAQ suggested a mix-up. At the April 1953 stockholders' meeting, Watson Jr. spoke about one new machine, the IBM 701: the team took its plan to prospective customers expecting orders for five and came home with orders for 18. That was one sales trip for one model, with nothing to do with a world market.\n\nA similar underestimate does have a source elsewhere. A 1944 article on the Harvard Mark I said its designer, Howard Aiken, had at first supposed that only one such machine would ever be built.",
+      "origin": "No reliable source has turned up. The earliest appearance of this wording found so far is The Book of Facts and Fallacies (1981), which credits Watson. Later books added the year 1943. Earlier, in 1965, the German magazine Der Spiegel wrote that Watson estimated the US economy needed no more than five; that was a journalist's summary, with no quotation or occasion given.",
+      "instead": "To show that even experts underestimate the future, tell the documented Aiken story. If you mention the five computers, add that the line is attributed to Watson without solid evidence.",
+      "sources": [
+        {
+          "label": "Quote Investigator, 29 August 2026: a world market for about five computers",
+          "url": "https://quoteinvestigator.com/2026/08/29/market-five/"
+        },
+        {
+          "label": "Wikiquote: Thomas J. Watson (Misattributed section)",
+          "url": "https://en.wikiquote.org/wiki/Thomas_J._Watson"
+        },
+        {
+          "label": "IEEE Computer Society, biography of Thomas J. Watson Sr. (quote marked probably apocryphal)",
+          "url": "https://history.computer.org/pioneers/watson-sr.html"
+        }
+      ]
+    },
+    "scene": "five tiny blank vintage computer cabinets floating, one with a red knob",
+    "verification": "打开 QI（含 IBM FAQ 引文、1944 Popular Science 引文、结论段）、Wikiquote raw、IEEE CS 页。IBM FAQ 原页未单独打开，经 QI 转引。"
+  },
+  {
+    "id": "why-polaris-not-brightest",
+    "category": "why",
+    "belief": "北极星是夜空里最亮的星",
+    "truth": "夜空里最亮的恒星是天狼星，北极星的亮度大约排在第 50 名上下。",
+    "detail": "北极星的名气来自位置。它几乎正对着地球自转轴指向的那一点，地球怎么转，它都大致停在原地，别的星星则绕着它画圈。所以看到它，就知道哪边是北。\n\n论亮度，它并不突出。天文科普网站 EarthSky 列它为第 47 亮的恒星，也有资料说第 50 名左右。不过它还算好认，在城市里通常也找得到。\n\n「北极星」这个头衔还会换人。地球自转轴像陀螺一样缓慢摆动，大约 2.6 万年转一圈。大约一万四千年前，北天极指向明亮的织女星，再过约一万两千年又会转回它附近。",
+    "origin": "它在导航和故事里出场太多，很多人自然以为，这么重要的星一定也最亮。",
+    "instead": "找北极星别靠亮度。先找北斗七星，把勺口外侧两颗星的连线朝勺口方向延长约五倍，就到了。在南半球，可以改用南十字座找南方。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "NASA 科学网——什么是北极星、怎么找",
+        "url": "https://science.nasa.gov/solar-system/what-is-the-north-star-and-how-do-you-find-it/"
+      },
+      {
+        "label": "EarthSky（2026）——今天的北极星",
+        "url": "https://earthsky.org/brightest-stars/polaris-the-present-day-north-star/"
+      },
+      {
+        "label": "基督教科学箴言报（2013）——十个常见科学误解",
+        "url": "https://m.csmonitor.com/Science/2013/1031/10-common-scientific-misconceptions/The-North-Star-Polaris-is-the-brightest-in-the-sky"
+      }
+    ],
+    "en": {
+      "belief": "The North Star is the brightest star in the night sky",
+      "truth": "The brightest star at night is Sirius; Polaris ranks somewhere around 50th.",
+      "detail": "Polaris is famous for where it sits. It lies almost exactly where Earth's spin axis points, so it stays put while the other stars circle around it. Spot it and you know which way is north.\n\nIn brightness it is modest. EarthSky lists it as the 47th brightest star, and another reference puts it at about 50th. It is still usually easy to find, even from a city.\n\nThe title of pole star also changes hands. Earth's axis wobbles like a spinning top, once in about 26,000 years. Around 14,000 years ago the celestial pole pointed toward bright Vega, and it will again in about 12,000 years.",
+      "origin": "It turns up so often in navigation and storytelling that people naturally assume a star that important must also be the brightest.",
+      "instead": "Don't hunt for it by brightness. Find the Big Dipper, then follow the line through the two stars at the end of its bowl about five times their spacing. In the Southern Hemisphere, use the Southern Cross to find south instead.",
+      "sources": [
+        {
+          "label": "NASA Science: What is the North Star and how do you find it?",
+          "url": "https://science.nasa.gov/solar-system/what-is-the-north-star-and-how-do-you-find-it/"
+        },
+        {
+          "label": "EarthSky (2026): Polaris is the present-day North Star",
+          "url": "https://earthsky.org/brightest-stars/polaris-the-present-day-north-star/"
+        },
+        {
+          "label": "The Christian Science Monitor (2013): 10 common scientific misconceptions",
+          "url": "https://m.csmonitor.com/Science/2013/1031/10-common-scientific-misconceptions/The-North-Star-Polaris-is-the-brightest-in-the-sky"
+        }
+      ]
+    },
+    "scene": "a plain blank-faced brass compass with a red needle, dim star",
+    "verification": "三页均 curl 打开。NASA：The North Star isn't the brightest star in the sky；26,000 年、14,000 年 Vega。EarthSky：not the brightest, despite the common belief, 47th。CSM：about the 50th brightest，Sirius takes the cake。"
+  },
+  {
+    "id": "why-moon-far-side-not-dark",
+    "category": "why",
+    "belief": "月球背面永远是黑的，晒不到太阳",
+    "truth": "月球背面一样有白天黑夜，晒到的太阳跟正面差不多。",
+    "detail": "月球自转一圈的时间，和它绕地球一圈的时间一样长，所以总是同一面朝着我们。我们看不到另一面，这叫「背面」。\n\n对太阳来说就是另一回事了。月球边转边绕，各个方向轮流朝向太阳。地球上看到新月的时候，正是背面朝着太阳、最亮堂的时候。\n\nNASA 的儿童科普页写得很直白：背面晒到的阳光和正面一样多。任何时刻真正黑着的，是背对太阳的那半边，而这半边一直在换。夜里的正面多一样东西：地球反射过来的光。",
+    "origin": "英语里常把背面叫作 dark side。这里的 dark 可以指遥远、未知，很容易被听成「没有光」。NASA 一篇 2011 年的博客提到，从平克·弗洛伊德的唱片到《变形金刚》电影，流行文化一直在想象那个「永远黑暗」的一面。",
+    "instead": "叫它「月球背面」就很准确。下次看到细细的月牙，可以告诉孩子：这时候背面大部分正亮着。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "NASA StarChild——月球的「暗面」",
+        "url": "https://starchild.gsfc.nasa.gov/docs/StarChild/solar_system_level2/dark_side.html"
+      },
+      {
+        "label": "BBC 《Sky at Night》杂志——月球没有永远黑暗的一面",
+        "url": "https://www.skyatnightmagazine.com/space-science/dark-side-of-the-moon"
+      },
+      {
+        "label": "PBS NewsHour（2015）——为什么我们看不到月球背面",
+        "url": "https://pbs.org/newshour/science/never-see-far-side-moon"
+      },
+      {
+        "label": "NASA 博客（2011）——前往「暗面」",
+        "url": "https://www.nasa.gov/blogs/watch-the-skies/2011/07/28/traveling-to-the-dark-side/"
+      }
+    ],
+    "en": {
+      "belief": "The far side of the Moon is in permanent darkness",
+      "truth": "The far side has day and night too, and gets about as much sunlight as the near side.",
+      "detail": "The Moon takes as long to spin once as to orbit Earth once, so the same face is always turned toward us. The face we can't see is the far side.\n\nThe Sun is another matter. As the Moon turns and circles, every part of it takes its turn facing the Sun. When we see a new moon, the far side is the one facing the Sun, at its brightest.\n\nNASA's StarChild page puts it plainly: the side we don't see gets just as much sunlight. The truly dark half at any moment is the one facing away from the Sun, and it keeps changing. The near side does have one extra at night: light reflected from Earth.",
+      "origin": "English often calls it the 'dark side'. Dark can mean remote and unknown, but it is easily heard as 'without light'. A 2011 NASA blog noted that, from Pink Floyd to a Transformers film, popular culture has imagined what lies on the side 'in perpetual darkness'.",
+      "instead": "'Far side' says it exactly. Next time you see a thin crescent, you can tell a child that most of the far side is in daylight right now.",
+      "sources": [
+        {
+          "label": "NASA StarChild: The Dark Side of the Moon",
+          "url": "https://starchild.gsfc.nasa.gov/docs/StarChild/solar_system_level2/dark_side.html"
+        },
+        {
+          "label": "BBC Sky at Night Magazine: There is no dark side of the Moon",
+          "url": "https://www.skyatnightmagazine.com/space-science/dark-side-of-the-moon"
+        },
+        {
+          "label": "PBS NewsHour (2015): Why we never see the far side of the Moon",
+          "url": "https://pbs.org/newshour/science/never-see-far-side-moon"
+        },
+        {
+          "label": "NASA Watch the Skies blog (2011): Traveling to the Dark Side",
+          "url": "https://www.nasa.gov/blogs/watch-the-skies/2011/07/28/traveling-to-the-dark-side/"
+        }
+      ]
+    },
+    "scene": "a grey moon sphere half lit, with a tiny red probe behind",
+    "verification": "StarChild: 'gets just as much sunlight'; Sky at Night: 'There is no dark side of the Moon'、Merriam-Webster 'remoteness' 义；PBS: 'the dark side isn\\'t really any darker'。timeanddate: 'When it is New Moon here, it’s Full Moon'；NASA 博客 2011: 'From Pink Floyd to the recent Transformers movie ... perpetual darkness'。五页均 curl 打开。与站内 why-moon-phases-not-earth-shadow 相邻但说法不同。"
+  },
+  {
+    "id": "why-sink-drain-hemisphere",
+    "category": "why",
+    "belief": "南半球水槽里的水，漩涡方向和北半球正好相反",
+    "truth": "家里水槽的旋转方向主要看盆的形状和水里原有的流动，地球自转的作用小到看不出来。",
+    "detail": "这个说法有真实的根据。地球自转带来的科里奥利效应，让北半球的台风逆时针转，南半球顺时针转。\n\n台风是尺度大、持续很久的旋涡。水槽里的水几秒就能转一圈，转速大约是地球自转的一万倍，地球那点旋转完全被盖过去了。水龙头怎么冲的、盆是不是对称、刚才有没有搅动，影响都大得多。马桶的转向由出水口喷水的方向决定。\n\n在极讲究的条件下，这个效应确实测得出来：用对称的大水盆，让水静置很久、隔绝气流和震动，南北半球的实验都观察到了相反的转向。1965 年《自然》杂志就发表过一项这样的研究。",
+    "origin": "台风的转向是课本知识，把同一个道理直接套到水槽和马桶上，听起来很顺。",
+    "instead": "想验证，就在同一个水槽里换几种注水方式，多放几次水，常常两个方向都能看到。这是个很适合和孩子一起做的小实验。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "物理学常见问题（Physics FAQ）——浴缸的水往哪边转",
+        "url": "https://math.ucr.edu/home/baez/physics/General/bathtub.html"
+      },
+      {
+        "label": "《科学美国人》（2001）——两个半球的下水方向不同吗",
+        "url": "https://www.scientificamerican.com/article/can-somebody-finally-sett/"
+      },
+      {
+        "label": "宾州州立大学 Alistair Fraser——关于科里奥利的错误说法",
+        "url": "https://personal.ems.psu.edu/~fraser/Bad/BadCoriolis.html"
+      }
+    ],
+    "en": {
+      "belief": "Water drains in opposite directions in Northern and Southern Hemisphere sinks",
+      "truth": "In a household sink, the swirl depends on the basin's shape and leftover motion in the water; Earth's rotation is far too weak to show.",
+      "detail": "There is real science behind the idea. The Coriolis effect from Earth's rotation makes cyclones spin anticlockwise in the north and clockwise in the south.\n\nBut cyclones are large, long-lasting vortices. Water in a sink may go round once in a few seconds, about ten thousand times faster than Earth turns, which swamps the planet's tiny effect. How the tap filled it, whether the basin is symmetrical and whether anyone stirred the water matter far more. A toilet's spin is set by the way its jets squirt water into the bowl.\n\nUnder very carefully controlled conditions the effect can be detected: with a symmetrical tank, water left to settle for a long time and no draughts or vibration, experiments in both hemispheres found opposite rotation. One such study appeared in Nature in 1965.",
+      "origin": "Cyclone rotation is textbook science, and carrying the same rule over to sinks and toilets sounds natural.",
+      "instead": "To test it, fill the same sink in different ways and drain it several times. You will often see it go both ways. It makes a nice experiment to do with children.",
+      "sources": [
+        {
+          "label": "Physics FAQ: Which way will my bathtub drain?",
+          "url": "https://math.ucr.edu/home/baez/physics/General/bathtub.html"
+        },
+        {
+          "label": "Scientific American (2001): Does water flowing down a drain spin differently depending on the hemisphere?",
+          "url": "https://www.scientificamerican.com/article/can-somebody-finally-sett/"
+        },
+        {
+          "label": "Alistair Fraser, Penn State: Bad Coriolis",
+          "url": "https://personal.ems.psu.edu/~fraser/Bad/BadCoriolis.html"
+        }
+      ]
+    },
+    "scene": "a floating white sink basin with a small water swirl and red stopper",
+    "verification": "三页均 curl 打开。Baez: 'far too small to be relevant'、'verify that under very carefully controlled conditions'、引 Trefethen, Nature 1965；SciAm Ehrlich: 残余水流与盆形主导；Fraser: 马桶由喷水方式决定。"
+  },
+  {
+    "id": "origin-einstein-failed-math",
+    "category": "origin",
+    "belief": "爱因斯坦小时候数学不及格",
+    "truth": "他从小数学就很出色；真实发生过的是 16 岁那年没考上苏黎世联邦理工学院。",
+    "detail": "1935 年，有人把一则「当今最伟大的数学家曾经数学不及格」的漫画专栏剪报拿给爱因斯坦看。他笑着说自己数学从来没有不及格过，不到 15 岁就掌握了微积分。《时代》周刊还提到，他小学时数学名列前茅。\n\n传说里也有一点真事。1895 年，16 岁的他提前报考苏黎世联邦理工学院，没有被录取。澳大利亚 SBS 的报道说，他数学考得不错，考试用的法语却还没学多少；具体哪几科没过，各家说法不一。\n\n之后他去阿劳的州立中学读完课程，1896 年进了那所学院。",
+    "origin": "「天才也考不及格」很能安慰人。1935 年，它已经登上了「雷普利信不信由你」专栏。",
+    "instead": "想鼓励孩子，可以讲这个真实版本：他确实有一次入学考试没过，读完中学后照样进了那所学院。偏科和落榜都不是终点。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "《时代》周刊——爱因斯坦数学不及格吗",
+        "url": "https://content.time.com/time/specials/packages/article/0,28804,1936731_1936743_1936758,00.html"
+      },
+      {
+        "label": "美国物理联合会历史中心——爱因斯坦的成长岁月",
+        "url": "https://history.aip.org/exhibits/einstein/early2.htm"
+      },
+      {
+        "label": "澳大利亚 SBS（2016，转自《华盛顿邮报》）——爱因斯坦是差生吗",
+        "url": "https://www.sbs.com.au/news/article/was-albert-einstein-really-a-bad-student-who-failed-math/152sh8433"
+      }
+    ],
+    "en": {
+      "belief": "Einstein failed maths as a boy",
+      "truth": "He was strong at maths from the start; what did happen is that at 16 he was not admitted to the Zurich Polytechnic.",
+      "detail": "In 1935 someone showed Einstein a Ripley's Believe It or Not clipping headed 'Greatest living mathematician failed in mathematics'. He laughed and said he had never failed in mathematics, and had mastered calculus before he was fifteen. TIME also notes he was top of his class in primary school.\n\nThere is a grain of truth. In 1895, aged 16, he sat the entrance exam for the Zurich Polytechnic early and was not admitted. According to Australia's SBS, he did fine in maths but had not had much French, the language of the exam; accounts differ on exactly which subjects he failed.\n\nHe then finished school at the cantonal school in Aarau and entered the Polytechnic in 1896.",
+      "origin": "'Even geniuses fail' is a comforting story. By 1935 it was already in Ripley's column.",
+      "instead": "To encourage a child, tell the true version: he did miss out on one entrance exam, finished school and got in. An uneven report or a failed attempt is not the end.",
+      "sources": [
+        {
+          "label": "TIME: Did Einstein flunk math?",
+          "url": "https://content.time.com/time/specials/packages/article/0,28804,1936731_1936743_1936758,00.html"
+        },
+        {
+          "label": "American Institute of Physics, Einstein exhibit: Formative Years II",
+          "url": "https://history.aip.org/exhibits/einstein/early2.htm"
+        },
+        {
+          "label": "SBS News (2016, from The Washington Post): Was Albert Einstein really a bad student who failed math?",
+          "url": "https://www.sbs.com.au/news/article/was-albert-einstein-really-a-bad-student-who-failed-math/152sh8433"
+        }
+      ]
+    },
+    "scene": "a wooden abacus beside a blank sealed envelope and a red pencil",
+    "verification": "三页均 curl 打开。TIME: 'I never failed in mathematics'；AIP: 1895 入学考试未过、赴 Aarau；SBS: 'did fine in math but he did flunk the entrance exam'、法语不多（具体科目各来源不一，未写）、1896 入学。Einstein Papers 页面只拿到空壳，未引用。"
+  }
+]

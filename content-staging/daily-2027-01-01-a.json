@@ -1,0 +1,250 @@
+[
+  {
+    "id": "film-dilophosaurus-frill-venom",
+    "category": "film",
+    "belief": "《侏罗纪公园》里的双脊龙会张开颈伞、喷毒液，真实的它就是这样",
+    "truth": "颈伞和毒液在化石里都找不到任何依据，成年双脊龙也比电影里那只大得多。",
+    "detail": "1993 年的电影里，这只恐龙个头不如人高，突然张开一圈颈伞，嘶叫着喷出毒液。古生物学家指出，这两样本领都没有化石证据。连「恐龙能分泌毒液」这件事，目前也没有任何一种恐龙能拿出证据。\n\n2020 年发表的一项详细研究显示，成年双脊龙身长约 6 米，颌部强壮有力，是侏罗纪早期北美最大的陆地动物之一，完全可以正面捕食大型猎物。\n\n电影也有对的地方：它头顶那一对冠，化石里确实有。",
+    "origin": "早期研究认为双脊龙下颌较弱，这可能影响了小说作者迈克尔·克莱顿，让他在 1990 年的原著里写它会喷毒。电影又添上了颈伞，样子很像是从现代的伞蜥身上借来的。画面太深刻，很多人就记成了真的。",
+    "instead": "看电影时尽管享受那一幕，记住它是艺术加工就好。想认识真正的双脊龙，可以看看博物馆按化石做的复原：高大的猎手，头上两片冠。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "英国自然历史博物馆 —— 恐龙电影里的常见误解",
+        "url": "https://www.nhm.ac.uk/discover/debunking-dinosaur-myths-and-movie-misconceptions.html"
+      },
+      {
+        "label": "美国《国家地理》2020 —— 《侏罗纪公园》几乎把双脊龙全弄错了",
+        "url": "https://www.nationalgeographic.com/science/article/jurassic-park-got-almost-everything-wrong-about-iconic-dinosaur-dilophosaurus"
+      }
+    ],
+    "en": {
+      "belief": "Dilophosaurus flared a neck frill and spat venom, just like in Jurassic Park",
+      "truth": "Neither the frill nor the venom has any support in the fossils, and an adult was far bigger than the film's animal.",
+      "detail": "In the 1993 film the dinosaur stands no taller than a person, then suddenly spreads a frill, hisses and spits venom. Palaeontologists say there is no fossil evidence for either trick. In fact there is no evidence that any dinosaur could produce venom.\n\nA detailed study published in 2020 showed that an adult Dilophosaurus was about 6 metres long, had strong jaws, and was one of the largest land animals in Early Jurassic North America, well able to tackle big prey head on.\n\nThe film did get one thing right: the pair of crests on its head really are in the fossils.",
+      "origin": "Early research suggested the animal had weak jaws, which may have influenced novelist Michael Crichton to make it a venom spitter in his 1990 book. The film added the frill, which appears to be borrowed from today's frill-necked lizard. The scene was so vivid that many people filed it as fact.",
+      "instead": "Enjoy the scene and remember it is movie invention. To meet the real animal, look at a museum reconstruction based on the fossils: a large hunter with two crests.",
+      "sources": [
+        {
+          "label": "Natural History Museum (London) — Debunking dinosaur myths and movie misconceptions",
+          "url": "https://www.nhm.ac.uk/discover/debunking-dinosaur-myths-and-movie-misconceptions.html"
+        },
+        {
+          "label": "National Geographic, 2020 — Jurassic Park got almost everything wrong about this iconic dinosaur",
+          "url": "https://www.nationalgeographic.com/science/article/jurassic-park-got-almost-everything-wrong-about-iconic-dinosaur-dilophosaurus"
+        }
+      ]
+    },
+    "scene": "a double-crested dinosaur skull fossil beside a small folded red paper fan",
+    "verification": "打开 NHM https://www.nhm.ac.uk/discover/debunking-dinosaur-myths-and-movie-misconceptions.html （有人信：'a large, venom-spitting, frill-necked lizard may come to mind'；纠正：'we don't have any evidence for that either.'；长度 'around six metres'；另有 'the dinosaur in the film was a juvenile' 一说）与 NatGeo https://www.nationalgeographic.com/science/article/jurassic-park-got-almost-everything-wrong-about-iconic-dinosaur-dilophosaurus （'Neither the venom nor the neck frill that was added in the movie have any basis in fossil evidence.'）。"
+  },
+  {
+    "id": "origin-diamond-from-coal",
+    "category": "origin",
+    "belief": "钻石是煤在地下高压下变成的",
+    "truth": "天然钻石大多长在地下 150 公里以下的地幔里，几乎和煤扯不上关系。",
+    "detail": "煤和钻石都含碳，这是两者仅有的亲缘。煤由植物残骸在地表附近堆积而成，很少被埋到 3 公里以下；钻石需要的高温高压，主要出现在大约 150 公里或更深的地幔里。\n\n年龄也对不上：测过年龄的钻石，大多数比地球上最早的陆地植物还老，那时还没有造煤的原料。钻石一般认为是在含碳流体和岩石的反应中慢慢长出来的，再被罕见的深源火山喷发带到地表。\n\n也有别的来路，比如陨石撞击能瞬间造出细小的钻石，这种情况下撞击点的煤理论上可以当碳源，但它在钻石里只占极小一部分。",
+    "origin": "两样东西都是碳，「压力够大，煤就变钻石」听起来顺理成章。地质学者指出，这个说法至今还出现在不少科学课堂上；《科学美国人》的一篇文章干脆把这种想象叫作「超人式」的造钻石法。",
+    "instead": "可以把钻石想成来自地球深处的来信：很多颗已经几亿到几十亿岁，带着我们到不了的地方的信息。想鼓励人时说「压力造就钻石」当然可以，当比喻用就很好。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Hobart M. King 博士, Geology.com —— 钻石是怎么形成的",
+        "url": "https://geology.com/articles/diamonds-from-coal/"
+      },
+      {
+        "label": "《科学美国人》客座博客 —— 钻石地质学面面观",
+        "url": "https://www.scientificamerican.com/blog/guest-blog/some-facets-of-the-geology-of-diamonds/"
+      }
+    ],
+    "en": {
+      "belief": "Diamonds are coal that has been squeezed under great pressure underground",
+      "truth": "Most natural diamonds grow in the mantle, some 150 km or more down, and coal has almost nothing to do with them.",
+      "detail": "Coal and diamond both contain carbon, and the family tie ends about there. Coal forms from plant debris laid down at the surface and is rarely buried deeper than about 3 km. The heat and pressure diamonds need are found mainly in the mantle, around 150 km down or deeper.\n\nThe ages do not fit either: most diamonds that have been dated are older than the first land plants, so the raw material for coal did not exist yet. Diamonds are thought to grow gradually as carbon-bearing fluids react with rock, and rare deep-source eruptions later carry them up.\n\nThere are other routes. An asteroid impact can make tiny diamonds in an instant, and coal at the impact site could in theory supply the carbon, but that is a very minor source.",
+      "origin": "Both are carbon, so 'enough pressure turns coal into diamond' sounds sensible. Geologists note that the idea is still taught in many science classrooms, and a Scientific American article calls this picture of diamond-making 'Superman-style'.",
+      "instead": "Think of a diamond as a letter from deep inside the Earth: many are hundreds of millions to billions of years old and carry clues from places we cannot reach. 'Pressure makes diamonds' still works nicely as a figure of speech.",
+      "sources": [
+        {
+          "label": "Hobart M. King, PhD, Geology.com — How do diamonds form? They don't form from coal",
+          "url": "https://geology.com/articles/diamonds-from-coal/"
+        },
+        {
+          "label": "Scientific American guest blog — Some facets of the geology of diamonds",
+          "url": "https://www.scientificamerican.com/blog/guest-blog/some-facets-of-the-geology-of-diamonds/"
+        }
+      ]
+    },
+    "scene": "a black coal lump and a clear cut diamond floating apart, tiny red spark",
+    "verification": "打开 https://geology.com/articles/diamonds-from-coal/ （有人信：'Many people believe that diamonds are formed from the metamorphism of coal.'；纠正：'Coal has rarely - if ever - played a role in the formation of diamonds'）与 https://www.scientificamerican.com/blog/guest-blog/some-facets-of-the-geology-of-diamonds/ （'Natural diamonds don’t form, Superman-style, by the application of pressure directly to other solid forms of carbon (such as coal).'）。"
+  },
+  {
+    "id": "origin-magellan-first-circumnavigation",
+    "category": "origin",
+    "belief": "麦哲伦是第一个环球航行一圈的人",
+    "truth": "麦哲伦 1521 年在菲律宾身亡，航程只走到一半；带船回到西班牙、走完全程的是埃尔卡诺。",
+    "detail": "1519 年，麦哲伦率五艘船从西班牙出发，向西穿过后来以他命名的海峡，横渡太平洋。1521 年 4 月，他死在菲律宾。\n\n剩下的人继续走。巴斯克航海家埃尔卡诺指挥「维多利亚号」横渡印度洋、绕过好望角，1522 年 9 月回到西班牙，完成了有记录的第一次环球航行。出发时两百多人，这艘船带回来的只有很少一部分。西班牙也把这次远航称作「麦哲伦—埃尔卡诺远征」。\n\n谁是第一个绕地球一圈的「人」，还有另一个说法：被麦哲伦从马六甲掳走为奴的马来人恩里克，一路担任翻译，麦哲伦死时他离家乡只剩几百英里。如果他后来回到了家，这个头衔也许该归他，可惜没有人知道他的下落。",
+    "origin": "这支船队由麦哲伦组织和率领，海峡也以他命名，「麦哲伦环球航行」这个叫法，也许让人以为他本人绕了一圈。埃尔卡诺在西班牙以外名气小得多，一种解释是随船记录者皮加费塔的记述里没有提到他；也有人认为原稿提过，法文译本删掉了。",
+    "instead": "说「麦哲伦船队完成了首次环球航行」就很准确。讲给孩子听时可以加上接棒的故事：开路的人没走到终点，同伴把航程走完了。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "HISTORY —— 麦哲伦是第一个环球航行的人吗",
+        "url": "https://www.history.com/articles/was-magellan-the-first-person-to-circumnavigate-the-globe"
+      },
+      {
+        "label": "《国家地理·历史》2022 —— 最先环球归来的是这个人",
+        "url": "https://www.nationalgeographic.com/history/history-magazine/article/this-man-was-actually-first-to-sail-around-the-world"
+      },
+      {
+        "label": "俄亥俄州立大学 Origins —— 麦哲伦船队的环球航行",
+        "url": "https://origins.osu.edu/index.php/milestones/magellan-circumnavigation-earth"
+      }
+    ],
+    "en": {
+      "belief": "Magellan was the first person to sail all the way around the world",
+      "truth": "Magellan died in the Philippines in 1521, about halfway round; Elcano brought the ship home and completed the circle.",
+      "detail": "In 1519 Magellan left Spain with five ships, sailed west through the strait now named after him and crossed the Pacific. In April 1521 he died in the Philippines.\n\nThe others carried on. The Basque navigator Juan Sebastián Elcano took the Victoria across the Indian Ocean and round the Cape of Good Hope, reaching Spain in September 1522 and completing the first recorded circumnavigation. More than two hundred people had set out; only a small fraction came home on that ship. In Spain it is known as the Magellan-Elcano expedition.\n\nAs for the first individual to go all the way round, there is another candidate: Enrique, a Malay man Magellan had seized in Malacca and enslaved, who served as interpreter. When Magellan died, Enrique was only a few hundred miles short of home. If he ever got back, the title may be his, but nobody knows what became of him.",
+      "origin": "Magellan organised and led the fleet and the strait carries his name, so the phrase 'Magellan's voyage round the world' may well suggest he made the whole trip. Elcano is far less known outside Spain; one explanation is that the chronicle by crew member Pigafetta does not mention him, while another holds that the original did and a French translation cut it.",
+      "instead": "Saying 'Magellan's expedition made the first circumnavigation' is accurate. For children, tell it as a relay: the one who opened the way did not reach the finish, and a shipmate carried it home.",
+      "sources": [
+        {
+          "label": "HISTORY — Was Magellan the first person to circumnavigate the globe?",
+          "url": "https://www.history.com/articles/was-magellan-the-first-person-to-circumnavigate-the-globe"
+        },
+        {
+          "label": "National Geographic History Magazine, 2022 — Magellan got the credit, but this man was first to sail around the world",
+          "url": "https://www.nationalgeographic.com/history/history-magazine/article/this-man-was-actually-first-to-sail-around-the-world"
+        },
+        {
+          "label": "Ohio State University, Origins — Magellan's circumnavigation of the Earth",
+          "url": "https://origins.osu.edu/index.php/milestones/magellan-circumnavigation-earth"
+        }
+      ]
+    },
+    "scene": "old wooden sailing ship with blank sails beside a plain unmarked globe",
+    "verification": "打开 HISTORY https://www.history.com/articles/was-magellan-the-first-person-to-circumnavigate-the-globe （有人信：'often credited as being the first person to have circumnavigated the globe'；纠正：'Magellan’s death meant that he personally failed to circle the world'）、NatGeo https://www.nationalgeographic.com/history/history-magazine/article/this-man-was-actually-first-to-sail-around-the-world （'His feat is often popularly attributed to Magellan'）、OSU https://origins.osu.edu/index.php/milestones/magellan-circumnavigation-earth （'In Spain, the circumnavigation is known as the Magellan-Elcano expedition.'）。"
+  },
+  {
+    "id": "why-statue-of-liberty-green",
+    "category": "why",
+    "belief": "自由女神像一直就是那种青绿色",
+    "truth": "1886 年揭幕时它是铜的本色，像一枚铜币；青绿色是几十年里铜自己长出来的。",
+    "detail": "自由女神像的外皮是铜板，厚度约 2.5 毫米。刚立起来时，它是红褐金色，接近美国的一美分铜币。\n\n铜长年接触空气、海风和雨水，表面先变成暗褐色，大约 1903 年起开始泛绿，前后用了二三十年，到 1920 年前后整座像都成了青绿色。这层铜绿盖在外面，反过来保护里面的金属。\n\n1906 年曾有人提议把它刷回铜色，国会连经费都拨了，后来因为反对声太大作罢。",
+    "origin": "今天在世的人见到的自由女神像全是绿的，照片、纪念品、卡通画也都是绿的，很容易以为设计时就选了这个颜色。",
+    "instead": "看到老铜屋顶、铜像上的青绿色，可以认出这是时间留下的保护层。去纽约时不妨想象一下：1886 年刚揭幕那几年，坐船进港的人看到的是一尊铜色的女神像。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国国家公园管理局 —— 自由女神像常见问题",
+        "url": "https://www.nps.gov/stli/faqs.htm"
+      },
+      {
+        "label": "HISTORY 2025 —— 自由女神像并非一直是绿色",
+        "url": "https://www.history.com/articles/statue-of-liberty-green-color-change"
+      }
+    ],
+    "en": {
+      "belief": "The Statue of Liberty has always been that blue-green colour",
+      "truth": "At its 1886 unveiling it was copper-coloured, like a penny; the green grew on the metal over the following decades.",
+      "detail": "The statue's skin is copper sheet about 2.5 mm thick. When it first stood, it was a reddish-gold-brown, close to an American penny.\n\nYears of air, salt water and rain first dulled the copper to a darker brown. Around 1903 people began to notice green, and the change took some two to three decades; by about 1920 the whole statue was green. This patina sits on the surface and helps protect the metal underneath.\n\nIn 1906 there were calls to paint it back to a copper colour, and Congress even set aside money, but protests ended the plan.",
+      "origin": "Everyone alive today has only seen a green statue, and so are the photos, souvenirs and cartoons, so it is easy to assume the colour was chosen by design.",
+      "instead": "When you see green on an old copper roof or statue, read it as a protective coat left by time. And picture the first few years after 1886, when people sailing into the harbour saw a copper-coloured Liberty.",
+      "sources": [
+        {
+          "label": "U.S. National Park Service — Statue of Liberty FAQ",
+          "url": "https://www.nps.gov/stli/faqs.htm"
+        },
+        {
+          "label": "HISTORY, 2025 — The Statue of Liberty wasn't always green",
+          "url": "https://www.history.com/articles/statue-of-liberty-green-color-change"
+        }
+      ]
+    },
+    "scene": "a plain shiny copper disc beside a blue-green torch with red flame",
+    "verification": "打开 https://www.nps.gov/stli/faqs.htm （'Upon completion in 1886, the Statue of Liberty was more of a traditional brown color like an American penny.'）与 https://www.history.com/articles/statue-of-liberty-green-color-change （'it wasn’t the familiar green color we’d recognize today.'）。「一直是绿色」这一认知没有专门页面，靠 HISTORY 的纠错文章间接支持。"
+  },
+  {
+    "id": "why-mirror-reverses-front-to-back",
+    "category": "why",
+    "belief": "镜子会把人左右颠倒，上下却不颠倒",
+    "truth": "平面镜对调的是前后（朝镜子和背镜子的方向）；左右颠倒的感觉来自我们脑子里的「转身」。",
+    "detail": "对着镜子站好，手往右挥，镜里的手也往你的右边挥；手往上举，镜里也往上举。只有朝镜子伸手时，影像反着朝你伸过来。所以被翻转的方向是前后。\n\n那为什么觉得左右反了？因为人的身体左右大致对称，我们很自然地把镜中人想象成一个转过身来面对自己的人。跟真人面对面时，对方的右手在你的左边，拿这个标准去看镜中人，就觉得「左右换了」。\n\n写着字的纸在镜里反着，也是同一个道理：你得先把纸转过去朝向镜子，翻转在转纸的时候就发生了。写在透明胶片上的字，不转胶片直接照，镜里看到的和你眼前看到的一致。",
+    "origin": "「镜像左右相反」是日常口头禅，连有些课本也这么写。普渡大学的演示说明特意指出，这是一个很常见的误解。另有物理问答页提醒，「左右反了」成不成立，要看怎么定义左右。",
+    "instead": "拿一张透明薄膜写几个字，对着镜子试一次：先不翻面看，再翻过来看。一分钟就能亲手分清「镜子做了什么」和「自己做了什么」。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "普渡大学物理系演示实验 7A-03 —— 左右颠倒",
+        "url": "https://www.physics.purdue.edu/demos/display_page.php?item=7A-03"
+      },
+      {
+        "label": "Physics FAQ（加州大学河滨分校转载）—— 镜子颠倒左右吗",
+        "url": "https://math.ucr.edu/home/baez/physics/General/Mirrors/mirrors.html"
+      }
+    ],
+    "en": {
+      "belief": "A mirror swaps your left and right but leaves up and down alone",
+      "truth": "A flat mirror flips front to back, along the line into the glass; the left-right feeling comes from mentally turning yourself round.",
+      "detail": "Stand facing a mirror. Wave to your right and the reflection's hand moves to your right too. Raise it and the reflection raises it. Only when you reach towards the mirror does the image move the opposite way, towards you. The direction being flipped is front to back.\n\nSo why does it feel like left and right? Our bodies are roughly symmetrical, so we picture the reflection as a person who has turned round to face us. A real person facing you has their right hand on your left, and judging the reflection by that standard makes the sides seem swapped.\n\nBackwards writing works the same way: you turn the page round to face the mirror, and the flip happens when you turn it. Write on clear film and hold it up without turning it, and the mirror shows the words just as you see them.",
+      "origin": "'Mirrors reverse left and right' is an everyday phrase and even appears in some textbooks. Purdue's demonstration notes point it out as a common misconception. A physics FAQ adds that whether left and right are swapped depends on how you define them.",
+      "instead": "Write a few letters on a clear sheet and try it: look without turning the sheet, then turn it over. In a minute you can tell apart what the mirror did and what you did.",
+      "sources": [
+        {
+          "label": "Purdue University Physics Demos, 7A-03 — Left-to-right reversal",
+          "url": "https://www.physics.purdue.edu/demos/display_page.php?item=7A-03"
+        },
+        {
+          "label": "Physics FAQ (hosted at UC Riverside) — Do mirrors reverse left and right?",
+          "url": "https://math.ucr.edu/home/baez/physics/General/Mirrors/mirrors.html"
+        }
+      ]
+    },
+    "scene": "a round hand mirror facing a single red mitten floating in cream space",
+    "verification": "打开 https://www.physics.purdue.edu/demos/display_page.php?item=7A-03 （有人信：'It is commonly misstated, even in some texts, that a plane mirror reverses an image right-to-left.'；纠正：'a mirror reverses an image front-to-back , not left-to-right.'）与 https://math.ucr.edu/home/baez/physics/General/Mirrors/mirrors.html （'mirrors only reverse in-out, so a sense of left-right reversal depends on how we define left-right'）。"
+  },
+  {
+    "id": "why-flamingo-pink-from-food",
+    "category": "why",
+    "belief": "火烈鸟天生就是粉红色的",
+    "truth": "小火烈鸟刚出壳时一身灰白绒毛，粉红色是靠吃进去的色素一点点染出来的。",
+    "detail": "火烈鸟的雏鸟长着白灰色的绒毛，喙是直的。要过好几年、换好几次羽毛，才会长成我们熟悉的粉红色和弯钩嘴。\n\n颜色来自食物。它们吃的藻类和小型甲壳动物里含有类胡萝卜素，和胡萝卜里的色素是一类，身体吸收后沉积到羽毛和皮肤上。动物园要在饲料里配上这类色素，才能让它们保持红润。\n\n育雏的时候，父母用嗉囊分泌的「乳」喂孩子，自己的颜色会明显变淡，有时接近白色，等孩子能自己吃东西了再慢慢补回来。",
+    "origin": "人们熟悉的火烈鸟形象是粉红色的成年鸟，很容易以为它生来如此。",
+    "instead": "下次去动物园找找灰扑扑的小家伙，它们就是还没「上色」的火烈鸟。也可以留意哪只大鸟颜色偏淡，它可能正忙着带娃。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "史密森尼国家动物园 —— 美洲红鹳资料页",
+        "url": "https://www.nationalzoo.si.edu/animals/american-flamingo"
+      },
+      {
+        "label": "圣地亚哥动物园野生动物联盟 —— 火烈鸟",
+        "url": "https://animals.sandiegozoo.org/animals/flamingo"
+      }
+    ],
+    "en": {
+      "belief": "Flamingos are born pink",
+      "truth": "Flamingo chicks hatch in white-grey down; the pink is gradually built up from pigments in their food.",
+      "detail": "A flamingo chick has white-grey down and a straight bill. It takes several years and several moults to reach the familiar pink and the hooked beak.\n\nThe colour comes from food. The algae and small crustaceans they eat contain carotenoids, the same family of pigments found in carrots, which end up in feathers and skin. Zoos add such pigment to the diet to keep their birds rosy.\n\nWhile raising a chick, parents feed it a 'crop milk' from the upper digestive tract and lose much of their own colour, sometimes turning nearly white. It comes back once the young one feeds itself.",
+      "origin": "The flamingo people picture is the pink adult, so it is easy to assume they start out that way.",
+      "instead": "At the zoo, look for the fluffy grey youngsters that have not been 'coloured in' yet. A pale adult may simply be busy raising one.",
+      "sources": [
+        {
+          "label": "Smithsonian National Zoo — American flamingo",
+          "url": "https://www.nationalzoo.si.edu/animals/american-flamingo"
+        },
+        {
+          "label": "San Diego Zoo Wildlife Alliance — Flamingo",
+          "url": "https://animals.sandiegozoo.org/animals/flamingo"
+        }
+      ]
+    },
+    "scene": "a grey fluffy flamingo chick beside one long pink feather",
+    "verification": "打开 https://www.nationalzoo.si.edu/animals/american-flamingo （'Chicks hatch covered with white down, taking several years and molts to become pink.'）与 https://animals.sandiegozoo.org/animals/flamingo （'The flamingo’s pink or reddish color comes from the rich sources of carotenoid pigments'）。有人信（偏弱）：https://www.sciencefocus.com/nature/why-are-flamingos-pink/ （'they’re not really. Well, not at birth, anyway.'）。"
+  }
+]

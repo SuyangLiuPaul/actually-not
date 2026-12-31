@@ -664,6 +664,11 @@ SKIP.add('lifting-straight-back-bent-knees')
 # 沙漠：卡片说的是「电影里」，出处没谈电影，先留稿。补到电影出处后删掉下一行即可。
 SKIP.add('film-desert-all-sand-dunes')
 
+# 2027-01-01：以下 5 条已交稿，本轮名额已满，留作下轮（上线办法：删掉对应 SKIP，重跑 approve 和 merge，并补插画）
+for _i in ('why-flamingo-pink-from-food', 'why-sink-drain-hemisphere', 'quote-watson-five-computers',
+           'metabolism-not-slow-at-thirty', 'hard-toothbrush-cleans-better'):
+    SKIP.add(_i)
+
 for name in sys.argv[1:]:
     data = [apply(e) for e in json.load(open(f'{name}.json')) if e['id'] not in SKIP]
     drop = ('verification',)

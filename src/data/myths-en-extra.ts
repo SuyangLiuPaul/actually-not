@@ -3202,6 +3202,242 @@ export const MYTHS_EN_EXTRA: Record<string, MythText> = {
       }
     ]
   },
+  "film-dilophosaurus-frill-venom": {
+    "belief": "Dilophosaurus flared a neck frill and spat venom, just like in Jurassic Park",
+    "truth": "Neither the frill nor the venom has any support in the fossils, and an adult was far bigger than the film's animal.",
+    "detail": "In the 1993 film the dinosaur stands no taller than a person, then suddenly spreads a frill, hisses and spits venom. Palaeontologists say there is no fossil evidence for either trick. In fact there is no evidence that any dinosaur could produce venom.\n\nA detailed study published in 2020 showed that an adult Dilophosaurus was about 6 metres long, had strong jaws, and was one of the largest land animals in Early Jurassic North America, well able to tackle big prey head on.\n\nThe film did get one thing right: the pair of crests on its head really are in the fossils.",
+    "origin": "Early research suggested the animal had weak jaws, which may have influenced novelist Michael Crichton to make it a venom spitter in his 1990 book. The film added the frill, which appears to be borrowed from today's frill-necked lizard. The scene was so vivid that many people filed it as fact.",
+    "instead": "Enjoy the scene and remember it is movie invention. To meet the real animal, look at a museum reconstruction based on the fossils: a large hunter with two crests.",
+    "sources": [
+      {
+        "label": "Natural History Museum (London) — Debunking dinosaur myths and movie misconceptions",
+        "url": "https://www.nhm.ac.uk/discover/debunking-dinosaur-myths-and-movie-misconceptions.html"
+      },
+      {
+        "label": "National Geographic, 2020 — Jurassic Park got almost everything wrong about this iconic dinosaur",
+        "url": "https://www.nationalgeographic.com/science/article/jurassic-park-got-almost-everything-wrong-about-iconic-dinosaur-dilophosaurus"
+      }
+    ]
+  },
+  "origin-diamond-from-coal": {
+    "belief": "Diamonds are coal that has been squeezed under great pressure underground",
+    "truth": "Most natural diamonds grow in the mantle, some 150 km or more down, and coal has almost nothing to do with them.",
+    "detail": "Coal and diamond both contain carbon, and the family tie ends about there. Coal forms from plant debris laid down at the surface and is rarely buried deeper than about 3 km. The heat and pressure diamonds need are found mainly in the mantle, around 150 km down or deeper.\n\nThe ages do not fit either: most diamonds that have been dated are older than the first land plants, so the raw material for coal did not exist yet. Diamonds are thought to grow gradually as carbon-bearing fluids react with rock, and rare deep-source eruptions later carry them up.\n\nThere are other routes. An asteroid impact can make tiny diamonds in an instant, and coal at the impact site could in theory supply the carbon, but that is a very minor source.",
+    "origin": "Both are carbon, so 'enough pressure turns coal into diamond' sounds sensible. Geologists note that the idea is still taught in many science classrooms, and a Scientific American article calls this picture of diamond-making 'Superman-style'.",
+    "instead": "Think of a diamond as a letter from deep inside the Earth: many are hundreds of millions to billions of years old and carry clues from places we cannot reach. 'Pressure makes diamonds' still works nicely as a figure of speech.",
+    "sources": [
+      {
+        "label": "Hobart M. King, PhD, Geology.com — How do diamonds form? They don't form from coal",
+        "url": "https://geology.com/articles/diamonds-from-coal/"
+      },
+      {
+        "label": "Scientific American guest blog — Some facets of the geology of diamonds",
+        "url": "https://www.scientificamerican.com/blog/guest-blog/some-facets-of-the-geology-of-diamonds/"
+      }
+    ]
+  },
+  "origin-magellan-first-circumnavigation": {
+    "belief": "Magellan was the first person to sail all the way around the world",
+    "truth": "Magellan died in the Philippines in 1521, about halfway round; Elcano brought the ship home and completed the circle.",
+    "detail": "In 1519 Magellan left Spain with five ships, sailed west through the strait now named after him and crossed the Pacific. In April 1521 he died in the Philippines.\n\nThe others carried on. The Basque navigator Juan Sebastián Elcano took the Victoria across the Indian Ocean and round the Cape of Good Hope, reaching Spain in September 1522 and completing the first recorded circumnavigation. More than two hundred people had set out; only a small fraction came home on that ship. In Spain it is known as the Magellan-Elcano expedition.\n\nAs for the first individual to go all the way round, there is another candidate: Enrique, a Malay man Magellan had seized in Malacca and enslaved, who served as interpreter. When Magellan died, Enrique was only a few hundred miles short of home. If he ever got back, the title may be his, but nobody knows what became of him.",
+    "origin": "Magellan organised and led the fleet and the strait carries his name, so the phrase 'Magellan's voyage round the world' may well suggest he made the whole trip. Elcano is far less known outside Spain; one explanation is that the chronicle by crew member Pigafetta does not mention him, while another holds that the original did and a French translation cut it.",
+    "instead": "Saying 'Magellan's expedition made the first circumnavigation' is accurate. For children, tell it as a relay: the one who opened the way did not reach the finish, and a shipmate carried it home.",
+    "sources": [
+      {
+        "label": "HISTORY — Was Magellan the first person to circumnavigate the globe?",
+        "url": "https://www.history.com/articles/was-magellan-the-first-person-to-circumnavigate-the-globe"
+      },
+      {
+        "label": "National Geographic History Magazine, 2022 — Magellan got the credit, but this man was first to sail around the world",
+        "url": "https://www.nationalgeographic.com/history/history-magazine/article/this-man-was-actually-first-to-sail-around-the-world"
+      },
+      {
+        "label": "Ohio State University, Origins — Magellan's circumnavigation of the Earth",
+        "url": "https://origins.osu.edu/index.php/milestones/magellan-circumnavigation-earth"
+      }
+    ]
+  },
+  "why-statue-of-liberty-green": {
+    "belief": "The Statue of Liberty has always been that blue-green colour",
+    "truth": "At its 1886 unveiling it was copper-coloured, like a penny; the green grew on the metal over the following decades.",
+    "detail": "The statue's skin is copper sheet about 2.5 mm thick. When it first stood, it was a reddish-gold-brown, close to an American penny.\n\nYears of air, salt water and rain first dulled the copper to a darker brown. Around 1903 people began to notice green, and the change took some two to three decades; by about 1920 the whole statue was green. This patina sits on the surface and helps protect the metal underneath.\n\nIn 1906 there were calls to paint it back to a copper colour, and Congress even set aside money, but protests ended the plan.",
+    "origin": "Everyone alive today has only seen a green statue, and so are the photos, souvenirs and cartoons, so it is easy to assume the colour was chosen by design.",
+    "instead": "When you see green on an old copper roof or statue, read it as a protective coat left by time. And picture the first few years after 1886, when people sailing into the harbour saw a copper-coloured Liberty.",
+    "sources": [
+      {
+        "label": "U.S. National Park Service — Statue of Liberty FAQ",
+        "url": "https://www.nps.gov/stli/faqs.htm"
+      },
+      {
+        "label": "HISTORY, 2025 — The Statue of Liberty wasn't always green",
+        "url": "https://www.history.com/articles/statue-of-liberty-green-color-change"
+      }
+    ]
+  },
+  "why-mirror-reverses-front-to-back": {
+    "belief": "A mirror swaps your left and right but leaves up and down alone",
+    "truth": "A flat mirror flips front to back, along the line into the glass; the left-right feeling comes from mentally turning yourself round.",
+    "detail": "Stand facing a mirror. Wave to your right and the reflection's hand moves to your right too. Raise it and the reflection raises it. Only when you reach towards the mirror does the image move the opposite way, towards you. The direction being flipped is front to back.\n\nSo why does it feel like left and right? Our bodies are roughly symmetrical, so we picture the reflection as a person who has turned round to face us. A real person facing you has their right hand on your left, and judging the reflection by that standard makes the sides seem swapped.\n\nBackwards writing works the same way: you turn the page round to face the mirror, and the flip happens when you turn it. Write on clear film and hold it up without turning it, and the mirror shows the words just as you see them.",
+    "origin": "'Mirrors reverse left and right' is an everyday phrase and even appears in some textbooks. Purdue's demonstration notes point it out as a common misconception. A physics FAQ adds that whether left and right are swapped depends on how you define them.",
+    "instead": "Write a few letters on a clear sheet and try it: look without turning the sheet, then turn it over. In a minute you can tell apart what the mirror did and what you did.",
+    "sources": [
+      {
+        "label": "Purdue University Physics Demos, 7A-03 — Left-to-right reversal",
+        "url": "https://www.physics.purdue.edu/demos/display_page.php?item=7A-03"
+      },
+      {
+        "label": "Physics FAQ (hosted at UC Riverside) — Do mirrors reverse left and right?",
+        "url": "https://math.ucr.edu/home/baez/physics/General/Mirrors/mirrors.html"
+      }
+    ]
+  },
+  "word-cengji-heshi": {
+    "belief": "The Chinese idiom 曾几何时 (céng jǐ hé shí) means 'once upon a time, long, long ago'",
+    "truth": "It means 'not long after': a sigh at how quickly things have changed.",
+    "detail": "Taiwan's Ministry of Education dictionaries agree. The Revised Mandarin Dictionary defines it as 'only a short while, said with feeling'; the Concise dictionary says 'not much time had passed, with a note of regret'; the appendix entry in the idiom dictionary matches the Revised one.\n\nThe Song-dynasty writer Wang Anshi used it in a memorial essay: the official he mourned retired home, and céng jǐ hé shí, the messenger with news of his death was at the door. The sense is 'all too soon'.\n\nA list of commonly misused idioms from the journal News and Writing singles it out: people tend to read it as 'long ago' or 'after a long time'.",
+    "origin": "Jǐ hé means 'how much', hé shí on its own looks like 'some time or other', and céng suggests 'once'. Reading the characters one by one easily gives 'at some point in the past'.",
+    "instead": "Use it for a quick before-and-after contrast: céng jǐ hé shí this was an empty lot, and now it is lined with towers. For something truly ancient, say 'long ago' (很久以前) or 'back then' (当年).",
+    "sources": [
+      {
+        "label": "Taiwan Ministry of Education, Revised Mandarin Chinese Dictionary: 曾幾何時",
+        "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=142096"
+      },
+      {
+        "label": "Taiwan Ministry of Education, Concised Mandarin Chinese Dictionary: 曾幾何時",
+        "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=38236"
+      },
+      {
+        "label": "Taiwan Ministry of Education, Dictionary of Chinese Idioms (appendix entry)",
+        "url": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=8716"
+      },
+      {
+        "label": "Wang Anshi, memorial essay for Vice Minister Sheng (Chinese Wikisource)",
+        "url": "https://zh.wikisource.org/wiki/%E7%A5%AD%E7%9B%9B%E4%BE%8D%E9%83%8E%E6%96%87"
+      },
+      {
+        "label": "News and Writing, 150 most often misused idioms (reposted on Sohu, 2020)",
+        "url": "https://www.sohu.com/a/429511187_375507"
+      }
+    ]
+  },
+  "why-polaris-not-brightest": {
+    "belief": "The North Star is the brightest star in the night sky",
+    "truth": "The brightest star at night is Sirius; Polaris ranks somewhere around 50th.",
+    "detail": "Polaris is famous for where it sits. It lies almost exactly where Earth's spin axis points, so it stays put while the other stars circle around it. Spot it and you know which way is north.\n\nIn brightness it is modest. EarthSky lists it as the 47th brightest star, and another reference puts it at about 50th. It is still usually easy to find, even from a city.\n\nThe title of pole star also changes hands. Earth's axis wobbles like a spinning top, once in about 26,000 years. Around 14,000 years ago the celestial pole pointed toward bright Vega, and it will again in about 12,000 years.",
+    "origin": "It turns up so often in navigation and storytelling that people naturally assume a star that important must also be the brightest.",
+    "instead": "Don't hunt for it by brightness. Find the Big Dipper, then follow the line through the two stars at the end of its bowl about five times their spacing. In the Southern Hemisphere, use the Southern Cross to find south instead.",
+    "sources": [
+      {
+        "label": "NASA Science: What is the North Star and how do you find it?",
+        "url": "https://science.nasa.gov/solar-system/what-is-the-north-star-and-how-do-you-find-it/"
+      },
+      {
+        "label": "EarthSky (2026): Polaris is the present-day North Star",
+        "url": "https://earthsky.org/brightest-stars/polaris-the-present-day-north-star/"
+      },
+      {
+        "label": "The Christian Science Monitor (2013): 10 common scientific misconceptions",
+        "url": "https://m.csmonitor.com/Science/2013/1031/10-common-scientific-misconceptions/The-North-Star-Polaris-is-the-brightest-in-the-sky"
+      }
+    ]
+  },
+  "why-moon-far-side-not-dark": {
+    "belief": "The far side of the Moon is in permanent darkness",
+    "truth": "The far side has day and night too, and gets about as much sunlight as the near side.",
+    "detail": "The Moon takes as long to spin once as to orbit Earth once, so the same face is always turned toward us. The face we can't see is the far side.\n\nThe Sun is another matter. As the Moon turns and circles, every part of it takes its turn facing the Sun. When we see a new moon, the far side is the one facing the Sun, at its brightest.\n\nNASA's StarChild page puts it plainly: the side we don't see gets just as much sunlight. The truly dark half at any moment is the one facing away from the Sun, and it keeps changing. The near side does have one extra at night: light reflected from Earth.",
+    "origin": "English often calls it the 'dark side'. Dark can mean remote and unknown, but it is easily heard as 'without light'. A 2011 NASA blog noted that, from Pink Floyd to a Transformers film, popular culture has imagined what lies on the side 'in perpetual darkness'.",
+    "instead": "'Far side' says it exactly. Next time you see a thin crescent, you can tell a child that most of the far side is in daylight right now.",
+    "sources": [
+      {
+        "label": "NASA StarChild: The Dark Side of the Moon",
+        "url": "https://starchild.gsfc.nasa.gov/docs/StarChild/solar_system_level2/dark_side.html"
+      },
+      {
+        "label": "BBC Sky at Night Magazine: There is no dark side of the Moon",
+        "url": "https://www.skyatnightmagazine.com/space-science/dark-side-of-the-moon"
+      },
+      {
+        "label": "PBS NewsHour (2015): Why we never see the far side of the Moon",
+        "url": "https://pbs.org/newshour/science/never-see-far-side-moon"
+      },
+      {
+        "label": "NASA Watch the Skies blog (2011): Traveling to the Dark Side",
+        "url": "https://www.nasa.gov/blogs/watch-the-skies/2011/07/28/traveling-to-the-dark-side/"
+      }
+    ]
+  },
+  "origin-einstein-failed-math": {
+    "belief": "Einstein failed maths as a boy",
+    "truth": "He was strong at maths from the start; what did happen is that at 16 he was not admitted to the Zurich Polytechnic.",
+    "detail": "In 1935 someone showed Einstein a Ripley's Believe It or Not clipping headed 'Greatest living mathematician failed in mathematics'. He laughed and said he had never failed in mathematics, and had mastered calculus before he was fifteen. TIME also notes he was top of his class in primary school.\n\nThere is a grain of truth. In 1895, aged 16, he sat the entrance exam for the Zurich Polytechnic early and was not admitted. According to Australia's SBS, he did fine in maths but had not had much French, the language of the exam; accounts differ on exactly which subjects he failed.\n\nHe then finished school at the cantonal school in Aarau and entered the Polytechnic in 1896.",
+    "origin": "'Even geniuses fail' is a comforting story. By 1935 it was already in Ripley's column.",
+    "instead": "To encourage a child, tell the true version: he did miss out on one entrance exam, finished school and got in. An uneven report or a failed attempt is not the end.",
+    "sources": [
+      {
+        "label": "TIME: Did Einstein flunk math?",
+        "url": "https://content.time.com/time/specials/packages/article/0,28804,1936731_1936743_1936758,00.html"
+      },
+      {
+        "label": "American Institute of Physics, Einstein exhibit: Formative Years II",
+        "url": "https://history.aip.org/exhibits/einstein/early2.htm"
+      },
+      {
+        "label": "SBS News (2016, from The Washington Post): Was Albert Einstein really a bad student who failed math?",
+        "url": "https://www.sbs.com.au/news/article/was-albert-einstein-really-a-bad-student-who-failed-math/152sh8433"
+      }
+    ]
+  },
+  "darker-sunglasses-more-uv": {
+    "belief": "The darker the sunglasses, the better they block UV",
+    "truth": "Tint controls how bright things look; UV protection comes from the lens material, so check the label.",
+    "detail": "Australia's radiation protection agency, ARPANSA, puts it plainly: UV protection comes from the UV-absorbing properties of the lens material, not from its colour or tint, and dark sunglasses are not necessarily more protective than lightly tinted ones. A darker lens cuts more visible light and glare.\n\nThe American Academy of Ophthalmology likewise says colour and darkness tell you nothing about UV blocking, and advises choosing lenses labelled as blocking 100% of UV. Some labels say 'UV400' or absorption up to 400 nm, which means the same. Polarisation mainly cuts reflected glare and is a separate feature.",
+    "origin": "Put on a dark pair and everything dims at once, so it feels as if more is being kept out. UV light is invisible, so your eyes cannot judge it.",
+    "instead": "Read the label first: blocks 99–100% of UV, UV400, or meets your local sunglasses standard. Larger, wraparound frames let less light in from the sides. Choose the tint for comfort and for what you are doing.",
+    "sources": [
+      {
+        "label": "ARPANSA — sun protection using sunglasses",
+        "url": "https://www.arpansa.gov.au/understanding-radiation/radiation-sources/more-radiation-sources/sun-protection-sunglasses"
+      },
+      {
+        "label": "American Academy of Ophthalmology — recommended types of sunglasses",
+        "url": "https://aao.org/eye-health/glasses-contacts/sunglasses-recommended-types"
+      }
+    ]
+  },
+  "smoking-by-window-protects-family": {
+    "belief": "Smoking by the window, or with a fan running, keeps it away from the family",
+    "truth": "Open windows and ventilation do not get rid of second-hand smoke; to protect the family, keep smoking outdoors.",
+    "detail": "The World Health Organization's European smoke-free homes fact sheet lists this as a myth: smoking near or leaning out of an open window does not protect your family, and ventilation, air conditioning or open windows do not remove second-hand smoke and may even spread it. The same sheet says there is no safe level of exposure, and that children and pregnant women are especially affected.\n\nThe Vermont Department of Health agrees: smoking in another room, opening a window, or using a fan or air filter does not get rid of it. Smoke travels under doors, through windows and heating or cooling systems. Fresh air may thin the smell while people indoors are still breathing it.",
+    "origin": "The smell really does fade with the window open, and watching smoke drift out makes it look as if it has all gone. Many smokers move to the window out of real care for their family.",
+    "instead": "Agree on no smoking inside the home or the car. Go outdoors, well away from doors and windows. If you want to quit, a doctor or a local quitline can help. The care that sends someone to the window only needs to go one step further.",
+    "sources": [
+      {
+        "label": "WHO Regional Office for Europe — smoke-free homes fact sheet (myths and facts)",
+        "url": "https://www.who.int/docs/librariesprovider2/default-document-library/smokefree-homes-fs-general-public.pdf"
+      },
+      {
+        "label": "Vermont Department of Health — secondhand smoke",
+        "url": "https://www.healthvermont.gov/wellness/tobacco/secondhand-smoke"
+      }
+    ]
+  },
+  "baby-walker-walk-sooner": {
+    "belief": "A baby walker helps a baby learn to walk sooner",
+    "truth": "Research shows no sign that walkers bring walking on earlier, while the risk of falling down stairs is very real.",
+    "detail": "The American Academy of Pediatrics tells parents that walkers have no benefits: many think they help children learn to walk, yet they can actually delay it. A small systematic review from 2002 found two randomised trials and two cohort studies. The trials showed no significant difference in when walking began; the cohort studies found walker users started later, and pooling all four suggested a delay of about 11 to 26 days. The studies were weak and the meaning of such a delay is unclear, but none supports earlier walking.\n\nSafety matters more. Wheels let a child who cannot yet walk move very fast and tumble down stairs, which can cause broken bones and serious head injuries. The Academy has called for a ban on wheeled walkers, and Canada already bans them.",
+    "origin": "The name says it helps with walking, and a baby pushing off with both feet and zooming around looks exactly like practice. It also gives adults a chance to free their hands.",
+    "instead": "Give your baby plenty of time on a clean, safe floor to lie on their tummy, crawl and pull up to stand. When you need free hands, use a stationary activity centre without wheels or a playpen. Put away any wheeled walker. If you are worried about development, ask at a child health check.",
+    "sources": [
+      {
+        "label": "American Academy of Pediatrics, HealthyChildren.org — baby walkers: a dangerous choice (updated 2022)",
+        "url": "https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Baby-Walkers-a-Dangerous-Choice.aspx"
+      },
+      {
+        "label": "Burrows & Griffiths, Br J Community Nurs 2002 — do baby walkers delay onset of walking? (mini-review)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12447120/"
+      }
+    ]
+  },
   "film-silencer": {
     "belief": "Put a silencer on a gun and all you hear is a soft 'pfft' — nobody nearby can hear a thing",
     "truth": "A suppressor makes a gunshot quieter, not quiet; the shooter's ears are still in a range that can damage hearing.",

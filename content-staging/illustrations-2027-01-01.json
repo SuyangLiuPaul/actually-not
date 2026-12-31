@@ -1,0 +1,18 @@
+{
+  "source": "Gemini web (gemini.google.com)",
+  "style": "Style: flat minimalist editorial illustration, warm cream paper background (#f7f4ee), no ground or horizon or border, objects floating with a faint soft shadow, muted earthy palette with exactly ONE small red accent (#c13024), flat vector look, no text, no letters, no numbers, no people, no faces, no hands, no logos, objects centred with generous empty cream space above and below, wide landscape 16:9.",
+  "scenes": {
+    "film-dilophosaurus-frill-venom": "a double-crested dinosaur skull fossil beside a small folded red paper fan",
+    "origin-diamond-from-coal": "a black coal lump and a clear cut diamond floating apart, tiny red spark",
+    "origin-magellan-first-circumnavigation": "old wooden sailing ship with blank sails beside a plain unmarked globe",
+    "why-statue-of-liberty-green": "a plain shiny copper disc beside a blue-green torch with red flame",
+    "why-mirror-reverses-front-to-back": "a round hand mirror facing a single red mitten floating in cream space",
+    "word-cengji-heshi": "an hourglass with only a few grains fallen beside a tiny red bud",
+    "why-polaris-not-brightest": "a plain blank-faced brass compass with a red needle, dim star",
+    "why-moon-far-side-not-dark": "a grey moon sphere half lit, with a tiny red probe behind",
+    "origin-einstein-failed-math": "a wooden abacus beside a blank sealed envelope and a red pencil",
+    "darker-sunglasses-more-uv": "a very dark pair of sunglasses beside a lightly tinted pair",
+    "smoking-by-window-protects-family": "a small electric fan blowing a wisp of smoke toward a teddy bear",
+    "baby-walker-walk-sooner": "a pair of tiny soft baby shoes beside a wooden stacking-ring toy"
+  }
+}

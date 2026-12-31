@@ -3872,6 +3872,290 @@ export const MYTHS_EXTRA: Myth[] = [
     ]
   },
   {
+    "id": "film-dilophosaurus-frill-venom",
+    "category": "film",
+    "belief": "《侏罗纪公园》里的双脊龙会张开颈伞、喷毒液，真实的它就是这样",
+    "truth": "颈伞和毒液在化石里都找不到任何依据，成年双脊龙也比电影里那只大得多。",
+    "detail": "1993 年的电影里，这只恐龙个头不如人高，突然张开一圈颈伞，嘶叫着喷出毒液。古生物学家指出，这两样本领都没有化石证据。连「恐龙能分泌毒液」这件事，目前也没有任何一种恐龙能拿出证据。\n\n2020 年发表的一项详细研究显示，成年双脊龙身长约 6 米，颌部强壮有力，是侏罗纪早期北美最大的陆地动物之一，完全可以正面捕食大型猎物。\n\n电影也有对的地方：它头顶那一对冠，化石里确实有。",
+    "origin": "早期研究认为双脊龙下颌较弱，这可能影响了小说作者迈克尔·克莱顿，让他在 1990 年的原著里写它会喷毒。电影又添上了颈伞，样子很像是从现代的伞蜥身上借来的。画面太深刻，很多人就记成了真的。",
+    "instead": "看电影时尽管享受那一幕，记住它是艺术加工就好。想认识真正的双脊龙，可以看看博物馆按化石做的复原：高大的猎手，头上两片冠。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "英国自然历史博物馆 —— 恐龙电影里的常见误解",
+        "url": "https://www.nhm.ac.uk/discover/debunking-dinosaur-myths-and-movie-misconceptions.html"
+      },
+      {
+        "label": "美国《国家地理》2020 —— 《侏罗纪公园》几乎把双脊龙全弄错了",
+        "url": "https://www.nationalgeographic.com/science/article/jurassic-park-got-almost-everything-wrong-about-iconic-dinosaur-dilophosaurus"
+      }
+    ]
+  },
+  {
+    "id": "origin-diamond-from-coal",
+    "category": "origin",
+    "belief": "钻石是煤在地下高压下变成的",
+    "truth": "天然钻石大多长在地下 150 公里以下的地幔里，几乎和煤扯不上关系。",
+    "detail": "煤和钻石都含碳，这是两者仅有的亲缘。煤由植物残骸在地表附近堆积而成，很少被埋到 3 公里以下；钻石需要的高温高压，主要出现在大约 150 公里或更深的地幔里。\n\n年龄也对不上：测过年龄的钻石，大多数比地球上最早的陆地植物还老，那时还没有造煤的原料。钻石一般认为是在含碳流体和岩石的反应中慢慢长出来的，再被罕见的深源火山喷发带到地表。\n\n也有别的来路，比如陨石撞击能瞬间造出细小的钻石，这种情况下撞击点的煤理论上可以当碳源，但它在钻石里只占极小一部分。",
+    "origin": "两样东西都是碳，「压力够大，煤就变钻石」听起来顺理成章。地质学者指出，这个说法至今还出现在不少科学课堂上；《科学美国人》的一篇文章干脆把这种想象叫作「超人式」的造钻石法。",
+    "instead": "可以把钻石想成来自地球深处的来信：很多颗已经几亿到几十亿岁，带着我们到不了的地方的信息。想鼓励人时说「压力造就钻石」当然可以，当比喻用就很好。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Hobart M. King 博士，Geology.com —— 钻石是怎么形成的",
+        "url": "https://geology.com/articles/diamonds-from-coal/"
+      },
+      {
+        "label": "《科学美国人》客座博客 —— 钻石地质学面面观",
+        "url": "https://www.scientificamerican.com/blog/guest-blog/some-facets-of-the-geology-of-diamonds/"
+      }
+    ]
+  },
+  {
+    "id": "origin-magellan-first-circumnavigation",
+    "category": "origin",
+    "belief": "麦哲伦是第一个环球航行一圈的人",
+    "truth": "麦哲伦 1521 年在菲律宾身亡，航程只走到一半；带船回到西班牙、走完全程的是埃尔卡诺。",
+    "detail": "1519 年，麦哲伦率五艘船从西班牙出发，向西穿过后来以他命名的海峡，横渡太平洋。1521 年 4 月，他死在菲律宾。\n\n剩下的人继续走。巴斯克航海家埃尔卡诺指挥「维多利亚号」横渡印度洋、绕过好望角，1522 年 9 月回到西班牙，完成了有记录的第一次环球航行。出发时两百多人，这艘船带回来的只有很少一部分。西班牙也把这次远航称作「麦哲伦—埃尔卡诺远征」。\n\n谁是第一个绕地球一圈的「人」，还有另一个说法：被麦哲伦从马六甲掳走为奴的马来人恩里克，一路担任翻译，麦哲伦死时他离家乡只剩几百英里。如果他后来回到了家，这个头衔也许该归他，可惜没有人知道他的下落。",
+    "origin": "这支船队由麦哲伦组织和率领，海峡也以他命名，「麦哲伦环球航行」这个叫法，也许让人以为他本人绕了一圈。埃尔卡诺在西班牙以外名气小得多，一种解释是随船记录者皮加费塔的记述里没有提到他；也有人认为原稿提过，法文译本删掉了。",
+    "instead": "说「麦哲伦船队完成了首次环球航行」就很准确。讲给孩子听时可以加上接棒的故事：开路的人没走到终点，同伴把航程走完了。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "HISTORY —— 麦哲伦是第一个环球航行的人吗",
+        "url": "https://www.history.com/articles/was-magellan-the-first-person-to-circumnavigate-the-globe"
+      },
+      {
+        "label": "《国家地理·历史》2022 —— 最先环球归来的是这个人",
+        "url": "https://www.nationalgeographic.com/history/history-magazine/article/this-man-was-actually-first-to-sail-around-the-world"
+      },
+      {
+        "label": "俄亥俄州立大学 Origins —— 麦哲伦船队的环球航行",
+        "url": "https://origins.osu.edu/index.php/milestones/magellan-circumnavigation-earth"
+      }
+    ]
+  },
+  {
+    "id": "why-statue-of-liberty-green",
+    "category": "why",
+    "belief": "自由女神像一直就是那种青绿色",
+    "truth": "1886 年揭幕时它是铜的本色，像一枚铜币；青绿色是几十年里铜自己长出来的。",
+    "detail": "自由女神像的外皮是铜板，厚度约 2.5 毫米。刚立起来时，它是红褐金色，接近美国的一美分铜币。\n\n铜长年接触空气、海风和雨水，表面先变成暗褐色，大约 1903 年起开始泛绿，前后用了二三十年，到 1920 年前后整座像都成了青绿色。这层铜绿盖在外面，反过来保护里面的金属。\n\n1906 年曾有人提议把它刷回铜色，国会连经费都拨了，后来因为反对声太大作罢。",
+    "origin": "今天在世的人见到的自由女神像全是绿的，照片、纪念品、卡通画也都是绿的，很容易以为设计时就选了这个颜色。",
+    "instead": "看到老铜屋顶、铜像上的青绿色，可以认出这是时间留下的保护层。去纽约时不妨想象一下：1886 年刚揭幕那几年，坐船进港的人看到的是一尊铜色的女神像。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国国家公园管理局 —— 自由女神像常见问题",
+        "url": "https://www.nps.gov/stli/faqs.htm"
+      },
+      {
+        "label": "HISTORY 2025 —— 自由女神像并非一直是绿色",
+        "url": "https://www.history.com/articles/statue-of-liberty-green-color-change"
+      }
+    ]
+  },
+  {
+    "id": "why-mirror-reverses-front-to-back",
+    "category": "why",
+    "belief": "镜子会把人左右颠倒，上下却不颠倒",
+    "truth": "平面镜对调的是前后（朝镜子和背镜子的方向）；左右颠倒的感觉来自我们脑子里的「转身」。",
+    "detail": "对着镜子站好，手往右挥，镜里的手也往你的右边挥；手往上举，镜里也往上举。只有朝镜子伸手时，影像反着朝你伸过来。所以被翻转的方向是前后。\n\n那为什么觉得左右反了？因为人的身体左右大致对称，我们很自然地把镜中人想象成一个转过身来面对自己的人。跟真人面对面时，对方的右手在你的左边，拿这个标准去看镜中人，就觉得「左右换了」。\n\n写着字的纸在镜里反着，也是同一个道理：你得先把纸转过去朝向镜子，翻转在转纸的时候就发生了。写在透明胶片上的字，不转胶片直接照，镜里看到的和你眼前看到的一致。",
+    "origin": "「镜像左右相反」是日常口头禅，连有些课本也这么写。普渡大学的演示说明特意指出，这是一个很常见的误解。另有物理问答页提醒，「左右反了」成不成立，要看怎么定义左右。",
+    "instead": "拿一张透明薄膜写几个字，对着镜子试一次：先不翻面看，再翻过来看。一分钟就能亲手分清「镜子做了什么」和「自己做了什么」。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "普渡大学物理系演示实验 7A-03 —— 左右颠倒",
+        "url": "https://www.physics.purdue.edu/demos/display_page.php?item=7A-03"
+      },
+      {
+        "label": "Physics FAQ（加州大学河滨分校转载）—— 镜子颠倒左右吗",
+        "url": "https://math.ucr.edu/home/baez/physics/General/Mirrors/mirrors.html"
+      }
+    ]
+  },
+  {
+    "id": "word-cengji-heshi",
+    "category": "word",
+    "belief": "「曾几何时」就是「很久很久以前」",
+    "truth": "这个成语的意思是「才过了没多久」，常用来感叹变化来得太快。",
+    "detail": "台湾教育部《重编国语辞典修订本》给的释义是「才多少时间，含有感慨的语气」；《国语辞典简编本》写的是「时间没过多久。有感慨之意」；《成语典》附录里的释义与修订本相同。三处说的都是时间很短。\n\n北宋王安石在《祭盛侍郎文》里写道：「补官扬州，公得谢归。曾几何时，讣者来门。」对方告老还乡没多久，报丧的人就上门了，读起来正是「转眼之间」的感叹。\n\n《新闻与写作》整理的易错成语清单专门列了它：容易被误解为「在很久以前」或「过了很长时间」。",
+    "origin": "「几何」是「多少」，「何时」单看又像在问某个说不清的时候，再加一个「曾」字，望文生义就容易读成「从前某个时候」。",
+    "instead": "用在前后对比、变化很快的地方，比如「曾几何时，这里还是一片空地，如今已经高楼成排」。要说年代久远，换成「很久以前」「当年」「从前」就清楚了。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "教育部《重编国语辞典修订本》——曾几何时",
+        "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=142096"
+      },
+      {
+        "label": "教育部《国语辞典简编本》——曾几何时",
+        "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=38236"
+      },
+      {
+        "label": "教育部《成语典》附录——曾几何时",
+        "url": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=8716"
+      },
+      {
+        "label": "王安石《祭盛侍郎文》——维基文库",
+        "url": "https://zh.wikisource.org/wiki/%E7%A5%AD%E7%9B%9B%E4%BE%8D%E9%83%8E%E6%96%87"
+      },
+      {
+        "label": "《新闻与写作》——出错率最高的150个成语（搜狐转载，2020）",
+        "url": "https://www.sohu.com/a/429511187_375507"
+      }
+    ]
+  },
+  {
+    "id": "why-polaris-not-brightest",
+    "category": "why",
+    "belief": "北极星是夜空里最亮的星",
+    "truth": "夜空里最亮的恒星是天狼星，北极星的亮度大约排在第 50 名上下。",
+    "detail": "北极星的名气来自位置。它几乎正对着地球自转轴指向的那一点，地球怎么转，它都大致停在原地，别的星星则绕着它画圈。所以看到它，就知道哪边是北。\n\n论亮度，它并不突出。天文科普网站 EarthSky 列它为第 47 亮的恒星，也有资料说第 50 名左右。不过它还算好认，在城市里通常也找得到。\n\n「北极星」这个头衔还会换人。地球自转轴像陀螺一样缓慢摆动，大约 2.6 万年转一圈。大约一万四千年前，北天极指向明亮的织女星，再过约一万两千年又会转回它附近。",
+    "origin": "它在导航和故事里出场太多，很多人自然以为，这么重要的星一定也最亮。",
+    "instead": "找北极星别靠亮度。先找北斗七星，把勺口外侧两颗星的连线朝勺口方向延长约五倍，就到了。在南半球，可以改用南十字座找南方。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "NASA 科学网——什么是北极星、怎么找",
+        "url": "https://science.nasa.gov/solar-system/what-is-the-north-star-and-how-do-you-find-it/"
+      },
+      {
+        "label": "EarthSky（2026）——今天的北极星",
+        "url": "https://earthsky.org/brightest-stars/polaris-the-present-day-north-star/"
+      },
+      {
+        "label": "基督教科学箴言报（2013）——十个常见科学误解",
+        "url": "https://m.csmonitor.com/Science/2013/1031/10-common-scientific-misconceptions/The-North-Star-Polaris-is-the-brightest-in-the-sky"
+      }
+    ]
+  },
+  {
+    "id": "why-moon-far-side-not-dark",
+    "category": "why",
+    "belief": "月球背面永远是黑的，晒不到太阳",
+    "truth": "月球背面一样有白天黑夜，晒到的太阳跟正面差不多。",
+    "detail": "月球自转一圈的时间，和它绕地球一圈的时间一样长，所以总是同一面朝着我们。我们看不到另一面，这叫「背面」。\n\n对太阳来说就是另一回事了。月球边转边绕，各个方向轮流朝向太阳。地球上看到新月的时候，正是背面朝着太阳、最亮堂的时候。\n\nNASA 的儿童科普页写得很直白：背面晒到的阳光和正面一样多。任何时刻真正黑着的，是背对太阳的那半边，而这半边一直在换。夜里的正面多一样东西：地球反射过来的光。",
+    "origin": "英语里常把背面叫作 dark side。这里的 dark 可以指遥远、未知，很容易被听成「没有光」。NASA 一篇 2011 年的博客提到，从平克·弗洛伊德的唱片到《变形金刚》电影，流行文化一直在想象那个「永远黑暗」的一面。",
+    "instead": "叫它「月球背面」就很准确。下次看到细细的月牙，可以告诉孩子：这时候背面大部分正亮着。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "NASA StarChild——月球的「暗面」",
+        "url": "https://starchild.gsfc.nasa.gov/docs/StarChild/solar_system_level2/dark_side.html"
+      },
+      {
+        "label": "BBC 《Sky at Night》杂志——月球没有永远黑暗的一面",
+        "url": "https://www.skyatnightmagazine.com/space-science/dark-side-of-the-moon"
+      },
+      {
+        "label": "PBS NewsHour（2015）——为什么我们看不到月球背面",
+        "url": "https://pbs.org/newshour/science/never-see-far-side-moon"
+      },
+      {
+        "label": "NASA 博客（2011）——前往「暗面」",
+        "url": "https://www.nasa.gov/blogs/watch-the-skies/2011/07/28/traveling-to-the-dark-side/"
+      }
+    ]
+  },
+  {
+    "id": "origin-einstein-failed-math",
+    "category": "origin",
+    "belief": "爱因斯坦小时候数学不及格",
+    "truth": "他从小数学就很出色；真实发生过的是 16 岁那年没考上苏黎世联邦理工学院。",
+    "detail": "1935 年，有人把一则「当今最伟大的数学家曾经数学不及格」的漫画专栏剪报拿给爱因斯坦看。他笑着说自己数学从来没有不及格过，不到 15 岁就掌握了微积分。《时代》周刊还提到，他小学时数学名列前茅。\n\n传说里也有一点真事。1895 年，16 岁的他提前报考苏黎世联邦理工学院，没有被录取。澳大利亚 SBS 的报道说，他数学考得不错，考试用的法语却还没学多少；具体哪几科没过，各家说法不一。\n\n之后他去阿劳的州立中学读完课程，1896 年进了那所学院。",
+    "origin": "「天才也考不及格」很能安慰人。1935 年，它已经登上了「雷普利信不信由你」专栏。",
+    "instead": "想鼓励孩子，可以讲这个真实版本：他确实有一次入学考试没过，读完中学后照样进了那所学院。偏科和落榜都不是终点。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "《时代》周刊——爱因斯坦数学不及格吗",
+        "url": "https://content.time.com/time/specials/packages/article/0,28804,1936731_1936743_1936758,00.html"
+      },
+      {
+        "label": "美国物理联合会历史中心——爱因斯坦的成长岁月",
+        "url": "https://history.aip.org/exhibits/einstein/early2.htm"
+      },
+      {
+        "label": "澳大利亚 SBS（2016，转自《华盛顿邮报》）——爱因斯坦是差生吗",
+        "url": "https://www.sbs.com.au/news/article/was-albert-einstein-really-a-bad-student-who-failed-math/152sh8433"
+      }
+    ]
+  },
+  {
+    "id": "darker-sunglasses-more-uv",
+    "category": "life",
+    "belief": "墨镜颜色越深，挡紫外线越好",
+    "truth": "镜片颜色深浅管的是亮不亮眼，挡紫外线靠的是镜片材料，要看标签。",
+    "detail": "澳大利亚辐射防护与核安全局（ARPANSA）的说明很直接：防紫外线的能力来自镜片材料对紫外线的吸收，跟颜色和色调无关，深色墨镜并不一定比浅色的更护眼。颜色越深，减掉的是可见光和眩光。\n\n美国眼科学会也写明，颜色和深浅看不出镜片挡紫外线的本事，应当认准标明阻挡 100% 紫外线的产品；有些标签写「UV400」一类（吸收到 400 纳米），意思相同。偏光功能主要是减少反光，和防紫外线是两回事。",
+    "origin": "深色镜片戴上去眼前立刻暗下来，很舒服，人自然会觉得「挡得多」。可紫外线是肉眼看不见的，凭感觉分辨不出来。",
+    "instead": "买墨镜先看标签：阻挡 99%–100% 紫外线、UV400，或注明符合所在地的太阳镜标准。镜框大一些、贴脸弧度好一些，侧面漏进来的光更少。颜色深浅按舒服程度和用途挑就行。",
+    "stakes": "risky",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "澳大利亚辐射防护与核安全局（ARPANSA）—— 防晒与太阳镜",
+        "url": "https://www.arpansa.gov.au/understanding-radiation/radiation-sources/more-radiation-sources/sun-protection-sunglasses"
+      },
+      {
+        "label": "美国眼科学会 —— 太阳镜的类型与选择",
+        "url": "https://aao.org/eye-health/glasses-contacts/sunglasses-recommended-types"
+      }
+    ]
+  },
+  {
+    "id": "smoking-by-window-protects-family",
+    "category": "life",
+    "belief": "在窗边抽烟、开着风扇或抽风，就熏不到家里人了",
+    "truth": "开窗和通风清不掉二手烟，想护住家人，烟要留在屋外。",
+    "detail": "世界卫生组织欧洲区的无烟家庭资料专门列出这个误区：靠着开着的窗户抽烟，保护不了家人；通风、空调或开窗清除不了二手烟，有时还会把它带到别的房间。同一份资料写明，二手烟没有安全的接触量，对儿童和孕妇的危害尤其大。\n\n美国佛蒙特州卫生部门的说法一致：换个房间抽、开窗、用风扇或空气过滤器，都去不掉二手烟，烟会从门缝、窗缝和空调通道钻过去。通风能让气味淡一些，鼻子闻不太到，屋里的人仍可能吸进去。",
+    "origin": "开窗之后烟味确实淡了，看着烟往外飘，人很容易以为全出去了。很多抽烟的人正是出于对家人的体贴，才特意挪到窗边。",
+    "instead": "跟家里约定：屋里和车里不抽烟，要抽就到户外，离门窗远一些。愿意戒烟的话，可以找医生或当地的戒烟热线帮忙。想到去窗边的那份体贴，往前再走一步就很好。",
+    "stakes": "risky",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "世卫组织欧洲区 —— 无烟家庭资料单（误区与事实）",
+        "url": "https://www.who.int/docs/librariesprovider2/default-document-library/smokefree-homes-fs-general-public.pdf"
+      },
+      {
+        "label": "美国佛蒙特州卫生部 —— 二手烟",
+        "url": "https://www.healthvermont.gov/wellness/tobacco/secondhand-smoke"
+      }
+    ]
+  },
+  {
+    "id": "baby-walker-walk-sooner",
+    "category": "move",
+    "belief": "给宝宝坐学步车，能早点学会走路",
+    "truth": "现有研究看不出学步车能帮宝宝早走路，摔下楼梯的风险倒是实实在在的。",
+    "detail": "美国儿科学会面向家长的页面写得很明确：学步车没有好处，很多家长以为它帮孩子学走路，实际上反而可能让开步更晚。2002 年的一篇小型系统综述找到两项随机对照试验和两项队列研究：随机试验里开始走路的时间没有显著差别，队列研究显示坐学步车的孩子晚一些，四项合并大约晚 11 到 26 天。研究质量偏低，这点延迟有多大意义也不好说，但没有一项支持「走得更早」。\n\n安全问题更要紧。带轮子的学步车让还不会走的孩子一下子跑得很快，可能从楼梯上滚下去，造成骨折和严重的头部受伤。美国儿科学会呼吁禁止生产和销售带轮学步车，加拿大已经禁售。",
+    "origin": "名字里就带着「学步」两个字，宝宝坐在里面两脚蹬地、满屋子跑，看起来正是在练走路。大人也能腾出手来歇一歇。",
+    "instead": "让宝宝多在干净安全的地面上趴、爬、扶站。需要腾手时，可以用没有轮子的游戏活动台或游戏围栏。家里已有带轮学步车的，建议收起来不用。担心发育进度，就在儿保时问医生。",
+    "stakes": "risky",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "美国儿科学会 HealthyChildren.org —— 学步车是危险的选择（2022 更新）",
+        "url": "https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Baby-Walkers-a-Dangerous-Choice.aspx"
+      },
+      {
+        "label": "Burrows & Griffiths, Br J Community Nurs 2002 —— 学步车是否推迟开始走路（系统小综述）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12447120/"
+      }
+    ]
+  },
+  {
     "id": "film-silencer",
     "category": "film",
     "belief": "枪装上消音器，开火就只剩一声轻轻的「噗」，旁人什么也听不见",

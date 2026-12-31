@@ -1,0 +1,210 @@
+[
+  {
+    "id": "metabolism-not-slow-at-thirty",
+    "category": "eat",
+    "belief": "过了三十岁，新陈代谢就变慢了，所以人到中年会发福",
+    "truth": "一项跨越全年龄段的大型研究发现：按身体组成校正后，20 到 60 岁的能量消耗相当平稳。",
+    "detail": "2021 年《科学》杂志发表的一项研究，汇总了 6400 多人（从出生 8 天到 95 岁，来自 29 个国家）的每日总能量消耗，用的是公认很准的「双标水法」。把体重里肌肉、脂肪等组成的差别扣掉之后，20 岁到 60 岁之间基本是一条平线，连怀孕期间也一样。代谢明显往下走，大约从 60 岁开始，每年下降约 0.7%。\n\n要留点余地：这是拿不同年龄的人互相比较，并非跟着同一批人几十年；每个人的能量消耗也有高有低。它说明「三十几岁代谢突然变慢」很难解释中年发胖，至于某个人为什么胖了，这项研究回答不了。",
+    "origin": "很多人三四十岁时发现腰带紧了，吃得好像和从前差不多，「代谢变慢」就成了最顺口的解释。研究团队当年公布结果时，这一点正是让不少人意外的地方。",
+    "instead": "与其认定「年纪到了，没办法」，不如看看这几年生活变了什么：走动少了没有、睡得够不够、饮料和宵夜是不是多了。这些是可以动手改的地方。体重短期内变化很大又说不出原因，可以去问医生。",
+    "stakes": "wasteful",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Pontzer 等, Science 2021 —— 人一生中的每日能量消耗（PubMed）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34385400/"
+      },
+      {
+        "label": "哈佛健康出版, 2021 —— 关于代谢与年龄的意外发现",
+        "url": "https://www.health.harvard.edu/blog/surprising-findings-about-metabolism-and-age-202110082613"
+      }
+    ],
+    "en": {
+      "belief": "Your metabolism slows down after thirty, which is why people put on weight in middle age",
+      "truth": "A large study across the whole lifespan found that, adjusted for body composition, energy expenditure stays fairly steady from 20 to 60.",
+      "detail": "A study published in Science in 2021 pooled total daily energy expenditure from more than 6,400 people, aged 8 days to 95 years, from 29 countries, measured with the highly regarded doubly labelled water method. Once differences in muscle and fat were accounted for, the line from age 20 to 60 was essentially flat, even during pregnancy. The clear decline began at around 60, at about 0.7% a year.\n\nSome caution is due: the study compared people of different ages and did not follow the same people for decades, and individuals vary. It suggests that a sudden slowdown in your thirties is a poor explanation for middle-age weight gain. It cannot tell any one person why their weight changed.",
+      "origin": "Many people notice in their thirties or forties that the belt is tighter although they seem to eat much as before, and 'slower metabolism' is the handiest explanation. When the findings came out, this was the part that surprised many.",
+      "instead": "Before deciding it is just age, look at what has changed in recent years: less moving about, less sleep, more sweet drinks or late snacks. Those are things you can work on. If your weight changes a lot in a short time for no clear reason, ask a doctor.",
+      "sources": [
+        {
+          "label": "Pontzer et al., Science 2021 — daily energy expenditure through the human life course (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34385400/"
+        },
+        {
+          "label": "Harvard Health Publishing, 2021 — surprising findings about metabolism and age",
+          "url": "https://www.health.harvard.edu/blog/surprising-findings-about-metabolism-and-age-202110082613"
+        }
+      ]
+    },
+    "scene": "a small oil lamp with a steady flame beside a loosened leather belt",
+    "verification": "E-utilities 取 PMID 34385400 摘要：「remains stable in adulthood (20 to 60 years), even during pregnancy; then declines in older adults」；无 UIN/RIN/EIN（仅一条 CIN 评论）。哈佛页：「6,421 subjects ... from 29 countries」「declined by 0.7% per year」。哈佛页是对同一研究的解读，不算独立证据，因此标 limited。"
+  },
+  {
+    "id": "darker-sunglasses-more-uv",
+    "category": "life",
+    "belief": "墨镜颜色越深，挡紫外线越好",
+    "truth": "镜片颜色深浅管的是亮不亮眼，挡紫外线靠的是镜片材料，要看标签。",
+    "detail": "澳大利亚辐射防护与核安全局（ARPANSA）的说明很直接：防紫外线的能力来自镜片材料对紫外线的吸收，跟颜色和色调无关，深色墨镜并不一定比浅色的更护眼。颜色越深，减掉的是可见光和眩光。\n\n美国眼科学会也写明，颜色和深浅看不出镜片挡紫外线的本事，应当认准标明阻挡 100% 紫外线的产品；有些标签写「UV400」一类（吸收到 400 纳米），意思相同。偏光功能主要是减少反光，和防紫外线是两回事。",
+    "origin": "深色镜片戴上去眼前立刻暗下来，很舒服，人自然会觉得「挡得多」。可紫外线是肉眼看不见的，凭感觉分辨不出来。",
+    "instead": "买墨镜先看标签：阻挡 99%–100% 紫外线、UV400，或注明符合所在地的太阳镜标准。镜框大一些、贴脸弧度好一些，侧面漏进来的光更少。颜色深浅按舒服程度和用途挑就行。",
+    "stakes": "risky",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "澳大利亚辐射防护与核安全局（ARPANSA）—— 防晒与太阳镜",
+        "url": "https://www.arpansa.gov.au/understanding-radiation/radiation-sources/more-radiation-sources/sun-protection-sunglasses"
+      },
+      {
+        "label": "美国眼科学会 —— 太阳镜的类型与选择",
+        "url": "https://aao.org/eye-health/glasses-contacts/sunglasses-recommended-types"
+      }
+    ],
+    "en": {
+      "belief": "The darker the sunglasses, the better they block UV",
+      "truth": "Tint controls how bright things look; UV protection comes from the lens material, so check the label.",
+      "detail": "Australia's radiation protection agency, ARPANSA, puts it plainly: UV protection comes from the UV-absorbing properties of the lens material, not from its colour or tint, and dark sunglasses are not necessarily more protective than lightly tinted ones. A darker lens cuts more visible light and glare.\n\nThe American Academy of Ophthalmology likewise says colour and darkness tell you nothing about UV blocking, and advises choosing lenses labelled as blocking 100% of UV. Some labels say 'UV400' or absorption up to 400 nm, which means the same. Polarisation mainly cuts reflected glare and is a separate feature.",
+      "origin": "Put on a dark pair and everything dims at once, so it feels as if more is being kept out. UV light is invisible, so your eyes cannot judge it.",
+      "instead": "Read the label first: blocks 99–100% of UV, UV400, or meets your local sunglasses standard. Larger, wraparound frames let less light in from the sides. Choose the tint for comfort and for what you are doing.",
+      "sources": [
+        {
+          "label": "ARPANSA — sun protection using sunglasses",
+          "url": "https://www.arpansa.gov.au/understanding-radiation/radiation-sources/more-radiation-sources/sun-protection-sunglasses"
+        },
+        {
+          "label": "American Academy of Ophthalmology — recommended types of sunglasses",
+          "url": "https://aao.org/eye-health/glasses-contacts/sunglasses-recommended-types"
+        }
+      ]
+    },
+    "scene": "a very dark pair of sunglasses beside a lightly tinted pair",
+    "verification": "curl 取正文。ARPANSA：「It is the UVR-absorbing properties of the material that the lenses are made from that provides the UVR protection and not the colour or tint of the lenses.」AAO：「The color and the degree of darkness do not tell you anything about the lenses' ability to block UV light.」"
+  },
+  {
+    "id": "smoking-by-window-protects-family",
+    "category": "life",
+    "belief": "在窗边抽烟、开着风扇或抽风，就熏不到家里人了",
+    "truth": "开窗和通风清不掉二手烟，想护住家人，烟要留在屋外。",
+    "detail": "世界卫生组织欧洲区的无烟家庭资料专门列出这个误区：靠着开着的窗户抽烟，保护不了家人；通风、空调或开窗清除不了二手烟，有时还会把它带到别的房间。同一份资料写明，二手烟没有安全的接触量，对儿童和孕妇的危害尤其大。\n\n美国佛蒙特州卫生部门的说法一致：换个房间抽、开窗、用风扇或空气过滤器，都去不掉二手烟，烟会从门缝、窗缝和空调通道钻过去。通风能让气味淡一些，鼻子闻不太到，屋里的人仍可能吸进去。",
+    "origin": "开窗之后烟味确实淡了，看着烟往外飘，人很容易以为全出去了。很多抽烟的人正是出于对家人的体贴，才特意挪到窗边。",
+    "instead": "跟家里约定：屋里和车里不抽烟，要抽就到户外，离门窗远一些。愿意戒烟的话，可以找医生或当地的戒烟热线帮忙。想到去窗边的那份体贴，往前再走一步就很好。",
+    "stakes": "risky",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "世卫组织欧洲区 —— 无烟家庭资料单（误区与事实）",
+        "url": "https://www.who.int/docs/librariesprovider2/default-document-library/smokefree-homes-fs-general-public.pdf"
+      },
+      {
+        "label": "美国佛蒙特州卫生部 —— 二手烟",
+        "url": "https://www.healthvermont.gov/wellness/tobacco/secondhand-smoke"
+      }
+    ],
+    "en": {
+      "belief": "Smoking by the window, or with a fan running, keeps it away from the family",
+      "truth": "Open windows and ventilation do not get rid of second-hand smoke; to protect the family, keep smoking outdoors.",
+      "detail": "The World Health Organization's European smoke-free homes fact sheet lists this as a myth: smoking near or leaning out of an open window does not protect your family, and ventilation, air conditioning or open windows do not remove second-hand smoke and may even spread it. The same sheet says there is no safe level of exposure, and that children and pregnant women are especially affected.\n\nThe Vermont Department of Health agrees: smoking in another room, opening a window, or using a fan or air filter does not get rid of it. Smoke travels under doors, through windows and heating or cooling systems. Fresh air may thin the smell while people indoors are still breathing it.",
+      "origin": "The smell really does fade with the window open, and watching smoke drift out makes it look as if it has all gone. Many smokers move to the window out of real care for their family.",
+      "instead": "Agree on no smoking inside the home or the car. Go outdoors, well away from doors and windows. If you want to quit, a doctor or a local quitline can help. The care that sends someone to the window only needs to go one step further.",
+      "sources": [
+        {
+          "label": "WHO Regional Office for Europe — smoke-free homes fact sheet (myths and facts)",
+          "url": "https://www.who.int/docs/librariesprovider2/default-document-library/smokefree-homes-fs-general-public.pdf"
+        },
+        {
+          "label": "Vermont Department of Health — secondhand smoke",
+          "url": "https://www.healthvermont.gov/wellness/tobacco/secondhand-smoke"
+        }
+      ]
+    },
+    "scene": "a small electric fan blowing a wisp of smoke toward a teddy bear",
+    "verification": "WHO PDF 经 pdftotext：「Smoking near or leaning out of an open window does not protect your family.」「These systems do not get rid of SHS and may even distribute it throughout a building」「There is no safe level of exposure to SHS.」佛蒙特页：「Smoking in another room, opening a window or using a fan or air filter system does not get rid of secondhand smoke.」"
+  },
+  {
+    "id": "baby-walker-walk-sooner",
+    "category": "move",
+    "belief": "给宝宝坐学步车，能早点学会走路",
+    "truth": "现有研究看不出学步车能帮宝宝早走路，摔下楼梯的风险倒是实实在在的。",
+    "detail": "美国儿科学会面向家长的页面写得很明确：学步车没有好处，很多家长以为它帮孩子学走路，实际上反而可能让开步更晚。2002 年的一篇小型系统综述找到两项随机对照试验和两项队列研究：随机试验里开始走路的时间没有显著差别，队列研究显示坐学步车的孩子晚一些，四项合并大约晚 11 到 26 天。研究质量偏低，这点延迟有多大意义也不好说，但没有一项支持「走得更早」。\n\n安全问题更要紧。带轮子的学步车让还不会走的孩子一下子跑得很快，可能从楼梯上滚下去，造成骨折和严重的头部受伤。美国儿科学会呼吁禁止生产和销售带轮学步车，加拿大已经禁售。",
+    "origin": "名字里就带着「学步」两个字，宝宝坐在里面两脚蹬地、满屋子跑，看起来正是在练走路。大人也能腾出手来歇一歇。",
+    "instead": "让宝宝多在干净安全的地面上趴、爬、扶站。需要腾手时，可以用没有轮子的游戏活动台或游戏围栏。家里已有带轮学步车的，建议收起来不用。担心发育进度，就在儿保时问医生。",
+    "stakes": "risky",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "美国儿科学会 HealthyChildren.org —— 学步车是危险的选择（2022 更新）",
+        "url": "https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Baby-Walkers-a-Dangerous-Choice.aspx"
+      },
+      {
+        "label": "Burrows & Griffiths, Br J Community Nurs 2002 —— 学步车是否推迟开始走路（系统小综述）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12447120/"
+      }
+    ],
+    "en": {
+      "belief": "A baby walker helps a baby learn to walk sooner",
+      "truth": "Research shows no sign that walkers bring walking on earlier, while the risk of falling down stairs is very real.",
+      "detail": "The American Academy of Pediatrics tells parents that walkers have no benefits: many think they help children learn to walk, yet they can actually delay it. A small systematic review from 2002 found two randomised trials and two cohort studies. The trials showed no significant difference in when walking began; the cohort studies found walker users started later, and pooling all four suggested a delay of about 11 to 26 days. The studies were weak and the meaning of such a delay is unclear, but none supports earlier walking.\n\nSafety matters more. Wheels let a child who cannot yet walk move very fast and tumble down stairs, which can cause broken bones and serious head injuries. The Academy has called for a ban on wheeled walkers, and Canada already bans them.",
+      "origin": "The name says it helps with walking, and a baby pushing off with both feet and zooming around looks exactly like practice. It also gives adults a chance to free their hands.",
+      "instead": "Give your baby plenty of time on a clean, safe floor to lie on their tummy, crawl and pull up to stand. When you need free hands, use a stationary activity centre without wheels or a playpen. Put away any wheeled walker. If you are worried about development, ask at a child health check.",
+      "sources": [
+        {
+          "label": "American Academy of Pediatrics, HealthyChildren.org — baby walkers: a dangerous choice (updated 2022)",
+          "url": "https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Baby-Walkers-a-Dangerous-Choice.aspx"
+        },
+        {
+          "label": "Burrows & Griffiths, Br J Community Nurs 2002 — do baby walkers delay onset of walking? (mini-review)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12447120/"
+        }
+      ]
+    },
+    "scene": "a pair of tiny soft baby shoes beside a wooden stacking-ring toy",
+    "verification": "AAP 页：「There are no benefits to baby walkers」「walkers can actually delay when a child starts to walk」「called for a ban on the manufacture and sale of baby walkers with wheels」「already banned in Canada」。PMID 12447120 摘要：「The results of the two RCTs did not demonstrate a significant effect」「a delay of between 11 and 26 days」「lend no support to the argument that walkers aid the development of walking」；无 UIN/RIN/EIN。"
+  },
+  {
+    "id": "hard-toothbrush-cleans-better",
+    "category": "life",
+    "belief": "牙刷毛越硬、刷得越用力，牙就刷得越干净",
+    "truth": "对大多数人来说，软毛或中毛、轻轻刷就够了，硬毛更容易伤牙龈。",
+    "detail": "美国牙医协会建议用软毛牙刷、力道放轻，理由是这样能降低磨伤牙龈的风险；他们也提到中等硬度的刷毛同样能有效清除牙菌斑。英国国家医疗服务体系（NHS）的说法是，中毛或软毛适合大多数人。\n\n2019 年刊于《国际牙科杂志》的一篇系统综述汇总了对照试验：硬毛牙刷造成的牙龈损伤比中毛和软毛多，软毛和超软毛偏向更安全。作者也提醒，专门研究伤害的试验还不多。牙医协会提到中毛同样能清除牙菌斑，想刷干净用不着冒硬毛的风险。",
+    "origin": "刷锅刷地都是越硬越使劲越干净，这个经验很容易搬到牙齿上。刷完牙面发涩、牙龈发麻，也常被当成「刷到位了」的感觉。",
+    "instead": "挑小头、软毛或中毛的牙刷，每天两次、每次两分钟，轻轻地把每个面都刷到。刷毛磨得外翻了就换新的。牙龈经常出血或牙齿敏感，找牙医看看。",
+    "stakes": "risky",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "美国牙医协会 —— 牙刷",
+        "url": "https://www.ada.org/resources/ada-library/oral-health-topics/toothbrushes"
+      },
+      {
+        "label": "英国 NHS —— 怎样保持牙齿清洁",
+        "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/"
+      },
+      {
+        "label": "Ranzan 等, Int Dent J 2019 —— 刷毛硬度与软组织损伤的系统综述",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30152076/"
+      }
+    ],
+    "en": {
+      "belief": "The harder the bristles and the harder you scrub, the cleaner your teeth",
+      "truth": "For most people, soft or medium bristles and a gentle touch are enough; hard bristles are more likely to hurt the gums.",
+      "detail": "The American Dental Association recommends a soft-bristled brush and gentle pressure to lower the risk of gum abrasion, while noting that medium bristles also remove plaque effectively. The UK's National Health Service says medium or soft bristles are best for most people.\n\nA systematic review of controlled trials in the International Dental Journal (2019) found that hard brushes produced more gum lesions than medium or soft ones, and that soft and extra-soft brushes tend to be safer. Its authors noted that few trials were designed to study harm. Since medium bristles remove plaque well, there is little need to take that risk for the sake of cleanliness.",
+      "origin": "With pans and floors, stiffer and harder scrubbing works, and it is easy to carry that over to teeth. A raw, tingling feeling in the gums is often mistaken for a job well done.",
+      "instead": "Pick a small-headed brush with soft or medium bristles and brush every surface gently for two minutes, twice a day. Replace the brush once the bristles are frayed. See a dentist about gums that often bleed or teeth that feel sensitive.",
+      "sources": [
+        {
+          "label": "American Dental Association — toothbrushes",
+          "url": "https://www.ada.org/resources/ada-library/oral-health-topics/toothbrushes"
+        },
+        {
+          "label": "NHS — how to keep your teeth clean",
+          "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/"
+        },
+        {
+          "label": "Ranzan et al., Int Dent J 2019 — bristle stiffness and soft-tissue effects, a systematic review",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30152076/"
+        }
+      ]
+    },
+    "scene": "a soft-bristled toothbrush gently touching a ripe peach",
+    "verification": "ADA 页：「the ADA recommends use of a toothbrush with soft bristles because they minimize the risk of gingival abrasion」「toothbrushes with medium bristles have been shown to be effective at biofilm removal」。NHS：「Medium or soft bristles are best for most people.」PMID 30152076：「Hard-bristle toothbrushes produced more gingival lesions than medium- and soft-bristle brushes.」；无 UIN/RIN/EIN。"
+  }
+]

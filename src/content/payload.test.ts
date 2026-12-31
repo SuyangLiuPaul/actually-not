@@ -52,10 +52,11 @@ describe('远程内容导出', () => {
     }
   })
 
-  it('体积可控（原始不到 2 MB，gzip 后不到 600 KB）', async () => {
+  // 2027-01-01：条目每天增加，gzip 预算由 600 KB 提到 900 KB（加载器上限是 8 MB，见 loader.ts）
+  it('体积可控（原始不到 2 MB，gzip 后不到 900 KB）', async () => {
     expect(new TextEncoder().encode(json).length).toBeLessThan(2 * 1024 * 1024)
     const gz = await new Response(new Blob([json]).stream().pipeThrough(new CompressionStream('gzip'))).arrayBuffer()
-    expect(gz.byteLength).toBeLessThan(600 * 1024)
+    expect(gz.byteLength).toBeLessThan(900 * 1024)
   })
 
   it('版本只由内容决定：时间变了版本不变，内容变了版本就变', () => {

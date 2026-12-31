@@ -1,0 +1,214 @@
+[
+  {
+    "id": "word-cengji-heshi",
+    "category": "word",
+    "belief": "「曾几何时」就是「很久很久以前」",
+    "truth": "这个成语的意思是「才过了没多久」，常用来感叹变化来得太快。",
+    "detail": "台湾教育部《重编国语辞典修订本》给的释义是「才多少时间，含有感慨的语气」；《国语辞典简编本》写的是「时间没过多久。有感慨之意」；《成语典》附录里的释义与修订本相同。三处说的都是时间很短。\n\n北宋王安石在《祭盛侍郎文》里写道：「补官扬州，公得谢归。曾几何时，讣者来门。」对方告老还乡没多久，报丧的人就上门了，读起来正是「转眼之间」的感叹。\n\n《新闻与写作》整理的易错成语清单专门列了它：容易被误解为「在很久以前」或「过了很长时间」。",
+    "origin": "「几何」是「多少」，「何时」单看又像在问某个说不清的时候，再加一个「曾」字，望文生义就容易读成「从前某个时候」。",
+    "instead": "用在前后对比、变化很快的地方，比如「曾几何时，这里还是一片空地，如今已经高楼成排」。要说年代久远，换成「很久以前」「当年」「从前」就清楚了。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "教育部《重编国语辞典修订本》——曾几何时",
+        "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=142096"
+      },
+      {
+        "label": "教育部《国语辞典简编本》——曾几何时",
+        "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=38236"
+      },
+      {
+        "label": "教育部《成语典》附录——曾几何时",
+        "url": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=8716"
+      },
+      {
+        "label": "王安石《祭盛侍郎文》——维基文库",
+        "url": "https://zh.wikisource.org/wiki/%E7%A5%AD%E7%9B%9B%E4%BE%8D%E9%83%8E%E6%96%87"
+      },
+      {
+        "label": "《新闻与写作》——出错率最高的150个成语（搜狐转载，2020）",
+        "url": "https://www.sohu.com/a/429511187_375507"
+      }
+    ],
+    "en": {
+      "belief": "The Chinese idiom 曾几何时 (céng jǐ hé shí) means 'once upon a time, long, long ago'",
+      "truth": "It means 'not long after': a sigh at how quickly things have changed.",
+      "detail": "Taiwan's Ministry of Education dictionaries agree. The Revised Mandarin Dictionary defines it as 'only a short while, said with feeling'; the Concise dictionary says 'not much time had passed, with a note of regret'; the appendix entry in the idiom dictionary matches the Revised one.\n\nThe Song-dynasty writer Wang Anshi used it in a memorial essay: the official he mourned retired home, and céng jǐ hé shí, the messenger with news of his death was at the door. The sense is 'all too soon'.\n\nA list of commonly misused idioms from the journal News and Writing singles it out: people tend to read it as 'long ago' or 'after a long time'.",
+      "origin": "Jǐ hé means 'how much', hé shí on its own looks like 'some time or other', and céng suggests 'once'. Reading the characters one by one easily gives 'at some point in the past'.",
+      "instead": "Use it for a quick before-and-after contrast: céng jǐ hé shí this was an empty lot, and now it is lined with towers. For something truly ancient, say 'long ago' (很久以前) or 'back then' (当年).",
+      "sources": [
+        {
+          "label": "Taiwan Ministry of Education, Revised Mandarin Chinese Dictionary: 曾幾何時",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=142096"
+        },
+        {
+          "label": "Taiwan Ministry of Education, Concised Mandarin Chinese Dictionary: 曾幾何時",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=38236"
+        },
+        {
+          "label": "Taiwan Ministry of Education, Dictionary of Chinese Idioms (appendix entry)",
+          "url": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=8716"
+        },
+        {
+          "label": "Wang Anshi, memorial essay for Vice Minister Sheng (Chinese Wikisource)",
+          "url": "https://zh.wikisource.org/wiki/%E7%A5%AD%E7%9B%9B%E4%BE%8D%E9%83%8E%E6%96%87"
+        },
+        {
+          "label": "News and Writing, 150 most often misused idioms (reposted on Sohu, 2020)",
+          "url": "https://www.sohu.com/a/429511187_375507"
+        }
+      ]
+    },
+    "scene": "an hourglass with only a few grains fallen beside a tiny red bud"
+  },
+  {
+    "id": "why-polaris-not-brightest",
+    "category": "why",
+    "belief": "北极星是夜空里最亮的星",
+    "truth": "夜空里最亮的恒星是天狼星，北极星的亮度大约排在第 50 名上下。",
+    "detail": "北极星的名气来自位置。它几乎正对着地球自转轴指向的那一点，地球怎么转，它都大致停在原地，别的星星则绕着它画圈。所以看到它，就知道哪边是北。\n\n论亮度，它并不突出。天文科普网站 EarthSky 列它为第 47 亮的恒星，也有资料说第 50 名左右。不过它还算好认，在城市里通常也找得到。\n\n「北极星」这个头衔还会换人。地球自转轴像陀螺一样缓慢摆动，大约 2.6 万年转一圈。大约一万四千年前，北天极指向明亮的织女星，再过约一万两千年又会转回它附近。",
+    "origin": "它在导航和故事里出场太多，很多人自然以为，这么重要的星一定也最亮。",
+    "instead": "找北极星别靠亮度。先找北斗七星，把勺口外侧两颗星的连线朝勺口方向延长约五倍，就到了。在南半球，可以改用南十字座找南方。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "NASA 科学网——什么是北极星、怎么找",
+        "url": "https://science.nasa.gov/solar-system/what-is-the-north-star-and-how-do-you-find-it/"
+      },
+      {
+        "label": "EarthSky（2026）——今天的北极星",
+        "url": "https://earthsky.org/brightest-stars/polaris-the-present-day-north-star/"
+      },
+      {
+        "label": "基督教科学箴言报（2013）——十个常见科学误解",
+        "url": "https://m.csmonitor.com/Science/2013/1031/10-common-scientific-misconceptions/The-North-Star-Polaris-is-the-brightest-in-the-sky"
+      }
+    ],
+    "en": {
+      "belief": "The North Star is the brightest star in the night sky",
+      "truth": "The brightest star at night is Sirius; Polaris ranks somewhere around 50th.",
+      "detail": "Polaris is famous for where it sits. It lies almost exactly where Earth's spin axis points, so it stays put while the other stars circle around it. Spot it and you know which way is north.\n\nIn brightness it is modest. EarthSky lists it as the 47th brightest star, and another reference puts it at about 50th. It is still usually easy to find, even from a city.\n\nThe title of pole star also changes hands. Earth's axis wobbles like a spinning top, once in about 26,000 years. Around 14,000 years ago the celestial pole pointed toward bright Vega, and it will again in about 12,000 years.",
+      "origin": "It turns up so often in navigation and storytelling that people naturally assume a star that important must also be the brightest.",
+      "instead": "Don't hunt for it by brightness. Find the Big Dipper, then follow the line through the two stars at the end of its bowl about five times their spacing. In the Southern Hemisphere, use the Southern Cross to find south instead.",
+      "sources": [
+        {
+          "label": "NASA Science: What is the North Star and how do you find it?",
+          "url": "https://science.nasa.gov/solar-system/what-is-the-north-star-and-how-do-you-find-it/"
+        },
+        {
+          "label": "EarthSky (2026): Polaris is the present-day North Star",
+          "url": "https://earthsky.org/brightest-stars/polaris-the-present-day-north-star/"
+        },
+        {
+          "label": "The Christian Science Monitor (2013): 10 common scientific misconceptions",
+          "url": "https://m.csmonitor.com/Science/2013/1031/10-common-scientific-misconceptions/The-North-Star-Polaris-is-the-brightest-in-the-sky"
+        }
+      ]
+    },
+    "scene": "a plain blank-faced brass compass with a red needle, dim star"
+  },
+  {
+    "id": "why-moon-far-side-not-dark",
+    "category": "why",
+    "belief": "月球背面永远是黑的，晒不到太阳",
+    "truth": "月球背面一样有白天黑夜，晒到的太阳跟正面差不多。",
+    "detail": "月球自转一圈的时间，和它绕地球一圈的时间一样长，所以总是同一面朝着我们。我们看不到另一面，这叫「背面」。\n\n对太阳来说就是另一回事了。月球边转边绕，各个方向轮流朝向太阳。地球上看到新月的时候，正是背面朝着太阳、最亮堂的时候。\n\nNASA 的儿童科普页写得很直白：背面晒到的阳光和正面一样多。任何时刻真正黑着的，是背对太阳的那半边，而这半边一直在换。夜里的正面多一样东西：地球反射过来的光。",
+    "origin": "英语里常把背面叫作 dark side。这里的 dark 可以指遥远、未知，很容易被听成「没有光」。NASA 一篇 2011 年的博客提到，从平克·弗洛伊德的唱片到《变形金刚》电影，流行文化一直在想象那个「永远黑暗」的一面。",
+    "instead": "叫它「月球背面」就很准确。下次看到细细的月牙，可以告诉孩子：这时候背面大部分正亮着。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "NASA StarChild——月球的「暗面」",
+        "url": "https://starchild.gsfc.nasa.gov/docs/StarChild/solar_system_level2/dark_side.html"
+      },
+      {
+        "label": "BBC 《Sky at Night》杂志——月球没有永远黑暗的一面",
+        "url": "https://www.skyatnightmagazine.com/space-science/dark-side-of-the-moon"
+      },
+      {
+        "label": "PBS NewsHour（2015）——为什么我们看不到月球背面",
+        "url": "https://pbs.org/newshour/science/never-see-far-side-moon"
+      },
+      {
+        "label": "NASA 博客（2011）——前往「暗面」",
+        "url": "https://www.nasa.gov/blogs/watch-the-skies/2011/07/28/traveling-to-the-dark-side/"
+      }
+    ],
+    "en": {
+      "belief": "The far side of the Moon is in permanent darkness",
+      "truth": "The far side has day and night too, and gets about as much sunlight as the near side.",
+      "detail": "The Moon takes as long to spin once as to orbit Earth once, so the same face is always turned toward us. The face we can't see is the far side.\n\nThe Sun is another matter. As the Moon turns and circles, every part of it takes its turn facing the Sun. When we see a new moon, the far side is the one facing the Sun, at its brightest.\n\nNASA's StarChild page puts it plainly: the side we don't see gets just as much sunlight. The truly dark half at any moment is the one facing away from the Sun, and it keeps changing. The near side does have one extra at night: light reflected from Earth.",
+      "origin": "English often calls it the 'dark side'. Dark can mean remote and unknown, but it is easily heard as 'without light'. A 2011 NASA blog noted that, from Pink Floyd to a Transformers film, popular culture has imagined what lies on the side 'in perpetual darkness'.",
+      "instead": "'Far side' says it exactly. Next time you see a thin crescent, you can tell a child that most of the far side is in daylight right now.",
+      "sources": [
+        {
+          "label": "NASA StarChild: The Dark Side of the Moon",
+          "url": "https://starchild.gsfc.nasa.gov/docs/StarChild/solar_system_level2/dark_side.html"
+        },
+        {
+          "label": "BBC Sky at Night Magazine: There is no dark side of the Moon",
+          "url": "https://www.skyatnightmagazine.com/space-science/dark-side-of-the-moon"
+        },
+        {
+          "label": "PBS NewsHour (2015): Why we never see the far side of the Moon",
+          "url": "https://pbs.org/newshour/science/never-see-far-side-moon"
+        },
+        {
+          "label": "NASA Watch the Skies blog (2011): Traveling to the Dark Side",
+          "url": "https://www.nasa.gov/blogs/watch-the-skies/2011/07/28/traveling-to-the-dark-side/"
+        }
+      ]
+    },
+    "scene": "a grey moon sphere half lit, with a tiny red probe behind"
+  },
+  {
+    "id": "origin-einstein-failed-math",
+    "category": "origin",
+    "belief": "爱因斯坦小时候数学不及格",
+    "truth": "他从小数学就很出色；真实发生过的是 16 岁那年没考上苏黎世联邦理工学院。",
+    "detail": "1935 年，有人把一则「当今最伟大的数学家曾经数学不及格」的漫画专栏剪报拿给爱因斯坦看。他笑着说自己数学从来没有不及格过，不到 15 岁就掌握了微积分。《时代》周刊还提到，他小学时数学名列前茅。\n\n传说里也有一点真事。1895 年，16 岁的他提前报考苏黎世联邦理工学院，没有被录取。澳大利亚 SBS 的报道说，他数学考得不错，考试用的法语却还没学多少；具体哪几科没过，各家说法不一。\n\n之后他去阿劳的州立中学读完课程，1896 年进了那所学院。",
+    "origin": "「天才也考不及格」很能安慰人。1935 年，它已经登上了「雷普利信不信由你」专栏。",
+    "instead": "想鼓励孩子，可以讲这个真实版本：他确实有一次入学考试没过，读完中学后照样进了那所学院。偏科和落榜都不是终点。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "《时代》周刊——爱因斯坦数学不及格吗",
+        "url": "https://content.time.com/time/specials/packages/article/0,28804,1936731_1936743_1936758,00.html"
+      },
+      {
+        "label": "美国物理联合会历史中心——爱因斯坦的成长岁月",
+        "url": "https://history.aip.org/exhibits/einstein/early2.htm"
+      },
+      {
+        "label": "澳大利亚 SBS（2016，转自《华盛顿邮报》）——爱因斯坦是差生吗",
+        "url": "https://www.sbs.com.au/news/article/was-albert-einstein-really-a-bad-student-who-failed-math/152sh8433"
+      }
+    ],
+    "en": {
+      "belief": "Einstein failed maths as a boy",
+      "truth": "He was strong at maths from the start; what did happen is that at 16 he was not admitted to the Zurich Polytechnic.",
+      "detail": "In 1935 someone showed Einstein a Ripley's Believe It or Not clipping headed 'Greatest living mathematician failed in mathematics'. He laughed and said he had never failed in mathematics, and had mastered calculus before he was fifteen. TIME also notes he was top of his class in primary school.\n\nThere is a grain of truth. In 1895, aged 16, he sat the entrance exam for the Zurich Polytechnic early and was not admitted. According to Australia's SBS, he did fine in maths but had not had much French, the language of the exam; accounts differ on exactly which subjects he failed.\n\nHe then finished school at the cantonal school in Aarau and entered the Polytechnic in 1896.",
+      "origin": "'Even geniuses fail' is a comforting story. By 1935 it was already in Ripley's column.",
+      "instead": "To encourage a child, tell the true version: he did miss out on one entrance exam, finished school and got in. An uneven report or a failed attempt is not the end.",
+      "sources": [
+        {
+          "label": "TIME: Did Einstein flunk math?",
+          "url": "https://content.time.com/time/specials/packages/article/0,28804,1936731_1936743_1936758,00.html"
+        },
+        {
+          "label": "American Institute of Physics, Einstein exhibit: Formative Years II",
+          "url": "https://history.aip.org/exhibits/einstein/early2.htm"
+        },
+        {
+          "label": "SBS News (2016, from The Washington Post): Was Albert Einstein really a bad student who failed math?",
+          "url": "https://www.sbs.com.au/news/article/was-albert-einstein-really-a-bad-student-who-failed-math/152sh8433"
+        }
+      ]
+    },
+    "scene": "a wooden abacus beside a blank sealed envelope and a red pencil"
+  }
+]

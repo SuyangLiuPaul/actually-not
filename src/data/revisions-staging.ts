@@ -564,6 +564,54 @@ export const STAGING_REVISIONS: Record<string, { added: string; updated: string 
     "added": "2026-12-31",
     "updated": "2026-12-31"
   },
+  "film-dilophosaurus-frill-venom": {
+    "added": "2027-01-01",
+    "updated": "2027-01-01"
+  },
+  "origin-diamond-from-coal": {
+    "added": "2027-01-01",
+    "updated": "2027-01-01"
+  },
+  "origin-magellan-first-circumnavigation": {
+    "added": "2027-01-01",
+    "updated": "2027-01-01"
+  },
+  "why-statue-of-liberty-green": {
+    "added": "2027-01-01",
+    "updated": "2027-01-01"
+  },
+  "why-mirror-reverses-front-to-back": {
+    "added": "2027-01-01",
+    "updated": "2027-01-01"
+  },
+  "word-cengji-heshi": {
+    "added": "2027-01-01",
+    "updated": "2027-01-01"
+  },
+  "why-polaris-not-brightest": {
+    "added": "2027-01-01",
+    "updated": "2027-01-01"
+  },
+  "why-moon-far-side-not-dark": {
+    "added": "2027-01-01",
+    "updated": "2027-01-01"
+  },
+  "origin-einstein-failed-math": {
+    "added": "2027-01-01",
+    "updated": "2027-01-01"
+  },
+  "darker-sunglasses-more-uv": {
+    "added": "2027-01-01",
+    "updated": "2027-01-01"
+  },
+  "smoking-by-window-protects-family": {
+    "added": "2027-01-01",
+    "updated": "2027-01-01"
+  },
+  "baby-walker-walk-sooner": {
+    "added": "2027-01-01",
+    "updated": "2027-01-01"
+  },
   "origin-kongming-lantern": {
     "added": "2026-10-11",
     "updated": "2026-10-11"
