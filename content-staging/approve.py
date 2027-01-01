@@ -675,8 +675,6 @@ SKIP.difference_update({'why-flamingo-pink-from-food', 'why-sink-drain-hemispher
                         'metabolism-not-slow-at-thirty', 'hard-toothbrush-cleans-better'})
 DROP_SOURCES['why-sink-drain-hemisphere'] = 'https://math.ucr.edu/home/baez/physics/General/bathtub.html'
 ADD_SOURCES['why-sink-drain-hemisphere'] = ('Trefethen 等, Nature 207, 1965 —— 南半球的浴缸漩涡实验', 'Trefethen et al., Nature 207, 1965 — The Bath-Tub Vortex in the Southern Hemisphere', 'https://www.nature.com/articles/2071084a0')
-PATCHES.setdefault('why-sink-drain-hemisphere', {})[('zh','detail')] = [('转速大约是地球自转的一万倍', '转得比地球自转快上万倍')]
-PATCHES['why-sink-drain-hemisphere'][('en','detail')] = [('about ten thousand times faster than Earth turns', 'more than ten thousand times faster than Earth turns')]
 
 # 2027-01-02：名额已满留两条下轮用（上线办法同上）。烫碗只有指引和科普文章；「发明完了」与同日上线的沃森五台电脑是同一类题。
 SKIP.update({'hot-water-rinse-tableware', 'quote-duell-everything-invented'})

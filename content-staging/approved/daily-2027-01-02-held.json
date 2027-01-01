@@ -90,7 +90,7 @@
     "category": "why",
     "belief": "南半球水槽里的水，漩涡方向和北半球正好相反",
     "truth": "家里水槽的旋转方向主要看盆的形状和水里原有的流动，地球自转的作用小到看不出来。",
-    "detail": "这个说法有真实的根据。地球自转带来的科里奥利效应，让北半球的台风逆时针转，南半球顺时针转。\n\n台风是尺度大、持续很久的旋涡。水槽里的水几秒就能转一圈，转得比地球自转快上万倍，地球那点旋转完全被盖过去了。水龙头怎么冲的、盆是不是对称、刚才有没有搅动，影响都大得多。马桶的转向由出水口喷水的方向决定。\n\n在极讲究的条件下，这个效应确实测得出来：用对称的大水盆，让水静置很久、隔绝气流和震动，南北半球的实验都观察到了相反的转向。1965 年《自然》杂志就发表过一项这样的研究。",
+    "detail": "这个说法有真实的根据。地球自转带来的科里奥利效应，让北半球的台风逆时针转，南半球顺时针转。\n\n台风是尺度大、持续很久的旋涡。水槽里的水几秒就能转一圈，转速大约是地球自转的一万倍，地球那点旋转完全被盖过去了。水龙头怎么冲的、盆是不是对称、刚才有没有搅动，影响都大得多。马桶的转向由出水口喷水的方向决定。\n\n在极讲究的条件下，这个效应确实测得出来：用对称的大水盆，让水静置很久、隔绝气流和震动，南北半球的实验都观察到了相反的转向。1965 年《自然》杂志就发表过一项这样的研究。",
     "origin": "台风的转向是课本知识，把同一个道理直接套到水槽和马桶上，听起来很顺。",
     "instead": "想验证，就在同一个水槽里换几种注水方式，多放几次水，常常两个方向都能看到。这是个很适合和孩子一起做的小实验。",
     "stakes": "harmless",
@@ -112,7 +112,7 @@
     "en": {
       "belief": "Water drains in opposite directions in Northern and Southern Hemisphere sinks",
       "truth": "In a household sink, the swirl depends on the basin's shape and leftover motion in the water; Earth's rotation is far too weak to show.",
-      "detail": "There is real science behind the idea. The Coriolis effect from Earth's rotation makes cyclones spin anticlockwise in the north and clockwise in the south.\n\nBut cyclones are large, long-lasting vortices. Water in a sink may go round once in a few seconds, more than ten thousand times faster than Earth turns, which swamps the planet's tiny effect. How the tap filled it, whether the basin is symmetrical and whether anyone stirred the water matter far more. A toilet's spin is set by the way its jets squirt water into the bowl.\n\nUnder very carefully controlled conditions the effect can be detected: with a symmetrical tank, water left to settle for a long time and no draughts or vibration, experiments in both hemispheres found opposite rotation. One such study appeared in Nature in 1965.",
+      "detail": "There is real science behind the idea. The Coriolis effect from Earth's rotation makes cyclones spin anticlockwise in the north and clockwise in the south.\n\nBut cyclones are large, long-lasting vortices. Water in a sink may go round once in a few seconds, about ten thousand times faster than Earth turns, which swamps the planet's tiny effect. How the tap filled it, whether the basin is symmetrical and whether anyone stirred the water matter far more. A toilet's spin is set by the way its jets squirt water into the bowl.\n\nUnder very carefully controlled conditions the effect can be detected: with a symmetrical tank, water left to settle for a long time and no draughts or vibration, experiments in both hemispheres found opposite rotation. One such study appeared in Nature in 1965.",
       "origin": "Cyclone rotation is textbook science, and carrying the same rule over to sinks and toilets sounds natural.",
       "instead": "To test it, fill the same sink in different ways and drain it several times. You will often see it go both ways. It makes a nice experiment to do with children.",
       "sources": [
