@@ -669,6 +669,18 @@ for _i in ('why-flamingo-pink-from-food', 'why-sink-drain-hemisphere', 'quote-wa
            'metabolism-not-slow-at-thirty', 'hard-toothbrush-cleans-better'):
     SKIP.add(_i)
 
+# ============ 2027-01-02 审稿改动 ============
+# 昨天留稿的 5 条本轮上线（出处 01-02 重开核对过）。Baez 的页面两次连接超时，按红线撤掉，改引 1965 年《自然》原文页。
+SKIP.difference_update({'why-flamingo-pink-from-food', 'why-sink-drain-hemisphere', 'quote-watson-five-computers',
+                        'metabolism-not-slow-at-thirty', 'hard-toothbrush-cleans-better'})
+DROP_SOURCES['why-sink-drain-hemisphere'] = 'https://math.ucr.edu/home/baez/physics/General/bathtub.html'
+ADD_SOURCES['why-sink-drain-hemisphere'] = ('Trefethen 等, Nature 207, 1965 —— 南半球的浴缸漩涡实验', 'Trefethen et al., Nature 207, 1965 — The Bath-Tub Vortex in the Southern Hemisphere', 'https://www.nature.com/articles/2071084a0')
+PATCHES.setdefault('why-sink-drain-hemisphere', {})[('zh','detail')] = [('转速大约是地球自转的一万倍', '转得比地球自转快上万倍')]
+PATCHES['why-sink-drain-hemisphere'][('en','detail')] = [('about ten thousand times faster than Earth turns', 'more than ten thousand times faster than Earth turns')]
+
+# 2027-01-02：名额已满留两条下轮用（上线办法同上）。烫碗只有指引和科普文章；「发明完了」与同日上线的沃森五台电脑是同一类题。
+SKIP.update({'hot-water-rinse-tableware', 'quote-duell-everything-invented'})
+
 for name in sys.argv[1:]:
     data = [apply(e) for e in json.load(open(f'{name}.json')) if e['id'] not in SKIP]
     drop = ('verification',)

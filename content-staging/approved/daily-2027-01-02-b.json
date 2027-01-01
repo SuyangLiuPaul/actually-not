@@ -1,0 +1,112 @@
+[
+  {
+    "id": "word-lvshi-bushuang",
+    "category": "word",
+    "belief": "「屡试不爽」就是试了很多次，每次都不成功",
+    "truth": "意思正好相反：试多少次都灵，每次结果都一样。",
+    "detail": "这里的「爽」是差错的意思。台湾教育部《国语辞典简编本》写得很直白：「爽，差错。屡试不爽指经过多次试验都没有差错。」《重编国语辞典修订本》的释义是「屡次试验，结果都相同」，例句是「这个方法十分有效，屡试不爽」。\n\n《聊斋志异》里有个好玩的用例。一位姓宫的书生养了头脾气很差的驴。他在路上遇见步行的路人，骑在驴背上拱手客套：「刚好忙着，来不及下来，别见怪！」话还没说完，驴已经趴在路上了，「屡试不爽」。也就是说，这句客套话一出口，驴次次都趴下，一次也没落空。",
+    "origin": "现代汉语里「爽」常指痛快、舒服，「不爽」就是不痛快。按这个今义去读，「屡试不爽」很容易被读成「试了又试，还是不顺」。",
+    "instead": "夸一个办法管用就可以用它，例如「睡前把明天要带的东西放在门口，屡试不爽」。想说一直失败，换成「屡试屡败」或「次次落空」。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "教育部《国语辞典简编本》——屡试不爽",
+        "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=15736"
+      },
+      {
+        "label": "教育部《重编国语辞典修订本》——屡试不爽",
+        "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=67606"
+      },
+      {
+        "label": "蒲松龄《聊斋志异》卷六（含《冷生》附则）——维基文库",
+        "url": "https://zh.wikisource.org/wiki/%E8%81%8A%E9%BD%8B%E5%BF%97%E7%95%B0/%E7%AC%AC06%E5%8D%B7"
+      },
+      {
+        "label": "《60个易误用的成语，别再用错了》——新浪看点 2019",
+        "url": "https://k.sina.cn/article_6924743040_19cbf318000100j5u9.html"
+      },
+      {
+        "label": "汉典——屡试不爽（注明易被误解）",
+        "url": "https://www.zdic.net/hans/%E5%B1%A1%E8%AF%95%E4%B8%8D%E7%88%BD"
+      }
+    ],
+    "en": {
+      "belief": "The Chinese idiom 屡试不爽 (lǚ shì bù shuǎng) means 'tried many times and never worked'",
+      "truth": "It means the opposite: it works every time you try it.",
+      "detail": "Here 爽 (shuǎng) means 'to go wrong' or 'to deviate'. Taiwan's Ministry of Education Concise dictionary spells it out: shuǎng is an error, and the idiom means that repeated trials show no error at all. The Revised dictionary defines it as 'tried again and again with the same result', with the example 'this method is very effective and never fails'.\n\nThere is a delightful use in Strange Tales from a Chinese Studio. A scholar surnamed Gong owned a stubborn donkey. Meeting someone travelling on foot, he would bow from the saddle and say, 'I'm in a hurry and can't get down, please forgive me!' Before he finished, the donkey had already knelt in the road, and it did so without fail: say the polite phrase, and down went the donkey, every single time.",
+      "origin": "In everyday modern Chinese, 爽 usually means pleasant or satisfying, and 不爽 means annoyed or unhappy. Read with today's sense, the idiom easily sounds like 'tried and tried, and it still did not go well'.",
+      "instead": "Use it to praise something reliable, for example: putting tomorrow's things by the door the night before works every time. For repeated failure, say 屡试屡败 ('failed at every attempt').",
+      "sources": [
+        {
+          "label": "Taiwan Ministry of Education, Concised Mandarin Chinese Dictionary: 屢試不爽",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=15736"
+        },
+        {
+          "label": "Taiwan Ministry of Education, Revised Mandarin Chinese Dictionary: 屢試不爽",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=67606"
+        },
+        {
+          "label": "Pu Songling, Strange Tales from a Chinese Studio, juan 6 (Chinese Wikisource)",
+          "url": "https://zh.wikisource.org/wiki/%E8%81%8A%E9%BD%8B%E5%BF%97%E7%95%B0/%E7%AC%AC06%E5%8D%B7"
+        },
+        {
+          "label": "'60 commonly misused idioms' (Chinese article on Sina, 2019)",
+          "url": "https://k.sina.cn/article_6924743040_19cbf318000100j5u9.html"
+        },
+        {
+          "label": "Zdic dictionary entry for 屡试不爽 (notes the common misreading)",
+          "url": "https://www.zdic.net/hans/%E5%B1%A1%E8%AF%95%E4%B8%8D%E7%88%BD"
+        }
+      ]
+    },
+    "scene": "a small grey donkey kneeling, wearing a tiny red saddle blanket"
+  },
+  {
+    "id": "why-foil-shiny-and-dull-sides",
+    "category": "why",
+    "belief": "锡纸的亮面、哑面有讲究，包反了会影响烤的效果",
+    "truth": "普通铝箔两面都能用，亮和哑是压薄时留下的痕迹。",
+    "detail": "厨房里说的「锡纸」多半是铝箔。铝箔压到最后一道时已经很薄，工厂把两层叠在一起过辊。贴着抛光钢辊的一面压得发亮，两层互相贴着的那面就是哑光的。两面是同一种材料。\n\n美国铝箔品牌 Reynolds 在产品页上写明：标准款和加厚款，食物放哪一面都可以。美国试验厨房（America's Test Kitchen）做过对照：两个同样重的土豆分别亮面朝外、朝里包好烤一小时，中心温度一样；另两组水和土豆泥的试验，两种包法只差 2 华氏度（约 1 摄氏度）。他们的结论是两面基本可以互换。\n\n有一个例外：不粘铝箔只有一面做了不粘处理。按 Reynolds 的说明，要让哑光面朝上接触食物。",
+    "origin": "两面看起来差别这么明显，人们自然觉得它们各有分工。常见的解释是亮面反射热量更强，所以朝里朝外会影响生熟。在烤箱里，这点差别小到可以忽略。",
+    "instead": "普通铝箔随手用，哪面朝里都行。买的是不粘款，就看包装说明，让不粘的那一面挨着食物。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Reynolds 官网——Reynolds Wrap 标准铝箔产品页（常见问题）",
+        "url": "https://www.reynoldsbrands.com/products/aluminum-foil/standard-foil"
+      },
+      {
+        "label": "America's Test Kitchen 2022——铝箔亮面朝上还是朝下的对照试验",
+        "url": "https://www.americastestkitchen.com/how-tos/6190-using-aluminum-foil-shiny-side-up-or-down"
+      },
+      {
+        "label": "CBS 匹兹堡 2025——铝箔用哪一面（引美国农业部）",
+        "url": "https://www.cbsnews.com/amp/pittsburgh/news/debating-side-of-aluminum-foil-hey-ray"
+      }
+    ],
+    "en": {
+      "belief": "It matters which side of aluminium foil faces the food: get it wrong and the food cooks differently",
+      "truth": "With ordinary foil either side works. The shiny and dull faces are left over from rolling it thin.",
+      "detail": "By the last rolling pass the foil is so thin that the factory feeds two layers through together. The face touching the polished steel roller comes out shiny, and the two faces touching each other come out matte. Both are the same material.\n\nReynolds, a foil maker, says on its product page that with standard and heavy-duty foil the food can go on either side. America's Test Kitchen compared them: two potatoes of identical weight, wrapped shiny side out and shiny side in, reached the same internal temperature after an hour. In two further tests with water and mashed potatoes, the two ways of wrapping differed by only 2°F (about 1°C). Their conclusion was that the sides are pretty much interchangeable.\n\nThere is one exception. Non-stick foil is coated on one side only, and Reynolds says to keep the dull side up, facing the food.",
+      "origin": "The two faces look so different that it seems each must have its own job. The usual explanation is that the shiny side reflects more heat, so which way it faces changes how food cooks. In an oven the difference is too small to matter.",
+      "instead": "Use ordinary foil whichever way it comes off the roll. With non-stick foil, check the packet and put the non-stick face against the food.",
+      "sources": [
+        {
+          "label": "Reynolds Brands, Reynolds Wrap standard foil product page (FAQ)",
+          "url": "https://www.reynoldsbrands.com/products/aluminum-foil/standard-foil"
+        },
+        {
+          "label": "America's Test Kitchen, 2022: The Great Aluminum Foil Debate, shiny side up or down?",
+          "url": "https://www.americastestkitchen.com/how-tos/6190-using-aluminum-foil-shiny-side-up-or-down"
+        },
+        {
+          "label": "CBS Pittsburgh, 2025: Debating which side of aluminum foil to use (citing the USDA)",
+          "url": "https://www.cbsnews.com/amp/pittsburgh/news/debating-side-of-aluminum-foil-hey-ray"
+        }
+      ]
+    },
+    "scene": "an unmarked roll of aluminium foil unfurling beside a potato, red twine"
+  }
+]

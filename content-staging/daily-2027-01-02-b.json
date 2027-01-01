@@ -1,0 +1,154 @@
+[
+  {
+    "id": "word-lvshi-bushuang",
+    "category": "word",
+    "belief": "「屡试不爽」就是试了很多次，每次都不成功",
+    "truth": "意思正好相反：试多少次都灵，每次结果都一样。",
+    "detail": "这里的「爽」是差错的意思。台湾教育部《国语辞典简编本》写得很直白：「爽，差错。屡试不爽指经过多次试验都没有差错。」《重编国语辞典修订本》的释义是「屡次试验，结果都相同」，例句是「这个方法十分有效，屡试不爽」。\n\n《聊斋志异》里有个好玩的用例。一位姓宫的书生养了头脾气很差的驴。他在路上遇见步行的路人，骑在驴背上拱手客套：「刚好忙着，来不及下来，别见怪！」话还没说完，驴已经趴在路上了，「屡试不爽」。也就是说，这句客套话一出口，驴次次都趴下，一次也没落空。",
+    "origin": "现代汉语里「爽」常指痛快、舒服，「不爽」就是不痛快。按这个今义去读，「屡试不爽」很容易被读成「试了又试，还是不顺」。",
+    "instead": "夸一个办法管用就可以用它，例如「睡前把明天要带的东西放在门口，屡试不爽」。想说一直失败，换成「屡试屡败」或「次次落空」。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "教育部《国语辞典简编本》——屡试不爽",
+        "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=15736"
+      },
+      {
+        "label": "教育部《重编国语辞典修订本》——屡试不爽",
+        "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=67606"
+      },
+      {
+        "label": "蒲松龄《聊斋志异》卷六（含《冷生》附则）——维基文库",
+        "url": "https://zh.wikisource.org/wiki/%E8%81%8A%E9%BD%8B%E5%BF%97%E7%95%B0/%E7%AC%AC06%E5%8D%B7"
+      },
+      {
+        "label": "《60个易误用的成语，别再用错了》——新浪看点 2019",
+        "url": "https://k.sina.cn/article_6924743040_19cbf318000100j5u9.html"
+      },
+      {
+        "label": "汉典——屡试不爽（注明易被误解）",
+        "url": "https://www.zdic.net/hans/%E5%B1%A1%E8%AF%95%E4%B8%8D%E7%88%BD"
+      }
+    ],
+    "en": {
+      "belief": "The Chinese idiom 屡试不爽 (lǚ shì bù shuǎng) means 'tried many times and never worked'",
+      "truth": "It means the opposite: it works every time you try it.",
+      "detail": "Here 爽 (shuǎng) means 'to go wrong' or 'to deviate'. Taiwan's Ministry of Education Concise dictionary spells it out: shuǎng is an error, and the idiom means that repeated trials show no error at all. The Revised dictionary defines it as 'tried again and again with the same result', with the example 'this method is very effective and never fails'.\n\nThere is a delightful use in Strange Tales from a Chinese Studio. A scholar surnamed Gong owned a stubborn donkey. Meeting someone travelling on foot, he would bow from the saddle and say, 'I'm in a hurry and can't get down, please forgive me!' Before he finished, the donkey had already knelt in the road, and it did so without fail: say the polite phrase, and down went the donkey, every single time.",
+      "origin": "In everyday modern Chinese, 爽 usually means pleasant or satisfying, and 不爽 means annoyed or unhappy. Read with today's sense, the idiom easily sounds like 'tried and tried, and it still did not go well'.",
+      "instead": "Use it to praise something reliable, for example: putting tomorrow's things by the door the night before works every time. For repeated failure, say 屡试屡败 ('failed at every attempt').",
+      "sources": [
+        {
+          "label": "Taiwan Ministry of Education, Concised Mandarin Chinese Dictionary: 屢試不爽",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=15736"
+        },
+        {
+          "label": "Taiwan Ministry of Education, Revised Mandarin Chinese Dictionary: 屢試不爽",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=67606"
+        },
+        {
+          "label": "Pu Songling, Strange Tales from a Chinese Studio, juan 6 (Chinese Wikisource)",
+          "url": "https://zh.wikisource.org/wiki/%E8%81%8A%E9%BD%8B%E5%BF%97%E7%95%B0/%E7%AC%AC06%E5%8D%B7"
+        },
+        {
+          "label": "'60 commonly misused idioms' (Chinese article on Sina, 2019)",
+          "url": "https://k.sina.cn/article_6924743040_19cbf318000100j5u9.html"
+        },
+        {
+          "label": "Zdic dictionary entry for 屡试不爽 (notes the common misreading)",
+          "url": "https://www.zdic.net/hans/%E5%B1%A1%E8%AF%95%E4%B8%8D%E7%88%BD"
+        }
+      ]
+    },
+    "scene": "a small grey donkey kneeling, wearing a tiny red saddle blanket",
+    "verification": "curl 打开：① 简编本 dictView.jsp?ID=15736，页面 meta 原文「差錯。屢試不爽指經過多次試驗都沒有差錯。[例]這個方法十分有效，屢試不爽。」（开头「爽，」由 WebFetch 显示）。② 修订本 dictView.jsp?ID=67606，meta 原文「屢次試驗，結果都相同。如：「這個方法十分有效，屢試不爽。」」。两部都没有「没成功」义项。③ 成语典：idiomList 检索结果为正文 0 则、附录 1 则；附录页 https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=32719 属「编辑总资料库」，curl 与 WebFetch 均只见参考书目，没有释义。④ 维基文库卷六原文：「邑宮生，家畜一驢，性蹇劣。每途中逢徒步客，拱手謝曰：「適忙，不遑下騎，勿罪！」言未已，驢已蹶然伏道上，屢試不爽。」⑤ 新浪页原文：「屡试不爽【解释】多次试验都没有出现差错。【误用】易被误解为多次尝试都没有成功。」另：汉典 https://www.zdic.net/hans/屡试不爽 也写「易误解为『没有成功』」（curl 打开，原文「易误解为“没有成功”」，已列为第二个误用佐证）。"
+  },
+  {
+    "id": "why-foil-shiny-and-dull-sides",
+    "category": "why",
+    "belief": "锡纸的亮面、哑面有讲究，包反了会影响烤的效果",
+    "truth": "普通铝箔两面都能用，亮和哑是压薄时留下的痕迹。",
+    "detail": "厨房里说的「锡纸」多半是铝箔。铝箔压到最后一道时已经很薄，工厂把两层叠在一起过辊。贴着抛光钢辊的一面压得发亮，两层互相贴着的那面就是哑光的。两面是同一种材料。\n\n美国铝箔品牌 Reynolds 在产品页上写明：标准款和加厚款，食物放哪一面都可以。美国试验厨房（America's Test Kitchen）做过对照：两个同样重的土豆分别亮面朝外、朝里包好烤一小时，中心温度一样；另两组水和土豆泥的试验，两种包法只差 2 华氏度（约 1 摄氏度）。他们的结论是两面基本可以互换。\n\n有一个例外：不粘铝箔只有一面做了不粘处理。按 Reynolds 的说明，要让哑光面朝上接触食物。",
+    "origin": "两面看起来差别这么明显，人们自然觉得它们各有分工。常见的解释是亮面反射热量更强，所以朝里朝外会影响生熟。在烤箱里，这点差别小到可以忽略。",
+    "instead": "普通铝箔随手用，哪面朝里都行。买的是不粘款，就看包装说明，让不粘的那一面挨着食物。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Reynolds 官网——Reynolds Wrap 标准铝箔产品页（常见问题）",
+        "url": "https://www.reynoldsbrands.com/products/aluminum-foil/standard-foil"
+      },
+      {
+        "label": "America's Test Kitchen 2022——铝箔亮面朝上还是朝下的对照试验",
+        "url": "https://www.americastestkitchen.com/how-tos/6190-using-aluminum-foil-shiny-side-up-or-down"
+      },
+      {
+        "label": "CBS 匹兹堡 2025——铝箔用哪一面（引美国农业部）",
+        "url": "https://www.cbsnews.com/amp/pittsburgh/news/debating-side-of-aluminum-foil-hey-ray"
+      }
+    ],
+    "en": {
+      "belief": "It matters which side of aluminium foil faces the food: get it wrong and the food cooks differently",
+      "truth": "With ordinary foil either side works. The shiny and dull faces are left over from rolling it thin.",
+      "detail": "By the last rolling pass the foil is so thin that the factory feeds two layers through together. The face touching the polished steel roller comes out shiny, and the two faces touching each other come out matte. Both are the same material.\n\nReynolds, a foil maker, says on its product page that with standard and heavy-duty foil the food can go on either side. America's Test Kitchen compared them: two potatoes of identical weight, wrapped shiny side out and shiny side in, reached the same internal temperature after an hour. In two further tests with water and mashed potatoes, the two ways of wrapping differed by only 2°F (about 1°C). Their conclusion was that the sides are pretty much interchangeable.\n\nThere is one exception. Non-stick foil is coated on one side only, and Reynolds says to keep the dull side up, facing the food.",
+      "origin": "The two faces look so different that it seems each must have its own job. The usual explanation is that the shiny side reflects more heat, so which way it faces changes how food cooks. In an oven the difference is too small to matter.",
+      "instead": "Use ordinary foil whichever way it comes off the roll. With non-stick foil, check the packet and put the non-stick face against the food.",
+      "sources": [
+        {
+          "label": "Reynolds Brands, Reynolds Wrap standard foil product page (FAQ)",
+          "url": "https://www.reynoldsbrands.com/products/aluminum-foil/standard-foil"
+        },
+        {
+          "label": "America's Test Kitchen, 2022: The Great Aluminum Foil Debate, shiny side up or down?",
+          "url": "https://www.americastestkitchen.com/how-tos/6190-using-aluminum-foil-shiny-side-up-or-down"
+        },
+        {
+          "label": "CBS Pittsburgh, 2025: Debating which side of aluminum foil to use (citing the USDA)",
+          "url": "https://www.cbsnews.com/amp/pittsburgh/news/debating-side-of-aluminum-foil-hey-ray"
+        }
+      ]
+    },
+    "scene": "an unmarked roll of aluminium foil unfurling beside a potato, red twine",
+    "verification": "curl 打开：① Reynolds 产品页：「With standard and heavy duty foil, it’s perfectly fine to place your food on either side … For Reynolds Wrap® Non-Stick Aluminum Foil, you'll want to have the dull side facing up.」② America's Test Kitchen：公司代表称「there are no performance differences between the two sides」；土豆试验「both potatoes reached an internal temperature of 198 degrees」；水与剩菜试验各差「2 degrees」（均为亮面朝里略高）；结论「the two sides of foil are pretty much interchangeable」。③ CBS：「According to the USDA, it does not make any difference which side of the foil contacts the food. … two layers of foil are passed through the mill at the same time. The side coming in contact with the polished steel rollers becomes shiny and the other side comes out dull.」「There are some who believe the shiny side reflects the heat away from the food.」后者也是「确有人信」的依据。④ Tom's Guide https://www.tomsguide.com/home/is-there-a-right-side-of-aluminum-foil-to-cook-with-heres-the-answer 作者自述「I've always just assumed that shiny side always goes down」（佐证，未列为出处）。"
+  },
+  {
+    "id": "quote-duell-everything-invented",
+    "category": "quote",
+    "belief": "「能发明的东西，都已经发明完了。」——美国专利局长查尔斯·杜尔，1899 年",
+    "truth": "迄今找不到他说过这话的可靠记录。",
+    "detail": "引语考据网站 Quote Investigator 的结论是：这个传说没有实质依据，应属杜撰。故事的版本很多，辞职或建议关门的人有时是局长，有时是审查员或一名无名职员，年份从 1830 到 1899 有十种说法。图书馆员塞缪尔·萨斯 1989 年专门调查过，也认为是虚构的。\n\n1899 年英国幽默杂志《笨拙》倒是登过一段虚构对话：有人问专利审查员在哪儿，小办事员回答用不着了，能发明的都发明了。那是一则笑话。\n\n萨斯还查了杜尔本人 1899 年的年度报告。里面没有建议关门的话，杜尔反而盼望国会出力改进专利制度、鼓励发明家，并列出专利数量的增长：1837 年 435 件，1899 年 25527 件。",
+    "origin": "迄今查不到可靠出处。1981 年的《事实与谬误》一书把这句话安在 1899 年的美国专利局负责人身上；1984 年的《专家如是说》引用它时写上了杜尔的名字。之后它常被拿来嘲笑「专家也会看走眼」。",
+    "instead": "想讲「别低估未来」，可以说杜尔在 1899 年的报告里还在盼着更多发明；提到「发明完了」时，注明它查无实据。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Quote Investigator 2023——「能发明的都发明完了」考证",
+        "url": "https://quoteinvestigator.com/2023/06/23/invented/"
+      },
+      {
+        "label": "Samuel Sass，《Skeptical Inquirer》13 卷 3 期 1989 —— A Patently False Patent Myth",
+        "url": "https://skepticalinquirer.org/1989/04/a-patently-false-patent-myth/"
+      }
+    ],
+    "en": {
+      "belief": "'Everything that can be invented has been invented.' — Charles H. Duell, US Commissioner of Patents, 1899",
+      "truth": "There is no reliable record that he ever said it.",
+      "detail": "The quotation researchers at Quote Investigator conclude that there is no substantive support for the tale and that it is apocryphal. It comes in many versions: the man who resigns or wants the office closed is sometimes the commissioner, sometimes an examiner or an unnamed clerk, and ten different years between 1830 and 1899 have been given. The librarian Samuel Sass investigated it in 1989 and also judged it invented.\n\nIn 1899 the London humour magazine Punch did print a made-up exchange in which someone asks for a patent examiner and an office boy replies that none is needed, because everything that can be invented has been invented. It was a joke.\n\nSass also read Duell's own annual report for 1899. Far from proposing to close the office, Duell hoped Congress would help improve the patent system and encourage inventors, and he set out how patent numbers had grown, from 435 in 1837 to 25,527 in 1899.",
+      "origin": "No reliable source has been found. The 1981 book Facts and Fallacies put the line in the mouth of the head of the US Patent Office in 1899, and The Experts Speak in 1984 repeated it with Duell's name. It has since been a favourite way of showing that experts can be badly wrong.",
+      "instead": "To make the point that the future is easy to underrate, say that Duell's 1899 report was still looking forward to more inventions, and that the 'everything has been invented' line has no evidence behind it.",
+      "sources": [
+        {
+          "label": "Quote Investigator, 2023: Everything That Can Be Invented Has Been Invented",
+          "url": "https://quoteinvestigator.com/2023/06/23/invented/"
+        },
+        {
+          "label": "Samuel Sass, Skeptical Inquirer 13(3), 1989: A Patently False Patent Myth",
+          "url": "https://skepticalinquirer.org/1989/04/a-patently-false-patent-myth/"
+        }
+      ]
+    },
+    "scene": "a glowing light bulb floating above three brass gears, one red ribbon",
+    "verification": "curl 打开：① QI：「Many researchers have examined this extraordinary tale, and no significant supporting evidence has been located.」「Each of these years has been specified: 1830, 1833, 1840, 1843, 1845, 1847, 1848, 1864, 1893, and 1899. Currently, there is no substantive support for this tale in its various permutations, and QI believes it is apocryphal.」Punch 1899：「Genius. Isn’t there a clerk who can examine patents. Boy. Quite unnecessary, Sir. Everything that can be invented has been invented.」1981 书写「the Director of the US Patent Office」，1984 书署「Charles H. Duell」并引 1981 书作者。② Sass 原文（文章页的 PDF https://centerforinquiry.s3.amazonaws.com/wp-content/uploads/sites/29/1989/04/22165240/p90.pdf ）：「a more recent myth attributing a similar statement to a commissioner who served a half-century later is totally baseless」「Far from suggesting to the president that he abolish the Patent Office, Duell quotes the following from McKinley's annual message」「Duell then adds, \"May not our inventors hopefully look to the Fifty-sixth Congress for aid and effectual encouragement in improving the American patent system?\"」「Duell presents statistics showing the growth in the number of patents from 435 in 1837 to 25,527 in 1899.」"
+  }
+]

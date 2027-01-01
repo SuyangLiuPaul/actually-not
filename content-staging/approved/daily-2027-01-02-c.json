@@ -1,0 +1,112 @@
+[
+  {
+    "id": "white-noise-sleep-evidence-thin",
+    "category": "sleep",
+    "belief": "睡觉开着白噪音，能让人睡得更好",
+    "truth": "能不能让人睡得更好，目前的研究还说不准，结果有好有坏。",
+    "detail": "2021 年一篇系统综述看了 38 篇研究，结果差得很远：有的发现持续噪声让人睡得好些，有的发现反而打扰睡眠。按常用的 GRADE 分级，「持续噪声改善睡眠」的证据质量是「很低」，作者还提醒，持续噪声也可能对睡眠和听力不利。2022 年另一篇综述也认为没有强有力的证据支持。\n\n也有偏正面的结果。2025 年一篇汇总 12 项随机试验的分析发现，成年和老年病人听白噪音后，睡眠问卷得分有改善，婴幼儿的部分指标也变好。不过研究之间差别很大，质量参差，作者也认为还需要更好的研究。病房里的结果，未必能照搬到自家卧室。\n\n2026 年还有一项实验室研究，让 25 名健康成年人听粉红噪声（和白噪音相近的另一种连续声）：快速眼动睡眠变少了；要挡住夜里断断续续的环境噪声，耳塞的效果好得多。这项研究规模小，测的也不是白噪音。",
+    "origin": "道理听上去很顺：一片均匀的声音能盖住突然的响动，人就不容易被吵到。白噪音机和助眠音频因此很常见，可是使用的普及走在了证据前面。",
+    "instead": "开着觉得舒服、白天精神也好，可以当作个人习惯，音量尽量开低。主要是想挡噪音的话，先从声源和门窗下手，成年人也可以试试耳塞，前提是仍听得到闹钟和警报。长期睡不好，请找医生谈。",
+    "stakes": "wasteful",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Riedy 等，Sleep Medicine Reviews 2021 —— 噪声助眠系统综述",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33007706/"
+      },
+      {
+        "label": "Capezuti 等，J Clin Sleep Med 2022 —— 声音刺激与睡眠系统综述",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34964434/"
+      },
+      {
+        "label": "Ding 等，Sleep Medicine 2025 —— 白噪音随机试验荟萃分析",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41151421/"
+      },
+      {
+        "label": "Basner 等，Sleep 2026 —— 粉红噪声、耳塞与睡眠的实验室研究",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41627391/"
+      }
+    ],
+    "en": {
+      "belief": "Playing white noise at night helps you sleep better",
+      "truth": "Whether it helps you sleep better is still unclear: studies point both ways and the evidence is thin.",
+      "detail": "A 2021 systematic review looked at 38 articles and found very mixed results: in some, continuous noise improved sleep, and in others it disrupted it. Using the common GRADE system, the authors rated the evidence that continuous noise improves sleep as very low, and noted that it may also harm sleep and hearing. A 2022 review also found no strong evidence for it.\n\nThere are positive findings too. A 2025 analysis pooling 12 randomised trials found that adult and older patients scored better on a sleep questionnaire with white noise, and some measures improved in infants and toddlers. The studies differed a lot and varied in quality, and the authors called for better research. Results from hospital wards may not carry over to your own bedroom.\n\nIn a 2026 laboratory study, 25 healthy adults listened to pink noise, a related kind of continuous sound. They got less REM sleep, and earplugs did far better than pink noise against intermittent night-time noise. The study was small and did not test white noise.",
+      "origin": "The idea sounds sensible: an even sound covers sudden bumps, so you are less likely to be disturbed. White noise machines and sleep audio became common, and their popularity ran ahead of the evidence.",
+      "instead": "If you like it and feel fine during the day, treat it as a personal habit and keep the volume low. If the aim is to block noise, start with the source, doors and windows; adults can also try earplugs, as long as alarms can still be heard. If poor sleep goes on, talk to a doctor.",
+      "sources": [
+        {
+          "label": "Riedy et al., Sleep Medicine Reviews 2021: systematic review of noise as a sleep aid",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33007706/"
+        },
+        {
+          "label": "Capezuti et al., J Clin Sleep Med 2022: systematic review of auditory stimulation and sleep",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34964434/"
+        },
+        {
+          "label": "Ding et al., Sleep Medicine 2025: meta-analysis of white noise trials",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41151421/"
+        },
+        {
+          "label": "Basner et al., Sleep 2026: laboratory study of pink noise, earplugs and sleep",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41627391/"
+        }
+      ]
+    },
+    "scene": "a plain sound machine with red light beside a sleep mask"
+  },
+  {
+    "id": "sports-drink-after-every-sweat",
+    "category": "move",
+    "belief": "运动出了汗，就该喝运动饮料补一补",
+    "truth": "日常锻炼喝水通常就够了；运动饮料主要是给时间长、强度高的运动准备的。",
+    "detail": "澳大利亚维多利亚州的官方健康网站写道，水是解渴和补充运动中流失水分的最好饮料；运动超过 60 分钟、强度中等到剧烈时，运动饮料可能有用。新西兰政府健康资料站的一份宣传页说，大多数参加体育活动的人，喝水就能满足需要。\n\n运动饮料常含不少糖，经常当水喝，等于多喝了甜饮料。美国儿科学会 2011 年的报告也提醒，儿童和青少年经常或大量喝含热量的运动饮料，超重和肥胖的风险可能明显增加。\n\n它也有用得上的地方。2026 年一篇荟萃分析发现，在偏暖到炎热的环境里运动时补充糖和电解质饮料，耐力表现平均有小幅提高，个别情形下的差别则说不准。",
+    "origin": "运动饮料最初是为耐力运动员设计的，方便边运动边补水、补糖、补电解质。后来广告和货架把它带到了普通人手里，散步、打一会儿球也有人顺手来一瓶。",
+    "instead": "一般的健身、快走、打球，带一瓶水就好。长时间高强度、大量出汗的训练或比赛，可以考虑运动饮料。天热运动时身体明显不适，要停下来；出现意识模糊或晕倒，先打急救电话。",
+    "stakes": "wasteful",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Better Health Channel（维多利亚州政府）—— 运动与饮水",
+        "url": "https://www.betterhealth.vic.gov.au/health/HealthyLiving/Exercise-the-low-down-on-water-and-drinks"
+      },
+      {
+        "label": "新西兰政府健康资料站 HealthEd, 2022 —— Behind the hype: Sports Drinks",
+        "url": "https://healthed.govt.nz/cdn/shop/files/2.2_NPA047_BTH_Sports_drinks_2019-v1681884160563.pdf"
+      },
+      {
+        "label": "美国儿科学会，Pediatrics 2011 —— 儿童青少年与运动饮料",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21624882/"
+      },
+      {
+        "label": "Wang 等，Nutrients 2026 —— 温热环境运动中糖电解质饮料的荟萃分析",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42884651/"
+      }
+    ],
+    "en": {
+      "belief": "If you've worked up a sweat, you should top up with a sports drink",
+      "truth": "Water is usually enough for everyday exercise; sports drinks are mainly meant for long, hard sessions.",
+      "detail": "The official health website of the Australian state of Victoria says water is the best drink for thirst and for replacing fluid lost during exercise, and that sports drinks may be useful for moderate to vigorous activity lasting more than 60 minutes. A New Zealand government health resource says that for most people who are physically active, water provides enough hydration.\n\nSports drinks often carry a fair amount of sugar, so using them like water means drinking more sweet drinks. A 2011 report from the American Academy of Pediatrics also warned that frequent or heavy intake of sports drinks with calories can substantially raise the risk of overweight or obesity in children and teenagers.\n\nThey do have their place. A 2026 meta-analysis found that carbohydrate-electrolyte drinks taken during exercise in warm to hot conditions gave a small average gain in endurance performance, though the effect in any particular setting is less certain.",
+      "origin": "Sports drinks were designed for endurance athletes, as a handy way to replace fluid, glucose and electrolytes on the move. Advertising and shop fridges then carried them to everyone else, including people out for a stroll or a casual game.",
+      "instead": "For an ordinary gym session, brisk walk or casual game, take a bottle of water. For long, intense, very sweaty training or competition, a sports drink can be worth considering. Stop if you feel unwell in the heat; if someone becomes confused or collapses, call emergency services first.",
+      "sources": [
+        {
+          "label": "Better Health Channel (Victorian Government): exercise, water and drinks",
+          "url": "https://www.betterhealth.vic.gov.au/health/HealthyLiving/Exercise-the-low-down-on-water-and-drinks"
+        },
+        {
+          "label": "HealthEd (New Zealand government health resources), 2022: Behind the hype: Sports Drinks",
+          "url": "https://healthed.govt.nz/cdn/shop/files/2.2_NPA047_BTH_Sports_drinks_2019-v1681884160563.pdf"
+        },
+        {
+          "label": "American Academy of Pediatrics, Pediatrics 2011: sports and energy drinks for children and adolescents",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21624882/"
+        },
+        {
+          "label": "Wang et al., Nutrients 2026: meta-analysis of carbohydrate-electrolyte drinks in warm conditions",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42884651/"
+        }
+      ]
+    },
+    "scene": "a blank water bottle with red cap, folded towel, plain sneaker"
+  }
+]

@@ -1,0 +1,154 @@
+[
+  {
+    "id": "film-black-hole-vacuum-cleaner",
+    "category": "film",
+    "belief": "电影里的黑洞像一台宇宙吸尘器，远远近近的东西统统吸进去",
+    "truth": "离得远的时候，黑洞的引力和同样质量的普通天体没两样。",
+    "detail": "美国航天局专门辟过这个谣：黑洞不会到处把别的东西吸过来。只要离得够远，它的引力作用就和同质量的其他天体一样。\n\n打个比方：假如太阳突然换成一个质量相同的黑洞，地球照样沿原来的轨道转。当然天会黑、会变冷，可地球不会被吸走。那个黑洞的半径只有约 3 公里，太阳的半径将近 70 万公里，地球要凑到非常近的地方才会掉进去。\n\n黑洞厉害的地方在近处：一旦越过叫「事件视界」的那道边界，连光都出不来。在边界外面，东西仍然可以绕着它转。",
+    "origin": "美国航天局的科普页面写道，影视作品常把黑洞拍成通往别处的时空隧道，或者见什么吸什么的宇宙吸尘器。「连光都逃不掉」这句话流传很广，很容易让人以为它的威力到处都一样大。",
+    "instead": "看科幻片时记住两个字：距离。贴得很近才是有去无回，远处的行星和恒星照常运行。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "美国航天局 Science —— 黑洞专题页（Black Holes Are Not…）",
+        "url": "https://science.nasa.gov/astrophysics/focus-areas/black-holes/"
+      },
+      {
+        "label": "美国航天局 Imagine the Universe —— 黑洞（好莱坞带火的误解）",
+        "url": "https://imagine.gsfc.nasa.gov/science/objects/black_holes2.html"
+      }
+    ],
+    "en": {
+      "belief": "A black hole works like a cosmic vacuum cleaner, sucking in everything near and far, as in the movies",
+      "truth": "From far enough away, a black hole pulls just like any other object with the same mass.",
+      "detail": "NASA lists this among its black hole myths: black holes don't go around sucking in other matter. From far enough away, their gravity acts like that of any other object of the same mass.\n\nSuppose the Sun were suddenly replaced by a black hole of equal mass. Earth would keep following the same orbit. It would get dark and cold, but Earth would stay where it is. That black hole would have a radius of about 3 km, against nearly 700,000 km for the Sun, so Earth would have to get extremely close to fall in.\n\nThe drama happens close in. Past a boundary called the event horizon, not even light gets out. Outside it, things can still orbit.",
+      "origin": "A NASA explainer notes that television and movies have portrayed black holes as tunnels to another dimension or as cosmic vacuum cleaners. The well-known line that not even light can escape makes it easy to imagine the same power reaching everywhere.",
+      "instead": "When you watch space films, think about distance. Very close means no way back; far away, planets and stars carry on as usual.",
+      "sources": [
+        {
+          "label": "NASA Science — Black Holes focus area (Black Holes Are Not…)",
+          "url": "https://science.nasa.gov/astrophysics/focus-areas/black-holes/"
+        },
+        {
+          "label": "NASA Imagine the Universe — Black Holes (popular myths)",
+          "url": "https://imagine.gsfc.nasa.gov/science/objects/black_holes2.html"
+        }
+      ]
+    },
+    "scene": "a black sphere with a thin glowing ring, one small red planet orbiting",
+    "verification": "curl 200 打开 https://science.nasa.gov/astrophysics/focus-areas/black-holes/ ：'Black Holes Are Not ... Cosmic vacuum cleaners. Black holes don’t suck in other matter. From far enough away, their gravitational effects are just like those of other objects of the same mass.'\ncurl 200 打开 https://imagine.gsfc.nasa.gov/science/objects/black_holes2.html ：'There are many popular myths concerning black holes, many of them perpetuated by Hollywood. Television and movies have portrayed them as time-traveling tunnels to another dimension, cosmic vacuum cleaners sucking up everything in sight' / 'If our Sun was suddenly replaced with a black hole of the same mass, Earth's orbit around the Sun would be unchanged.' / 'the Schwarzschild radius would be 3 km (compared to the Sun's radius of nearly 700,000 km).'"
+  },
+  {
+    "id": "origin-computer-bug-moth",
+    "category": "origin",
+    "belief": "电脑程序出错叫「bug」，是因为 1947 年有只飞蛾卡进了计算机",
+    "truth": "飞蛾确有其事，可「bug」指技术故障，爱迪生在 1870 年代就这么用了。",
+    "detail": "1947 年 9 月 9 日，哈佛大学 Mark II 计算机的工作人员在继电器触点之间发现一只飞蛾，把它贴进工作日志，旁边写着：「First actual case of bug being found」（头一回真的抓到虫子了）。这句玩笑能成立，正是因为大家早就把故障叫作 bug。\n\n据 IEEE Spectrum，爱迪生 1876 年的笔记本里已经出现这个词。1878 年他写信给西联电报公司总裁，打趣说自己的装置里找到了一只「bug」。到 1892 年，一本电学词典把它收了进去，解释为电气装置接线或运行中的任何毛病。",
+    "origin": "计算机科学家格蕾丝·霍珀（Grace Hopper）当时在场，后来在多次演讲中讲起这只飞蛾，故事越传越广，很多人就把它当成了这个词的出生证明。",
+    "instead": "可以说：1947 年那只飞蛾是最有名的一只「bug」，这个叫法早在电报和灯泡的年代就有了。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "计算机历史博物馆 CHM —— 9 月 9 日：第一例「真虫子」",
+        "url": "https://www.computerhistory.org/tdih/september/9/"
+      },
+      {
+        "label": "IEEE Spectrum 2013（Magoun & Israel）—— 爱迪生与「bug」一词",
+        "url": "https://spectrum.ieee.org/did-you-know-edison-coined-the-term-bug"
+      }
+    ],
+    "en": {
+      "belief": "Computer errors are called \"bugs\" because a moth got stuck in a computer in 1947",
+      "truth": "The moth was real, but Edison was already calling technical faults \"bugs\" in the 1870s.",
+      "detail": "On 9 September 1947, the team running Harvard's Mark II computer found a moth caught between relay contacts. They taped it into the logbook and wrote, \"First actual case of bug being found.\" The joke only works because faults were already called bugs.\n\nAccording to IEEE Spectrum, the word appears in Edison's notebooks in 1876. In 1878 he joked in a letter to the president of Western Union that he had found a \"bug\" in his apparatus. By 1892 an electrical dictionary defined it as any fault or trouble in the connections or working of electric apparatus.",
+      "origin": "Computer scientist Grace Hopper was there and later told the story in many lectures. It spread so widely that many people took the moth to be the birth of the word.",
+      "instead": "Try this: the 1947 moth is the most famous bug of all, and the name goes back to the age of telegraphs and light bulbs.",
+      "sources": [
+        {
+          "label": "Computer History Museum — September 9: first instance of actual computer bug being found",
+          "url": "https://www.computerhistory.org/tdih/september/9/"
+        },
+        {
+          "label": "IEEE Spectrum, 2013 (Magoun & Israel) — Did You Know? Edison Coined the Term “Bug”",
+          "url": "https://spectrum.ieee.org/did-you-know-edison-coined-the-term-bug"
+        }
+      ]
+    },
+    "scene": "a brown moth beside a vintage electrical relay with one red wire",
+    "verification": "curl 200 打开 https://www.computerhistory.org/tdih/september/9/ ：'a team of computer scientists and engineers reported a moth caught between the relay contacts of the Harvard Mark II computer' / '“First actual case of bug being found,” one of the team members wrote in the log. Programmer Grace Hopper ... was present and made the incident famous later on in her many public lectures. Originating with Thomas Edison in the 1800s, the term “bug” is still used widely'.\ncurl 200 打开 https://spectrum.ieee.org/did-you-know-edison-coined-the-term-bug ：'Ask someone to identify the first computer bug, and he or she might mention ... Grace Hopper and the dead moth' / 'The term itself appeared in his notebooks in 1876' / 'In March [1878] he joked in a letter to Western Union President William Orton: “You were partly correct, I did find a ‘bug’ in my apparatus...”' / Sloane 1892 词典 '“[a]ny fault or trouble in the connections or working of electric apparatus,”'。\nSmithsonian 日志实物页 403，未引用。正文只说爱迪生「就这么用了」，没有说是他首创。"
+  },
+  {
+    "id": "why-finger-wrinkles-water",
+    "category": "why",
+    "belief": "手指泡水起皱，是因为皮肤吸饱了水、胀起来了",
+    "truth": "光靠吸水泡胀说明不了：手指神经受损的人，泡了水也不起皱，神经得参与进来。",
+    "detail": "常见的想法是水渗进皮肤表层，把它泡胀了。可早在 1930 年代，研究者就知道：手指神经受损的人，泡水后不会起皱。这说明它是自主神经系统参与的主动反应，和心跳、出汗归同一套系统管。\n\n目前主要的解释是：水经汗腺管进入皮肤，很可能扰动了周围的神经，让指尖血管收缩；指腹体积一缩，上面的皮肤被向下牵拉，就皱了起来。最外层的皮肤确实也会吸水，有些解释把这点膨胀也算进去，细节还在研究。\n\n起皱有什么用，还在研究。2013 年一项实验发现，皱手指捡水里的东西更快；2014 年另一项 40 人的实验没有看到这种好处。",
+    "origin": "「泡胀了」听起来很顺：东西泡水会发胀，手指的变化又偏偏只在泡久了以后出现，很多人就这么理解了。",
+    "instead": "下次洗澡看到皱手指，可以告诉孩子：这是身体自己做出的反应。医生还会用泡水起皱来检查手部的神经功能。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "Scientific American / Nature 2013 —— 泡澡时手指脚趾为什么起皱",
+        "url": "https://www.scientificamerican.com/article/why-do-our-fingers-and-toes-wrinkle-during-a-bath/"
+      },
+      {
+        "label": "Wilder-Smith, Clin Neurophysiol 2015 —— 皮肤起皱与肢体交感神经功能",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25216595/"
+      },
+      {
+        "label": "Wilder-Smith, Clin Auton Res 2004 —— 浸水起皱的生理机制",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15095056/"
+      },
+      {
+        "label": "Kareklas 等, Biology Letters 2013 —— 起皱的手指拿湿物更快",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23302867/"
+      },
+      {
+        "label": "Haseleu 等, PLoS One 2014 —— 未发现起皱改善灵巧度",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24416318/"
+      },
+      {
+        "label": "PBS NewsHour —— 手指起皱是偶然还是适应？（列出几种解释）",
+        "url": "https://www.pbs.org/newshour/science/wrinkled-when-wet-accidental-or-adaptive"
+      }
+    ],
+    "en": {
+      "belief": "Fingers wrinkle in water because the skin soaks it up and swells",
+      "truth": "Soaking up water can't explain it alone: fingers with damaged nerves don't wrinkle, so the nerves have to be involved.",
+      "detail": "The common idea is that water seeps into the outer skin and puffs it up. Yet researchers have known since the 1930s that fingers with nerve damage don't wrinkle. It is an active response involving the autonomic nervous system, which also handles heart rate and sweating.\n\nThe leading explanation: water gets in through the sweat ducts and probably disturbs the nerves around them, which makes blood vessels in the fingers narrow. The fingertip loses a little volume, pulling the skin above it downward into folds. The outermost skin does take up water too, some accounts include that swelling, and the details are still being studied.\n\nWhat the wrinkles are for is still being studied. A 2013 experiment found wrinkled fingers moved wet objects faster; a 2014 study of 40 people found no such benefit.",
+      "origin": "Swelling sounds natural: many things puff up in water, and the change only shows after a long soak.",
+      "instead": "Next time you see pruney fingers, you can tell a child it is the body's own response. Doctors even use water wrinkling as a check of nerve function in the hands.",
+      "sources": [
+        {
+          "label": "Scientific American / Nature, 2013 — Why Do Our Fingers and Toes Wrinkle During a Bath?",
+          "url": "https://www.scientificamerican.com/article/why-do-our-fingers-and-toes-wrinkle-during-a-bath/"
+        },
+        {
+          "label": "Wilder-Smith, Clin Neurophysiol 2015 — Stimulated skin wrinkling as an indicator of limb sympathetic function",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25216595/"
+        },
+        {
+          "label": "Wilder-Smith, Clin Auton Res 2004 — Water immersion wrinkling: physiology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15095056/"
+        },
+        {
+          "label": "Kareklas et al., Biology Letters 2013 — Water-induced finger wrinkles improve handling of wet objects",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23302867/"
+        },
+        {
+          "label": "Haseleu et al., PLoS One 2014 — Water-induced finger wrinkles do not affect dexterity",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24416318/"
+        },
+        {
+          "label": "PBS NewsHour — Wrinkled when wet: accidental or adaptive? (competing explanations)",
+          "url": "https://www.pbs.org/newshour/science/wrinkled-when-wet-accidental-or-adaptive"
+        }
+      ]
+    },
+    "scene": "a clear glass bowl of water holding marbles, one marble red",
+    "verification": "curl 200 打开 SciAm 页 ：'People often assume that wrinkling is the result of water passing into the outer layer of the skin and making it swell up. But researchers have known since the 1930s that the effect does not occur when there is nerve damage in the fingers.' / 'involuntary reaction by the body's autonomic nervous system'。\nE-utilities 取摘要：25216595 'dependent on digital vasoconstriction mediated via sympathetic nerve fibers... loss of digit volume ... downward pull on the overlying skin'；15095056 'Water probably initiates the wrinkling process ... diffuses into ... its many sweat ducts'；23302867 'submerged objects are handled more quickly with wrinkled fingers'；24416318 (n = 40) 'skin wrinkling did not improve dexterity in handling wet objects'。XML 中未见 UpdateIn/RetractionIn。\nconfidence strong 指起皱机制；功能部分正文写明仍在研究。\ncurl 200 打开 https://www.pbs.org/newshour/science/wrinkled-when-wet-accidental-or-adaptive ：'There are different theories on the mechanics of how it occurs. One common explanation is this: ... water absorbs into the outermost layer of the skin ... The skin swells' / 'Another theory says wrinkling is caused by the narrowing of blood vessels.' 页内 Xi Chen 说 'unjustified' 针对的是抓握功能假说，Chen 本人认为起因是血管收紧。"
+  }
+]

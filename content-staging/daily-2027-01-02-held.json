@@ -1,0 +1,226 @@
+[
+  {
+    "id": "why-flamingo-pink-from-food",
+    "category": "why",
+    "belief": "火烈鸟天生就是粉红色的",
+    "truth": "小火烈鸟刚出壳时一身灰白绒毛，粉红色是靠吃进去的色素一点点染出来的。",
+    "detail": "火烈鸟的雏鸟长着白灰色的绒毛，喙是直的。要过好几年、换好几次羽毛，才会长成我们熟悉的粉红色和弯钩嘴。\n\n颜色来自食物。它们吃的藻类和小型甲壳动物里含有类胡萝卜素，和胡萝卜里的色素是一类，身体吸收后沉积到羽毛和皮肤上。动物园要在饲料里配上这类色素，才能让它们保持红润。\n\n育雏的时候，父母用嗉囊分泌的「乳」喂孩子，自己的颜色会明显变淡，有时接近白色，等孩子能自己吃东西了再慢慢补回来。",
+    "origin": "人们熟悉的火烈鸟形象是粉红色的成年鸟，很容易以为它生来如此。",
+    "instead": "下次去动物园找找灰扑扑的小家伙，它们就是还没「上色」的火烈鸟。也可以留意哪只大鸟颜色偏淡，它可能正忙着带娃。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "史密森尼国家动物园 —— 美洲红鹳资料页",
+        "url": "https://www.nationalzoo.si.edu/animals/american-flamingo"
+      },
+      {
+        "label": "圣地亚哥动物园野生动物联盟 —— 火烈鸟",
+        "url": "https://animals.sandiegozoo.org/animals/flamingo"
+      }
+    ],
+    "en": {
+      "belief": "Flamingos are born pink",
+      "truth": "Flamingo chicks hatch in white-grey down; the pink is gradually built up from pigments in their food.",
+      "detail": "A flamingo chick has white-grey down and a straight bill. It takes several years and several moults to reach the familiar pink and the hooked beak.\n\nThe colour comes from food. The algae and small crustaceans they eat contain carotenoids, the same family of pigments found in carrots, which end up in feathers and skin. Zoos add such pigment to the diet to keep their birds rosy.\n\nWhile raising a chick, parents feed it a 'crop milk' from the upper digestive tract and lose much of their own colour, sometimes turning nearly white. It comes back once the young one feeds itself.",
+      "origin": "The flamingo people picture is the pink adult, so it is easy to assume they start out that way.",
+      "instead": "At the zoo, look for the fluffy grey youngsters that have not been 'coloured in' yet. A pale adult may simply be busy raising one.",
+      "sources": [
+        {
+          "label": "Smithsonian National Zoo — American flamingo",
+          "url": "https://www.nationalzoo.si.edu/animals/american-flamingo"
+        },
+        {
+          "label": "San Diego Zoo Wildlife Alliance — Flamingo",
+          "url": "https://animals.sandiegozoo.org/animals/flamingo"
+        }
+      ]
+    },
+    "scene": "a grey fluffy flamingo chick beside one long pink feather",
+    "verification": "打开 https://www.nationalzoo.si.edu/animals/american-flamingo （'Chicks hatch covered with white down, taking several years and molts to become pink.'）与 https://animals.sandiegozoo.org/animals/flamingo （'The flamingo’s pink or reddish color comes from the rich sources of carotenoid pigments'）。有人信（偏弱）：https://www.sciencefocus.com/nature/why-are-flamingos-pink/ （'they’re not really. Well, not at birth, anyway.'）。"
+  },
+  {
+    "id": "quote-watson-five-computers",
+    "category": "quote",
+    "belief": "「我想全世界的市场大概只需要五台电脑。」——IBM 总裁托马斯·沃森",
+    "truth": "迄今找不到沃森父子说过这句话的可靠记录。",
+    "detail": "引语考据网站 Quote Investigator 查过后认为，没有实质证据表明老沃森或小沃森用过这句话。凯文·曼尼 2003 年写的老沃森传记也说，找不到他讲过「五台电脑」的证据。\n\nIBM 在官网的常见问题里推测，它可能来自一次误会。1953 年 4 月的股东年会上，小沃森谈到新机型 IBM 701：团队带着设计方案去拜访客户，原本预计拿到 5 台订单，结果带回了 18 台。这里说的是一款机器的一轮拜访，跟全世界的市场无关。\n\n类似的低估倒是另有来源。1944 年一篇介绍哈佛 Mark I 计算机的文章提到，设计者艾肯当初设想这样的大机器大概只会造一台。",
+    "origin": "迄今查不到可靠出处，最早能查到的这句原话，是 1981 年《事实与谬误》一书把它记在沃森名下。后来的书又给它配上了「1943 年」这个年份。更早的 1965 年，德国《明镜》周刊写过一句：沃森估计美国经济最多需要五台。那是记者的转述，没有给出他的原话和场合。",
+    "instead": "想说「连内行也会低估未来」，可以讲艾肯那段有据可查的往事；提到「五台」时，说明「相传是沃森说的，查无实据」。",
+    "stakes": "harmless",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Quote Investigator（2026-08-29）——全世界只需要五台电脑的考证",
+        "url": "https://quoteinvestigator.com/2026/08/29/market-five/"
+      },
+      {
+        "label": "维基语录——Thomas J. Watson（误归条目）",
+        "url": "https://en.wikiquote.org/wiki/Thomas_J._Watson"
+      },
+      {
+        "label": "IEEE 计算机学会——老沃森小传（称此语多半是伪托）",
+        "url": "https://history.computer.org/pioneers/watson-sr.html"
+      }
+    ],
+    "en": {
+      "belief": "'I think there is a world market for about five computers.' — Thomas Watson, head of IBM",
+      "truth": "No reliable record shows that either Thomas Watson, father or son, ever said it.",
+      "detail": "Quote Investigator concluded that there is no substantive evidence that Watson Sr. or Jr. used the line. Kevin Maney's 2003 biography of Watson Sr. likewise found no evidence he made the remark.\n\nIBM's own FAQ suggested a mix-up. At the April 1953 stockholders' meeting, Watson Jr. spoke about one new machine, the IBM 701: the team took its plan to prospective customers expecting orders for five and came home with orders for 18. That was one sales trip for one model, with nothing to do with a world market.\n\nA similar underestimate does have a source elsewhere. A 1944 article on the Harvard Mark I said its designer, Howard Aiken, had at first supposed that only one such machine would ever be built.",
+      "origin": "No reliable source has turned up. The earliest appearance of this wording found so far is The Book of Facts and Fallacies (1981), which credits Watson. Later books added the year 1943. Earlier, in 1965, the German magazine Der Spiegel wrote that Watson estimated the US economy needed no more than five; that was a journalist's summary, with no quotation or occasion given.",
+      "instead": "To show that even experts underestimate the future, tell the documented Aiken story. If you mention the five computers, add that the line is attributed to Watson without solid evidence.",
+      "sources": [
+        {
+          "label": "Quote Investigator, 29 August 2026: a world market for about five computers",
+          "url": "https://quoteinvestigator.com/2026/08/29/market-five/"
+        },
+        {
+          "label": "Wikiquote: Thomas J. Watson (Misattributed section)",
+          "url": "https://en.wikiquote.org/wiki/Thomas_J._Watson"
+        },
+        {
+          "label": "IEEE Computer Society, biography of Thomas J. Watson Sr. (quote marked probably apocryphal)",
+          "url": "https://history.computer.org/pioneers/watson-sr.html"
+        }
+      ]
+    },
+    "scene": "five tiny blank vintage computer cabinets floating, one with a red knob",
+    "verification": "打开 QI（含 IBM FAQ 引文、1944 Popular Science 引文、结论段）、Wikiquote raw、IEEE CS 页。IBM FAQ 原页未单独打开，经 QI 转引。"
+  },
+  {
+    "id": "why-sink-drain-hemisphere",
+    "category": "why",
+    "belief": "南半球水槽里的水，漩涡方向和北半球正好相反",
+    "truth": "家里水槽的旋转方向主要看盆的形状和水里原有的流动，地球自转的作用小到看不出来。",
+    "detail": "这个说法有真实的根据。地球自转带来的科里奥利效应，让北半球的台风逆时针转，南半球顺时针转。\n\n台风是尺度大、持续很久的旋涡。水槽里的水几秒就能转一圈，转速大约是地球自转的一万倍，地球那点旋转完全被盖过去了。水龙头怎么冲的、盆是不是对称、刚才有没有搅动，影响都大得多。马桶的转向由出水口喷水的方向决定。\n\n在极讲究的条件下，这个效应确实测得出来：用对称的大水盆，让水静置很久、隔绝气流和震动，南北半球的实验都观察到了相反的转向。1965 年《自然》杂志就发表过一项这样的研究。",
+    "origin": "台风的转向是课本知识，把同一个道理直接套到水槽和马桶上，听起来很顺。",
+    "instead": "想验证，就在同一个水槽里换几种注水方式，多放几次水，常常两个方向都能看到。这是个很适合和孩子一起做的小实验。",
+    "stakes": "harmless",
+    "confidence": "strong",
+    "sources": [
+      {
+        "label": "物理学常见问题（Physics FAQ）——浴缸的水往哪边转",
+        "url": "https://math.ucr.edu/home/baez/physics/General/bathtub.html"
+      },
+      {
+        "label": "《科学美国人》（2001）——两个半球的下水方向不同吗",
+        "url": "https://www.scientificamerican.com/article/can-somebody-finally-sett/"
+      },
+      {
+        "label": "宾州州立大学 Alistair Fraser——关于科里奥利的错误说法",
+        "url": "https://personal.ems.psu.edu/~fraser/Bad/BadCoriolis.html"
+      }
+    ],
+    "en": {
+      "belief": "Water drains in opposite directions in Northern and Southern Hemisphere sinks",
+      "truth": "In a household sink, the swirl depends on the basin's shape and leftover motion in the water; Earth's rotation is far too weak to show.",
+      "detail": "There is real science behind the idea. The Coriolis effect from Earth's rotation makes cyclones spin anticlockwise in the north and clockwise in the south.\n\nBut cyclones are large, long-lasting vortices. Water in a sink may go round once in a few seconds, about ten thousand times faster than Earth turns, which swamps the planet's tiny effect. How the tap filled it, whether the basin is symmetrical and whether anyone stirred the water matter far more. A toilet's spin is set by the way its jets squirt water into the bowl.\n\nUnder very carefully controlled conditions the effect can be detected: with a symmetrical tank, water left to settle for a long time and no draughts or vibration, experiments in both hemispheres found opposite rotation. One such study appeared in Nature in 1965.",
+      "origin": "Cyclone rotation is textbook science, and carrying the same rule over to sinks and toilets sounds natural.",
+      "instead": "To test it, fill the same sink in different ways and drain it several times. You will often see it go both ways. It makes a nice experiment to do with children.",
+      "sources": [
+        {
+          "label": "Physics FAQ: Which way will my bathtub drain?",
+          "url": "https://math.ucr.edu/home/baez/physics/General/bathtub.html"
+        },
+        {
+          "label": "Scientific American (2001): Does water flowing down a drain spin differently depending on the hemisphere?",
+          "url": "https://www.scientificamerican.com/article/can-somebody-finally-sett/"
+        },
+        {
+          "label": "Alistair Fraser, Penn State: Bad Coriolis",
+          "url": "https://personal.ems.psu.edu/~fraser/Bad/BadCoriolis.html"
+        }
+      ]
+    },
+    "scene": "a floating white sink basin with a small water swirl and red stopper",
+    "verification": "三页均 curl 打开。Baez: 'far too small to be relevant'、'verify that under very carefully controlled conditions'、引 Trefethen, Nature 1965；SciAm Ehrlich: 残余水流与盆形主导；Fraser: 马桶由喷水方式决定。"
+  },
+  {
+    "id": "metabolism-not-slow-at-thirty",
+    "category": "eat",
+    "belief": "过了三十岁，新陈代谢就变慢了，所以人到中年会发福",
+    "truth": "一项跨越全年龄段的大型研究发现：按身体组成校正后，20 到 60 岁的能量消耗相当平稳。",
+    "detail": "2021 年《科学》杂志发表的一项研究，汇总了 6400 多人（从出生 8 天到 95 岁，来自 29 个国家）的每日总能量消耗，用的是公认很准的「双标水法」。把体重里肌肉、脂肪等组成的差别扣掉之后，20 岁到 60 岁之间基本是一条平线，连怀孕期间也一样。代谢明显往下走，大约从 60 岁开始，每年下降约 0.7%。\n\n要留点余地：这是拿不同年龄的人互相比较，并非跟着同一批人几十年；每个人的能量消耗也有高有低。它说明「三十几岁代谢突然变慢」很难解释中年发胖，至于某个人为什么胖了，这项研究回答不了。",
+    "origin": "很多人三四十岁时发现腰带紧了，吃得好像和从前差不多，「代谢变慢」就成了最顺口的解释。研究团队当年公布结果时，这一点正是让不少人意外的地方。",
+    "instead": "与其认定「年纪到了，没办法」，不如看看这几年生活变了什么：走动少了没有、睡得够不够、饮料和宵夜是不是多了。这些是可以动手改的地方。体重短期内变化很大又说不出原因，可以去问医生。",
+    "stakes": "wasteful",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "Pontzer 等, Science 2021 —— 人一生中的每日能量消耗（PubMed）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34385400/"
+      },
+      {
+        "label": "哈佛健康出版, 2021 —— 关于代谢与年龄的意外发现",
+        "url": "https://www.health.harvard.edu/blog/surprising-findings-about-metabolism-and-age-202110082613"
+      }
+    ],
+    "en": {
+      "belief": "Your metabolism slows down after thirty, which is why people put on weight in middle age",
+      "truth": "A large study across the whole lifespan found that, adjusted for body composition, energy expenditure stays fairly steady from 20 to 60.",
+      "detail": "A study published in Science in 2021 pooled total daily energy expenditure from more than 6,400 people, aged 8 days to 95 years, from 29 countries, measured with the highly regarded doubly labelled water method. Once differences in muscle and fat were accounted for, the line from age 20 to 60 was essentially flat, even during pregnancy. The clear decline began at around 60, at about 0.7% a year.\n\nSome caution is due: the study compared people of different ages and did not follow the same people for decades, and individuals vary. It suggests that a sudden slowdown in your thirties is a poor explanation for middle-age weight gain. It cannot tell any one person why their weight changed.",
+      "origin": "Many people notice in their thirties or forties that the belt is tighter although they seem to eat much as before, and 'slower metabolism' is the handiest explanation. When the findings came out, this was the part that surprised many.",
+      "instead": "Before deciding it is just age, look at what has changed in recent years: less moving about, less sleep, more sweet drinks or late snacks. Those are things you can work on. If your weight changes a lot in a short time for no clear reason, ask a doctor.",
+      "sources": [
+        {
+          "label": "Pontzer et al., Science 2021 — daily energy expenditure through the human life course (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34385400/"
+        },
+        {
+          "label": "Harvard Health Publishing, 2021 — surprising findings about metabolism and age",
+          "url": "https://www.health.harvard.edu/blog/surprising-findings-about-metabolism-and-age-202110082613"
+        }
+      ]
+    },
+    "scene": "a small oil lamp with a steady flame beside a loosened leather belt",
+    "verification": "E-utilities 取 PMID 34385400 摘要：「remains stable in adulthood (20 to 60 years), even during pregnancy; then declines in older adults」；无 UIN/RIN/EIN（仅一条 CIN 评论）。哈佛页：「6,421 subjects ... from 29 countries」「declined by 0.7% per year」。哈佛页是对同一研究的解读，不算独立证据，因此标 limited。"
+  },
+  {
+    "id": "hard-toothbrush-cleans-better",
+    "category": "life",
+    "belief": "牙刷毛越硬、刷得越用力，牙就刷得越干净",
+    "truth": "对大多数人来说，软毛或中毛、轻轻刷就够了，硬毛更容易伤牙龈。",
+    "detail": "美国牙医协会建议用软毛牙刷、力道放轻，理由是这样能降低磨伤牙龈的风险；他们也提到中等硬度的刷毛同样能有效清除牙菌斑。英国国家医疗服务体系（NHS）的说法是，中毛或软毛适合大多数人。\n\n2019 年刊于《国际牙科杂志》的一篇系统综述汇总了对照试验：硬毛牙刷造成的牙龈损伤比中毛和软毛多，软毛和超软毛偏向更安全。作者也提醒，专门研究伤害的试验还不多。牙医协会提到中毛同样能清除牙菌斑，想刷干净用不着冒硬毛的风险。",
+    "origin": "刷锅刷地都是越硬越使劲越干净，这个经验很容易搬到牙齿上。刷完牙面发涩、牙龈发麻，也常被当成「刷到位了」的感觉。",
+    "instead": "挑小头、软毛或中毛的牙刷，每天两次、每次两分钟，轻轻地把每个面都刷到。刷毛磨得外翻了就换新的。牙龈经常出血或牙齿敏感，找牙医看看。",
+    "stakes": "risky",
+    "confidence": "limited",
+    "sources": [
+      {
+        "label": "美国牙医协会 —— 牙刷",
+        "url": "https://www.ada.org/resources/ada-library/oral-health-topics/toothbrushes"
+      },
+      {
+        "label": "英国 NHS —— 怎样保持牙齿清洁",
+        "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/"
+      },
+      {
+        "label": "Ranzan 等, Int Dent J 2019 —— 刷毛硬度与软组织损伤的系统综述",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30152076/"
+      }
+    ],
+    "en": {
+      "belief": "The harder the bristles and the harder you scrub, the cleaner your teeth",
+      "truth": "For most people, soft or medium bristles and a gentle touch are enough; hard bristles are more likely to hurt the gums.",
+      "detail": "The American Dental Association recommends a soft-bristled brush and gentle pressure to lower the risk of gum abrasion, while noting that medium bristles also remove plaque effectively. The UK's National Health Service says medium or soft bristles are best for most people.\n\nA systematic review of controlled trials in the International Dental Journal (2019) found that hard brushes produced more gum lesions than medium or soft ones, and that soft and extra-soft brushes tend to be safer. Its authors noted that few trials were designed to study harm. Since medium bristles remove plaque well, there is little need to take that risk for the sake of cleanliness.",
+      "origin": "With pans and floors, stiffer and harder scrubbing works, and it is easy to carry that over to teeth. A raw, tingling feeling in the gums is often mistaken for a job well done.",
+      "instead": "Pick a small-headed brush with soft or medium bristles and brush every surface gently for two minutes, twice a day. Replace the brush once the bristles are frayed. See a dentist about gums that often bleed or teeth that feel sensitive.",
+      "sources": [
+        {
+          "label": "American Dental Association — toothbrushes",
+          "url": "https://www.ada.org/resources/ada-library/oral-health-topics/toothbrushes"
+        },
+        {
+          "label": "NHS — how to keep your teeth clean",
+          "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/"
+        },
+        {
+          "label": "Ranzan et al., Int Dent J 2019 — bristle stiffness and soft-tissue effects, a systematic review",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30152076/"
+        }
+      ]
+    },
+    "scene": "a soft-bristled toothbrush gently touching a ripe peach",
+    "verification": "ADA 页：「the ADA recommends use of a toothbrush with soft bristles because they minimize the risk of gingival abrasion」「toothbrushes with medium bristles have been shown to be effective at biofilm removal」。NHS：「Medium or soft bristles are best for most people.」PMID 30152076：「Hard-bristle toothbrushes produced more gingival lesions than medium- and soft-bristle brushes.」；无 UIN/RIN/EIN。"
+  }
+]
