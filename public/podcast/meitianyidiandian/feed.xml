@@ -7,7 +7,7 @@
 <description>每天一点点，世界不遥远。周一到周五，每天早上一期：几分钟聊聊科技、生活和身边的好消息，查一个正在流传的说法，最后送你一个冷知识。周五晚上再加一期「先别急着信」：挑一个流行说法，对着证据从头查一遍。信不信，查过再说。</description>
 <language>zh-cn</language>
 <copyright>© 2026 先别急着信</copyright>
-<lastBuildDate>Fri, 01 Jan 2027 05:00:00 +1100</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 21:02:00 +1100</lastBuildDate>
 <itunes:author>先别急着信</itunes:author>
 <itunes:summary>每天一点点，世界不遥远。周一到周五，每天早上一期：几分钟聊聊科技、生活和身边的好消息，查一个正在流传的说法，最后送你一个冷知识。周五晚上再加一期「先别急着信」：挑一个流行说法，对着证据从头查一遍。信不信，查过再说。</itunes:summary>
 <itunes:subtitle>每天一点点，世界不遥远。</itunes:subtitle>
@@ -23,6 +23,61 @@
 <itunes:type>episodic</itunes:type>
 <podcast:guid>bb04d56e-8ce1-52ad-a864-b9699ceff3b6</podcast:guid>
 <podcast:locked>no</podcast:locked>
+<item>
+  <title>先别急着信｜新年，是谁定的？</title>
+  <description>一个外星人在太阳系外面看地球：它每绕太阳走完一圈，就有一大群人一起倒计时、放烟花。可是轨道上没有画起跑线——新年到底是谁定的？这一期从 NASA 的轨道数据、罗马执政官的上任日、英国 1752 年少掉的 11 天，一路看到「新起点效应」：起点能让人更想开始，但坚持靠的是办法。
+
+主要出处：
+1. NASA Earth Fact Sheet（回归年 365.242 天、恒星年 365.256 天）。https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html
+2. Livy, Periochae 47（公元前 153 年，执政官改在 1 月 1 日上任），Jona Lendering 英译，Livius.org
+3. Calendar (New Style) Act 1750（英国 1752 年改历，此前法定新年为 3 月 25 日）。legislation.gov.uk
+4. 时区：UTC+14（基里巴斯 Line Islands，含圣诞岛）到 UTC−12（贝克岛、豪兰岛，无人居住），跨年约 26 小时；timeanddate.com
+5. Dai H, Milkman KL, Riis J (2014). The Fresh Start Effect: Temporal Landmarks Motivate Aspirational Behavior. Management Science 60(10):2563–2582. doi:10.1287/mnsc.2014.1901 （谷歌「diet」搜索、一所大学健身房、stickK 目标网站）
+6. Dai H, Milkman KL, Riis J (2015). Put Your Imperfections Behind You. Psychological Science 26(12):1927–1936. doi:10.1177/0956797615605818
+7. Milyavskaya M 等 (2025). Psychological Reports. doi:10.1177/00332941251399129 （一月和三月定目标的人，对目标的感知非常相似）
+8. DellaVigna S, Malmendier U (2006). Paying Not to Go to the Gym. American Economic Review 96(3):694–719
+9. Oscarsson M 等 (2020). A large-scale experiment on New Year's resolutions. PLOS ONE 15(12):e0234097. doi:10.1371/journal.pone.0234097 （1,066 人，一年后回信的人里一半多说坚持住了）
+10. Gollwitzer PM, Sheeran P (2006). Implementation intentions and goal achievement: a meta-analysis. Advances in Experimental Social Psychology 38:69–119. doi:10.1016/S0065-2601(06)38002-1 （94 项研究）；较新的分领域汇总效果小得多，例：IJBNPA 2026, doi:10.1186/s12966-026-01915-y
+11. Gollwitzer PM 等 (2009). When intentions go public. Psychological Science 20(5):612–618. doi:10.1111/j.1467-9280.2009.02336.x
+12. Peetz J, Buehler R, Wells L (2025). Goals out loud. Personality and Social Psychology Bulletin. doi:10.1177/01461672251382271
+13. 《圣经》耶利米哀歌 3:23：「每早晨这都是新的；你的诚实极其广大！」
+
+没测过的地方我们都明说了：春节、犹太新年这类起点，那篇论文里还没测过，作者只是猜也有效。
+音乐：Vivaldi《四季·春》第一乐章、Grieg《晨景》（Musopen，公有领域）。
+更多科普：https://actually-not.com
+
+资料截至 2026 年 12 月。有新的研究或证据，欢迎指出，我们会核实更新。</description>
+  <itunes:summary>一个外星人在太阳系外面看地球：它每绕太阳走完一圈，就有一大群人一起倒计时、放烟花。可是轨道上没有画起跑线——新年到底是谁定的？这一期从 NASA 的轨道数据、罗马执政官的上任日、英国 1752 年少掉的 11 天，一路看到「新起点效应」：起点能让人更想开始，但坚持靠的是办法。
+
+主要出处：
+1. NASA Earth Fact Sheet（回归年 365.242 天、恒星年 365.256 天）。https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html
+2. Livy, Periochae 47（公元前 153 年，执政官改在 1 月 1 日上任），Jona Lendering 英译，Livius.org
+3. Calendar (New Style) Act 1750（英国 1752 年改历，此前法定新年为 3 月 25 日）。legislation.gov.uk
+4. 时区：UTC+14（基里巴斯 Line Islands，含圣诞岛）到 UTC−12（贝克岛、豪兰岛，无人居住），跨年约 26 小时；timeanddate.com
+5. Dai H, Milkman KL, Riis J (2014). The Fresh Start Effect: Temporal Landmarks Motivate Aspirational Behavior. Management Science 60(10):2563–2582. doi:10.1287/mnsc.2014.1901 （谷歌「diet」搜索、一所大学健身房、stickK 目标网站）
+6. Dai H, Milkman KL, Riis J (2015). Put Your Imperfections Behind You. Psychological Science 26(12):1927–1936. doi:10.1177/0956797615605818
+7. Milyavskaya M 等 (2025). Psychological Reports. doi:10.1177/00332941251399129 （一月和三月定目标的人，对目标的感知非常相似）
+8. DellaVigna S, Malmendier U (2006). Paying Not to Go to the Gym. American Economic Review 96(3):694–719
+9. Oscarsson M 等 (2020). A large-scale experiment on New Year's resolutions. PLOS ONE 15(12):e0234097. doi:10.1371/journal.pone.0234097 （1,066 人，一年后回信的人里一半多说坚持住了）
+10. Gollwitzer PM, Sheeran P (2006). Implementation intentions and goal achievement: a meta-analysis. Advances in Experimental Social Psychology 38:69–119. doi:10.1016/S0065-2601(06)38002-1 （94 项研究）；较新的分领域汇总效果小得多，例：IJBNPA 2026, doi:10.1186/s12966-026-01915-y
+11. Gollwitzer PM 等 (2009). When intentions go public. Psychological Science 20(5):612–618. doi:10.1111/j.1467-9280.2009.02336.x
+12. Peetz J, Buehler R, Wells L (2025). Goals out loud. Personality and Social Psychology Bulletin. doi:10.1177/01461672251382271
+13. 《圣经》耶利米哀歌 3:23：「每早晨这都是新的；你的诚实极其广大！」
+
+没测过的地方我们都明说了：春节、犹太新年这类起点，那篇论文里还没测过，作者只是猜也有效。
+音乐：Vivaldi《四季·春》第一乐章、Grieg《晨景》（Musopen，公有领域）。
+更多科普：https://actually-not.com
+
+资料截至 2026 年 12 月。有新的研究或证据，欢迎指出，我们会核实更新。</itunes:summary>
+  <guid isPermaLink="false">meitianyidiandian-2027-01-01-b</guid>
+  <pubDate>Fri, 01 Jan 2027 21:02:00 +1100</pubDate>
+  <enclosure url="https://actually-not.com/podcast/meitianyidiandian/episodes/2027-01-01-b.mp3" length="7163967" type="audio/mpeg"/>
+  <itunes:duration>07:28</itunes:duration>
+  <itunes:episode>29</itunes:episode>
+  <itunes:episodeType>full</itunes:episodeType>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:image href="https://actually-not.com/podcast/meitianyidiandian/cover.jpg"/>
+</item>
 <item>
   <title>从今天起，新申报车型的车门不能只靠电开｜每天一点点</title>
   <description>&lt;p&gt;&lt;img src=&quot;https://actually-not.com/podcast/meitianyidiandian/shownotes/2027-01-01/01.jpg&quot; alt=&quot;图1&quot;/&gt;&lt;/p&gt;
